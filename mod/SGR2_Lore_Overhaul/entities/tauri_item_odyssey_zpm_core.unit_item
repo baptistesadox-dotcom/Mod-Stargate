@@ -1,0 +1,81 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "ancients_item_zpm_hud_icon",
+    "tooltip_icon": "ancients_item_zpm_hud_icon",
+    "tooltip_picture": "ancients_item_zpm_tooltip_picture",
+    "name": "tauri_item_odyssey_zpm_core_name",
+    "description": "tauri_item_odyssey_zpm_core_description",
+    "build_time": 55,
+    "price": {
+        "credits": 3100,
+        "metal": 480,
+        "crystal": 850
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "ultimate",
+            "count": 1
+        },
+        {
+            "exotic_type": "utility",
+            "count": 2
+        }
+    ],
+    "max_count_on_unit": 1,
+    "build_group_id": "utility",
+    "required_unit_tags": [
+        "mem_supercapital",
+        "titan"
+    ],
+    "build_prerequisites": [
+        [
+            "tauri_research_odyssey_program"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_shield_points",
+            "value_behavior": "scalar",
+            "values": [
+                0.3
+            ]
+        },
+        {
+            "modifier_type": "shield_point_restore_rate",
+            "value_behavior": "scalar",
+            "values": [
+                0.5
+            ]
+        },
+        {
+            "modifier_type": "ability_cooldown_duration",
+            "value_behavior": "scalar",
+            "values": [
+                -0.2
+            ]
+        },
+        {
+            "modifier_type": "max_antimatter",
+            "value_behavior": "scalar",
+            "values": [
+                0.5
+            ]
+        }
+    ],
+    "weapon_modifiers": [
+        {
+            "modifier_type": "damage",
+            "value_behavior": "scalar",
+            "values": [
+                0.2
+            ],
+            "tags": [
+                "beam",
+                "gauss",
+                "missile",
+                "mem_drone"
+            ]
+        }
+    ]
+}

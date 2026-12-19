@@ -1,0 +1,36 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 1,
+    "field": "civilian_colonization",
+    "field_coord": [
+        3,
+        2
+    ],
+    "research_time": 120,
+    "price": {
+        "credits": 750,
+        "metal": 125,
+        "crystal": 150
+    },
+    "planet_modifiers": [
+        {
+            "modifier_type": "max_planet_component_slots",
+            "value_behavior": "additive",
+            "value": 1,
+            "planet_types": [
+                "desert"
+            ]
+        }
+    ],
+    "prerequisites": [
+        [
+            "tauri_research_malp_survey"
+        ]
+    ],
+    "name": "tauri_research_alpha_stock_name",
+    "name_uppercase": "tauri_research_alpha_stock_name_uppercase",
+    "description": "tauri_research_alpha_stock_description",
+    "hud_icon": "advent_colony_capital_ship_colonize_ability_hud_icon",
+    "tooltip_picture": "advent_colony_capital_ship_colonize_ability_tooltip_picture"
+}

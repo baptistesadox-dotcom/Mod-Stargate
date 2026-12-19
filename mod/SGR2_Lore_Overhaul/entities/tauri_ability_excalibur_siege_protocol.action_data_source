@@ -1,0 +1,97 @@
+{
+    "version": 0,
+    "action_values": [
+        {
+            "action_value_id": "am",
+            "action_value": {
+                "values": [
+                    95,
+                    110
+                ]
+            }
+        },
+        {
+            "action_value_id": "cd",
+            "action_value": {
+                "values": [
+                    70,
+                    56
+                ]
+            }
+        },
+        {
+            "action_value_id": "dur",
+            "action_value": {
+                "values": [
+                    20,
+                    26
+                ]
+            }
+        },
+        {
+            "action_value_id": "v_dmg",
+            "action_value": {
+                "values": [
+                    0.45,
+                    0.65
+                ]
+            }
+        },
+        {
+            "action_value_id": "v_rng",
+            "action_value": {
+                "values": [
+                    0.25,
+                    0.35
+                ]
+            }
+        },
+        {
+            "action_value_id": "v_cd",
+            "action_value": {
+                "values": [
+                    -0.2,
+                    -0.3
+                ]
+            }
+        }
+    ],
+    "effect_alias_bindings": [
+        {
+            "alias_name": "cast_vfx",
+            "alias_binding": {
+                "particle_effect": "vfx_tauri_nuke_detonation",
+                "sounds": [
+                    "weapon_impact_tech_planetbomb"
+                ]
+            }
+        }
+    ],
+    "buff_weapon_modifiers": [
+        {
+            "buff_weapon_modifier_id": "exc_dmg",
+            "buff_weapon_modifier": {
+                "modifier_type": "damage",
+                "value_behavior": "scalar",
+                "value_id": "v_dmg"
+            }
+        },
+        {
+            "buff_weapon_modifier_id": "exc_rng",
+            "buff_weapon_modifier": {
+                "modifier_type": "range",
+                "value_behavior": "scalar",
+                "value_id": "v_rng"
+            }
+        },
+        {
+            "buff_weapon_modifier_id": "exc_cd",
+            "buff_weapon_modifier": {
+                "modifier_type": "cooldown_duration",
+                "value_behavior": "scalar",
+                "value_id": "v_cd"
+            }
+        }
+    ],
+    "level_count": 2
+}

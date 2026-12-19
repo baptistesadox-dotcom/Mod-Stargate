@@ -1,0 +1,33 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 3,
+    "field": "civilian_colonization",
+    "field_coord": [
+        7,
+        0
+    ],
+    "research_time": 355,
+    "price": {
+        "credits": 1300,
+        "metal": 240,
+        "crystal": 280
+    },
+    "prerequisites": [
+        [
+            "tauri_research_planet_unlock_swamp"
+        ]
+    ],
+    "planet_modifiers": [
+        {
+            "modifier_type": "commerce_track_credit_income_rate",
+            "value_behavior": "scalar",
+            "value": 0.04
+        }
+    ],
+    "name": "tauri_research_planet_upgrade_swamp_name",
+    "name_uppercase": "tauri_research_planet_upgrade_swamp_name_uppercase",
+    "description": "tauri_research_planet_upgrade_swamp_description",
+    "hud_icon": "trader_unlock_swamp_biosphere_research_subject_hud_icon",
+    "tooltip_picture": "trader_unlock_swamp_biosphere_research_subject_tooltip_picture"
+}

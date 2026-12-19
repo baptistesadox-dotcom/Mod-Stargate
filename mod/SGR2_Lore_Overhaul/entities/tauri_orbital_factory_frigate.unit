@@ -1,0 +1,130 @@
+{
+    "version": 0,
+    "spatial": {
+        "radius": 402.85,
+        "box": {
+            "center": [
+                86.29,
+                44.74,
+                100.81
+            ],
+            "extents": [
+                198.18,
+                44.53,
+                99.6
+            ]
+        },
+        "can_be_displaced_on_collision": false
+    },
+    "physics": {},
+    "ai": {
+        "attack_target_type_groups_to_ignore": [
+            "torpedo_strikecraft"
+        ]
+    },
+    "ai_attack_target": {
+        "attack_priority": 25,
+        "is_always_a_threat": false,
+        "attack_target_type": "civilian"
+    },
+    "user_interface": {
+        "can_be_controlled_by_selected_planet": true,
+        "pip_type": "capital_ship",
+        "can_ever_be_selected": true,
+        "selection_priority": 100,
+        "has_sub_selection_grouping": true,
+        "selection_group_unit_type": "factory_structure"
+    },
+    "structure": {
+        "slot_type": "civilian",
+        "slots_required": 1,
+        "roles": [
+            "unit_factory"
+        ],
+        "build_group_id": "civilian"
+    },
+    "formation": {
+        "leader_priority": 3,
+        "offsets_per_formation_type": {
+            "ships_and_structures": {
+                "rank": 4,
+                "group": 5
+            }
+        }
+    },
+    "health": {
+        "release_time_after_death": 60,
+        "can_collide_duration_after_death": 3.8,
+        "durability": 600,
+        "levels": [
+            {
+                "max_hull_points": 400,
+                "hull_point_restore_rate": 3,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "max_armor_points": 400,
+                "armor_point_restore_rate": 4,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 60,
+                "max_shield_points": 4000,
+                "shield_point_restore_rate": 8,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_point_restore_scalar_after_damage_taken": 0.25,
+                "shield_burst_restore": {
+                    "cooldown_duration": 60,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 25
+            }
+        ]
+    },
+    "corruption": {
+        "max_corruption": 1000,
+        "corruption_decay_rate": 12.5,
+        "corruption_decay_delay_duration_after_gain": 60,
+        "corruption_thresholds": [
+            0.1,
+            0.5,
+            0.9
+        ]
+    },
+    "unit_factory": {
+        "build_kinds": [
+            "corvette",
+            "frigate",
+            "cruiser"
+        ],
+        "default_rally_point_offset": [
+            0,
+            0,
+            2500
+        ]
+    },
+    "build": {
+        "build_time": 50,
+        "price": {
+            "credits": 750,
+            "metal": 150,
+            "crystal": 75
+        },
+        "build_kind": "structure",
+        "build_radius": 423
+    },
+    "target_filter_unit_type": "structure",
+    "tags": [
+        "structure"
+    ],
+    "virtual_supply_cost": 10,
+    "abilities": [
+        {
+            "abilities": []
+        }
+    ],
+    "skin_groups": [
+        {
+            "skins": [
+                "tauri_orbital_factory_frigate"
+            ]
+        }
+    ],
+    "action_effect_size": "medium_unit"
+}

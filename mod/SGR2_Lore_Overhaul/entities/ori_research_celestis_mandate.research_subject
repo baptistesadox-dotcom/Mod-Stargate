@@ -1,0 +1,38 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 3,
+    "field": "civilian_policy",
+    "field_coord": [
+        7,
+        1
+    ],
+    "research_time": 815,
+    "price": {
+        "credits": 1750,
+        "metal": 325,
+        "crystal": 550
+    },
+    "empire_modifiers": [
+        {
+            "modifier_type": "influence_points_recharge_rate",
+            "value_behavior": "scalar",
+            "value": 0.08
+        },
+        {
+            "modifier_type": "max_influence_points",
+            "value_behavior": "additive",
+            "value": 1
+        }
+    ],
+    "prerequisites": [
+        [
+            "ori_research_testimony"
+        ]
+    ],
+    "name": "ori_research_celestis_mandate_name",
+    "name_uppercase": "ori_research_celestis_mandate_name_uppercase",
+    "description": "ori_research_celestis_mandate_description",
+    "hud_icon": "trader_upgrade_influence_rate_research_subject_hud_icon",
+    "tooltip_picture": "trader_upgrade_influence_rate_research_subject_tooltip_picture"
+}

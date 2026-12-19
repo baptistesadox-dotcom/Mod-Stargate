@@ -1,0 +1,77 @@
+{
+    "version": 0,
+    "action_data_source": "ori_ability_crusade_fervor",
+    "active_actions": {
+        "cooldown_time": "ferv_cd",
+        "antimatter_cost": "ferv_am",
+        "actions": {
+            "actions": [
+                {
+                    "action_type": "use_unit_operators_on_single_unit",
+                    "destination_unit": {
+                        "unit_type": "current_spawner"
+                    },
+                    "operators": [
+                        {
+                            "operator_type": "repair_damage",
+                            "affect_type": "shields_only",
+                            "repair_value": "ferv_sh"
+                        },
+                        {
+                            "operator_type": "apply_buff",
+                            "buff": "ori_buff_crusade_fervor"
+                        },
+                        {
+                            "operator_type": "play_point_effect",
+                            "effect_definition": {
+                                "binding": "action_data_source",
+                                "mesh_point": "center",
+                                "effect": "ferv_aura_vfx"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        "auto_cast": {
+            "enabled_by_default_behavior": "always",
+            "caster_constraint": {
+                "constraint_type": "unit_passes_unit_constraint",
+                "unit": {
+                    "unit_type": "current_spawner"
+                },
+                "unit_constraint": {
+                    "constraint_type": "weapon_has_target"
+                }
+            }
+        }
+    },
+    "gui": {
+        "hud_icon": "ori_cruiser_champion_hud_icon",
+        "tooltip_picture": "ori_cruiser_champion_tooltip_picture",
+        "name": "ori_ability_crusade_fervor_name",
+        "description": "ori_ability_crusade_fervor_description",
+        "tooltip_line_groups": [
+            {
+                "lines": [
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.shield_restore",
+                        "value_id": "ferv_sh",
+                        "value_color": "positive"
+                    },
+                    {
+                        "rendering_type": "buff_weapon_modifier",
+                        "weapon_modifier_id": "ferv_w_cd"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.duration",
+                        "value_id": "ferv_dur",
+                        "value_suffix": "seconds"
+                    }
+                ]
+            }
+        ]
+    }
+}

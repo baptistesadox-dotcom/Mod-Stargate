@@ -1,0 +1,38 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 1,
+    "field": "military_engineering",
+    "field_coord": [
+        3,
+        0
+    ],
+    "research_time": 180,
+    "price": {
+        "credits": 900,
+        "metal": 260,
+        "crystal": 200
+    },
+    "prerequisites": [
+        [
+            "asurans_research_nanite_hull_0"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_hull_points",
+            "value_behavior": "scalar",
+            "value": 0.07
+        },
+        {
+            "modifier_type": "hull_point_restore_scalar_after_damage_taken",
+            "value_behavior": "additive",
+            "value": 0.12
+        }
+    ],
+    "name": "asurans_research_nanite_hull_1_name",
+    "name_uppercase": "asurans_research_nanite_hull_1_name_uppercase",
+    "description": "asurans_research_nanite_hull_1_description",
+    "hud_icon": "trader_starbase_unit_factory_unit_item_hud_icon",
+    "tooltip_picture": "trader_starbase_unit_factory_unit_item_tooltip_picture"
+}

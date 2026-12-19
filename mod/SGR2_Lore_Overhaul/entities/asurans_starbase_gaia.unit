@@ -1,0 +1,841 @@
+{
+    "version": 0,
+    "spatial": {
+        "radius": 1161.36,
+        "box": {
+            "center": [
+                576.97,
+                206.02,
+                579.98
+            ],
+            "extents": [
+                577.28,
+                105.78,
+                576.98
+            ]
+        },
+        "can_be_displaced_on_collision": false
+    },
+    "physics": {
+        "can_move_angular": true,
+        "max_angular_speed": 6,
+        "time_to_max_angular_speed": 30,
+        "death_angular_speed_range": [
+            1.5,
+            1.5
+        ]
+    },
+    "attack": {
+        "attack_pattern": {
+            "type": "immobile",
+            "rotate_only_on_plane": true
+        }
+    },
+    "ai": {
+        "attack_target_type_groups": [
+            "capital_supercapital_heavy",
+            "defense"
+        ],
+        "attack_target_type_groups_to_ignore": [
+            "torpedo_strikecraft"
+        ],
+        "attack_target_type_groups_matching_weapon": "asurans_epheus_beam",
+        "auto_follow_target_priority": 2
+    },
+    "ai_attack_target": {
+        "attack_priority": 50,
+        "is_always_a_threat": true,
+        "attack_target_type": "starbase"
+    },
+    "user_interface": {
+        "can_be_controlled_by_selected_planet": true,
+        "pip_type": "starbase",
+        "can_ever_be_selected": true,
+        "selection_priority": 600,
+        "selection_group_unit_type": "combat_ship",
+        "can_rotate": true,
+        "can_attack": true,
+        "can_show_max_weapon_range_in_tactical_view": true,
+        "can_show_distance_to_plane_line": true
+    },
+    "structure": {
+        "virtual_slot_type": "military",
+        "build_group_id": "military"
+    },
+    "weapons": {
+        "weapons": [
+            {
+                "weapon": "asurans_starbase_gaia_beam",
+                "mesh_point": "weapon.1.front",
+                "weapon_position": [
+                    -1.45,
+                    56.69,
+                    1159.97
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1.45,
+                        56.69,
+                        1159.97
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -85,
+                    "max_angle": 85
+                }
+            },
+            {
+                "weapon": "asurans_starbase_gaia_beam",
+                "mesh_point": "weapon.1.back",
+                "weapon_position": [
+                    0.72,
+                    56.69,
+                    -579.99
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1003.84,
+                        56.69,
+                        -581.24
+                    ],
+                    [
+                        1005.29,
+                        56.69,
+                        -578.73
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -85,
+                    "max_angle": 85
+                }
+            },
+            {
+                "weapon": "asurans_starbase_gaia_drone",
+                "mesh_point": "weapon.0.left",
+                "weapon_position": [
+                    0,
+                    51.14,
+                    0
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -761.05,
+                        51.14,
+                        439.39
+                    ],
+                    [
+                        761.04,
+                        51.14,
+                        439.4
+                    ],
+                    [
+                        0.01,
+                        51.14,
+                        -878.78
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -85,
+                    "max_angle": 85
+                }
+            },
+            {
+                "weapon": "asurans_starbase_gaia_drone",
+                "mesh_point": "weapon.0.right",
+                "weapon_position": [
+                    0,
+                    51.14,
+                    439.39
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -761.05,
+                        51.14,
+                        439.39
+                    ],
+                    [
+                        761.04,
+                        51.14,
+                        439.4
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -85,
+                    "max_angle": 85
+                }
+            },
+            {
+                "weapon": "asurans_starbase_gaia_drone",
+                "mesh_point": "weapon.0.front",
+                "weapon_position": [
+                    0,
+                    51.14,
+                    439.39
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -761.05,
+                        51.14,
+                        439.39
+                    ],
+                    [
+                        761.04,
+                        51.14,
+                        439.4
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -85,
+                    "max_angle": 85
+                }
+            },
+            {
+                "weapon": "asurans_starbase_gaia_drone",
+                "mesh_point": "weapon.0.back",
+                "weapon_position": [
+                    0,
+                    51.14,
+                    0
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        0.01,
+                        51.14,
+                        -878.78
+                    ],
+                    [
+                        -761.05,
+                        51.14,
+                        439.39
+                    ],
+                    [
+                        761.04,
+                        51.14,
+                        439.4
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -85,
+                    "max_angle": 85
+                }
+            },
+            {
+                "weapon": "asurans_starbase_gaia_pulse",
+                "mesh_point": "weapon.2.left",
+                "weapon_position": [
+                    -314.63,
+                    233.35,
+                    851.19
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -174.9,
+                        314.57,
+                        1069.05
+                    ],
+                    [
+                        -174.9,
+                        265.83,
+                        1085.42
+                    ],
+                    [
+                        -174.9,
+                        217.1,
+                        1101.79
+                    ],
+                    [
+                        -174.9,
+                        168.37,
+                        1111.92
+                    ],
+                    [
+                        -174.91,
+                        119.64,
+                        1122.03
+                    ],
+                    [
+                        -1013.28,
+                        314.57,
+                        -383.05
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -85,
+                    "max_angle": 85
+                }
+            },
+            {
+                "weapon": "asurans_starbase_gaia_pulse",
+                "mesh_point": "weapon.2.right",
+                "weapon_position": [
+                    116.61,
+                    233.35,
+                    1093.21
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        174.91,
+                        314.57,
+                        1069.05
+                    ],
+                    [
+                        174.91,
+                        265.83,
+                        1085.42
+                    ],
+                    [
+                        174.9,
+                        217.1,
+                        1101.79
+                    ],
+                    [
+                        174.91,
+                        168.37,
+                        1111.92
+                    ],
+                    [
+                        174.9,
+                        119.64,
+                        1122.02
+                    ],
+                    [
+                        -174.9,
+                        314.57,
+                        1069.05
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -85,
+                    "max_angle": 85
+                }
+            },
+            {
+                "weapon": "asurans_pulse_pd",
+                "mesh_point": "weapon.2.front",
+                "weapon_position": [
+                    116.61,
+                    233.35,
+                    1093.21
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        174.91,
+                        314.57,
+                        1069.05
+                    ],
+                    [
+                        174.91,
+                        265.83,
+                        1085.42
+                    ],
+                    [
+                        174.9,
+                        217.1,
+                        1101.79
+                    ],
+                    [
+                        174.91,
+                        168.37,
+                        1111.92
+                    ],
+                    [
+                        174.9,
+                        119.64,
+                        1122.02
+                    ],
+                    [
+                        -174.9,
+                        314.57,
+                        1069.05
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -85,
+                    "max_angle": 85
+                }
+            },
+            {
+                "weapon": "asurans_pulse_pd",
+                "mesh_point": "weapon.2.back",
+                "weapon_position": [
+                    -1005.05,
+                    233.35,
+                    -445.62
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1013.28,
+                        314.57,
+                        -383.05
+                    ],
+                    [
+                        -1027.45,
+                        265.83,
+                        -391.23
+                    ],
+                    [
+                        -1041.63,
+                        217.1,
+                        -399.42
+                    ],
+                    [
+                        -1050.4,
+                        168.37,
+                        -404.48
+                    ],
+                    [
+                        -1059.15,
+                        119.64,
+                        -409.54
+                    ],
+                    [
+                        -838.37,
+                        314.57,
+                        -685.99
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -85,
+                    "max_angle": 85
+                }
+            }
+        ],
+        "max_range_weapon_index": 0
+    },
+    "formation": {
+        "leader_priority": 3,
+        "offsets_per_formation_type": {
+            "ships_and_structures": {
+                "rank": 5,
+                "group": 5
+            }
+        }
+    },
+    "spawn_debris": {
+        "spawn_debris_time": 6.5,
+        "generic_group_name": "trader",
+        "generic_counts": {
+            "small_debris": [
+                20,
+                24
+            ],
+            "large_debris": [
+                10,
+                12
+            ]
+        },
+        "spawn_loot": {
+            "loot_unit": "ship_loot_trader",
+            "loot_name": "ancients_starbase_loot_name",
+            "loot_level": 1,
+            "experience_given": 500,
+            "exotics": [
+                {
+                    "bundles": [
+                        {
+                            "types": [
+                                "defense"
+                            ],
+                            "counts": [
+                                1,
+                                1
+                            ]
+                        }
+                    ],
+                    "weight": 1
+                }
+            ],
+            "assets": {
+                "metal": [
+                    200,
+                    400
+                ],
+                "crystal": [
+                    200,
+                    400
+                ]
+            }
+        }
+    },
+    "health": {
+        "release_time_after_death": 60,
+        "can_collide_duration_after_death": 6,
+        "durability": 920,
+        "levels": [
+            {
+                "max_hull_points": 7790,
+                "hull_point_restore_rate": 10,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 1,
+                "max_armor_points": 4260,
+                "armor_point_restore_rate": 15,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 165,
+                "max_shield_points": 11890,
+                "shield_point_restore_rate": 21.6,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 0,
+                "shield_burst_restore": {
+                    "cooldown_duration": 120,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 4000,
+                "hull_point_restore_scalar_after_damage_taken": 0.45,
+                "armor_point_restore_scalar_after_damage_taken": 0.4,
+                "shield_point_restore_scalar_after_damage_taken": 1
+            }
+        ]
+    },
+    "antimatter": {
+        "max_antimatter": 500,
+        "antimatter_restore_rate": 1.5
+    },
+    "corruption": {
+        "max_corruption": 15000,
+        "corruption_decay_rate": 600,
+        "corruption_decay_delay_duration_after_gain": 60,
+        "corruption_thresholds": [
+            0.1,
+            0.5,
+            0.9
+        ],
+        "show_main_view_icon_alert_fill": true
+    },
+    "unit_factory": {
+        "build_kinds": [
+            "corvette",
+            "frigate"
+        ],
+        "default_rally_point_offset": [
+            0,
+            0,
+            2500
+        ],
+        "required_mutation": "mobile_unit_factory_enabled",
+        "base_build_point": {
+            "position": [
+                0,
+                -209.417511,
+                -1153.845947
+            ],
+            "rotation": [
+                -1,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                -1
+            ]
+        }
+    },
+    "build": {
+        "build_time": 210,
+        "price": {
+            "credits": 4200,
+            "metal": 1260,
+            "crystal": 840
+        },
+        "exotic_price": [
+            {
+                "exotic_type": "defense",
+                "count": 2
+            }
+        ],
+        "prerequisites": [
+            [
+                "asurans_research_unlock_starbase_gaia"
+            ]
+        ],
+        "build_kind": "starbase",
+        "build_radius": 1219,
+        "self_build_time_gravity_well_scalars": {
+            "enemy": [
+                {
+                    "value": 2.5
+                }
+            ],
+            "neutral": [
+                {
+                    "value": 1
+                }
+            ]
+        },
+        "can_update_build_progress_by_default": true,
+        "build_group_id": "starbase"
+    },
+    "carrier": {
+        "base_max_squadron_capacity": 4,
+        "strikecraft_kinds": [
+            "interceptor"
+        ],
+        "launch_destination_formation": "trader_starbase_strikecraft",
+        "launch_destination_formation_offset": {
+            "rank": 2,
+            "group": 0
+        },
+        "hangar_data": [
+            {
+                "hangar_basis": {
+                    "position": [
+                        0.000031,
+                        302.621887,
+                        298.399963
+                    ],
+                    "rotation": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        -1,
+                        0,
+                        1,
+                        0
+                    ]
+                }
+            },
+            {
+                "hangar_basis": {
+                    "position": [
+                        -258.421967,
+                        302.621857,
+                        -149.200012
+                    ],
+                    "rotation": [
+                        -0.5,
+                        0,
+                        0.866026,
+                        0.866026,
+                        0,
+                        0.5,
+                        0,
+                        1,
+                        0
+                    ]
+                }
+            },
+            {
+                "hangar_basis": {
+                    "position": [
+                        258.422028,
+                        302.621857,
+                        -149.199966
+                    ],
+                    "rotation": [
+                        -0.5,
+                        0,
+                        -0.866026,
+                        -0.866026,
+                        0,
+                        0.5,
+                        0,
+                        1,
+                        0
+                    ]
+                }
+            }
+        ]
+    },
+    "items": {
+        "levels": [
+            {
+                "max_ship_component_count": 8
+            }
+        ]
+    },
+    "trade_port": {
+        "max_trade_ship_count": 4,
+        "trade_ship_construction_time": 60,
+        "trade_ship": "ancients_frigate_tradeship",
+        "special_operation_unit_kind": "trade_ship",
+        "create_trade_ship_offset": [
+            0,
+            0,
+            1500
+        ]
+    },
+    "item_builds": [
+        {
+            "weight": 10,
+            "build_group": [
+                "asurans_sb_shields_0",
+                "asurans_sb_hull_0",
+                "asurans_sb_weapons",
+                "asurans_sb_hangar",
+                "asurans_sb_shields_1",
+                "asurans_sb_hull_1",
+                "asurans_sb_research_core"
+            ]
+        },
+        {
+            "weight": 5,
+            "build_group": [
+                "asurans_sb_reclamation",
+                "asurans_sb_trade"
+            ]
+        }
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "min_detection_level",
+            "value_behavior": "additive",
+            "value": 1
+        }
+    ],
+    "target_filter_unit_type": "starbase",
+    "tags": [
+        "starbase"
+    ],
+    "virtual_supply_cost": 300,
+    "abilities": [],
+    "skin_groups": [
+        {
+            "skins": [
+                "asurans_starbase_gaia"
+            ]
+        }
+    ],
+    "action_effect_size": "large_unit"
+}

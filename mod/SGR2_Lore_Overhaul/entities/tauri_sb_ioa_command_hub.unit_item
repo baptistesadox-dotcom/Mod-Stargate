@@ -1,0 +1,56 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "tauri_orbital_trade_port_hud_icon",
+    "tooltip_icon": "tauri_orbital_trade_port_hud_icon",
+    "tooltip_picture": "tauri_orbital_trade_port_tooltip_picture",
+    "name": "tauri_sb_ioa_command_hub_name",
+    "description": "tauri_sb_ioa_command_hub_description",
+    "build_time": 50,
+    "price": {
+        "credits": 1320,
+        "metal": 280,
+        "crystal": 360
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "economic",
+            "count": 1
+        }
+    ],
+    "max_count_on_unit": 1,
+    "build_group_id": "utility",
+    "required_unit_tags": [
+        "starbase"
+    ],
+    "build_prerequisites": [
+        [
+            "tauri_research_hades_economy"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "military_research_points",
+            "value_behavior": "additive",
+            "values": [
+                2
+            ]
+        },
+        {
+            "modifier_type": "civilian_research_points",
+            "value_behavior": "additive",
+            "values": [
+                2
+            ]
+        }
+    ],
+    "player_modifiers": {
+        "empire_modifiers": [
+            {
+                "modifier_type": "military_research_rate",
+                "value_behavior": "scalar",
+                "value": 0.1
+            }
+        ]
+    }
+}

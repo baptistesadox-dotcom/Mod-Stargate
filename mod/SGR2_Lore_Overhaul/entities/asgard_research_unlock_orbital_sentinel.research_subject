@@ -1,0 +1,48 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 1,
+    "field": "military_engineering",
+    "field_coord": [
+        3,
+        6
+    ],
+    "research_time": 110,
+    "price": {
+        "credits": 750,
+        "metal": 125,
+        "crystal": 150
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "defense",
+            "count": 1
+        }
+    ],
+    "buff_providers": [
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "structure"
+                ],
+                "ownerships": [
+                    "self"
+                ],
+                "constraints": [
+                    {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asgard_orbital_sentinel"
+                    }
+                ]
+            },
+            "action_data_source": "sgr_mutation_cannot_be_captured",
+            "buff": "sgr_mutation_cannot_be_captured"
+        }
+    ],
+    "name": "asgard_research_unlock_orbital_sentinel_name",
+    "name_uppercase": "asgard_research_unlock_orbital_sentinel_name_uppercase",
+    "description": "asgard_research_unlock_orbital_sentinel_description",
+    "hud_icon": "asgard_orbital_sentinel_hud_icon",
+    "tooltip_picture": "asgard_orbital_sentinel_tooltip_picture"
+}

@@ -1,0 +1,469 @@
+{
+  "version": 0,
+  "name": {
+    "group": "capital_ship"
+  },
+  "skin_stages": [
+    {
+      "is_main_view_icon_visible_camera_distance": 202414.337637,
+      "min_camera_distance": 5000.223048,
+      "gui": {
+        "hud_icon": "wraith_capital_hiveship_hud_icon",
+        "hud_monochrome_icon": "wraith_capital_hiveship_main_view_icon",
+        "hud_picture": "wraith_capital_hiveship_hud_picture",
+        "tooltip_picture": "wraith_capital_hiveship_tooltip_picture",
+        "name": "wraith_capital_hiveship_name",
+        "description": "wraith_capital_hiveship_description"
+      },
+      "unit_mesh": {
+        "mesh": "wraith_capital_colony",
+        "shader": "ship",
+        "is_shadow_blocker": true
+      },
+      "main_view_icon": {
+        "group": "capital_ship",
+        "icon": "wraith_capital_hiveship_main_view_icon",
+        "selected_icon": "wraith_capital_hiveship_main_view_icon_selected",
+        "sub_selected_icon": "wraith_capital_hiveship_main_view_icon_sub_selected"
+      },
+      "effects": {
+        "exhaust_effects": {
+          "particle_effects": [
+            {
+              "particle_effect": "exhaust_wraith_hive"
+            }
+          ]
+        },
+        "hyperspace_effects": {
+          "charge_effect": "hyperspace_wraith_hive_chargeup",
+          "charge_effect_between_stars": "hyperspace_wraith_hive_chargeup_interstellar",
+          "charge_effect_destabilized": "hyperspace_wraith_hive_chargeup_unstable",
+          "travel_effect": "hyperspace_wraith_hive_travel",
+          "travel_effect_between_stars": "hyperspace_wraith_hive_travel_interstellar",
+          "travel_effect_destabilized": "hyperspace_wraith_hive_travel_unstable",
+          "exit_effect": "hyperspace_wraith_hive_exit",
+          "charge_sound": "hyperspace_chargeup",
+          "enter_sound": "hyperspace_entry",
+          "exit_sound": "hyperspace_exit"
+        },
+        "damage_effects": {
+          "max_damage_effect_count": 20,
+          "damage_effects": [
+            {
+              "max_count": 5,
+              "weight": 2,
+              "hull_percentage_threshold": 0.5,
+              "particle_effect": "advent_vapor_damage",
+              "sound": "ambient_loop_airdecompression"
+            },
+            {
+              "max_count": 5,
+              "weight": 2,
+              "hull_percentage_threshold": 0.5,
+              "particle_effect": "advent_damage_plasma_sparks"
+            },
+            {
+              "max_count": 2,
+              "weight": 2,
+              "hull_percentage_threshold": 0.45,
+              "particle_effect": "advent_damage_smoke_1"
+            },
+            {
+              "max_count": 2,
+              "weight": 3,
+              "hull_percentage_threshold": 0.45,
+              "particle_effect": "advent_damage_smoke_2"
+            },
+            {
+              "max_count": 2,
+              "weight": 3,
+              "hull_percentage_threshold": 0.45,
+              "particle_effect": "advent_damage_smoke_3"
+            },
+            {
+              "max_count": 3,
+              "weight": 3,
+              "hull_percentage_threshold": 0.42,
+              "particle_effect": "advent_vapor_pushed_out_damage",
+              "sound": "ambient_loop_tech_escaping_gas"
+            },
+            {
+              "max_count": 2,
+              "weight": 4,
+              "hull_percentage_threshold": 0.4,
+              "particle_effect": "damage_electricity",
+              "sound": "ambient_loop_electrical_damage"
+            },
+            {
+              "max_count": 2,
+              "weight": 4,
+              "hull_percentage_threshold": 0.4,
+              "particle_effect": "damage_electricity_2",
+              "sound": "ambient_loop_electrical_damage_01"
+            },
+            {
+              "max_count": 7,
+              "weight": 4,
+              "hull_percentage_threshold": 0.38,
+              "particle_effect": "advent_embers"
+            },
+            {
+              "max_count": 7,
+              "weight": 6,
+              "hull_percentage_threshold": 0.35,
+              "particle_effect": "advent_damage_fire",
+              "sound": "ambient_loop_firedamage"
+            },
+            {
+              "max_count": 2,
+              "weight": 2,
+              "hull_percentage_threshold": 0.3,
+              "particle_effect": "advent_damage_fire_pillar",
+              "sound": "ambient_loop_firepillar_damage"
+            }
+          ]
+        },
+        "level_up_effect": "titan_levelup",
+        "level_up_sound": "capitalship_levelup",
+        "effect_alias_bindings": [
+          {
+            "alias_name": "wraith_plasma_heavy_muzzle",
+            "alias_binding": {
+              "particle_effect": "advent_plasma_bolt_heavy_muzzle",
+              "sounds": [
+                "sgr893_weapon_wraith_plasma_heavy_muzzle",
+                "sgr893_weapon_wraith_plasma_heavy_muzzle_alt1",
+                "sgr893_weapon_wraith_plasma_heavy_muzzle_alt2"
+              ]
+            }
+          },
+          {
+            "alias_name": "wraith_plasma_heavy_travel",
+            "alias_binding": {
+              "particle_effect": "wraith_plasma_bolt_heavy"
+            }
+          },
+          {
+            "alias_name": "wraith_plasma_heavy_hit_hull",
+            "alias_binding": {
+              "particle_effect": "advent_plasma_heavy_bolt_impact",
+              "sounds": [
+                "weapon_impact_energy_heavy_hithull",
+                "weapon_impact_energy_heavy_hithull_01",
+                "weapon_impact_energy_heavy_hithull_02"
+              ]
+            }
+          },
+          {
+            "alias_name": "wraith_plasma_heavy_hit_shield",
+            "alias_binding": {
+              "particle_effect": "advent_plasma_heavy_bolt_impact",
+              "sounds": [
+                "weapon_impact_generic_heavy_hitshields",
+                "weapon_impact_generic_heavy_hitshields_01",
+                "weapon_impact_generic_heavy_hitshields_02",
+                "weapon_impact_generic_heavy_hitshields_03"
+              ]
+            }
+          },
+          {
+            "alias_name": "wraith_plasma_medium_muzzle",
+            "alias_binding": {
+              "particle_effect": "advent_plasma_bolt_antiarmor_muzzle",
+              "sounds": [
+                "sgr893_weapon_wraith_plasma_heavy_muzzle",
+                "sgr893_weapon_wraith_plasma_heavy_muzzle_alt1",
+                "sgr893_weapon_wraith_plasma_heavy_muzzle_alt2"
+              ]
+            }
+          },
+          {
+            "alias_name": "wraith_plasma_medium_travel",
+            "alias_binding": {
+              "particle_effect": "wraith_plasma_bolt_medium"
+            }
+          },
+          {
+            "alias_name": "wraith_plasma_medium_hit_hull",
+            "alias_binding": {
+              "particle_effect": "advent_plasma_anti_armor_bolt_impact",
+              "sounds": [
+                "weapon_impact_energy_heavy_hithull",
+                "weapon_impact_energy_heavy_hithull_01",
+                "weapon_impact_energy_heavy_hithull_02"
+              ]
+            }
+          },
+          {
+            "alias_name": "wraith_plasma_medium_hit_shield",
+            "alias_binding": {
+              "particle_effect": "advent_plasma_anti_armor_bolt_impact",
+              "sounds": [
+                "weapon_impact_generic_heavy_hitshields",
+                "weapon_impact_generic_heavy_hitshields_01",
+                "weapon_impact_generic_heavy_hitshields_02",
+                "weapon_impact_generic_heavy_hitshields_03"
+              ]
+            }
+          },
+          {
+            "alias_name": "wraith_plasma_light_muzzle",
+            "alias_binding": {
+              "particle_effect": "advent_plasma_bolt_muzzle",
+              "sounds": [
+                "sgr893_weapon_wraith_plasma_light_muzzle",
+                "sgr893_weapon_wraith_plasma_light_muzzle_alt1"
+              ]
+            }
+          },
+          {
+            "alias_name": "wraith_plasma_light_travel",
+            "alias_binding": {
+              "particle_effect": "wraith_plasma_bolt_light"
+            }
+          },
+          {
+            "alias_name": "wraith_plasma_light_hit_hull",
+            "alias_binding": {
+              "particle_effect": "advent_plasma_bolt_impact",
+              "sounds": [
+                "weapon_impact_energy_medium_hithull",
+                "weapon_impact_energy_medium_hithull_01",
+                "weapon_impact_energy_medium_hithull_02"
+              ]
+            }
+          },
+          {
+            "alias_name": "wraith_plasma_light_hit_shield",
+            "alias_binding": {
+              "particle_effect": "advent_plasma_bolt_impact",
+              "sounds": [
+                "weapon_impact_generic_medium_hitshields",
+                "weapon_impact_generic_medium_hitshields_01",
+                "weapon_impact_generic_medium_hitshields_02",
+                "weapon_impact_generic_medium_hitshields_03"
+              ]
+            }
+          },
+          {
+            "alias_name": "wraith_plasma_pd_muzzle",
+            "alias_binding": {
+              "particle_effect": "advent_laser_bolt_pd_muzzle",
+              "sounds": [
+                "sgr893_weapon_wraith_plasma_light_muzzle",
+                "sgr893_weapon_wraith_plasma_light_muzzle_alt1"
+              ]
+            }
+          },
+          {
+            "alias_name": "wraith_plasma_pd_travel",
+            "alias_binding": {
+              "particle_effect": "wraith_plasma_bolt_pd"
+            }
+          },
+          {
+            "alias_name": "wraith_plasma_pd_hit_hull",
+            "alias_binding": {
+              "particle_effect": "advent_laser_bolt_impact_pd",
+              "sounds": [
+                "weapon_impact_energy_pointdefense_hithull",
+                "weapon_impact_energy_pointdefense_hithull_01",
+                "weapon_impact_energy_pointdefense_hithull_02"
+              ]
+            }
+          },
+          {
+            "alias_name": "wraith_plasma_pd_hit_shield",
+            "alias_binding": {
+              "particle_effect": "advent_laser_bolt_impact_pd",
+              "sounds": [
+                "weapon_impact_generic_pointdefense_hitshields",
+                "weapon_impact_generic_pointdefense_hitshields_01",
+                "weapon_impact_generic_pointdefense_hitshields_02",
+                "weapon_impact_generic_pointdefense_hitshields_03"
+              ]
+            }
+          },
+          {
+            "alias_name": "advent_battle_capital_ship_planet_bombing_weapon_muzzle",
+            "alias_binding": {
+              "particle_effect": "weapon_psicapitalplanetbombing_muzzle",
+              "sounds": [
+                "weapon_muzzle_psi_planetbomb",
+                "weapon_muzzle_psi_planetbomb_01"
+              ]
+            }
+          },
+          {
+            "alias_name": "advent_battle_capital_ship_planet_bombing_weapon_projectile_travel",
+            "alias_binding": {
+              "particle_effect": "advent_plasma_nuke_bolt_capital_ship"
+            }
+          },
+          {
+            "alias_name": "advent_battle_capital_ship_planet_bombing_weapon_hit_hull",
+            "alias_binding": {
+              "particle_effect": "advent_nuke",
+              "sounds": [
+                "weapon_impact_psi_planetbomb"
+              ]
+            }
+          },
+          {
+            "alias_name": "advent_battle_capital_ship_planet_bombing_weapon_hit_shield",
+            "alias_binding": {
+              "particle_effect": "advent_nuke",
+              "sounds": [
+                "weapon_impact_psi_planetbomb"
+              ]
+            }
+          },
+          {
+            "alias_name": "wraith_colony_shuttle",
+            "alias_binding": {
+              "particle_effect": "vasari_colony_shuttle",
+              "sounds": [
+                "ability_activate_phase_shuttlelaunch"
+              ]
+            }
+          },
+          {
+            "alias_name": "wraith_capital_hiveship_cull_planet_active",
+            "alias_binding": {
+              "particle_effect": "drain_planet_activate",
+              "sounds": [
+                "ability_active_phase_drain_planet"
+              ]
+            }
+          },
+          {
+            "alias_name": "wraith_capital_hiveship_cull_planet_charging",
+            "alias_binding": {
+              "particle_effect": "drain_planet",
+              "sounds": [
+                "ability_charging_phase_drain_planet"
+              ]
+            }
+          }
+        ]
+      },
+      "sounds": {
+        "move_sounds": {
+          "engine": "ambient_loop_psi_engine_capship",
+          "hyperspace_travel": "hyperspace_travel"
+        },
+        "dialogue": {
+          "spawned": {
+            "neutral": [
+              "sgr893_wraith_queen1_spawn1"
+            ]
+          },
+          "selected": {
+            "neutral": [
+              "sgr893_wraith_queen1_select1",
+              "sgr893_wraith_queen1_select2",
+              "sgr893_wraith_queen1_select3"
+            ],
+            "scared": [
+              "sgr893_wraith_queen1_select3",
+              "sgr893_wraith_queen1_select1",
+              "sgr893_wraith_queen1_select2"
+            ]
+          },
+          "order_issued": {
+            "neutral": [
+              "sgr893_wraith_queen1_order1",
+              "sgr893_wraith_queen1_order2",
+              "sgr893_wraith_queen1_order3",
+              "sgr893_wraith_queen1_order4"
+            ],
+            "scared": [
+              "sgr893_wraith_queen1_order3",
+              "sgr893_wraith_queen1_order4",
+              "sgr893_wraith_queen1_order1",
+              "sgr893_wraith_queen1_order2"
+            ]
+          },
+          "attack_order_issued": {
+            "neutral": [
+              "sgr893_wraith_queen1_trespassed",
+              "sgr893_wraith_queen1_snarl1"
+            ],
+            "scared": [
+              "sgr893_wraith_queen1_trespassed",
+              "sgr893_wraith_queen1_snarl1"
+            ],
+            "smug": [
+              "sgr893_wraith_queen1_trespassed",
+              "sgr893_wraith_queen1_snarl1"
+            ]
+          },
+          "retreat": {
+            "neutral": [
+              "wraith_queenkeeper_wewithdraw"
+            ],
+            "scared": [
+              "wraith_queenkeeper_wewithdraw"
+            ]
+          },
+          "hyperspace_charge_started": {
+            "neutral": [
+              "wraith_todd_enteringhyperspace"
+            ]
+          },
+          "cannot_hyperspace": {
+            "neutral": [
+              "wraith_todd_hyperdrivedown"
+            ],
+            "scared": [
+              "wraith_todd_hyperdrivedown"
+            ]
+          },
+          "armor_down": {
+            "scared": [
+              "wraith_todd_armorbreached"
+            ]
+          },
+          "became_crippled": {
+            "neutral": [
+              "wraith_todd_shipcrippled"
+            ],
+            "scared": [
+              "wraith_todd_shipcrippled"
+            ]
+          },
+          "destroyed": {
+            "neutral": [
+              "wraith_todd_hiveshiplost"
+            ],
+            "scared": [
+              "wraith_todd_hiveshiplost"
+            ]
+          },
+          "ship_component_finished_building": {
+            "neutral": [
+              "wraith_todd_shipupgradescompleted"
+            ]
+          },
+          "ability_cooldown_is_not_completed": {
+            "neutral": [
+              "wraith_todd_notpossible"
+            ],
+            "scared": [
+              "wraith_todd_notpossible"
+            ]
+          },
+          "insufficient_antimatter": {
+            "neutral": [
+              "wraith_todd_notpossible"
+            ],
+            "scared": [
+              "wraith_todd_notpossible"
+            ]
+          }
+        }
+      },
+      "death_sequence_group": "starbase0"
+    }
+  ]
+}

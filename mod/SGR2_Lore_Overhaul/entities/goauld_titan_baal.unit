@@ -1,0 +1,4265 @@
+{
+    "version": 0,
+    "spatial": {
+        "radius": 1174.304565,
+        "box": {
+            "center": [
+                0.000061,
+                117.00563,
+                131.302307
+            ],
+            "extents": [
+                1075.011475,
+                324.664124,
+                1035.916748
+            ]
+        },
+        "collision_rank": 3
+    },
+    "physics": {
+        "can_move_linear": true,
+        "max_linear_speed": 650,
+        "time_to_max_linear_speed": 8,
+        "arrival_tolerance_spatial_radius_scalar": 0.25,
+        "death_linear_speed_range": [
+            0.75,
+            1.25
+        ],
+        "can_move_angular": true,
+        "max_angular_speed": 24,
+        "time_to_max_angular_speed": 10,
+        "max_bank_angle": 35,
+        "death_angular_speed_range": [
+            3,
+            6
+        ],
+        "linear_acceleration_angle": 90,
+        "can_strafe_linear": true,
+        "strafe_max_linear_speed": 218.75,
+        "time_to_strafe_max_linear_speed": 12.5,
+        "strafe_max_linear_distance_spatial_radius_scalar": 8,
+        "strafe_start_angle": 0,
+        "strafe_stop_angle": 180,
+        "strafe_speed_start_angle": 10,
+        "strafe_max_start_turning_angle": 170
+    },
+    "hyperspace": {
+        "speed": 170000,
+        "speed_between_stars": 575000,
+        "charge_time": 9.5,
+        "charge_time_variance": 1,
+        "min_charge_angle": 10,
+        "max_charge_angle": 45
+    },
+    "move": {
+        "follow_distance": 5298.325684
+    },
+    "attack": {
+        "attack_pattern": {
+            "type": "stop_and_fire"
+        }
+    },
+    "ai": {
+        "attack_target_type_groups": [
+            "capital_supercapital_heavy",
+            "defense"
+        ],
+        "attack_target_type_groups_to_ignore": [
+            "torpedo_strikecraft_corvette"
+        ],
+        "attack_target_type_groups_matching_weapon": "goauld_titan_baal_gravity_wave",
+        "auto_follow_target_priority": 5,
+        "pursuit": {
+            "min_target_speed": 100,
+            "min_distance_to_target": 5000
+        },
+        "attack_target_type_range_scalar": 1.5
+    },
+    "ai_attack_target": {
+        "attack_priority": 50,
+        "is_always_a_threat": true,
+        "attack_target_type": "titan"
+    },
+    "user_interface": {
+        "pip_type": "titan",
+        "can_ever_be_selected": true,
+        "selection_priority": 500,
+        "selection_group_unit_type": "combat_ship",
+        "can_move": true,
+        "can_rotate": true,
+        "can_attack": true,
+        "can_show_max_weapon_range_in_tactical_view": true,
+        "can_show_distance_to_plane_line": true
+    },
+    "weapons": {
+        "weapons": [
+            {
+                "weapon": "goauld_titan_baal_gravity_wave",
+                "mesh_point": "child.goauld_turret_gravity_wave_mount_00",
+                "weapon_position": [
+                    0.000366,
+                    66.759331,
+                    980.858215
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -100,
+                    "max_angle": 100
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_gravity_wave",
+                "mesh_point": "child.goauld_turret_gravity_wave_mount_01",
+                "weapon_position": [
+                    -144.565613,
+                    -121.877869,
+                    621.211487
+                ],
+                "forward": [
+                    -0.00013,
+                    0.263804,
+                    0.964576
+                ],
+                "up": [
+                    0.000967,
+                    -0.964576,
+                    0.263804
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": -8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_gravity_wave",
+                "mesh_point": "child.goauld_turret_gravity_wave_mount_02",
+                "weapon_position": [
+                    144.565994,
+                    -121.877869,
+                    621.211487
+                ],
+                "forward": [
+                    -0.00013,
+                    0.263804,
+                    0.964576
+                ],
+                "up": [
+                    0.000967,
+                    -0.964576,
+                    0.263804
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_gravity_wave",
+                "mesh_point": "child.goauld_turret_gravity_wave_mount_03",
+                "weapon_position": [
+                    -576.786133,
+                    -50.609718,
+                    694.236572
+                ],
+                "forward": [
+                    -0.866025,
+                    0,
+                    0.5
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 84
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_gravity_wave",
+                "mesh_point": "child.goauld_turret_gravity_wave_mount_04",
+                "weapon_position": [
+                    576.786011,
+                    -50.609718,
+                    694.236572
+                ],
+                "forward": [
+                    0.866025,
+                    0,
+                    0.500001
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -84,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_gravity_wave",
+                "mesh_point": "child.goauld_turret_gravity_wave_mount_05",
+                "weapon_position": [
+                    -0.000183,
+                    183.246094,
+                    -336.451233
+                ],
+                "forward": [
+                    0.000001,
+                    0,
+                    -1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -55,
+                    "max_angle": 55
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_gravity_wave",
+                "mesh_point": "child.goauld_turret_gravity_wave_mount_06",
+                "weapon_position": [
+                    -849.448303,
+                    66.759323,
+                    -490.428894
+                ],
+                "forward": [
+                    -0.866025,
+                    0,
+                    -0.500001
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -100,
+                    "max_angle": 100
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_gravity_wave",
+                "mesh_point": "child.goauld_turret_gravity_wave_mount_07",
+                "weapon_position": [
+                    -465.702118,
+                    -121.877861,
+                    -435.803284
+                ],
+                "forward": [
+                    -0.86609,
+                    0.000967,
+                    -0.499888
+                ],
+                "up": [
+                    0.131064,
+                    -0.964576,
+                    -0.228944
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": -8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_gravity_wave",
+                "mesh_point": "child.goauld_turret_gravity_wave_mount_08",
+                "weapon_position": [
+                    -610.267944,
+                    -121.877861,
+                    -185.407959
+                ],
+                "forward": [
+                    -0.86609,
+                    0.000967,
+                    -0.499888
+                ],
+                "up": [
+                    0.131064,
+                    -0.964576,
+                    -0.228944
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_gravity_wave",
+                "mesh_point": "child.goauld_turret_gravity_wave_mount_09",
+                "weapon_position": [
+                    -312.833405,
+                    -50.609715,
+                    -846.629761
+                ],
+                "forward": [
+                    0,
+                    0,
+                    -1
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 84
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_gravity_wave",
+                "mesh_point": "child.goauld_turret_gravity_wave_mount_10",
+                "weapon_position": [
+                    -889.619507,
+                    -50.609715,
+                    152.393005
+                ],
+                "forward": [
+                    -0.866026,
+                    0,
+                    0.5
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -84,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_gravity_wave",
+                "mesh_point": "child.goauld_turret_gravity_wave_mount_11",
+                "weapon_position": [
+                    291.375397,
+                    183.246078,
+                    168.225464
+                ],
+                "forward": [
+                    0.866025,
+                    0,
+                    0.5
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -55,
+                    "max_angle": 55
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_gravity_wave",
+                "mesh_point": "child.goauld_turret_gravity_wave_mount_12",
+                "weapon_position": [
+                    849.448425,
+                    66.759315,
+                    -490.429321
+                ],
+                "forward": [
+                    0.866026,
+                    0,
+                    -0.5
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -100,
+                    "max_angle": 100
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_gravity_wave",
+                "mesh_point": "child.goauld_turret_gravity_wave_mount_13",
+                "weapon_position": [
+                    610.267944,
+                    -121.877869,
+                    -185.408127
+                ],
+                "forward": [
+                    0.86596,
+                    0.000966,
+                    -0.500112
+                ],
+                "up": [
+                    0.132739,
+                    -0.964576,
+                    0.227978
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": -8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_gravity_wave",
+                "mesh_point": "child.goauld_turret_gravity_wave_mount_14",
+                "weapon_position": [
+                    465.702148,
+                    -121.877869,
+                    -435.803528
+                ],
+                "forward": [
+                    0.86596,
+                    0.000966,
+                    -0.500112
+                ],
+                "up": [
+                    0.132739,
+                    -0.964576,
+                    0.227978
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_gravity_wave",
+                "mesh_point": "child.goauld_turret_gravity_wave_mount_15",
+                "weapon_position": [
+                    889.619629,
+                    -50.609711,
+                    152.393311
+                ],
+                "forward": [
+                    0.866025,
+                    0,
+                    0.500001
+                ],
+                "up": [
+                    -0.000001,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 84
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_gravity_wave",
+                "mesh_point": "child.goauld_turret_gravity_wave_mount_16",
+                "weapon_position": [
+                    312.833618,
+                    -50.609711,
+                    -846.629639
+                ],
+                "forward": [
+                    0,
+                    0,
+                    -1
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -84,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_gravity_wave",
+                "mesh_point": "child.goauld_turret_gravity_wave_mount_17",
+                "weapon_position": [
+                    -291.375214,
+                    183.246063,
+                    168.225739
+                ],
+                "forward": [
+                    -0.866026,
+                    0,
+                    0.5
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -55,
+                    "max_angle": 55
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_heavy",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_00",
+                "weapon_position": [
+                    -98.683311,
+                    19.851223,
+                    1148.275879
+                ],
+                "forward": [
+                    0,
+                    -0.17927,
+                    0.9838
+                ],
+                "up": [
+                    0,
+                    0.9838,
+                    0.17927
+                ],
+                "yaw_arc": {
+                    "min_angle": -115,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_heavy",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_01",
+                "weapon_position": [
+                    98.683296,
+                    19.851223,
+                    1148.275879
+                ],
+                "forward": [
+                    0,
+                    -0.17927,
+                    0.9838
+                ],
+                "up": [
+                    0,
+                    0.9838,
+                    0.17927
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 115
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_heavy",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_02",
+                "weapon_position": [
+                    -103.037643,
+                    9.533857,
+                    1152.937744
+                ],
+                "forward": [
+                    0.00082,
+                    -0.006843,
+                    0.999976
+                ],
+                "up": [
+                    0.000071,
+                    -0.999977,
+                    -0.006843
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 115
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 5
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_heavy",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_03",
+                "weapon_position": [
+                    103.038109,
+                    9.533857,
+                    1152.937744
+                ],
+                "forward": [
+                    0.00082,
+                    -0.006843,
+                    0.999976
+                ],
+                "up": [
+                    0.000071,
+                    -0.999977,
+                    -0.006843
+                ],
+                "yaw_arc": {
+                    "min_angle": -115,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 5
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_heavy",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_04",
+                "weapon_position": [
+                    -127.67775,
+                    189.866837,
+                    -300.427368
+                ],
+                "forward": [
+                    0,
+                    0,
+                    -1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -55,
+                    "max_angle": 55
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_heavy",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_05",
+                "weapon_position": [
+                    127.678001,
+                    189.866837,
+                    -300.427368
+                ],
+                "forward": [
+                    0,
+                    0,
+                    -1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -55,
+                    "max_angle": 55
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_heavy",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_06",
+                "weapon_position": [
+                    -124.506966,
+                    93.610245,
+                    -542.220154
+                ],
+                "forward": [
+                    0,
+                    0,
+                    -1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -50,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_heavy",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_07",
+                "weapon_position": [
+                    124.507004,
+                    93.610245,
+                    -542.220154
+                ],
+                "forward": [
+                    0,
+                    0,
+                    -1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -35,
+                    "max_angle": 55
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_heavy",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_08",
+                "weapon_position": [
+                    -945.09436,
+                    19.851221,
+                    -659.60022
+                ],
+                "forward": [
+                    -0.851996,
+                    -0.17927,
+                    -0.4919
+                ],
+                "up": [
+                    -0.155252,
+                    0.9838,
+                    -0.089635
+                ],
+                "yaw_arc": {
+                    "min_angle": -115,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_heavy",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_09",
+                "weapon_position": [
+                    -1043.77771,
+                    19.851221,
+                    -488.675781
+                ],
+                "forward": [
+                    -0.851996,
+                    -0.17927,
+                    -0.4919
+                ],
+                "up": [
+                    -0.155252,
+                    0.9838,
+                    -0.089635
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 115
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_heavy",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_10",
+                "weapon_position": [
+                    -946.954468,
+                    9.533856,
+                    -665.702148
+                ],
+                "forward": [
+                    -0.866415,
+                    -0.006843,
+                    -0.499279
+                ],
+                "up": [
+                    0.005891,
+                    -0.999977,
+                    0.003483
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 115
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 5
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_heavy",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_11",
+                "weapon_position": [
+                    -1049.992432,
+                    9.533856,
+                    -487.235352
+                ],
+                "forward": [
+                    -0.866415,
+                    -0.006843,
+                    -0.499279
+                ],
+                "up": [
+                    0.005891,
+                    -0.999977,
+                    0.003483
+                ],
+                "yaw_arc": {
+                    "min_angle": -115,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 5
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_heavy",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_12",
+                "weapon_position": [
+                    324.016602,
+                    189.866821,
+                    39.641541
+                ],
+                "forward": [
+                    0.866025,
+                    0,
+                    0.5
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -55,
+                    "max_angle": 55
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_heavy",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_13",
+                "weapon_position": [
+                    196.33873,
+                    189.866821,
+                    260.786072
+                ],
+                "forward": [
+                    0.866025,
+                    0,
+                    0.5
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -55,
+                    "max_angle": 55
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_heavy",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_14",
+                "weapon_position": [
+                    531.829895,
+                    93.610237,
+                    163.283875
+                ],
+                "forward": [
+                    0.866025,
+                    0,
+                    0.5
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -50,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_heavy",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_15",
+                "weapon_position": [
+                    407.322937,
+                    93.610237,
+                    378.93634
+                ],
+                "forward": [
+                    0.866025,
+                    0,
+                    0.5
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -35,
+                    "max_angle": 55
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_heavy",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_16",
+                "weapon_position": [
+                    1043.777832,
+                    19.851219,
+                    -488.675598
+                ],
+                "forward": [
+                    0.851996,
+                    -0.17927,
+                    -0.491899
+                ],
+                "up": [
+                    0.155252,
+                    0.9838,
+                    -0.089635
+                ],
+                "yaw_arc": {
+                    "min_angle": -115,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_heavy",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_17",
+                "weapon_position": [
+                    945.094604,
+                    19.851219,
+                    -659.600098
+                ],
+                "forward": [
+                    0.851996,
+                    -0.17927,
+                    -0.491899
+                ],
+                "up": [
+                    0.155252,
+                    0.9838,
+                    -0.089635
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 115
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_heavy",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_18",
+                "weapon_position": [
+                    1049.992188,
+                    9.533854,
+                    -487.235596
+                ],
+                "forward": [
+                    0.865595,
+                    -0.006843,
+                    -0.500698
+                ],
+                "up": [
+                    -0.005962,
+                    -0.999977,
+                    0.00336
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 115
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 5
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_heavy",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_19",
+                "weapon_position": [
+                    946.954468,
+                    9.533854,
+                    -665.702515
+                ],
+                "forward": [
+                    0.865595,
+                    -0.006843,
+                    -0.500698
+                ],
+                "up": [
+                    -0.005962,
+                    -0.999977,
+                    0.00336
+                ],
+                "yaw_arc": {
+                    "min_angle": -115,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 5
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_heavy",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_20",
+                "weapon_position": [
+                    -196.338867,
+                    189.866806,
+                    260.785828
+                ],
+                "forward": [
+                    -0.866026,
+                    0,
+                    0.5
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -55,
+                    "max_angle": 55
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_heavy",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_21",
+                "weapon_position": [
+                    -324.016724,
+                    189.866806,
+                    39.641281
+                ],
+                "forward": [
+                    -0.866026,
+                    0,
+                    0.5
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -55,
+                    "max_angle": 55
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_heavy",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_22",
+                "weapon_position": [
+                    -407.322937,
+                    93.610229,
+                    378.936249
+                ],
+                "forward": [
+                    -0.866026,
+                    0,
+                    0.5
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -50,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_heavy",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_23",
+                "weapon_position": [
+                    -531.829956,
+                    93.610229,
+                    163.283829
+                ],
+                "forward": [
+                    -0.866026,
+                    0,
+                    0.5
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -35,
+                    "max_angle": 55
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_00",
+                "weapon_position": [
+                    -145.086975,
+                    10.341634,
+                    1019.505859
+                ],
+                "forward": [
+                    -0.866025,
+                    0,
+                    0.5
+                ],
+                "up": [
+                    -0.000001,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -70,
+                    "max_angle": 55
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_01",
+                "weapon_position": [
+                    145.087006,
+                    10.341634,
+                    1019.505859
+                ],
+                "forward": [
+                    0.866026,
+                    0,
+                    0.5
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -55,
+                    "max_angle": 70
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_02",
+                "weapon_position": [
+                    -159.458679,
+                    10.342008,
+                    950.765747
+                ],
+                "forward": [
+                    -0.866025,
+                    0,
+                    0.5
+                ],
+                "up": [
+                    -0.000001,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -65,
+                    "max_angle": 50
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_03",
+                "weapon_position": [
+                    159.459,
+                    10.342008,
+                    950.765747
+                ],
+                "forward": [
+                    0.866026,
+                    0,
+                    0.5
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -50,
+                    "max_angle": 65
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_04",
+                "weapon_position": [
+                    -177.109985,
+                    10.34202,
+                    878.477417
+                ],
+                "forward": [
+                    -0.866025,
+                    0,
+                    0.5
+                ],
+                "up": [
+                    -0.000001,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -65,
+                    "max_angle": 40
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_05",
+                "weapon_position": [
+                    177.110001,
+                    10.34202,
+                    878.477417
+                ],
+                "forward": [
+                    0.866026,
+                    0,
+                    0.5
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -40,
+                    "max_angle": 65
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_06",
+                "weapon_position": [
+                    -200.390808,
+                    10.342031,
+                    803.81781
+                ],
+                "forward": [
+                    -0.866025,
+                    0,
+                    0.5
+                ],
+                "up": [
+                    -0.000001,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -65,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_07",
+                "weapon_position": [
+                    200.391006,
+                    10.342031,
+                    803.81781
+                ],
+                "forward": [
+                    0.866026,
+                    0,
+                    0.5
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 65
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_08",
+                "weapon_position": [
+                    -226.359741,
+                    10.342032,
+                    736.174988
+                ],
+                "forward": [
+                    -0.866025,
+                    0,
+                    0.5
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -65,
+                    "max_angle": 20
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_09",
+                "weapon_position": [
+                    226.360001,
+                    10.342032,
+                    736.174988
+                ],
+                "forward": [
+                    0.866026,
+                    0,
+                    0.5
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -20,
+                    "max_angle": 65
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_10",
+                "weapon_position": [
+                    -810.374451,
+                    10.341633,
+                    -635.401978
+                ],
+                "forward": [
+                    0,
+                    0,
+                    -1
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -70,
+                    "max_angle": 55
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_11",
+                "weapon_position": [
+                    -955.461426,
+                    10.341633,
+                    -384.104004
+                ],
+                "forward": [
+                    -0.866025,
+                    0,
+                    0.5
+                ],
+                "up": [
+                    0.000001,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -55,
+                    "max_angle": 70
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_12",
+                "weapon_position": [
+                    -743.657898,
+                    10.342007,
+                    -613.478149
+                ],
+                "forward": [
+                    0,
+                    0,
+                    -1
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -65,
+                    "max_angle": 50
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_13",
+                "weapon_position": [
+                    -903.116821,
+                    10.342007,
+                    -337.287476
+                ],
+                "forward": [
+                    -0.866025,
+                    0,
+                    0.5
+                ],
+                "up": [
+                    0.000001,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -50,
+                    "max_angle": 65
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_14",
+                "weapon_position": [
+                    -672.22876,
+                    10.342019,
+                    -592.620483
+                ],
+                "forward": [
+                    0,
+                    0,
+                    -1
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -65,
+                    "max_angle": 40
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_15",
+                "weapon_position": [
+                    -849.338745,
+                    10.342019,
+                    -285.857056
+                ],
+                "forward": [
+                    -0.866025,
+                    0,
+                    0.5
+                ],
+                "up": [
+                    0.000001,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -40,
+                    "max_angle": 65
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_16",
+                "weapon_position": [
+                    -595.931213,
+                    10.342031,
+                    -575.452454
+                ],
+                "forward": [
+                    0,
+                    0,
+                    -1
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -65,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_17",
+                "weapon_position": [
+                    -796.322144,
+                    10.342031,
+                    -228.365295
+                ],
+                "forward": [
+                    -0.866025,
+                    0,
+                    0.5
+                ],
+                "up": [
+                    0.000001,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 65
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_18",
+                "weapon_position": [
+                    -524.366333,
+                    10.342031,
+                    -564.120789
+                ],
+                "forward": [
+                    0,
+                    0,
+                    -1
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -65,
+                    "max_angle": 20
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_19",
+                "weapon_position": [
+                    -750.726196,
+                    10.342031,
+                    -172.054016
+                ],
+                "forward": [
+                    -0.866025,
+                    0,
+                    0.5
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -20,
+                    "max_angle": 65
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_20",
+                "weapon_position": [
+                    955.461487,
+                    10.341632,
+                    -384.103851
+                ],
+                "forward": [
+                    0.866025,
+                    -0.000001,
+                    0.500001
+                ],
+                "up": [
+                    -0.000001,
+                    -1,
+                    0.000001
+                ],
+                "yaw_arc": {
+                    "min_angle": -70,
+                    "max_angle": 55
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_21",
+                "weapon_position": [
+                    810.374634,
+                    10.341632,
+                    -635.401855
+                ],
+                "forward": [
+                    0,
+                    -0.000001,
+                    -1
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0.000001
+                ],
+                "yaw_arc": {
+                    "min_angle": -55,
+                    "max_angle": 70
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_22",
+                "weapon_position": [
+                    903.116638,
+                    10.342006,
+                    -337.287506
+                ],
+                "forward": [
+                    0.866025,
+                    -0.000001,
+                    0.500001
+                ],
+                "up": [
+                    -0.000001,
+                    -1,
+                    0.000001
+                ],
+                "yaw_arc": {
+                    "min_angle": -65,
+                    "max_angle": 50
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_23",
+                "weapon_position": [
+                    743.657959,
+                    10.342006,
+                    -613.478333
+                ],
+                "forward": [
+                    0,
+                    -0.000001,
+                    -1
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0.000001
+                ],
+                "yaw_arc": {
+                    "min_angle": -50,
+                    "max_angle": 65
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_24",
+                "weapon_position": [
+                    849.338745,
+                    10.342018,
+                    -285.856903
+                ],
+                "forward": [
+                    0.866025,
+                    -0.000001,
+                    0.500001
+                ],
+                "up": [
+                    -0.000001,
+                    -1,
+                    0.000001
+                ],
+                "yaw_arc": {
+                    "min_angle": -65,
+                    "max_angle": 40
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_25",
+                "weapon_position": [
+                    672.228882,
+                    10.342018,
+                    -592.620361
+                ],
+                "forward": [
+                    0,
+                    -0.000001,
+                    -1
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0.000001
+                ],
+                "yaw_arc": {
+                    "min_angle": -40,
+                    "max_angle": 65
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_26",
+                "weapon_position": [
+                    796.322083,
+                    10.34203,
+                    -228.365295
+                ],
+                "forward": [
+                    0.866025,
+                    -0.000001,
+                    0.500001
+                ],
+                "up": [
+                    -0.000001,
+                    -1,
+                    0.000001
+                ],
+                "yaw_arc": {
+                    "min_angle": -65,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_27",
+                "weapon_position": [
+                    595.931274,
+                    10.34203,
+                    -575.452515
+                ],
+                "forward": [
+                    0,
+                    -0.000001,
+                    -1
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0.000001
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 65
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_28",
+                "weapon_position": [
+                    750.726196,
+                    10.342031,
+                    -172.054138
+                ],
+                "forward": [
+                    0.866025,
+                    0,
+                    0.500001
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -65,
+                    "max_angle": 20
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_29",
+                "weapon_position": [
+                    524.366333,
+                    10.342031,
+                    -564.120911
+                ],
+                "forward": [
+                    0,
+                    0,
+                    -1
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -20,
+                    "max_angle": 65
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_light",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_00",
+                "weapon_position": [
+                    -95.247726,
+                    75.97139,
+                    930.502075
+                ],
+                "forward": [
+                    0.097995,
+                    -0.299855,
+                    0.948938
+                ],
+                "up": [
+                    -0.445308,
+                    0.839531,
+                    0.31127
+                ],
+                "yaw_arc": {
+                    "min_angle": -100,
+                    "max_angle": 120
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": -8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_light",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_01",
+                "weapon_position": [
+                    95.247635,
+                    75.971397,
+                    930.502136
+                ],
+                "forward": [
+                    0.029212,
+                    -0.329184,
+                    0.943814
+                ],
+                "up": [
+                    0.256114,
+                    0.915162,
+                    0.311264
+                ],
+                "yaw_arc": {
+                    "min_angle": -120,
+                    "max_angle": 100
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": -8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_light",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_02",
+                "weapon_position": [
+                    -112.330902,
+                    95.030495,
+                    850.384033
+                ],
+                "forward": [
+                    0.097995,
+                    -0.299856,
+                    0.948938
+                ],
+                "up": [
+                    -0.445306,
+                    0.839532,
+                    0.31127
+                ],
+                "yaw_arc": {
+                    "min_angle": -90,
+                    "max_angle": 120
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": -8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_light",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_03",
+                "weapon_position": [
+                    112.330856,
+                    95.030502,
+                    850.384033
+                ],
+                "forward": [
+                    0.029213,
+                    -0.329185,
+                    0.943813
+                ],
+                "up": [
+                    0.256116,
+                    0.915161,
+                    0.311264
+                ],
+                "yaw_arc": {
+                    "min_angle": -120,
+                    "max_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": -8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_light",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_04",
+                "weapon_position": [
+                    -130.024536,
+                    114.604538,
+                    773.533752
+                ],
+                "forward": [
+                    0.098818,
+                    -0.299489,
+                    0.948968
+                ],
+                "up": [
+                    -0.447365,
+                    0.838462,
+                    0.311199
+                ],
+                "yaw_arc": {
+                    "min_angle": -85,
+                    "max_angle": 120
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": -8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_light",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_05",
+                "weapon_position": [
+                    130.024445,
+                    114.604538,
+                    773.533752
+                ],
+                "forward": [
+                    0.028432,
+                    -0.328655,
+                    0.944022
+                ],
+                "up": [
+                    0.253887,
+                    0.915808,
+                    0.311186
+                ],
+                "yaw_arc": {
+                    "min_angle": -120,
+                    "max_angle": 85
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": -8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_light",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_06",
+                "weapon_position": [
+                    -148.051208,
+                    137.732422,
+                    693.415771
+                ],
+                "forward": [
+                    0.060293,
+                    -0.312262,
+                    0.948081
+                ],
+                "up": [
+                    -0.352545,
+                    0.881934,
+                    0.312896
+                ],
+                "yaw_arc": {
+                    "min_angle": -75,
+                    "max_angle": 120
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": -8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_light",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_07",
+                "weapon_position": [
+                    148.051178,
+                    137.732452,
+                    693.415771
+                ],
+                "forward": [
+                    0.060294,
+                    -0.355076,
+                    0.932891
+                ],
+                "up": [
+                    0.352545,
+                    0.881935,
+                    0.312895
+                ],
+                "yaw_arc": {
+                    "min_angle": -120,
+                    "max_angle": 75
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": -8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_light",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_08",
+                "weapon_position": [
+                    -70.691544,
+                    -31.538073,
+                    1086.356323
+                ],
+                "forward": [
+                    -0.008123,
+                    0,
+                    0.999967
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 120
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_light",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_09",
+                "weapon_position": [
+                    70.691544,
+                    -31.538069,
+                    1086.437622
+                ],
+                "forward": [
+                    -0.008123,
+                    0,
+                    0.999967
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -120,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_light",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_10",
+                "weapon_position": [
+                    -758.2146,
+                    75.971428,
+                    -547.738037
+                ],
+                "forward": [
+                    -0.870802,
+                    -0.299855,
+                    -0.389603
+                ],
+                "up": [
+                    -0.046914,
+                    0.839531,
+                    -0.541283
+                ],
+                "yaw_arc": {
+                    "min_angle": -100,
+                    "max_angle": 120
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": -8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_light",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_11",
+                "weapon_position": [
+                    -853.462341,
+                    75.971405,
+                    -382.764221
+                ],
+                "forward": [
+                    -0.831973,
+                    -0.329184,
+                    -0.446609
+                ],
+                "up": [
+                    -0.397619,
+                    0.915162,
+                    0.066169
+                ],
+                "yaw_arc": {
+                    "min_angle": -120,
+                    "max_angle": 100
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": -8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_light",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_12",
+                "weapon_position": [
+                    -680.288696,
+                    95.030487,
+                    -522.473511
+                ],
+                "forward": [
+                    -0.870802,
+                    -0.299856,
+                    -0.389603
+                ],
+                "up": [
+                    -0.046915,
+                    0.839532,
+                    -0.541281
+                ],
+                "yaw_arc": {
+                    "min_angle": -90,
+                    "max_angle": 120
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": -8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_light",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_13",
+                "weapon_position": [
+                    -792.619568,
+                    95.03051,
+                    -327.910522
+                ],
+                "forward": [
+                    -0.831973,
+                    -0.329185,
+                    -0.446607
+                ],
+                "up": [
+                    -0.397621,
+                    0.915161,
+                    0.066171
+                ],
+                "yaw_arc": {
+                    "min_angle": -120,
+                    "max_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": -8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_light",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_14",
+                "weapon_position": [
+                    -604.887573,
+                    114.604515,
+                    -499.371521
+                ],
+                "forward": [
+                    -0.87124,
+                    -0.299489,
+                    -0.388905
+                ],
+                "up": [
+                    -0.045824,
+                    0.838462,
+                    -0.54303
+                ],
+                "yaw_arc": {
+                    "min_angle": -85,
+                    "max_angle": 120
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": -8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_light",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_15",
+                "weapon_position": [
+                    -734.912109,
+                    114.60453,
+                    -274.162537
+                ],
+                "forward": [
+                    -0.831763,
+                    -0.328655,
+                    -0.447389
+                ],
+                "up": [
+                    -0.396438,
+                    0.915808,
+                    0.064279
+                ],
+                "yaw_arc": {
+                    "min_angle": -120,
+                    "max_angle": 85
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": -8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_light",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_16",
+                "weapon_position": [
+                    -526.490051,
+                    137.732437,
+                    -474.924072
+                ],
+                "forward": [
+                    -0.851209,
+                    -0.312262,
+                    -0.421825
+                ],
+                "up": [
+                    -0.094704,
+                    0.881935,
+                    -0.46176
+                ],
+                "yaw_arc": {
+                    "min_angle": -75,
+                    "max_angle": 120
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": -8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_light",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_17",
+                "weapon_position": [
+                    -674.541382,
+                    137.732391,
+                    -218.491943
+                ],
+                "forward": [
+                    -0.838054,
+                    -0.355076,
+                    -0.414229
+                ],
+                "up": [
+                    -0.447248,
+                    0.881935,
+                    0.148865
+                ],
+                "yaw_arc": {
+                    "min_angle": -120,
+                    "max_angle": 75
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": -8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_light",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_18",
+                "weapon_position": [
+                    -905.466492,
+                    -31.538071,
+                    -604.39917
+                ],
+                "forward": [
+                    -0.861935,
+                    -0.000001,
+                    -0.507018
+                ],
+                "up": [
+                    0.000001,
+                    -1,
+                    0.000001
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 120
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_light",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_19",
+                "weapon_position": [
+                    -976.228516,
+                    -31.538067,
+                    -481.998413
+                ],
+                "forward": [
+                    -0.861935,
+                    -0.000001,
+                    -0.507018
+                ],
+                "up": [
+                    0.000001,
+                    -1,
+                    0.000001
+                ],
+                "yaw_arc": {
+                    "min_angle": -120,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_light",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_20",
+                "weapon_position": [
+                    853.46228,
+                    75.971436,
+                    -382.764099
+                ],
+                "forward": [
+                    0.772807,
+                    -0.299855,
+                    -0.559336
+                ],
+                "up": [
+                    0.492221,
+                    0.839531,
+                    0.230013
+                ],
+                "yaw_arc": {
+                    "min_angle": -100,
+                    "max_angle": 120
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": -8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_light",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_21",
+                "weapon_position": [
+                    758.214661,
+                    75.971352,
+                    -547.737915
+                ],
+                "forward": [
+                    0.802761,
+                    -0.329184,
+                    -0.497205
+                ],
+                "up": [
+                    0.141505,
+                    0.915162,
+                    -0.377433
+                ],
+                "yaw_arc": {
+                    "min_angle": -120,
+                    "max_angle": 100
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": -8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_light",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_22",
+                "weapon_position": [
+                    792.619751,
+                    95.030487,
+                    -327.910461
+                ],
+                "forward": [
+                    0.772807,
+                    -0.299856,
+                    -0.559335
+                ],
+                "up": [
+                    0.492221,
+                    0.839532,
+                    0.230011
+                ],
+                "yaw_arc": {
+                    "min_angle": -90,
+                    "max_angle": 120
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": -8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_light",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_23",
+                "weapon_position": [
+                    680.288635,
+                    95.030502,
+                    -522.473389
+                ],
+                "forward": [
+                    0.80276,
+                    -0.329185,
+                    -0.497206
+                ],
+                "up": [
+                    0.141504,
+                    0.915161,
+                    -0.377435
+                ],
+                "yaw_arc": {
+                    "min_angle": -120,
+                    "max_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": -8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_light",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_24",
+                "weapon_position": [
+                    734.912354,
+                    114.60453,
+                    -274.162231
+                ],
+                "forward": [
+                    0.772422,
+                    -0.299489,
+                    -0.560064
+                ],
+                "up": [
+                    0.493189,
+                    0.838463,
+                    0.23183
+                ],
+                "yaw_arc": {
+                    "min_angle": -85,
+                    "max_angle": 120
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": -8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_light",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_25",
+                "weapon_position": [
+                    604.887817,
+                    114.604485,
+                    -499.371216
+                ],
+                "forward": [
+                    0.803331,
+                    -0.328655,
+                    -0.496634
+                ],
+                "up": [
+                    0.142551,
+                    0.915808,
+                    -0.375465
+                ],
+                "yaw_arc": {
+                    "min_angle": -120,
+                    "max_angle": 85
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": -8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_light",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_26",
+                "weapon_position": [
+                    674.541565,
+                    137.732407,
+                    -218.491699
+                ],
+                "forward": [
+                    0.790915,
+                    -0.312262,
+                    -0.526256
+                ],
+                "up": [
+                    0.447248,
+                    0.881935,
+                    0.148864
+                ],
+                "yaw_arc": {
+                    "min_angle": -75,
+                    "max_angle": 120
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": -8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_light",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_27",
+                "weapon_position": [
+                    526.490356,
+                    137.732407,
+                    -474.924011
+                ],
+                "forward": [
+                    0.77776,
+                    -0.355076,
+                    -0.518662
+                ],
+                "up": [
+                    0.094703,
+                    0.881935,
+                    -0.46176
+                ],
+                "yaw_arc": {
+                    "min_angle": -120,
+                    "max_angle": 75
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": -8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_light",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_28",
+                "weapon_position": [
+                    976.158264,
+                    -31.538069,
+                    -481.957367
+                ],
+                "forward": [
+                    0.870058,
+                    -0.000001,
+                    -0.492949
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0.000001
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 120
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_light",
+                "required_unit_item": "goauld_titan_baal_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_29",
+                "weapon_position": [
+                    905.537109,
+                    -31.538065,
+                    -604.439453
+                ],
+                "forward": [
+                    0.870058,
+                    -0.000001,
+                    -0.492949
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0.000001
+                ],
+                "yaw_arc": {
+                    "min_angle": -120,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_00",
+                "weapon_position": [
+                    -183.417053,
+                    228.233231,
+                    434.038391
+                ],
+                "forward": [
+                    0.185301,
+                    -0.275067,
+                    0.943399
+                ],
+                "up": [
+                    -0.032352,
+                    0.957797,
+                    0.28562
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 130
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": -2
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_01",
+                "weapon_position": [
+                    183.416992,
+                    228.233246,
+                    434.038452
+                ],
+                "forward": [
+                    0.187365,
+                    -0.335452,
+                    0.923237
+                ],
+                "up": [
+                    -0.032422,
+                    0.937258,
+                    0.347127
+                ],
+                "yaw_arc": {
+                    "min_angle": -130,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": -2
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_02",
+                "weapon_position": [
+                    -0.000076,
+                    -187.670212,
+                    470.223999
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -70,
+                    "max_angle": 70
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_03",
+                "weapon_position": [
+                    -7.120794,
+                    389.294922,
+                    39.568516
+                ],
+                "forward": [
+                    -0.866025,
+                    0,
+                    0.5
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -85,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_04",
+                "weapon_position": [
+                    7.120792,
+                    389.294922,
+                    39.568516
+                ],
+                "forward": [
+                    0.866025,
+                    0,
+                    0.5
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 85
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_05",
+                "weapon_position": [
+                    -284.179749,
+                    228.233185,
+                    -375.863037
+                ],
+                "forward": [
+                    -0.889572,
+                    -0.346853,
+                    -0.297245
+                ],
+                "up": [
+                    -0.316833,
+                    0.937257,
+                    -0.145485
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 130
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": -2
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_06",
+                "weapon_position": [
+                    -467.596802,
+                    228.233231,
+                    -58.175446
+                ],
+                "forward": [
+                    -0.867725,
+                    -0.405804,
+                    -0.287015
+                ],
+                "up": [
+                    -0.368801,
+                    0.912777,
+                    -0.175569
+                ],
+                "yaw_arc": {
+                    "min_angle": -130,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": -2
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_07",
+                "weapon_position": [
+                    -407.225891,
+                    -187.670197,
+                    -235.112061
+                ],
+                "forward": [
+                    -0.866025,
+                    0,
+                    -0.500001
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -70,
+                    "max_angle": 70
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_08",
+                "weapon_position": [
+                    -30.70694,
+                    389.294891,
+                    -25.951046
+                ],
+                "forward": [
+                    0.000001,
+                    0,
+                    -1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -85,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_09",
+                "weapon_position": [
+                    -37.827736,
+                    389.294891,
+                    -13.617474
+                ],
+                "forward": [
+                    -0.866025,
+                    0,
+                    0.5
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 85
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_10",
+                "weapon_position": [
+                    467.596802,
+                    228.233154,
+                    -58.175354
+                ],
+                "forward": [
+                    0.702208,
+                    -0.346854,
+                    -0.621769
+                ],
+                "up": [
+                    0.28441,
+                    0.937257,
+                    -0.201644
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 130
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": -2
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_11",
+                "weapon_position": [
+                    284.17981,
+                    228.2332,
+                    -375.862976
+                ],
+                "forward": [
+                    0.682424,
+                    -0.405804,
+                    -0.607965
+                ],
+                "up": [
+                    0.336448,
+                    0.912777,
+                    -0.231606
+                ],
+                "yaw_arc": {
+                    "min_angle": -130,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": -2
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_12",
+                "weapon_position": [
+                    407.226013,
+                    -187.670181,
+                    -235.111923
+                ],
+                "forward": [
+                    0.866026,
+                    -0.000001,
+                    -0.499999
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0.000001
+                ],
+                "yaw_arc": {
+                    "min_angle": -70,
+                    "max_angle": 70
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_13",
+                "weapon_position": [
+                    37.827736,
+                    389.294861,
+                    -13.617464
+                ],
+                "forward": [
+                    0.866025,
+                    0,
+                    0.500001
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -85,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_14",
+                "weapon_position": [
+                    30.706947,
+                    389.294861,
+                    -25.951042
+                ],
+                "forward": [
+                    0.000001,
+                    0,
+                    -1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 85
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_titan_baal_planet_bombing",
+                "mesh_point": "bomb",
+                "weapon_position": [
+                    -0.000049,
+                    -2.013321,
+                    1123.005981
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -0.000049,
+                        -2.013321,
+                        1123.005981
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -10,
+                    "max_angle": 10
+                },
+                "pitch_arc": {
+                    "min_angle": -10,
+                    "max_angle": 10
+                }
+            }
+        ],
+        "max_range_weapon_index": 0
+    },
+    "formation": {
+        "leader_priority": 4,
+        "offsets_per_formation_type": {
+            "ships_and_structures": {
+                "rank": 0,
+                "group": 3
+            }
+        }
+    },
+    "spawn_debris": {
+        "spawn_debris_time": 6.5,
+        "generic_group_name": "trader",
+        "generic_counts": {
+            "small_debris": [
+                50,
+                60
+            ],
+            "large_debris": [
+                50,
+                60
+            ]
+        },
+        "spawn_loot": {
+            "loot_unit": "ship_loot_trader",
+            "loot_name": "goauld_titan_baal_loot",
+            "loot_level": 1,
+            "experience_given": 1000,
+            "exotics": [
+                {
+                    "bundles": [
+                        {
+                            "types": [
+                                "defense"
+                            ],
+                            "counts": [
+                                1,
+                                2
+                            ]
+                        },
+                        {
+                            "types": [
+                                "utility"
+                            ],
+                            "counts": [
+                                0,
+                                1
+                            ]
+                        },
+                        {
+                            "types": [
+                                "ultimate"
+                            ],
+                            "counts": [
+                                1,
+                                3
+                            ]
+                        }
+                    ],
+                    "weight": 1
+                }
+            ],
+            "assets": {
+                "credits": [
+                    960,
+                    2880
+                ],
+                "metal": [
+                    290,
+                    870
+                ],
+                "crystal": [
+                    190,
+                    570
+                ]
+            }
+        }
+    },
+    "health": {
+        "release_time_after_death": 60,
+        "can_collide_duration_after_death": 6.5,
+        "durability": 750,
+        "levels": [
+            {
+                "max_hull_points": 8880,
+                "hull_point_restore_rate": 6,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.55,
+                "max_armor_points": 4430,
+                "armor_point_restore_rate": 8,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 120,
+                "max_shield_points": 7830,
+                "shield_point_restore_rate": 10,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 70,
+                    "restore_percentage": 0.32
+                },
+                "experience_given_on_death": 400
+            },
+            {
+                "max_hull_points": 9570,
+                "hull_point_restore_rate": 5.5,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.6,
+                "max_armor_points": 4795,
+                "armor_point_restore_rate": 9.2,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 125,
+                "max_shield_points": 8610,
+                "shield_point_restore_rate": 12.5,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 68,
+                    "restore_percentage": 0.34
+                },
+                "experience_given_on_death": 480
+            },
+            {
+                "max_hull_points": 10280,
+                "hull_point_restore_rate": 6,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.65,
+                "max_armor_points": 5140,
+                "armor_point_restore_rate": 10.4,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 130,
+                "max_shield_points": 9385,
+                "shield_point_restore_rate": 15,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 66,
+                    "restore_percentage": 0.36
+                },
+                "experience_given_on_death": 600
+            },
+            {
+                "max_hull_points": 10995,
+                "hull_point_restore_rate": 6.5,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.7,
+                "max_armor_points": 5510,
+                "armor_point_restore_rate": 11.6,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 135,
+                "max_shield_points": 10175,
+                "shield_point_restore_rate": 17.5,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 64,
+                    "restore_percentage": 0.38
+                },
+                "experience_given_on_death": 760
+            },
+            {
+                "max_hull_points": 11705,
+                "hull_point_restore_rate": 7,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.75,
+                "max_armor_points": 5855,
+                "armor_point_restore_rate": 12.8,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 140,
+                "max_shield_points": 10950,
+                "shield_point_restore_rate": 20,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 62,
+                    "restore_percentage": 0.4
+                },
+                "experience_given_on_death": 960
+            },
+            {
+                "max_hull_points": 12410,
+                "hull_point_restore_rate": 7.5,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.8,
+                "max_armor_points": 6210,
+                "armor_point_restore_rate": 14,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 145,
+                "max_shield_points": 11730,
+                "shield_point_restore_rate": 22.5,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 60,
+                    "restore_percentage": 0.42
+                },
+                "experience_given_on_death": 1200
+            },
+            {
+                "max_hull_points": 13120,
+                "hull_point_restore_rate": 8,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.85,
+                "max_armor_points": 6565,
+                "armor_point_restore_rate": 15.2,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 150,
+                "max_shield_points": 12515,
+                "shield_point_restore_rate": 25,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 58,
+                    "restore_percentage": 0.44
+                },
+                "experience_given_on_death": 1480
+            },
+            {
+                "max_hull_points": 13835,
+                "hull_point_restore_rate": 8.5,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.9,
+                "max_armor_points": 6910,
+                "armor_point_restore_rate": 16.4,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 155,
+                "max_shield_points": 13305,
+                "shield_point_restore_rate": 27.5,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 56,
+                    "restore_percentage": 0.46
+                },
+                "experience_given_on_death": 1800
+            },
+            {
+                "max_hull_points": 14550,
+                "hull_point_restore_rate": 9,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.95,
+                "max_armor_points": 7270,
+                "armor_point_restore_rate": 17.6,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 160,
+                "max_shield_points": 14095,
+                "shield_point_restore_rate": 30,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 53,
+                    "restore_percentage": 0.48
+                },
+                "experience_given_on_death": 2160
+            },
+            {
+                "max_hull_points": 15260,
+                "hull_point_restore_rate": 9.5,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 1,
+                "max_armor_points": 7625,
+                "armor_point_restore_rate": 18.799999,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 1665,
+                "max_shield_points": 14860,
+                "shield_point_restore_rate": 32.5,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 50,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 2560
+            }
+        ]
+    },
+    "corruption": {
+        "max_corruption": 10000,
+        "corruption_decay_rate": 35,
+        "corruption_decay_delay_duration_after_gain": 60
+    },
+    "antimatter": {
+        "max_antimatter": 0,
+        "antimatter_restore_rate": 0
+    },
+    "levels": {
+        "type": "experience",
+        "levels": [
+            {
+                "experience_to_next_level": 500,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 450,
+                        "antimatter_restore_rate": 1.35,
+                        "max_squadron_capacity": 6
+                    },
+                    "scalar_values": {}
+                }
+            },
+            {
+                "experience_to_next_level": 1250,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 475,
+                        "antimatter_restore_rate": 1.45,
+                        "max_squadron_capacity": 6
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.05,
+                        "cooldown_duration": -0.01
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 2250,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 500,
+                        "antimatter_restore_rate": 1.55,
+                        "max_squadron_capacity": 7
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.1,
+                        "cooldown_duration": -0.02
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 3750,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 525,
+                        "antimatter_restore_rate": 1.65,
+                        "max_squadron_capacity": 7
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.15,
+                        "cooldown_duration": -0.03
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 5750,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 550,
+                        "antimatter_restore_rate": 1.75,
+                        "max_squadron_capacity": 8
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.2,
+                        "cooldown_duration": -0.04
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 8250,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 575,
+                        "antimatter_restore_rate": 1.85,
+                        "max_squadron_capacity": 8
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.25,
+                        "cooldown_duration": -0.05
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 11250,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 600,
+                        "antimatter_restore_rate": 1.85,
+                        "max_squadron_capacity": 9
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.3,
+                        "cooldown_duration": -0.06
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 15000,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 625,
+                        "antimatter_restore_rate": 1.95,
+                        "max_squadron_capacity": 9
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.35,
+                        "cooldown_duration": -0.07
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 19500,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 650,
+                        "antimatter_restore_rate": 2.05,
+                        "max_squadron_capacity": 10
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.4,
+                        "cooldown_duration": -0.08
+                    }
+                }
+            },
+            {
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 675,
+                        "antimatter_restore_rate": 2.15,
+                        "max_squadron_capacity": 10
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.45,
+                        "cooldown_duration": -0.09
+                    }
+                }
+            }
+        ]
+    },
+    "build": {
+        "build_time": 300,
+        "price": {
+            "credits": 12000,
+            "metal": 2800,
+            "crystal": 2400
+        },
+        "exotic_price": [
+            {
+                "exotic_type": "offense",
+                "count": 1
+            },
+            {
+                "exotic_type": "defense",
+                "count": 2
+            },
+            {
+                "exotic_type": "utility",
+                "count": 1
+            },
+            {
+                "exotic_type": "ultimate",
+                "count": 3
+            }
+        ],
+        "prerequisites": [
+            [
+                "goauld_research_unlock_ship_titan_baal"
+            ]
+        ],
+        "build_kind": "titan",
+        "supply_cost": 250,
+        "build_group_id": "titan"
+    },
+    "carrier": {
+        "base_max_squadron_capacity": 0,
+        "strikecraft_kinds": [
+            "interceptor"
+        ],
+        "launch_destination_formation": "titan_strikecraft",
+        "launch_destination_formation_offset": {
+            "rank": 3,
+            "group": 2
+        },
+        "hangar_data": [
+            {
+                "launch_basis": {
+                    "position": [
+                        0.000016,
+                        131.982498,
+                        -371.45871
+                    ],
+                    "rotation": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                "land_basis": {
+                    "position": [
+                        0.000016,
+                        131.982498,
+                        -371.45871
+                    ],
+                    "rotation": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            },
+            {
+                "launch_basis": {
+                    "position": [
+                        -195.170746,
+                        125.842682,
+                        -371.458588
+                    ],
+                    "rotation": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                "land_basis": {
+                    "position": [
+                        -195.170746,
+                        125.842682,
+                        -371.458588
+                    ],
+                    "rotation": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            },
+            {
+                "launch_basis": {
+                    "position": [
+                        195.171005,
+                        125.842682,
+                        -371.458588
+                    ],
+                    "rotation": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                "land_basis": {
+                    "position": [
+                        195.171005,
+                        125.842682,
+                        -371.458588
+                    ],
+                    "rotation": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            },
+            {
+                "launch_basis": {
+                    "position": [
+                        321.692688,
+                        131.982483,
+                        185.729401
+                    ],
+                    "rotation": [
+                        -0.5,
+                        0,
+                        0.866025,
+                        0,
+                        1,
+                        0,
+                        -0.866025,
+                        0,
+                        -0.5
+                    ]
+                },
+                "land_basis": {
+                    "position": [
+                        321.692688,
+                        131.982483,
+                        185.729401
+                    ],
+                    "rotation": [
+                        -0.5,
+                        0,
+                        0.866025,
+                        0,
+                        1,
+                        0,
+                        -0.866025,
+                        0,
+                        -0.5
+                    ]
+                }
+            },
+            {
+                "launch_basis": {
+                    "position": [
+                        419.277985,
+                        125.842674,
+                        16.706482
+                    ],
+                    "rotation": [
+                        -0.5,
+                        0,
+                        0.866025,
+                        0,
+                        1,
+                        0,
+                        -0.866025,
+                        0,
+                        -0.5
+                    ]
+                },
+                "land_basis": {
+                    "position": [
+                        419.277985,
+                        125.842674,
+                        16.706482
+                    ],
+                    "rotation": [
+                        -0.5,
+                        0,
+                        0.866025,
+                        0,
+                        1,
+                        0,
+                        -0.866025,
+                        0,
+                        -0.5
+                    ]
+                }
+            },
+            {
+                "launch_basis": {
+                    "position": [
+                        224.107056,
+                        125.842674,
+                        354.75235
+                    ],
+                    "rotation": [
+                        -0.5,
+                        0,
+                        0.866025,
+                        0,
+                        1,
+                        0,
+                        -0.866025,
+                        0,
+                        -0.5
+                    ]
+                },
+                "land_basis": {
+                    "position": [
+                        224.107056,
+                        125.842674,
+                        354.75235
+                    ],
+                    "rotation": [
+                        -0.5,
+                        0,
+                        0.866025,
+                        0,
+                        1,
+                        0,
+                        -0.866025,
+                        0,
+                        -0.5
+                    ]
+                }
+            },
+            {
+                "launch_basis": {
+                    "position": [
+                        -321.692749,
+                        131.982468,
+                        185.729309
+                    ],
+                    "rotation": [
+                        -0.5,
+                        0,
+                        -0.866025,
+                        0,
+                        1,
+                        0,
+                        0.866025,
+                        0,
+                        -0.5
+                    ]
+                },
+                "land_basis": {
+                    "position": [
+                        -321.692749,
+                        131.982468,
+                        185.729309
+                    ],
+                    "rotation": [
+                        -0.5,
+                        0,
+                        -0.866025,
+                        0,
+                        1,
+                        0,
+                        0.866025,
+                        0,
+                        -0.5
+                    ]
+                }
+            },
+            {
+                "launch_basis": {
+                    "position": [
+                        -224.107269,
+                        125.842667,
+                        354.752136
+                    ],
+                    "rotation": [
+                        -0.5,
+                        0,
+                        -0.866025,
+                        0,
+                        1,
+                        0,
+                        0.866025,
+                        0,
+                        -0.5
+                    ]
+                },
+                "land_basis": {
+                    "position": [
+                        -224.107269,
+                        125.842667,
+                        354.752136
+                    ],
+                    "rotation": [
+                        -0.5,
+                        0,
+                        -0.866025,
+                        0,
+                        1,
+                        0,
+                        0.866025,
+                        0,
+                        -0.5
+                    ]
+                }
+            },
+            {
+                "launch_basis": {
+                    "position": [
+                        -419.278076,
+                        125.842667,
+                        16.706207
+                    ],
+                    "rotation": [
+                        -0.5,
+                        0,
+                        -0.866025,
+                        0,
+                        1,
+                        0,
+                        0.866025,
+                        0,
+                        -0.5
+                    ]
+                },
+                "land_basis": {
+                    "position": [
+                        -419.278076,
+                        125.842667,
+                        16.706207
+                    ],
+                    "rotation": [
+                        -0.5,
+                        0,
+                        -0.866025,
+                        0,
+                        1,
+                        0,
+                        0.866025,
+                        0,
+                        -0.5
+                    ]
+                }
+            }
+        ]
+    },
+    "items": {
+        "levels": [
+            {
+                "max_ship_component_count": 8
+            }
+        ]
+    },
+    "item_builds": [
+        {
+            "build_group": [
+                "goauld_titan_baal_unlock_plasma_heavy",
+                "goauld_titan_hull_plating_0",
+                "goauld_titan_hull_plating_1",
+                "goauld_titan_shield_booster"
+            ],
+            "weight": 8
+        },
+        {
+            "build_group": [
+                "goauld_titan_baal_unlock_plasma_light",
+                "goauld_titan_baal_inertia_field",
+                "goauld_item_additional_armor"
+            ],
+            "weight": 14
+        },
+        {
+            "build_group": [
+                "goauld_item_control_crystal_shield",
+                "goauld_item_control_crystal_weapon"
+            ],
+            "weight": 8
+        },
+        {
+            "build_group": [
+                "goauld_item_control_crystal_generator",
+                "goauld_item_control_crystal_operations",
+                "goauld_item_emergency_shield_storage",
+                "goauld_item_control_crystal_engine",
+                "goauld_item_hangar_expansion_titan"
+            ],
+            "weight": 5
+        },
+        {
+            "build_group": [
+                "goauld_item_control_crystal_hyperdrive",
+                "goauld_item_throne_room"
+            ],
+            "weight": 2
+        }
+    ],
+    "target_filter_unit_type": "titan",
+    "tags": [
+        "titan",
+        "mem_hero2"
+    ],
+    "is_loot_collector": true,
+    "abilities": [
+        {
+            "abilities": [
+                "goauld_titan_baal_permeation",
+                "goauld_titan_baal_gravity_shield",
+                "goauld_titan_baal_obliteration",
+                "goauld_titan_baal_graviton_bomb"
+            ]
+        }
+    ],
+    "ship_roles": [
+        "attack_ship",
+        "bomb_planet"
+    ],
+    "skin_groups": [
+        {
+            "skins": [
+                "goauld_titan_baal"
+            ]
+        }
+    ],
+    "action_effect_size": "large_unit",
+    "can_join_fleet": true,
+    "capture_points": 15
+}

@@ -1,0 +1,58 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 3,
+    "field": "military_energy",
+    "field_coord": [
+        7,
+        2
+    ],
+    "research_time": 160,
+    "price": {
+        "credits": 1660,
+        "metal": 320,
+        "crystal": 450
+    },
+    "prerequisites": [
+        [
+            "sgr89_asgard_fleet_2",
+            "asgard_research_unlock_ship_cruiser_eir"
+        ]
+    ],
+    "name": "sgr89_asgard_fleet_3_name",
+    "name_uppercase": "sgr89_asgard_fleet_3_uppercase",
+    "description": "sgr89_asgard_fleet_3_description",
+    "hud_icon": "asgard_cruiser_eir_hud_icon",
+    "tooltip_picture": "asgard_cruiser_eir_tooltip_picture",
+    "buff_providers": [
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "cruiser",
+                    "capital_ship"
+                ],
+                "ownerships": [
+                    "self"
+                ],
+                "constraints": [
+                    {
+                        "constraint_type": "composite_or",
+                        "constraints": [
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "asgard_cruiser_eir"
+                            },
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "asgard_capital_heimdall"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "action_data_source": "sgr89_asgard_fleet_3_effect",
+            "buff": "sgr89_asgard_fleet_3_effect"
+        }
+    ]
+}

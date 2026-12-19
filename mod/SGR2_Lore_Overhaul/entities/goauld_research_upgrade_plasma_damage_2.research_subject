@@ -1,0 +1,45 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 2,
+    "field": "military_armament",
+    "field_coord": [
+        5,
+        0
+    ],
+    "research_time": 210,
+    "price": {
+        "credits": 1250,
+        "metal": 225,
+        "crystal": 350
+    },
+    "prerequisites": [
+        [
+            "goauld_research_upgrade_plasma_damage_1"
+        ]
+    ],
+    "weapon_modifiers": [
+        {
+            "value_behavior": "scalar",
+            "modifier_type": "damage",
+            "value": 0.1,
+            "tags": [
+                "plasma"
+            ]
+        },
+        {
+            "weapon_type": "planet_bombing",
+            "value_behavior": "scalar",
+            "modifier_type": "damage",
+            "value": 0.1,
+            "tags": [
+                "plasma"
+            ]
+        }
+    ],
+    "name": "advent_upgrade_plasma_weapon_damage_2_research_subject_name",
+    "name_uppercase": "advent_upgrade_plasma_weapon_damage_2_research_subject_name_uppercase",
+    "description": "advent_upgrade_plasma_weapon_damage_2_research_subject_description",
+    "hud_icon": "goauld_research_upgrade_plasma_damage_2_hud_icon",
+    "tooltip_picture": "goauld_research_upgrade_plasma_damage_2_tooltip_picture"
+}

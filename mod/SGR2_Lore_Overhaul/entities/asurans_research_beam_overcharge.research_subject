@@ -1,0 +1,55 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 4,
+    "field": "military_armament",
+    "field_coord": [
+        8,
+        0
+    ],
+    "research_time": 515,
+    "price": {
+        "credits": 2750,
+        "metal": 620,
+        "crystal": 840
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "ultimate",
+            "count": 1
+        },
+        {
+            "exotic_type": "offense",
+            "count": 2
+        }
+    ],
+    "prerequisites": [
+        [
+            "asurans_research_gate_satellite"
+        ]
+    ],
+    "weapon_modifiers": [
+        {
+            "modifier_type": "damage",
+            "value_behavior": "scalar",
+            "value": 0.08,
+            "tags": [
+                "beam",
+                "laser"
+            ]
+        },
+        {
+            "modifier_type": "cooldown_duration",
+            "value_behavior": "scalar",
+            "value": -0.04,
+            "tags": [
+                "beam"
+            ]
+        }
+    ],
+    "name": "asurans_research_beam_overcharge_name",
+    "name_uppercase": "asurans_research_beam_overcharge_name_uppercase",
+    "description": "asurans_research_beam_overcharge_description",
+    "hud_icon": "vasari_upgrade_beam_weapons_3_research_subject_hud_icon",
+    "tooltip_picture": "vasari_upgrade_beam_weapons_3_research_subject_tooltip_picture"
+}

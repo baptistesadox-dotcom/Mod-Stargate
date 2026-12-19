@@ -1,0 +1,76 @@
+{
+    "version": 0,
+    "item_type": "planet_component",
+    "hud_icon": "ori_orbital_culture_hud_icon",
+    "tooltip_icon": "ori_orbital_culture_hud_icon",
+    "tooltip_picture": "ori_orbital_culture_tooltip_picture",
+    "name": "ori_planet_prior_monastery_name",
+    "description": "ori_planet_prior_monastery_description",
+    "build_time": 58,
+    "price": {
+        "credits": 960,
+        "metal": 160,
+        "crystal": 320
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "economic",
+            "count": 1
+        }
+    ],
+    "max_count_on_unit": 1,
+    "build_group_id": "utility",
+    "planet_type_groups": [
+        {
+            "planet_types": [
+                "asteroid",
+                "ice_asteroid",
+                "hive_asteroid",
+                "barren",
+                "city",
+                "crystalline",
+                "desert",
+                "ferrous",
+                "gas_giant",
+                "ice",
+                "irradiated",
+                "magnetic",
+                "moon",
+                "ice_moon",
+                "volcanic_moon",
+                "oceanic",
+                "swamp",
+                "terran",
+                "volcanic"
+            ],
+            "build_prerequisites": [
+                [
+                    "ori_research_mass_conversion"
+                ]
+            ]
+        }
+    ],
+    "planet_modifiers": [
+        {
+            "modifier_type": "culture_rate",
+            "value_behavior": "scalar",
+            "values": [
+                0.85
+            ]
+        },
+        {
+            "modifier_type": "population_growth_rate",
+            "value_behavior": "scalar",
+            "values": [
+                0.3
+            ]
+        },
+        {
+            "modifier_type": "enemy_population_assimilation_rate",
+            "value_behavior": "scalar",
+            "values": [
+                0.5
+            ]
+        }
+    ]
+}

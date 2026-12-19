@@ -1,0 +1,119 @@
+{
+    "version": 0,
+    "action_values": [
+        {
+            "action_value_id": "bioweapon_range_value",
+            "action_value": {
+                "values": [
+                    35
+                ]
+            }
+        },
+        {
+            "action_value_id": "bioweapon_duration",
+            "action_value": {
+                "values": [
+                    600
+                ]
+            }
+        },
+        {
+            "action_value_id": "bioweapon_credit_income_debuff",
+            "action_value": {
+                "values": [
+                    -1
+                ]
+            }
+        },
+        {
+            "action_value_id": "bioweapon_metal_income_debuff",
+            "action_value": {
+                "values": [
+                    -1
+                ]
+            }
+        },
+        {
+            "action_value_id": "bioweapon_crystal_income_debuff",
+            "action_value": {
+                "values": [
+                    -1
+                ]
+            }
+        },
+        {
+            "action_value_id": "bioweapon_ship_build_rate_debuff",
+            "action_value": {
+                "values": [
+                    0.5
+                ]
+            }
+        },
+        {
+            "action_value_id": "bioweapon_pop_growth_debuff",
+            "action_value": {
+                "values": [
+                    -0.9
+                ]
+            }
+        },
+        {
+            "action_value_id": "bioweapon_max_pop_debuff",
+            "action_value": {
+                "values": [
+                    -0.35
+                ]
+            }
+        }
+    ],
+    "buff_planet_modifiers": [
+        {
+            "buff_planet_modifier_id": "credit_income_modifier",
+            "buff_planet_modifier": {
+                "modifier_type": "commerce_track_credit_income_rate",
+                "value_behavior": "scalar",
+                "value_id": "bioweapon_credit_income_debuff"
+            }
+        },
+        {
+            "buff_planet_modifier_id": "metal_income_modifier",
+            "buff_planet_modifier": {
+                "modifier_type": "mining_track_metal_income_rate",
+                "value_behavior": "scalar",
+                "value_id": "bioweapon_crystal_income_debuff"
+            }
+        },
+        {
+            "buff_planet_modifier_id": "crystal_income_modifier",
+            "buff_planet_modifier": {
+                "modifier_type": "mining_track_crystal_income_rate",
+                "value_behavior": "scalar",
+                "value_id": "bioweapon_crystal_income_debuff"
+            }
+        },
+        {
+            "buff_planet_modifier_id": "unit_build_time_modifier",
+            "buff_planet_modifier": {
+                "modifier_type": "factory_unit_build_time",
+                "value_behavior": "scalar",
+                "value_id": "bioweapon_ship_build_rate_debuff"
+            }
+        },
+        {
+            "buff_planet_modifier_id": "pop_growth_modifier",
+            "buff_planet_modifier": {
+                "modifier_type": "population_growth_rate",
+                "value_behavior": "scalar",
+                "value_id": "bioweapon_pop_growth_debuff"
+            }
+        },
+        {
+            "buff_planet_modifier_id": "max_pop_modifier",
+            "buff_planet_modifier": {
+                "modifier_type": "max_population_points",
+                "value_behavior": "scalar",
+                "value_id": "bioweapon_max_pop_debuff"
+            }
+        }
+    ]
+}

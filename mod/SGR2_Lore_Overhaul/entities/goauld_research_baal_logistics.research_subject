@@ -1,0 +1,64 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 3,
+    "field": "military_logistics",
+    "field_coord": [
+        6,
+        2
+    ],
+    "research_time": 305,
+    "price": {
+        "credits": 2000,
+        "metal": 350,
+        "crystal": 550
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "economic",
+            "count": 2
+        },
+        {
+            "exotic_type": "utility",
+            "count": 1
+        }
+    ],
+    "prerequisites": [
+        [
+            "goauld_research_unlock_ship_titan_baal",
+            "goauld_research_max_supply_3"
+        ]
+    ],
+    "planet_modifiers": [
+        {
+            "modifier_type": "factory_unit_build_price",
+            "value_behavior": "scalar",
+            "value": -0.12
+        },
+        {
+            "modifier_type": "factory_unit_build_time",
+            "value_behavior": "scalar",
+            "value": -0.14
+        },
+        {
+            "modifier_type": "commerce_track_credit_income_rate",
+            "value_behavior": "scalar",
+            "value": 0.15
+        },
+        {
+            "modifier_type": "mining_track_metal_income_rate",
+            "value_behavior": "scalar",
+            "value": 0.15
+        },
+        {
+            "modifier_type": "mining_track_crystal_income_rate",
+            "value_behavior": "scalar",
+            "value": 0.15
+        }
+    ],
+    "name": "goauld_research_baal_logistics_name",
+    "name_uppercase": "goauld_research_baal_logistics_name_uppercase",
+    "description": "goauld_research_baal_logistics_description",
+    "hud_icon": "trader_max_supply_4_research_subject_hud_icon",
+    "tooltip_picture": "trader_max_supply_4_research_subject_tooltip_picture"
+}

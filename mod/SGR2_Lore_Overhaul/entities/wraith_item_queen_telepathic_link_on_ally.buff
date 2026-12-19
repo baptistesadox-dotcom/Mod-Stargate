@@ -1,0 +1,46 @@
+{
+    "version": 0,
+    "active_duration": "queen_link_duration",
+    "stacking_limit": {
+        "stacking_limit": "fixed_one",
+        "stacking_limit_met_behavior": "restart_existing_buff"
+    },
+    "stacking_ownership_type": "for_all_players",
+    "restart_other_stacked_buffs_when_started": true,
+    "weapon_modifiers": [
+        {
+            "buff_weapon_modifier_id": "queen_link_wpn_cd_mod"
+        }
+    ],
+    "unit_modifiers": [
+        {
+            "buff_unit_modifier_id": "queen_link_speed_mod"
+        },
+        {
+            "buff_unit_modifier_id": "queen_link_hull_regen_mod"
+        }
+    ],
+    "gui": {
+        "hud_icon": "wraith_item_queen_hud_icon",
+        "name": "wraith_item_queen_telepathic_link_name",
+        "visibility_scope": "positive",
+        "tooltip_line_groups": [
+            {
+                "lines": [
+                    {
+                        "rendering_type": "buff_weapon_modifier",
+                        "weapon_modifier_id": "queen_link_wpn_cd_mod"
+                    },
+                    {
+                        "rendering_type": "buff_unit_modifier",
+                        "unit_modifier_id": "queen_link_speed_mod"
+                    },
+                    {
+                        "rendering_type": "buff_unit_modifier",
+                        "unit_modifier_id": "queen_link_hull_regen_mod"
+                    }
+                ]
+            }
+        ]
+    }
+}

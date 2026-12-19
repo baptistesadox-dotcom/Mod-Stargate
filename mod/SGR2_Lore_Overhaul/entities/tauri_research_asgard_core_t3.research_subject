@@ -1,0 +1,38 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 3,
+    "field": "military_energy",
+    "field_coord": [
+        7,
+        2
+    ],
+    "research_time": 510,
+    "price": {
+        "credits": 1950,
+        "metal": 380,
+        "crystal": 580
+    },
+    "prerequisites": [
+        [
+            "tauri_research_antimatter_1"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "ability_cooldown_duration",
+            "value_behavior": "scalar",
+            "value": -0.14
+        },
+        {
+            "modifier_type": "spell_power",
+            "value_behavior": "additive",
+            "value": 25
+        }
+    ],
+    "name": "tauri_research_asgard_core_t3_name",
+    "name_uppercase": "tauri_research_asgard_core_t3_name_uppercase",
+    "description": "tauri_research_asgard_core_t3_description",
+    "hud_icon": "sgr_sgf_tauri_research_asgard_core_t3_hud_icon",
+    "tooltip_picture": "sgr_sgf_tauri_research_asgard_core_t3_tooltip_picture"
+}

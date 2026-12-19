@@ -1,0 +1,38 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 2,
+    "field": "military_development",
+    "field_coord": [
+        5,
+        0
+    ],
+    "research_time": 210,
+    "price": {
+        "credits": 1250,
+        "metal": 225,
+        "crystal": 350
+    },
+    "prerequisites": [
+        [
+            "goauld_research_upgrade_hull_points_1"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_hull_points",
+            "value_behavior": "scalar",
+            "value": 0.15
+        },
+        {
+            "modifier_type": "hull_point_restore_rate",
+            "value_behavior": "scalar",
+            "value": 0.15
+        }
+    ],
+    "name": "vasari_upgrade_hull_points_2_research_subject_name",
+    "name_uppercase": "vasari_upgrade_hull_points_2_research_subject_name_uppercase",
+    "description": "vasari_upgrade_hull_points_2_research_subject_description",
+    "hud_icon": "vasari_upgrade_hull_points_2_research_subject_hud_icon",
+    "tooltip_picture": "vasari_upgrade_hull_points_2_research_subject_tooltip_picture"
+}

@@ -1,0 +1,370 @@
+{
+  "version": 0,
+  "spatial": {
+    "radius": 179.532471,
+    "box": {
+      "center": [
+        0.000004,
+        0.000011,
+        0
+      ],
+      "extents": [
+        110.230453,
+        47.535912,
+        175.007996
+      ]
+    },
+    "collision_rank": 1
+  },
+  "physics": {
+    "can_move_linear": true,
+    "max_linear_speed": 1000,
+    "time_to_max_linear_speed": 4,
+    "arrival_tolerance_spatial_radius_scalar": 0.25,
+    "death_linear_speed_range": [
+      0.75,
+      1.25
+    ],
+    "can_move_angular": true,
+    "max_angular_speed": 45,
+    "time_to_max_angular_speed": 3,
+    "max_bank_angle": 35,
+    "death_angular_speed_range": [
+      5,
+      10
+    ],
+    "linear_acceleration_angle": 90,
+    "can_strafe_linear": true,
+    "strafe_max_linear_speed": 250,
+    "time_to_strafe_max_linear_speed": 10,
+    "strafe_max_linear_distance_spatial_radius_scalar": 10,
+    "strafe_start_angle": 0,
+    "strafe_stop_angle": 180,
+    "strafe_speed_start_angle": 10,
+    "strafe_max_start_turning_angle": 170
+  },
+  "hyperspace": {
+    "speed": 275000,
+    "speed_between_stars": 1150000,
+    "charge_time": 5.8,
+    "charge_time_variance": 1,
+    "min_charge_angle": 10,
+    "max_charge_angle": 45
+  },
+  "move": {
+    "follow_distance": 309.716614
+  },
+  "attack": {
+    "attack_pattern": {
+      "type": "stop_and_fire"
+    }
+  },
+  "ai": {
+    "attack_target_type_groups": [
+      "light",
+      "antiarmor_lrm",
+      "carrier_support",
+      "flak"
+    ],
+    "attack_target_type_groups_to_ignore": [
+      "torpedo_strikecraft_corvette"
+    ],
+    "attack_target_type_groups_matching_weapon": "ancients_frigate_light_beam",
+    "auto_follow_target_priority": 5,
+    "pursuit": {
+      "min_target_speed": 100,
+      "min_distance_to_target": 4000
+    }
+  },
+  "ai_attack_target": {
+    "attack_priority": 50,
+    "is_always_a_threat": true,
+    "attack_target_type": "light"
+  },
+  "player_ai": {
+    "attack_ship_weight_scalar": 0.1,
+    "max_empire_owned_count_percentage": 0.1,
+    "max_count_to_fleet_supply_ratio": 100
+  },
+  "user_interface": {
+    "pip_type": "frigate",
+    "can_ever_be_selected": true,
+    "selection_priority": 300,
+    "has_sub_selection_grouping": true,
+    "selection_group_unit_type": "combat_ship",
+    "can_move": true,
+    "can_rotate": true,
+    "can_attack": true,
+    "can_show_distance_to_plane_line": true
+  },
+  "weapons": {
+    "weapons": [
+      {
+        "weapon": "ancients_frigate_light_beam",
+        "mesh_point": "weapon.beam",
+        "weapon_position": [
+          0.000006,
+          -12.919598,
+          61.831299
+        ],
+        "non_turret_muzzle_positions": [
+          [
+            -96.82431,
+            0.913096,
+            61.831295
+          ],
+          [
+            -83.563385,
+            -26.752293,
+            61.831295
+          ],
+          [
+            96.82431,
+            0.913095,
+            61.831303
+          ],
+          [
+            83.563408,
+            -26.752291,
+            61.831303
+          ]
+        ],
+        "forward": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "yaw_arc": {
+          "min_angle": -5,
+          "max_angle": 5
+        },
+        "pitch_arc": {
+          "min_angle": -5,
+          "max_angle": 5
+        }
+      },
+      {
+        "weapon": "ancients_frigate_light_laser",
+        "mesh_point": "weapon.laser",
+        "weapon_position": [
+          0.000006,
+          1.455931,
+          123.300987
+        ],
+        "non_turret_muzzle_positions": [
+          [
+            -21.853035,
+            2.563277,
+            123.300987
+          ],
+          [
+            -21.853033,
+            0.348583,
+            123.300987
+          ],
+          [
+            21.853045,
+            2.563278,
+            123.300987
+          ],
+          [
+            21.85305,
+            0.348584,
+            123.300987
+          ]
+        ],
+        "forward": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "yaw_arc": {
+          "min_angle": -5,
+          "max_angle": 5
+        },
+        "pitch_arc": {
+          "min_angle": -5,
+          "max_angle": 5
+        }
+      },
+      {
+        "weapon": "ancients_drone",
+        "mesh_point": "weapon.drone_0",
+        "weapon_position": [
+          -95.678444,
+          -38.956417,
+          -34.458294
+        ],
+        "non_turret_muzzle_positions": [
+          [
+            -95.678444,
+            -38.956417,
+            -34.458294
+          ]
+        ],
+        "forward": [
+          -0.906308,
+          -0.422618,
+          0
+        ],
+        "up": [
+          -0.422618,
+          0.906308,
+          0
+        ],
+        "yaw_arc": {
+          "min_angle": -100,
+          "max_angle": 100
+        },
+        "pitch_arc": {
+          "min_angle": -115,
+          "max_angle": 65
+        }
+      },
+      {
+        "weapon": "ancients_drone",
+        "mesh_point": "weapon.drone_1",
+        "weapon_position": [
+          95.678459,
+          -38.956413,
+          -34.458286
+        ],
+        "non_turret_muzzle_positions": [
+          [
+            95.678459,
+            -38.956413,
+            -34.458286
+          ]
+        ],
+        "forward": [
+          0.906308,
+          -0.422618,
+          0
+        ],
+        "up": [
+          0.422618,
+          0.906308,
+          0
+        ],
+        "yaw_arc": {
+          "min_angle": -100,
+          "max_angle": 100
+        },
+        "pitch_arc": {
+          "min_angle": -115,
+          "max_angle": 65
+        }
+      }
+    ],
+    "max_range_weapon_index": 2
+  },
+  "formation": {
+    "leader_priority": 0,
+    "offsets_per_formation_type": {
+      "ships_and_structures": {
+        "rank": 1,
+        "group": 0
+      }
+    }
+  },
+  "spawn_debris": {
+    "spawn_debris_time": 1,
+    "generic_group_name": "trader",
+    "generic_counts": {
+      "small_debris": [
+        4,
+        5
+      ]
+    }
+  },
+  "health": {
+    "release_time_after_death": 60,
+    "can_collide_duration_after_death": 0.8,
+    "durability": 200,
+    "can_ever_be_resurrected": true,
+    "levels": [
+      {
+        "max_hull_points": 2015,
+        "hull_point_restore_rate": 3,
+        "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+        "max_armor_points": 840,
+        "armor_point_restore_rate": 3,
+        "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+        "armor_strength": 60,
+        "max_shield_points": 2320,
+        "shield_point_restore_rate": 5.9,
+        "shield_point_restore_cooldown_duration_after_damage_taken": 0,
+        "shield_burst_restore": {
+          "cooldown_duration": 45,
+          "restore_percentage": 0.5
+        },
+        "experience_given_on_death": 90,
+        "hull_point_restore_scalar_after_damage_taken": 0,
+        "armor_point_restore_scalar_after_damage_taken": 0,
+        "shield_point_restore_scalar_after_damage_taken": 1
+      }
+    ]
+  },
+  "corruption": {
+    "max_corruption": 1200,
+    "corruption_decay_rate": 15,
+    "corruption_decay_delay_duration_after_gain": 60,
+    "corruption_thresholds": [
+      0.1,
+      0.5,
+      0.9
+    ],
+    "positive_corruption_buffs": [
+      "ancients_corruption_ship_penalty_mild",
+      "ancients_corruption_ship_penalty_moderate",
+      "ancients_corruption_ship_penalty_extreme"
+    ]
+  },
+  "build": {
+    "build_time": 35.2,
+    "price": {
+      "credits": 1100,
+      "metal": 150,
+      "crystal": 50
+    },
+    "build_kind": "frigate",
+    "supply_cost": 16,
+    "build_group_id": "frigate"
+  },
+  "target_filter_unit_type": "frigate",
+  "tags": [
+    "frigate"
+  ],
+  "abilities": [
+    {
+      "abilities": [
+        "ancients_frigate_light_triage",
+        "ancients_frigate_light_escort",
+        "ancients_frigate_light_cloak"
+      ]
+    }
+  ],
+  "cloak_ability": "ancients_frigate_light_cloak",
+  "ship_roles": [
+    "attack_ship"
+  ],
+  "skin_groups": [
+    {
+      "skins": [
+        "ancients_frigate_light"
+      ]
+    }
+  ],
+  "action_effect_size": "small_unit",
+  "can_join_fleet": true
+}

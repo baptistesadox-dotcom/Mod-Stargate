@@ -1,0 +1,45 @@
+{
+    "tooltip_picture": "sgr_sgf_ancients_research_unlock_orbital_spacegate_tooltip_picture",
+    "version": 0,
+    "domain": "civilian",
+    "tier": 1,
+    "field": "civilian_industry",
+    "field_coord": [
+        3,
+        1
+    ],
+    "research_time": 185,
+    "price": {
+        "credits": 750,
+        "metal": 125,
+        "crystal": 150
+    },
+    "prerequisites": [
+        [
+            "ancients_research_wormhole_travel",
+            "ancients_research_unlock_item_planet_stargate"
+        ]
+    ],
+    "buff_providers": [
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "capital_ship",
+                    "corvette",
+                    "cruiser",
+                    "frigate",
+                    "titan"
+                ],
+                "ownerships": [
+                    "self"
+                ]
+            },
+            "action_data_source": "sgr_ability_gate_travel",
+            "buff": "sgr_ability_gate_travel_trigger"
+        }
+    ],
+    "name": "ancients_research_unlock_orbital_spacegate_name",
+    "name_uppercase": "ancients_research_unlock_orbital_spacegate_name_uppercase",
+    "hud_icon": "sgr_sgf_ancients_research_unlock_orbital_spacegate_hud_icon"
+}

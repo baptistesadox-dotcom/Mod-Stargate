@@ -1,0 +1,57 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "tauri_bc305_titan_hud_icon",
+    "tooltip_icon": "tauri_bc305_titan_hud_icon",
+    "tooltip_picture": "tauri_starbase_hades_tooltip_picture",
+    "name": "tauri_sb_weapons_2_name",
+    "description": "tauri_sb_weapons_2_description",
+    "build_time": 52,
+    "price": {
+        "credits": 1420,
+        "metal": 380,
+        "crystal": 400
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "offense",
+            "count": 1
+        }
+    ],
+    "max_count_on_unit": 1,
+    "build_group_id": "offense",
+    "required_unit_tags": [
+        "starbase"
+    ],
+    "build_prerequisites": [
+        [
+            "tauri_research_mark9_warheads"
+        ]
+    ],
+    "weapon_modifiers": [
+        {
+            "modifier_type": "damage",
+            "value_behavior": "scalar",
+            "values": [
+                0.48
+            ],
+            "tags": [
+                "gauss",
+                "missile",
+                "beam"
+            ]
+        },
+        {
+            "modifier_type": "cooldown_duration",
+            "value_behavior": "scalar",
+            "values": [
+                -0.18
+            ],
+            "tags": [
+                "gauss",
+                "missile",
+                "beam"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,374 @@
+{
+    "version": 0,
+    "spatial": {
+        "radius": 222.18,
+        "box": {
+            "center": [
+                80.03,
+                39.73,
+                110.44
+            ],
+            "extents": [
+                80.03,
+                34.23,
+                66.88
+            ]
+        },
+        "collision_rank": 1
+    },
+    "physics": {
+        "can_move_linear": true,
+        "max_linear_speed": 1000,
+        "time_to_max_linear_speed": 3.2,
+        "arrival_tolerance_spatial_radius_scalar": 0.25,
+        "death_linear_speed_range": [
+            0.75,
+            1.25
+        ],
+        "can_move_angular": true,
+        "max_angular_speed": 100,
+        "time_to_max_angular_speed": 2,
+        "max_bank_angle": 65,
+        "death_angular_speed_range": [
+            5,
+            10
+        ],
+        "linear_acceleration_angle": 120,
+        "can_strafe_linear": true,
+        "strafe_max_linear_speed": 400,
+        "time_to_strafe_max_linear_speed": 10,
+        "strafe_max_linear_distance_spatial_radius_scalar": 10,
+        "strafe_start_angle": 0,
+        "strafe_stop_angle": 180,
+        "strafe_speed_start_angle": 10,
+        "strafe_max_start_turning_angle": 170
+    },
+    "hyperspace": {
+        "speed": 325000,
+        "speed_between_stars": 1380000,
+        "charge_time": 5.2,
+        "charge_time_variance": 1,
+        "min_charge_angle": 10,
+        "max_charge_angle": 45
+    },
+    "move": {
+        "follow_distance": 810.194336
+    },
+    "attack": {
+        "attack_pattern": {
+            "type": "stop_and_fire"
+        }
+    },
+    "ai": {
+        "attack_target_type_groups": [
+            "heavy_capital",
+            "defense"
+        ],
+        "attack_target_type_groups_to_ignore": [
+            "torpedo_strikecraft_corvette"
+        ],
+        "attack_target_type_groups_matching_weapon": "asgard_cruiser_heavy_ion",
+        "auto_follow_target_priority": 5,
+        "pursuit": {
+            "min_distance_to_target": 6500
+        }
+    },
+    "ai_attack_target": {
+        "attack_priority": 50,
+        "is_always_a_threat": true,
+        "attack_target_type": "heavy"
+    },
+    "player_ai": {
+        "attack_ship_weight_scalar": 1.05
+    },
+    "user_interface": {
+        "pip_type": "cruiser",
+        "can_ever_be_selected": true,
+        "selection_priority": 300,
+        "has_sub_selection_grouping": true,
+        "selection_group_unit_type": "combat_ship",
+        "can_move": true,
+        "can_rotate": true,
+        "can_attack": true,
+        "can_show_distance_to_plane_line": true
+    },
+    "weapons": {
+        "weapons": [
+            {
+                "weapon": "asgard_cruiser_heavy_ion__asgard_cruiser_freyr",
+                "mesh_point": "weapon.0.front",
+                "weapon_position": [
+                    0,
+                    0,
+                    33
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -143,
+                        3.52,
+                        33
+                    ],
+                    [
+                        143,
+                        -3.52,
+                        33
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -55,
+                    "max_angle": 65
+                }
+            },
+            {
+                "weapon": "asgard_cruiser_heavy_ion__asgard_cruiser_freyr",
+                "mesh_point": "weapon.0.front",
+                "weapon_position": [
+                    -143,
+                    -3.52,
+                    33
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -143,
+                        -3.52,
+                        33
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -55,
+                    "max_angle": 65
+                }
+            },
+            {
+                "weapon": "asgard_capital_oneill_pulse_pd__asgard_cruiser_freyr",
+                "mesh_point": "weapon.1.front",
+                "weapon_position": [
+                    52.11,
+                    2.24,
+                    86.22
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -13.36,
+                        -0.26,
+                        220.88
+                    ],
+                    [
+                        115.45,
+                        -0.68,
+                        -23.44
+                    ],
+                    [
+                        -50.47,
+                        6.06,
+                        102.8
+                    ],
+                    [
+                        53.2,
+                        5.74,
+                        146.14
+                    ],
+                    [
+                        155.72,
+                        0.34,
+                        -15.26
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -85,
+                    "max_angle": 85
+                }
+            },
+            {
+                "weapon": "asgard_capital_oneill_pulse_pd__asgard_cruiser_freyr",
+                "mesh_point": "weapon.1.front",
+                "weapon_position": [
+                    32.54,
+                    -2.68,
+                    25.87
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -115.45,
+                        -0.68,
+                        -23.44
+                    ],
+                    [
+                        122.28,
+                        -0.38,
+                        -21.67
+                    ],
+                    [
+                        -50.47,
+                        -6.18,
+                        102.8
+                    ],
+                    [
+                        53.2,
+                        -5.78,
+                        146.1
+                    ],
+                    [
+                        153.12,
+                        -0.36,
+                        -74.42
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -85,
+                    "max_angle": 85
+                }
+            }
+        ],
+        "max_range_weapon_index": 3
+    },
+    "formation": {
+        "leader_priority": 1,
+        "offsets_per_formation_type": {
+            "ships_and_structures": {
+                "rank": 1,
+                "group": 0
+            }
+        }
+    },
+    "health": {
+        "release_time_after_death": 60,
+        "can_collide_duration_after_death": 3.95,
+        "durability": 540,
+        "can_ever_be_resurrected": true,
+        "levels": [
+            {
+                "max_hull_points": 1640,
+                "hull_point_restore_rate": 2,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "max_armor_points": 1030,
+                "armor_point_restore_rate": 3,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 145,
+                "max_shield_points": 4120,
+                "shield_point_restore_rate": 14.2,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_point_restore_scalar_after_damage_taken": 0.25,
+                "shield_burst_restore": {
+                    "cooldown_duration": 40,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 125
+            }
+        ]
+    },
+    "corruption": {
+        "max_corruption": 1500,
+        "corruption_decay_rate": 15,
+        "corruption_decay_delay_duration_after_gain": 60,
+        "corruption_thresholds": [
+            0.1,
+            0.5,
+            0.9
+        ],
+        "negative_corruption_buffs": [
+            "asgard_corruption_ship_penalty_mild",
+            "asgard_corruption_ship_penalty_moderate",
+            "asgard_corruption_ship_penalty_extreme"
+        ]
+    },
+    "antimatter": {
+        "max_antimatter": 180,
+        "antimatter_restore_rate": 0.65
+    },
+    "build": {
+        "build_time": 58,
+        "price": {
+            "credits": 1510,
+            "metal": 305,
+            "crystal": 325
+        },
+        "prerequisites": [
+            [
+                "asgard_research_v7_protected_planets_cruisers"
+            ]
+        ],
+        "build_kind": "cruiser",
+        "supply_cost": 32,
+        "build_group_id": "cruiser"
+    },
+    "target_filter_unit_type": "cruiser",
+    "tags": [
+        "cruiser"
+    ],
+    "abilities": [
+        {
+            "abilities": [
+                "asgard_cruiser_heavy_propagative_blast"
+            ]
+        }
+    ],
+    "ship_roles": [
+        "attack_ship"
+    ],
+    "skin_groups": [
+        {
+            "skins": [
+                "asgard_cruiser_freyr"
+            ]
+        }
+    ],
+    "action_effect_size": "small_unit",
+    "can_join_fleet": true
+}

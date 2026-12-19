@@ -1,0 +1,297 @@
+{
+  "version": 0,
+  "make_dead_on_source_ability_released": true,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "preserve_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_buff_started",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "change_buff_memory_float_value",
+            "float_variable": "salvage_metal_available",
+            "math_operators": [
+              {
+                "operator_type": "assign",
+                "operand_value": "fixed_zero"
+              }
+            ]
+          },
+          {
+            "action_type": "change_buff_memory_float_value",
+            "float_variable": "salvage_crystal_available",
+            "math_operators": [
+              {
+                "operator_type": "assign",
+                "operand_value": "fixed_zero"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "time_actions": [
+    {
+      "execution_interval_value": "fixed_one",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+            "radius_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "radius_value": "aura_radius",
+            "operators": [
+              {
+                "constraint": {
+                  "constraint_type": "unit_passes_target_filter",
+                  "unit": {
+                    "unit_type": "operand_destination"
+                  },
+                  "target_filter_id": "aura_target_filter"
+                },
+                "operator_type": "apply_buff",
+                "buff": "asurans_sb_reclamation_on_target"
+              },
+              {
+                "constraint": {
+                  "constraint_type": "unit_passes_target_filter",
+                  "unit": {
+                    "unit_type": "operand_destination"
+                  },
+                  "target_filter_id": "aura_target_filter_2"
+                },
+                "operator_type": "apply_buff",
+                "buff": "asurans_sb_reclamation_on_target"
+              },
+              {
+                "constraint": {
+                  "constraint_type": "unit_passes_target_filter",
+                  "unit": {
+                    "unit_type": "operand_destination"
+                  },
+                  "target_filter_id": "aura_target_filter_3"
+                },
+                "operator_type": "apply_buff",
+                "buff": "asurans_sb_reclamation_on_target"
+              },
+              {
+                "constraint": {
+                  "constraint_type": "unit_passes_target_filter",
+                  "unit": {
+                    "unit_type": "operand_destination"
+                  },
+                  "target_filter_id": "aura_target_filter_4"
+                },
+                "operator_type": "apply_buff",
+                "buff": "asurans_sb_reclamation_on_target"
+              },
+              {
+                "constraint": {
+                  "constraint_type": "unit_passes_target_filter",
+                  "unit": {
+                    "unit_type": "operand_destination"
+                  },
+                  "target_filter_id": "aura_target_filter_5"
+                },
+                "operator_type": "apply_buff",
+                "buff": "asurans_sb_reclamation_on_target"
+              }
+            ]
+          },
+          {
+            "constraint": {
+              "constraint_type": "composite_and",
+              "constraints": [
+                {
+                  "constraint_type": "value_comparison",
+                  "value_a": "available_metal",
+                  "comparison_type": "greater_than",
+                  "value_b": "fixed_zero"
+                },
+                {
+                  "constraint_type": "value_comparison",
+                  "value_a": "nearby_hostiles",
+                  "comparison_type": "equal_to",
+                  "value_b": "fixed_zero"
+                }
+              ]
+            },
+            "action_type": "change_buff_memory_float_value",
+            "float_variable": "salvage_metal_interval_value",
+            "math_operators": [
+              {
+                "operator_type": "assign",
+                "operand_value": "available_metal"
+              },
+              {
+                "operator_type": "min",
+                "operand_value": "metal_income_interval_limit"
+              }
+            ]
+          },
+          {
+            "constraint": {
+              "constraint_type": "composite_and",
+              "constraints": [
+                {
+                  "constraint_type": "value_comparison",
+                  "value_a": "available_metal",
+                  "comparison_type": "greater_than",
+                  "value_b": "fixed_zero"
+                },
+                {
+                  "constraint_type": "value_comparison",
+                  "value_a": "nearby_hostiles",
+                  "comparison_type": "equal_to",
+                  "value_b": "fixed_zero"
+                }
+              ]
+            },
+            "action_type": "give_assets",
+            "asset_type": "metal",
+            "give_amount_id": "available_metal_interval"
+          },
+          {
+            "constraint": {
+              "constraint_type": "composite_and",
+              "constraints": [
+                {
+                  "constraint_type": "value_comparison",
+                  "value_a": "available_metal",
+                  "comparison_type": "greater_than",
+                  "value_b": "fixed_zero"
+                },
+                {
+                  "constraint_type": "value_comparison",
+                  "value_a": "nearby_hostiles",
+                  "comparison_type": "equal_to",
+                  "value_b": "fixed_zero"
+                }
+              ]
+            },
+            "action_type": "change_buff_memory_float_value",
+            "float_variable": "salvage_metal_available",
+            "math_operators": [
+              {
+                "operator_type": "subtract",
+                "operand_value": "available_metal_interval"
+              }
+            ]
+          },
+          {
+            "constraint": {
+              "constraint_type": "composite_and",
+              "constraints": [
+                {
+                  "constraint_type": "value_comparison",
+                  "value_a": "available_metal",
+                  "comparison_type": "greater_than",
+                  "value_b": "fixed_zero"
+                },
+                {
+                  "constraint_type": "value_comparison",
+                  "value_a": "nearby_hostiles",
+                  "comparison_type": "equal_to",
+                  "value_b": "fixed_zero"
+                }
+              ]
+            },
+            "action_type": "change_buff_memory_float_value",
+            "float_variable": "salvage_crystal_interval_value",
+            "math_operators": [
+              {
+                "operator_type": "assign",
+                "operand_value": "available_crystal"
+              },
+              {
+                "operator_type": "min",
+                "operand_value": "crystal_income_interval_limit"
+              }
+            ]
+          },
+          {
+            "constraint": {
+              "constraint_type": "composite_and",
+              "constraints": [
+                {
+                  "constraint_type": "value_comparison",
+                  "value_a": "available_metal",
+                  "comparison_type": "greater_than",
+                  "value_b": "fixed_zero"
+                },
+                {
+                  "constraint_type": "value_comparison",
+                  "value_a": "nearby_hostiles",
+                  "comparison_type": "equal_to",
+                  "value_b": "fixed_zero"
+                }
+              ]
+            },
+            "action_type": "give_assets",
+            "asset_type": "crystal",
+            "give_amount_id": "available_crystal_interval"
+          },
+          {
+            "constraint": {
+              "constraint_type": "composite_and",
+              "constraints": [
+                {
+                  "constraint_type": "value_comparison",
+                  "value_a": "available_metal",
+                  "comparison_type": "greater_than",
+                  "value_b": "fixed_zero"
+                },
+                {
+                  "constraint_type": "value_comparison",
+                  "value_a": "nearby_hostiles",
+                  "comparison_type": "equal_to",
+                  "value_b": "fixed_zero"
+                }
+              ]
+            },
+            "action_type": "change_buff_memory_float_value",
+            "float_variable": "salvage_crystal_available",
+            "math_operators": [
+              {
+                "operator_type": "subtract",
+                "operand_value": "available_crystal_interval"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "gui": {
+    "hud_icon": "vasari_fabricator_cruiser_debris_reclamation_ability_hud_icon",
+    "name": "asurans_sb_reclamation_name",
+    "visibility_scope": "positive",
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr.tooltip.ability.salvage_metal_available",
+            "value_id": "available_metal",
+            "value_float_format": "two_decimal_place",
+            "is_resolved_value": true
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr.tooltip.ability.salvage_crystal_available",
+            "value_id": "available_crystal",
+            "value_float_format": "two_decimal_place",
+            "is_resolved_value": true
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+    "version": 0,
+    "item_type": "planet_component",
+    "hud_icon": "ori_adria_titan_hud_icon",
+    "tooltip_icon": "ori_adria_titan_hud_icon",
+    "tooltip_picture": "ori_adria_titan_tooltip_picture",
+    "name": "ori_planet_celestis_cathedral_name",
+    "description": "ori_planet_celestis_cathedral_description",
+    "build_time": 90,
+    "price": {
+        "credits": 2300,
+        "metal": 420,
+        "crystal": 780
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "ultimate",
+            "count": 1
+        },
+        {
+            "exotic_type": "economic",
+            "count": 1
+        }
+    ],
+    "max_count_on_unit": 1,
+    "build_group_id": "utility",
+    "planet_type_groups": [
+        {
+            "planet_types": [
+                "terran",
+                "city",
+                "oceanic",
+                "desert"
+            ],
+            "build_prerequisites": [
+                [
+                    "ori_research_doci_blessing"
+                ]
+            ]
+        }
+    ],
+    "planet_modifiers": [
+        {
+            "modifier_type": "culture_rate",
+            "value_behavior": "scalar",
+            "values": [
+                1.2
+            ]
+        },
+        {
+            "modifier_type": "commerce_track_credit_income_rate",
+            "value_behavior": "scalar",
+            "values": [
+                0.4
+            ]
+        },
+        {
+            "modifier_type": "max_population_points",
+            "value_behavior": "scalar",
+            "values": [
+                0.3
+            ]
+        }
+    ],
+    "player_modifiers": {
+        "empire_modifiers": [
+            {
+                "modifier_type": "max_supply",
+                "value_behavior": "additive",
+                "value": 60
+            }
+        ]
+    }
+}

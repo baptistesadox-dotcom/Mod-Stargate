@@ -1,0 +1,51 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 3,
+    "field": "civilian_subspace",
+    "field_coord": [
+        6,
+        1
+    ],
+    "research_time": 500,
+    "price": {
+        "credits": 1920,
+        "metal": 380,
+        "crystal": 460
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "defense",
+            "count": 1
+        }
+    ],
+    "prerequisites": [
+        [
+            "tauri_research_atlantis_exchange"
+        ]
+    ],
+    "planet_modifiers": [
+        {
+            "modifier_type": "max_military_structure_slots",
+            "value_behavior": "additive",
+            "value": 2
+        },
+        {
+            "modifier_type": "max_civilian_structure_slots",
+            "value_behavior": "additive",
+            "value": 2
+        }
+    ],
+    "empire_modifiers": [
+        {
+            "modifier_type": "max_influence_points",
+            "value_behavior": "additive",
+            "value": 2
+        }
+    ],
+    "name": "tauri_research_homeworld_security_name",
+    "name_uppercase": "tauri_research_homeworld_security_name_uppercase",
+    "description": "tauri_research_homeworld_security_description",
+    "hud_icon": "sgr_sgf_tauri_research_homeworld_security_hud_icon",
+    "tooltip_picture": "sgr_sgf_tauri_research_homeworld_security_tooltip_picture"
+}

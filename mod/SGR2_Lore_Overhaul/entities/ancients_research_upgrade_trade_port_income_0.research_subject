@@ -1,0 +1,49 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 2,
+    "field": "civilian_industry",
+    "field_coord": [
+        4,
+        0
+    ],
+    "research_time": 305,
+    "price": {
+        "credits": 1200,
+        "metal": 200,
+        "crystal": 300
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "economic",
+            "count": 1
+        }
+    ],
+    "prerequisites": [
+        [
+            "ancients_research_unlock_orbital_trade_port"
+        ]
+    ],
+    "empire_modifiers": [
+        {
+            "value_behavior": "scalar",
+            "modifier_type": "trade_credits_income_rate",
+            "value": 0.25
+        },
+        {
+            "value_behavior": "scalar",
+            "modifier_type": "trade_metal_income_rate",
+            "value": 0.25
+        },
+        {
+            "value_behavior": "scalar",
+            "modifier_type": "trade_crystal_income_rate",
+            "value": 0.25
+        }
+    ],
+    "name": "trader_trade_port_income_rate_0_research_subject_name",
+    "name_uppercase": "trader_trade_port_income_rate_0_research_subject_name_uppercase",
+    "description": "trader_trade_port_income_rate_0_research_subject_description",
+    "hud_icon": "trader_trade_port_income_rate_0_research_subject_hud_icon",
+    "tooltip_picture": "trader_trade_port_income_rate_0_research_subject_tooltip_picture"
+}

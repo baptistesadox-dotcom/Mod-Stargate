@@ -1,0 +1,36 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 4,
+    "field": "military_armament",
+    "field_coord": [
+        9,
+        0
+    ],
+    "research_time": 540,
+    "price": {
+        "credits": 2800,
+        "metal": 750,
+        "crystal": 750
+    },
+    "weapon_modifiers": [
+        {
+            "modifier_type": "cooldown_duration",
+            "value_behavior": "scalar",
+            "value": -0.02,
+            "tags": [
+                "mem_drone"
+            ]
+        }
+    ],
+    "prerequisites": [
+        [
+            "asurans_research_drone_2"
+        ]
+    ],
+    "name": "asurans_research_drone_priority_name",
+    "name_uppercase": "asurans_research_drone_priority_name_uppercase",
+    "description": "asurans_research_drone_priority_description",
+    "hud_icon": "sgr_sgf_asurans_research_replicator_swarm_protocol_hud_icon",
+    "tooltip_picture": "sgr_sgf_asurans_research_replicator_swarm_protocol_tooltip_picture"
+}

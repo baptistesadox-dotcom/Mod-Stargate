@@ -1,0 +1,4073 @@
+{
+  "overwrite_races": true,
+  "races": [
+    {
+      "name": "trader",
+      "localized_name": "player_race.trader",
+      "portraits": [
+        "trader_16",
+        "trader_1",
+        "trader_20",
+        "trader_17",
+        "trader_2",
+        "trader_19",
+        "trader_18",
+        "trader_5",
+        "trader_15",
+        "trader_3",
+        "trader_4",
+        "trader_6",
+        "trader_7",
+        "trader_10",
+        "trader_11",
+        "trader_12",
+        "trader_13",
+        "trader_14",
+        "trader_8",
+        "trader_9"
+      ],
+      "icons": [
+        "trader_0",
+        "trader_1",
+        "trader_2",
+        "trader_3",
+        "trader_4",
+        "trader_5",
+        "trader_6",
+        "trader_7",
+        "trader_8",
+        "trader_9",
+        "trader_10",
+        "trader_11",
+        "trader_12",
+        "trader_13"
+      ],
+      "music": {
+        "in_game_music_pools": {
+          "front_end": {
+            "first_music_track_index": 0,
+            "exhaustive_shuffle": true,
+            "music_tracks": [
+              {
+                "sound": "sins2_title_track",
+                "weight": 1
+              },
+              {
+                "sound": "tech_ambient_1",
+                "weight": 1
+              },
+              {
+                "sound": "advent_ambient_1",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_ambient_8",
+                "weight": 1
+              }
+            ]
+          },
+          "loading": {
+            "music_tracks": [
+              {
+                "sound": "tech_ambient_1",
+                "weight": 1
+              }
+            ]
+          },
+          "ambient": {
+            "music_tracks": [
+              {
+                "sound": "tech_ambient_1",
+                "weight": 1
+              },
+              {
+                "sound": "tech_ambient_2",
+                "weight": 1
+              },
+              {
+                "sound": "tech_ambient_3",
+                "weight": 1
+              },
+              {
+                "sound": "tech_ambient_4",
+                "weight": 1
+              },
+              {
+                "sound": "tech_ambient_5",
+                "weight": 1
+              },
+              {
+                "sound": "tech_ambient_6",
+                "weight": 1
+              },
+              {
+                "sound": "tech_ambient_7",
+                "weight": 1
+              },
+              {
+                "sound": "tech_ambient_8",
+                "weight": 1
+              }
+            ]
+          },
+          "early_game_neutral": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "tech_theme",
+                "weight": 1
+              },
+              {
+                "sound": "tech_early_game_neutral",
+                "weight": 5
+              }
+            ]
+          },
+          "early_game_winning": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "tech_theme",
+                "weight": 1
+              },
+              {
+                "sound": "tech_early_game_neutral",
+                "weight": 5
+              }
+            ]
+          },
+          "early_game_losing": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "tech_theme",
+                "weight": 1
+              },
+              {
+                "sound": "tech_early_game_neutral",
+                "weight": 5
+              }
+            ]
+          },
+          "mid_game_neutral": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "tech_theme",
+                "weight": 1
+              },
+              {
+                "sound": "tech_early_game_neutral",
+                "weight": 5
+              }
+            ]
+          },
+          "mid_game_winning": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 2,
+            "music_tracks": [
+              {
+                "sound": "tech_theme",
+                "weight": 1
+              },
+              {
+                "sound": "tech_early_game_neutral",
+                "weight": 1
+              },
+              {
+                "sound": "tech_mid_game_winning",
+                "weight": 5
+              }
+            ]
+          },
+          "mid_game_losing": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 2,
+            "music_tracks": [
+              {
+                "sound": "tech_theme",
+                "weight": 1
+              },
+              {
+                "sound": "tech_early_game_neutral",
+                "weight": 1
+              },
+              {
+                "sound": "tech_mid_game_losing",
+                "weight": 5
+              }
+            ]
+          },
+          "late_game_neutral": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 1,
+            "music_tracks": [
+              {
+                "sound": "tech_theme",
+                "weight": 1
+              },
+              {
+                "sound": "tech_late_game_neutral",
+                "weight": 5
+              }
+            ]
+          },
+          "late_game_winning": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 3,
+            "music_tracks": [
+              {
+                "sound": "tech_theme",
+                "weight": 1
+              },
+              {
+                "sound": "tech_mid_game_winning",
+                "weight": 1
+              },
+              {
+                "sound": "tech_late_game_neutral",
+                "weight": 1
+              },
+              {
+                "sound": "tech_late_game_winning",
+                "weight": 3
+              }
+            ]
+          },
+          "late_game_losing": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 3,
+            "music_tracks": [
+              {
+                "sound": "tech_theme",
+                "weight": 1
+              },
+              {
+                "sound": "tech_mid_game_losing",
+                "weight": 1
+              },
+              {
+                "sound": "tech_late_game_neutral",
+                "weight": 1
+              },
+              {
+                "sound": "tech_late_game_losing",
+                "weight": 3
+              }
+            ]
+          },
+          "battle_neutral": {
+            "music_tracks": [
+              {
+                "sound": "tech_battle",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_0",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_1",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_2",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_3",
+                "weight": 1
+              }
+            ]
+          },
+          "battle_winning": {
+            "music_tracks": [
+              {
+                "sound": "tech_battle",
+                "weight": 1
+              },
+              {
+                "sound": "tech_battle_win",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_0",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_1",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_2",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_3",
+                "weight": 1
+              }
+            ]
+          },
+          "battle_losing": {
+            "music_tracks": [
+              {
+                "sound": "tech_battle",
+                "weight": 1
+              },
+              {
+                "sound": "tech_battle_loss",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_0",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_1",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_2",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_3",
+                "weight": 1
+              }
+            ]
+          },
+          "game_won": {
+            "first_music_track_index": 0,
+            "music_tracks": [
+              {
+                "sound": "tech_victory",
+                "weight": 1
+              },
+              {
+                "sound": "tech_mid_game_winning",
+                "weight": 1
+              },
+              {
+                "sound": "tech_late_game_winning",
+                "weight": 1
+              }
+            ]
+          },
+          "game_lost": {
+            "first_music_track_index": 0,
+            "music_tracks": [
+              {
+                "sound": "tech_loss",
+                "weight": 1
+              },
+              {
+                "sound": "tech_mid_game_losing",
+                "weight": 1
+              },
+              {
+                "sound": "tech_late_game_losing",
+                "weight": 1
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "advent",
+      "localized_name": "player_race.advent",
+      "portraits": [
+        "advent_0",
+        "advent_1",
+        "advent_2",
+        "advent_3",
+        "advent_4",
+        "advent_5",
+        "advent_6",
+        "advent_7",
+        "advent_8",
+        "advent_9",
+        "advent_10",
+        "advent_11",
+        "advent_12",
+        "advent_13",
+        "advent_14",
+        "advent_15",
+        "advent_16"
+      ],
+      "icons": [
+        "advent_0",
+        "advent_1",
+        "advent_2",
+        "advent_3",
+        "advent_4",
+        "advent_5",
+        "advent_6",
+        "advent_7",
+        "advent_8",
+        "advent_9",
+        "advent_10",
+        "advent_11",
+        "advent_12",
+        "advent_13"
+      ],
+      "music": {
+        "in_game_music_pools": {
+          "front_end": {
+            "first_music_track_index": 0,
+            "exhaustive_shuffle": true,
+            "music_tracks": [
+              {
+                "sound": "sins2_title_track",
+                "weight": 1
+              },
+              {
+                "sound": "tech_ambient_1",
+                "weight": 1
+              },
+              {
+                "sound": "advent_ambient_1",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_ambient_8",
+                "weight": 1
+              }
+            ]
+          },
+          "loading": {
+            "music_tracks": [
+              {
+                "sound": "advent_ambient_1",
+                "weight": 1
+              }
+            ]
+          },
+          "ambient": {
+            "music_tracks": [
+              {
+                "sound": "advent_ambient_1",
+                "weight": 1
+              },
+              {
+                "sound": "advent_ambient_2",
+                "weight": 1
+              },
+              {
+                "sound": "advent_ambient_3",
+                "weight": 1
+              },
+              {
+                "sound": "advent_ambient_4",
+                "weight": 1
+              },
+              {
+                "sound": "advent_ambient_5",
+                "weight": 1
+              },
+              {
+                "sound": "advent_ambient_6",
+                "weight": 1
+              },
+              {
+                "sound": "advent_ambient_7",
+                "weight": 1
+              },
+              {
+                "sound": "advent_ambient_8",
+                "weight": 1
+              },
+              {
+                "sound": "advent_ambient_9",
+                "weight": 1
+              }
+            ]
+          },
+          "early_game_neutral": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "advent_theme",
+                "weight": 1
+              },
+              {
+                "sound": "advent_early_game_neutral",
+                "weight": 5
+              }
+            ]
+          },
+          "early_game_winning": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "advent_theme",
+                "weight": 1
+              },
+              {
+                "sound": "advent_early_game_neutral",
+                "weight": 5
+              }
+            ]
+          },
+          "early_game_losing": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "advent_theme",
+                "weight": 1
+              },
+              {
+                "sound": "advent_early_game_neutral",
+                "weight": 5
+              }
+            ]
+          },
+          "mid_game_neutral": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "advent_theme",
+                "weight": 1
+              },
+              {
+                "sound": "advent_early_game_neutral",
+                "weight": 5
+              }
+            ]
+          },
+          "mid_game_winning": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 2,
+            "music_tracks": [
+              {
+                "sound": "advent_theme",
+                "weight": 1
+              },
+              {
+                "sound": "advent_early_game_neutral",
+                "weight": 1
+              },
+              {
+                "sound": "advent_mid_game_winning",
+                "weight": 5
+              }
+            ]
+          },
+          "mid_game_losing": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 2,
+            "music_tracks": [
+              {
+                "sound": "advent_theme",
+                "weight": 1
+              },
+              {
+                "sound": "advent_early_game_neutral",
+                "weight": 1
+              },
+              {
+                "sound": "advent_mid_game_losing",
+                "weight": 5
+              }
+            ]
+          },
+          "late_game_neutral": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 1,
+            "music_tracks": [
+              {
+                "sound": "advent_theme",
+                "weight": 1
+              },
+              {
+                "sound": "advent_late_game_neutral",
+                "weight": 5
+              }
+            ]
+          },
+          "late_game_winning": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 3,
+            "music_tracks": [
+              {
+                "sound": "advent_theme",
+                "weight": 1
+              },
+              {
+                "sound": "advent_mid_game_winning",
+                "weight": 1
+              },
+              {
+                "sound": "advent_late_game_neutral",
+                "weight": 1
+              },
+              {
+                "sound": "advent_late_game_winning",
+                "weight": 3
+              }
+            ]
+          },
+          "late_game_losing": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 3,
+            "music_tracks": [
+              {
+                "sound": "advent_theme",
+                "weight": 1
+              },
+              {
+                "sound": "advent_mid_game_losing",
+                "weight": 1
+              },
+              {
+                "sound": "advent_late_game_neutral",
+                "weight": 1
+              },
+              {
+                "sound": "advent_late_game_losing",
+                "weight": 3
+              }
+            ]
+          },
+          "battle_neutral": {
+            "music_tracks": [
+              {
+                "sound": "advent_battle",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_0",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_1",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_2",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_3",
+                "weight": 1
+              }
+            ]
+          },
+          "battle_winning": {
+            "music_tracks": [
+              {
+                "sound": "advent_battle",
+                "weight": 1
+              },
+              {
+                "sound": "advent_battle_win",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_0",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_1",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_2",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_3",
+                "weight": 1
+              }
+            ]
+          },
+          "battle_losing": {
+            "music_tracks": [
+              {
+                "sound": "advent_battle",
+                "weight": 1
+              },
+              {
+                "sound": "advent_battle_loss",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_0",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_1",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_2",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_3",
+                "weight": 1
+              }
+            ]
+          },
+          "game_won": {
+            "first_music_track_index": 0,
+            "music_tracks": [
+              {
+                "sound": "advent_victory",
+                "weight": 1
+              },
+              {
+                "sound": "advent_mid_game_winning",
+                "weight": 1
+              },
+              {
+                "sound": "advent_late_game_winning",
+                "weight": 1
+              }
+            ]
+          },
+          "game_lost": {
+            "first_music_track_index": 0,
+            "music_tracks": [
+              {
+                "sound": "advent_loss",
+                "weight": 1
+              },
+              {
+                "sound": "advent_mid_game_losing",
+                "weight": 1
+              },
+              {
+                "sound": "advent_late_game_losing",
+                "weight": 1
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "vasari",
+      "localized_name": "player_race.vasari",
+      "portraits": [
+        "vasari_1",
+        "vasari_2",
+        "vasari_3",
+        "vasari_4",
+        "vasari_5",
+        "vasari_6",
+        "vasari_7",
+        "vasari_8",
+        "vasari_9",
+        "vasari_10",
+        "vasari_11",
+        "vasari_12",
+        "vasari_13",
+        "vasari_14",
+        "vasari_15",
+        "vasari_16"
+      ],
+      "icons": [
+        "vasari_0",
+        "vasari_1",
+        "vasari_2",
+        "vasari_3",
+        "vasari_4",
+        "vasari_5",
+        "vasari_6",
+        "vasari_7",
+        "vasari_8",
+        "vasari_9",
+        "vasari_10",
+        "vasari_11",
+        "vasari_12",
+        "vasari_13"
+      ],
+      "music": {
+        "in_game_music_pools": {
+          "front_end": {
+            "first_music_track_index": 0,
+            "exhaustive_shuffle": true,
+            "music_tracks": [
+              {
+                "sound": "sins2_title_track",
+                "weight": 1
+              },
+              {
+                "sound": "tech_ambient_1",
+                "weight": 1
+              },
+              {
+                "sound": "advent_ambient_1",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_ambient_8",
+                "weight": 1
+              }
+            ]
+          },
+          "loading": {
+            "music_tracks": [
+              {
+                "sound": "vasari_ambient_1",
+                "weight": 1
+              }
+            ]
+          },
+          "ambient": {
+            "music_tracks": [
+              {
+                "sound": "vasari_ambient_1",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_ambient_2",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_ambient_3",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_ambient_4",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_ambient_5",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_ambient_6",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_ambient_7",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_ambient_8",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_ambient_9",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_extra",
+                "weight": 1
+              }
+            ]
+          },
+          "early_game_neutral": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "vasari_theme",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_early_game_neutral",
+                "weight": 5
+              }
+            ]
+          },
+          "early_game_winning": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "vasari_theme",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_early_game_neutral",
+                "weight": 5
+              }
+            ]
+          },
+          "early_game_losing": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "vasari_theme",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_early_game_neutral",
+                "weight": 5
+              }
+            ]
+          },
+          "mid_game_neutral": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "vasari_theme",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_early_game_neutral",
+                "weight": 5
+              }
+            ]
+          },
+          "mid_game_winning": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 2,
+            "music_tracks": [
+              {
+                "sound": "vasari_theme",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_early_game_neutral",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_mid_game_winning",
+                "weight": 5
+              }
+            ]
+          },
+          "mid_game_losing": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 2,
+            "music_tracks": [
+              {
+                "sound": "vasari_theme",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_early_game_neutral",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_mid_game_losing",
+                "weight": 5
+              }
+            ]
+          },
+          "late_game_neutral": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 1,
+            "music_tracks": [
+              {
+                "sound": "vasari_theme",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_late_game_neutral",
+                "weight": 5
+              }
+            ]
+          },
+          "late_game_winning": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 3,
+            "music_tracks": [
+              {
+                "sound": "vasari_theme",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_mid_game_winning",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_late_game_neutral",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_late_game_winning",
+                "weight": 3
+              }
+            ]
+          },
+          "late_game_losing": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 3,
+            "music_tracks": [
+              {
+                "sound": "vasari_theme",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_mid_game_losing",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_late_game_neutral",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_late_game_losing",
+                "weight": 3
+              }
+            ]
+          },
+          "battle_neutral": {
+            "music_tracks": [
+              {
+                "sound": "vasari_battle",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_0",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_1",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_2",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_3",
+                "weight": 1
+              }
+            ]
+          },
+          "battle_winning": {
+            "music_tracks": [
+              {
+                "sound": "vasari_battle",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_battle_win",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_0",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_1",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_2",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_3",
+                "weight": 1
+              }
+            ]
+          },
+          "battle_losing": {
+            "music_tracks": [
+              {
+                "sound": "vasari_battle",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_battle_loss",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_0",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_1",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_2",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_3",
+                "weight": 1
+              }
+            ]
+          },
+          "game_won": {
+            "first_music_track_index": 0,
+            "music_tracks": [
+              {
+                "sound": "vasari_victory",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_mid_game_winning",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_late_game_winning",
+                "weight": 1
+              }
+            ]
+          },
+          "game_lost": {
+            "first_music_track_index": 0,
+            "music_tracks": [
+              {
+                "sound": "vasari_loss",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_mid_game_winning",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_late_game_winning",
+                "weight": 1
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "dlc3_herald",
+      "localized_name": "player_race.dlc3_herald",
+      "portraits": [
+        "dlc3_herald_1",
+        "dlc3_herald_2",
+        "dlc3_herald_3",
+        "dlc3_herald_4",
+        "dlc3_herald_5",
+        "dlc3_herald_6",
+        "dlc3_herald_7",
+        "dlc3_herald_8",
+        "dlc3_herald_9",
+        "dlc3_herald_10",
+        "dlc3_herald_11",
+        "dlc3_herald_12",
+        "dlc3_herald_13"
+      ],
+      "icons": [
+        "dlc3_herald_0",
+        "dlc3_herald_1",
+        "dlc3_herald_2",
+        "dlc3_herald_3",
+        "dlc3_herald_4",
+        "dlc3_herald_5",
+        "dlc3_herald_6",
+        "dlc3_herald_7",
+        "dlc3_herald_8",
+        "dlc3_herald_9",
+        "dlc3_herald_10",
+        "dlc3_herald_11",
+        "dlc3_herald_12",
+        "dlc3_herald_13"
+      ],
+      "music": {
+        "in_game_music_pools": {
+          "front_end": {
+            "exhaustive_shuffle": true,
+            "music_tracks": [
+              {
+                "sound": "sins2_title_track",
+                "weight": 1
+              },
+              {
+                "sound": "tech_ambient_1",
+                "weight": 1
+              },
+              {
+                "sound": "advent_ambient_1",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_ambient_8",
+                "weight": 1
+              },
+              {
+                "sound": "dlc3_herald_main_theme",
+                "weight": 5
+              }
+            ]
+          },
+          "loading": {
+            "music_tracks": [
+              {
+                "sound": "dlc3_herald_ambient_1",
+                "weight": 1
+              },
+              {
+                "sound": "dlc3_herald_ambient_2",
+                "weight": 1
+              }
+            ]
+          },
+          "ambient": {
+            "music_tracks": [
+              {
+                "sound": "dlc3_herald_ambient_1",
+                "weight": 1
+              },
+              {
+                "sound": "dlc3_herald_ambient_2",
+                "weight": 1
+              },
+              {
+                "sound": "dlc3_herald_ambient_3",
+                "weight": 1
+              },
+              {
+                "sound": "dlc3_herald_ambient_4",
+                "weight": 1
+              },
+              {
+                "sound": "dlc3_herald_ambient_5",
+                "weight": 1
+              },
+              {
+                "sound": "dlc3_herald_ambient_6",
+                "weight": 1
+              },
+              {
+                "sound": "dlc3_herald_ambient_7",
+                "weight": 1
+              },
+              {
+                "sound": "dlc3_herald_ambient_8",
+                "weight": 1
+              },
+              {
+                "sound": "dlc3_herald_ambient_9",
+                "weight": 1
+              }
+            ]
+          },
+          "early_game_neutral": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 1,
+            "music_tracks": [
+              {
+                "sound": "dlc3_herald_main_theme",
+                "weight": 1
+              },
+              {
+                "sound": "dlc3_herald_early_game_neutral",
+                "weight": 5
+              }
+            ]
+          },
+          "early_game_winning": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 1,
+            "music_tracks": [
+              {
+                "sound": "dlc3_herald_main_theme",
+                "weight": 1
+              },
+              {
+                "sound": "dlc3_herald_mid_game_winning",
+                "weight": 5
+              }
+            ]
+          },
+          "early_game_losing": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 1,
+            "music_tracks": [
+              {
+                "sound": "dlc3_herald_main_theme",
+                "weight": 1
+              },
+              {
+                "sound": "dlc3_herald_mid_game_losing",
+                "weight": 5
+              }
+            ]
+          },
+          "mid_game_neutral": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "dlc3_herald_main_theme",
+                "weight": 1
+              },
+              {
+                "sound": "dlc3_herald_ambient_1",
+                "weight": 5
+              },
+              {
+                "sound": "dlc3_herald_ambient_2",
+                "weight": 5
+              },
+              {
+                "sound": "dlc3_herald_ambient_3",
+                "weight": 5
+              },
+              {
+                "sound": "dlc3_herald_ambient_4",
+                "weight": 5
+              },
+              {
+                "sound": "dlc3_herald_ambient_5",
+                "weight": 5
+              },
+              {
+                "sound": "dlc3_herald_ambient_6",
+                "weight": 5
+              },
+              {
+                "sound": "dlc3_herald_ambient_7",
+                "weight": 5
+              },
+              {
+                "sound": "dlc3_herald_ambient_8",
+                "weight": 5
+              },
+              {
+                "sound": "dlc3_herald_ambient_9",
+                "weight": 5
+              }
+            ]
+          },
+          "mid_game_winning": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 1,
+            "music_tracks": [
+              {
+                "sound": "dlc3_herald_main_theme",
+                "weight": 1
+              },
+              {
+                "sound": "dlc3_herald_mid_game_winning",
+                "weight": 5
+              }
+            ]
+          },
+          "mid_game_losing": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 1,
+            "music_tracks": [
+              {
+                "sound": "dlc3_herald_main_theme",
+                "weight": 1
+              },
+              {
+                "sound": "dlc3_herald_mid_game_losing",
+                "weight": 5
+              }
+            ]
+          },
+          "late_game_neutral": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 1,
+            "music_tracks": [
+              {
+                "sound": "dlc3_herald_main_theme",
+                "weight": 1
+              },
+              {
+                "sound": "dlc3_herald_late_game_neutral",
+                "weight": 5
+              }
+            ]
+          },
+          "late_game_winning": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 2,
+            "music_tracks": [
+              {
+                "sound": "dlc3_herald_main_theme",
+                "weight": 1
+              },
+              {
+                "sound": "dlc3_herald_mid_game_winning",
+                "weight": 1
+              },
+              {
+                "sound": "dlc3_herald_late_game_winning",
+                "weight": 3
+              }
+            ]
+          },
+          "late_game_losing": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 3,
+            "music_tracks": [
+              {
+                "sound": "dlc3_herald_main_theme",
+                "weight": 1
+              },
+              {
+                "sound": "dlc3_herald_mid_game_losing",
+                "weight": 1
+              },
+              {
+                "sound": "dlc3_herald_late_game_neutral",
+                "weight": 1
+              },
+              {
+                "sound": "dlc3_herald_late_game_losing",
+                "weight": 3
+              }
+            ]
+          },
+          "battle_neutral": {
+            "music_tracks": [
+              {
+                "sound": "dlc3_herald_during_climactic_battle",
+                "weight": 3
+              },
+              {
+                "sound": "shared_battle_0",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_1",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_2",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_3",
+                "weight": 1
+              }
+            ]
+          },
+          "battle_winning": {
+            "music_tracks": [
+              {
+                "sound": "dlc3_herald_post_climactic_battle_win",
+                "weight": 3
+              },
+              {
+                "sound": "shared_battle_0",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_1",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_2",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_3",
+                "weight": 1
+              }
+            ]
+          },
+          "battle_losing": {
+            "music_tracks": [
+              {
+                "sound": "dlc3_herald_post_climactic_battle_loss",
+                "weight": 3
+              },
+              {
+                "sound": "shared_battle_0",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_1",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_2",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_3",
+                "weight": 1
+              }
+            ]
+          },
+          "game_won": {
+            "first_music_track_index": 0,
+            "music_tracks": [
+              {
+                "sound": "dlc3_herald_victory_theme",
+                "weight": 1
+              },
+              {
+                "sound": "dlc3_herald_mid_game_winning",
+                "weight": 1
+              },
+              {
+                "sound": "dlc3_herald_late_game_winning",
+                "weight": 1
+              }
+            ]
+          },
+          "game_lost": {
+            "first_music_track_index": 0,
+            "music_tracks": [
+              {
+                "sound": "dlc3_herald_loss_theme",
+                "weight": 1
+              },
+              {
+                "sound": "dlc3_herald_mid_game_losing",
+                "weight": 1
+              },
+              {
+                "sound": "dlc3_herald_late_game_losing",
+                "weight": 1
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "sgr_ancients",
+      "localized_name": "PlayerRace.ancients",
+      "portraits": [
+        "Ancients0",
+        "Ancients1",
+        "Ancients2",
+        "sgr_portrait_merlin",
+        "sgr_portrait_morgane",
+        "sgr_portrait_janus",
+        "sgr_portrait_helia"
+      ],
+      "icons": [
+        "vasari_0",
+        "vasari_1",
+        "vasari_2",
+        "vasari_3",
+        "vasari_4",
+        "vasari_5",
+        "vasari_6",
+        "vasari_7",
+        "vasari_8",
+        "vasari_9",
+        "vasari_10",
+        "vasari_11",
+        "vasari_12",
+        "vasari_13"
+      ],
+      "music": {
+        "in_game_music_pools": {
+          "front_end": {
+            "first_music_track_index": 0,
+            "exhaustive_shuffle": true,
+            "music_tracks": [
+              {
+                "sound": "sins2_title_track",
+                "weight": 1
+              },
+              {
+                "sound": "tech_ambient_1",
+                "weight": 1
+              },
+              {
+                "sound": "advent_ambient_1",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_ambient_8",
+                "weight": 1
+              }
+            ]
+          },
+          "loading": {
+            "music_tracks": [
+              {
+                "sound": "SGA_AtlantisWakes",
+                "weight": 1
+              }
+            ]
+          },
+          "ambient": {
+            "music_tracks": [
+              {
+                "sound": "SGU_GauntletEndingTheme",
+                "weight": 1
+              },
+              {
+                "sound": "SGA_AtlantisWakes",
+                "weight": 1
+              },
+              {
+                "sound": "SGA_TheHologram",
+                "weight": 1
+              },
+              {
+                "sound": "SGU_AHauntingFarewell",
+                "weight": 1
+              },
+              {
+                "sound": "SGU_AHeavyBurden",
+                "weight": 1
+              },
+              {
+                "sound": "SGU_TJsFinalDays",
+                "weight": 1
+              },
+              {
+                "sound": "SGU_TwoGraves",
+                "weight": 1
+              },
+              {
+                "sound": "SGU_NickAndMandy",
+                "weight": 1
+              },
+              {
+                "sound": "SGU_RequitedUnrequited",
+                "weight": 1
+              },
+              {
+                "sound": "SGU_SittingInTheBackyard",
+                "weight": 1
+              }
+            ]
+          },
+          "early_game_neutral": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SGU_Light",
+                "weight": 1
+              },
+              {
+                "sound": "SGU_DialingEarth",
+                "weight": 1
+              }
+            ]
+          },
+          "early_game_winning": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SGA_AtlantisTakesFlight",
+                "weight": 1
+              },
+              {
+                "sound": "SGU_Light",
+                "weight": 1
+              }
+            ]
+          },
+          "early_game_losing": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SGU_Light",
+                "weight": 1
+              },
+              {
+                "sound": "SGA_WraithLair",
+                "weight": 1
+              }
+            ]
+          },
+          "mid_game_neutral": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SGU_Light",
+                "weight": 1
+              },
+              {
+                "sound": "SGA_ONeillInbound",
+                "weight": 1
+              }
+            ]
+          },
+          "mid_game_winning": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 2,
+            "music_tracks": [
+              {
+                "sound": "SGU_Light",
+                "weight": 1
+              },
+              {
+                "sound": "SGA_WeirSpeaks",
+                "weight": 1
+              },
+              {
+                "sound": "SGA_OurNewHomeAtlantis",
+                "weight": 1
+              }
+            ]
+          },
+          "mid_game_losing": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 2,
+            "music_tracks": [
+              {
+                "sound": "SGU_AwaitingTheAttack",
+                "weight": 1
+              },
+              {
+                "sound": "SGU_Light",
+                "weight": 1
+              },
+              {
+                "sound": "SGA_Messages",
+                "weight": 1
+              }
+            ]
+          },
+          "late_game_neutral": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 1,
+            "music_tracks": [
+              {
+                "sound": "SGU_Light",
+                "weight": 2
+              },
+              {
+                "sound": "SGU_DialingPittsburg",
+                "weight": 2
+              },
+              {
+                "sound": "SGU_TheChair",
+                "weight": 1
+              }
+            ]
+          },
+          "late_game_winning": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 3,
+            "music_tracks": [
+              {
+                "sound": "SGU_Light",
+                "weight": 2
+              },
+              {
+                "sound": "SGA_TheRising",
+                "weight": 2
+              },
+              {
+                "sound": "SGU_TheChair",
+                "weight": 1
+              },
+              {
+                "sound": "SGU_DestinysBridge",
+                "weight": 1
+              },
+              {
+                "sound": "SGU_SeekingJustice",
+                "weight": 2
+              }
+            ]
+          },
+          "late_game_losing": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 3,
+            "music_tracks": [
+              {
+                "sound": "SGU_AwaitingTheAttack",
+                "weight": 1
+              },
+              {
+                "sound": "SGU_Light",
+                "weight": 1
+              },
+              {
+                "sound": "SGU_APleaForTheMission",
+                "weight": 1
+              },
+              {
+                "sound": "SGU_DialingPittsburg",
+                "weight": 1
+              }
+            ]
+          },
+          "battle_neutral": {
+            "music_tracks": [
+              {
+                "sound": "SGU_CountdownToDestiny",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_0",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_1",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_2",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_3",
+                "weight": 1
+              }
+            ]
+          },
+          "battle_winning": {
+            "music_tracks": [
+              {
+                "sound": "SGU_CountdownToDestiny",
+                "weight": 1
+              },
+              {
+                "sound": "SGA_RogueDrone",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_0",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_1",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_2",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_3",
+                "weight": 1
+              }
+            ]
+          },
+          "battle_losing": {
+            "music_tracks": [
+              {
+                "sound": "SGA_DartBattle",
+                "weight": 1
+              },
+              {
+                "sound": "SGA_RogueDrone",
+                "weight": 1
+              },
+              {
+                "sound": "SGA_WraithAbductions",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_1",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_2",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_3",
+                "weight": 1
+              }
+            ]
+          },
+          "game_won": {
+            "first_music_track_index": 0,
+            "music_tracks": [
+              {
+                "sound": "vasari_victory",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_mid_game_winning",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_late_game_winning",
+                "weight": 1
+              }
+            ]
+          },
+          "game_lost": {
+            "first_music_track_index": 0,
+            "music_tracks": [
+              {
+                "sound": "vasari_loss",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_mid_game_winning",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_late_game_winning",
+                "weight": 1
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "sgr_asgard",
+      "localized_name": "PlayerRace.asgard",
+      "portraits": [
+        "Asgard0",
+        "Asgard1",
+        "Asgard2",
+        "sgr_portrait_thor",
+        "sgr_portrait_hermiod",
+        "sgr_portrait_heimdall",
+        "sgr_portrait_loki"
+      ],
+      "icons": [
+        "advent_0",
+        "advent_1",
+        "advent_2",
+        "advent_3",
+        "advent_4",
+        "advent_5",
+        "advent_6",
+        "advent_7",
+        "advent_8",
+        "advent_9",
+        "advent_10",
+        "advent_11",
+        "advent_12",
+        "advent_13"
+      ],
+      "music": {
+        "in_game_music_pools": {
+          "front_end": {
+            "first_music_track_index": 0,
+            "exhaustive_shuffle": true,
+            "music_tracks": [
+              {
+                "sound": "sins2_title_track",
+                "weight": 1
+              },
+              {
+                "sound": "tech_ambient_1",
+                "weight": 1
+              },
+              {
+                "sound": "advent_ambient_1",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_ambient_8",
+                "weight": 1
+              }
+            ]
+          },
+          "loading": {
+            "music_tracks": [
+              {
+                "sound": "SG1_ThorsHammer_e1",
+                "weight": 1
+              }
+            ]
+          },
+          "ambient": {
+            "music_tracks": [
+              {
+                "sound": "SG1_ThorsHammer_e1",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_TheNox_e2",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_Emancipation_e2",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_WithinTheSerpentsGrasp_e1",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_ThorsHammer_e3",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_TheNox_e4",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_TinMan_e2",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_TormentOfTantalus_e2",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_Emancipation_e3",
+                "weight": 1
+              },
+              {
+                "sound": "SG_TheSeventhSymbol",
+                "weight": 1
+              },
+              {
+                "sound": "SG_WeDontWantToDie",
+                "weight": 1
+              },
+              {
+                "sound": "SG_Orion_nf",
+                "weight": 1
+              },
+              {
+                "sound": "SG_TranslationInCaseYouSucceed",
+                "weight": 1
+              },
+              {
+                "sound": "SG_SymbolDiscovery",
+                "weight": 1
+              },
+              {
+                "sound": "SG_Unstable_nf",
+                "weight": 1
+              },
+              {
+                "sound": "SG_TheCoverstones",
+                "weight": 1
+              }
+            ]
+          },
+          "early_game_neutral": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SG1_ThorsHammer_e3",
+                "weight": 1
+              }
+            ]
+          },
+          "early_game_winning": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SG1_ThorsHammer_e3",
+                "weight": 1
+              }
+            ]
+          },
+          "early_game_losing": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SG1_ThorsHammer_e3",
+                "weight": 1
+              }
+            ]
+          },
+          "mid_game_neutral": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SG1_ThorsHammer_e3",
+                "weight": 1
+              }
+            ]
+          },
+          "mid_game_winning": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SG1_ThorsHammer_e3",
+                "weight": 1
+              }
+            ]
+          },
+          "mid_game_losing": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SG1_ThorsHammer_e3",
+                "weight": 1
+              }
+            ]
+          },
+          "late_game_neutral": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SG1_ThorsHammer_e3",
+                "weight": 1
+              }
+            ]
+          },
+          "late_game_winning": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SG1_ThorsHammer_e3",
+                "weight": 1
+              }
+            ]
+          },
+          "late_game_losing": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SG1_ThorsHammer_e3",
+                "weight": 1
+              }
+            ]
+          },
+          "battle_neutral": {
+            "music_tracks": [
+              {
+                "sound": "SG1_ThorsHammer_e2",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_TheNox_e1",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_TheNox_e3b",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_TinMan_e1",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_TormentOfTantalus_e3",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_Emancipation_e1",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_WithinTheSerpentsGrasp_e2",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_TheEnemyWithin",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_TheNox_e3a",
+                "weight": 1
+              },
+              {
+                "sound": "SG_SendInTheProbe",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_TinMan_e3",
+                "weight": 1
+              }
+            ]
+          },
+          "battle_winning": {
+            "music_tracks": [
+              {
+                "sound": "SG1_ThorsHammer_e2",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_TheNox_e1",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_TheNox_e3b",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_TinMan_e1",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_TormentOfTantalus_e3",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_Emancipation_e1",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_WithinTheSerpentsGrasp_e2",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_TheEnemyWithin",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_TinMan_e3",
+                "weight": 1
+              }
+            ]
+          },
+          "battle_losing": {
+            "music_tracks": [
+              {
+                "sound": "SG1_ThorsHammer_e2",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_TheNox_e1",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_TheNox_e3b",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_TinMan_e1",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_TormentOfTantalus_e3",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_Emancipation_e1",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_WithinTheSerpentsGrasp_e2",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_TheEnemyWithin",
+                "weight": 1
+              },
+              {
+                "sound": "SG_TheDestructionOfNagada",
+                "weight": 1
+              },
+              {
+                "sound": "SG_SendInTheProbe",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_TinMan_e3",
+                "weight": 1
+              }
+            ]
+          },
+          "game_won": {
+            "first_music_track_index": 0,
+            "music_tracks": [
+              {
+                "sound": "advent_victory",
+                "weight": 1
+              },
+              {
+                "sound": "advent_mid_game_winning",
+                "weight": 1
+              },
+              {
+                "sound": "advent_late_game_winning",
+                "weight": 1
+              }
+            ]
+          },
+          "game_lost": {
+            "first_music_track_index": 0,
+            "music_tracks": [
+              {
+                "sound": "advent_loss",
+                "weight": 1
+              },
+              {
+                "sound": "advent_mid_game_losing",
+                "weight": 1
+              },
+              {
+                "sound": "advent_late_game_losing",
+                "weight": 1
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "sgr_goauld",
+      "localized_name": "PlayerRace.goauld",
+      "portraits": [
+        "Goauld0",
+        "Goauld1",
+        "Goauld2",
+        "Goauld3",
+        "Goauld4",
+        "sgr_portrait_anubis",
+        "sgr_portrait_apophis",
+        "sgr_portrait_ra",
+        "sgr_portrait_hathor",
+        "sgr_portrait_baal",
+        "sgr_portrait_yu",
+        "sgr_portrait_cronos",
+        "sgr_portrait_nirrti"
+      ],
+      "icons": [
+        "trader_0",
+        "trader_1",
+        "trader_2",
+        "trader_3",
+        "trader_4",
+        "trader_5",
+        "trader_6",
+        "trader_7",
+        "trader_8",
+        "trader_9",
+        "trader_10",
+        "trader_11",
+        "trader_12",
+        "trader_13"
+      ],
+      "music": {
+        "in_game_music_pools": {
+          "front_end": {
+            "first_music_track_index": 0,
+            "exhaustive_shuffle": true,
+            "music_tracks": [
+              {
+                "sound": "sins2_title_track",
+                "weight": 1
+              },
+              {
+                "sound": "tech_ambient_1",
+                "weight": 1
+              },
+              {
+                "sound": "advent_ambient_1",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_ambient_8",
+                "weight": 1
+              }
+            ]
+          },
+          "loading": {
+            "music_tracks": [
+              {
+                "sound": "SG_RaTheSunGod",
+                "weight": 1
+              }
+            ]
+          },
+          "ambient": {
+            "music_tracks": [
+              {
+                "sound": "SG_Procession",
+                "weight": 1
+              },
+              {
+                "sound": "SG_SarcophogusOpens",
+                "weight": 1
+              },
+              {
+                "sound": "SG_SpreadOut",
+                "weight": 1
+              },
+              {
+                "sound": "SG_RaTheSunGod",
+                "weight": 1
+              },
+              {
+                "sound": "SG_Execution",
+                "weight": 1
+              },
+              {
+                "sound": "SG_MythFaithBelief",
+                "weight": 1
+              },
+              {
+                "sound": "SG_QuartzShipment",
+                "weight": 1
+              },
+              {
+                "sound": "SG_SendInTheProbe",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_Hathor_e1",
+                "weight": 1
+              },
+              {
+                "sound": "SG_TheCoverstones",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_WithinTheSerpentsGrasp_e1",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_WithinTheSerpentsGrasp_e3",
+                "weight": 1
+              },
+              {
+                "sound": "SG_TheDestructionOfNagada",
+                "weight": 1
+              },
+              {
+                "sound": "SG_LeavingNagada",
+                "weight": 1
+              }
+            ]
+          },
+          "early_game_neutral": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SG_TheEyeOfRa",
+                "weight": 1
+              }
+            ]
+          },
+          "early_game_winning": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SG_TheEyeOfRa",
+                "weight": 1
+              }
+            ]
+          },
+          "early_game_losing": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SG_TheEyeOfRa",
+                "weight": 1
+              }
+            ]
+          },
+          "mid_game_neutral": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SG_TheEyeOfRa",
+                "weight": 1
+              }
+            ]
+          },
+          "mid_game_winning": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SG_TheEyeOfRa",
+                "weight": 1
+              }
+            ]
+          },
+          "mid_game_losing": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SG_TheEyeOfRa",
+                "weight": 1
+              }
+            ]
+          },
+          "late_game_neutral": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SG_TheEyeOfRa",
+                "weight": 1
+              }
+            ]
+          },
+          "late_game_winning": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SG_TheEyeOfRa",
+                "weight": 1
+              }
+            ]
+          },
+          "late_game_losing": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SG_TheEyeOfRa",
+                "weight": 1
+              }
+            ]
+          },
+          "battle_neutral": {
+            "music_tracks": [
+              {
+                "sound": "SG1_WithinTheSerpentsGrasp_e2",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_WithinTheSerpentsGrasp_e4",
+                "weight": 1
+              },
+              {
+                "sound": "SG_BattleAtThePyramid_nf",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_TheEnemyWithin",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_TheNox_e3b",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_Hathor_e2",
+                "weight": 1
+              },
+              {
+                "sound": "SG_Procession",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_0",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_1",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_2",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_3",
+                "weight": 1
+              }
+            ]
+          },
+          "battle_winning": {
+            "music_tracks": [
+              {
+                "sound": "SG1_WithinTheSerpentsGrasp_e2",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_WithinTheSerpentsGrasp_e4",
+                "weight": 1
+              },
+              {
+                "sound": "SG_BattleAtThePyramid_nf",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_TheEnemyWithin",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_TheNox_e3b",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_Hathor_e2",
+                "weight": 1
+              },
+              {
+                "sound": "SG_Procession",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_0",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_1",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_2",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_3",
+                "weight": 1
+              }
+            ]
+          },
+          "battle_losing": {
+            "music_tracks": [
+              {
+                "sound": "SG1_WithinTheSerpentsGrasp_e2",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_WithinTheSerpentsGrasp_e4",
+                "weight": 1
+              },
+              {
+                "sound": "SG_BattleAtThePyramid_nf",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_TheEnemyWithin",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_TheNox_e3b",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_Hathor_e2",
+                "weight": 1
+              },
+              {
+                "sound": "SG_Procession",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_0",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_1",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_2",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_3",
+                "weight": 1
+              }
+            ]
+          },
+          "game_won": {
+            "first_music_track_index": 0,
+            "music_tracks": [
+              {
+                "sound": "SG_TheEyeOfRa",
+                "weight": 1
+              },
+              {
+                "sound": "SG_Procession",
+                "weight": 1
+              },
+              {
+                "sound": "SG_SarcophogusOpens",
+                "weight": 1
+              }
+            ]
+          },
+          "game_lost": {
+            "first_music_track_index": 0,
+            "music_tracks": [
+              {
+                "sound": "SG_TheEyeOfRa",
+                "weight": 1
+              },
+              {
+                "sound": "SG_Procession",
+                "weight": 1
+              },
+              {
+                "sound": "SG_SarcophogusOpens",
+                "weight": 1
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "sgr_tauri",
+      "localized_name": "PlayerRace.tauri",
+      "portraits": [
+        "Tauri0",
+        "sgr_portrait_oneill",
+        "sgr_portrait_hammond",
+        "sgr_portrait_carter",
+        "sgr_portrait_landry"
+      ],
+      "icons": [
+        "trader_0",
+        "trader_1",
+        "trader_2",
+        "trader_3",
+        "trader_4",
+        "trader_5",
+        "trader_6",
+        "trader_7",
+        "trader_8",
+        "trader_9",
+        "trader_10",
+        "trader_11",
+        "trader_12",
+        "trader_13"
+      ],
+      "music": {
+        "in_game_music_pools": {
+          "front_end": {
+            "first_music_track_index": 0,
+            "exhaustive_shuffle": true,
+            "music_tracks": [
+              {
+                "sound": "sins2_title_track",
+                "weight": 1
+              },
+              {
+                "sound": "tech_ambient_1",
+                "weight": 1
+              },
+              {
+                "sound": "advent_ambient_1",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_ambient_8",
+                "weight": 1
+              }
+            ]
+          },
+          "loading": {
+            "music_tracks": [
+              {
+                "sound": "tech_ambient_1",
+                "weight": 1
+              }
+            ]
+          },
+          "ambient": {
+            "music_tracks": [
+              {
+                "sound": "tech_ambient_1",
+                "weight": 1
+              },
+              {
+                "sound": "tech_ambient_2",
+                "weight": 1
+              },
+              {
+                "sound": "tech_ambient_3",
+                "weight": 1
+              },
+              {
+                "sound": "tech_ambient_4",
+                "weight": 1
+              },
+              {
+                "sound": "tech_ambient_5",
+                "weight": 1
+              },
+              {
+                "sound": "tech_ambient_6",
+                "weight": 1
+              },
+              {
+                "sound": "tech_ambient_7",
+                "weight": 1
+              },
+              {
+                "sound": "tech_ambient_8",
+                "weight": 1
+              }
+            ]
+          },
+          "early_game_neutral": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "tech_theme",
+                "weight": 1
+              },
+              {
+                "sound": "tech_early_game_neutral",
+                "weight": 5
+              }
+            ]
+          },
+          "early_game_winning": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "tech_theme",
+                "weight": 1
+              },
+              {
+                "sound": "tech_early_game_neutral",
+                "weight": 5
+              }
+            ]
+          },
+          "early_game_losing": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "tech_theme",
+                "weight": 1
+              },
+              {
+                "sound": "tech_early_game_neutral",
+                "weight": 5
+              }
+            ]
+          },
+          "mid_game_neutral": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "tech_theme",
+                "weight": 1
+              },
+              {
+                "sound": "tech_early_game_neutral",
+                "weight": 5
+              }
+            ]
+          },
+          "mid_game_winning": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 2,
+            "music_tracks": [
+              {
+                "sound": "tech_theme",
+                "weight": 1
+              },
+              {
+                "sound": "tech_early_game_neutral",
+                "weight": 1
+              },
+              {
+                "sound": "tech_mid_game_winning",
+                "weight": 5
+              }
+            ]
+          },
+          "mid_game_losing": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 2,
+            "music_tracks": [
+              {
+                "sound": "tech_theme",
+                "weight": 1
+              },
+              {
+                "sound": "tech_early_game_neutral",
+                "weight": 1
+              },
+              {
+                "sound": "tech_mid_game_losing",
+                "weight": 5
+              }
+            ]
+          },
+          "late_game_neutral": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 1,
+            "music_tracks": [
+              {
+                "sound": "tech_theme",
+                "weight": 1
+              },
+              {
+                "sound": "tech_late_game_neutral",
+                "weight": 5
+              }
+            ]
+          },
+          "late_game_winning": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 3,
+            "music_tracks": [
+              {
+                "sound": "tech_theme",
+                "weight": 1
+              },
+              {
+                "sound": "tech_mid_game_winning",
+                "weight": 1
+              },
+              {
+                "sound": "tech_late_game_neutral",
+                "weight": 1
+              },
+              {
+                "sound": "tech_late_game_winning",
+                "weight": 3
+              }
+            ]
+          },
+          "late_game_losing": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 3,
+            "music_tracks": [
+              {
+                "sound": "tech_theme",
+                "weight": 1
+              },
+              {
+                "sound": "tech_mid_game_losing",
+                "weight": 1
+              },
+              {
+                "sound": "tech_late_game_neutral",
+                "weight": 1
+              },
+              {
+                "sound": "tech_late_game_losing",
+                "weight": 3
+              }
+            ]
+          },
+          "battle_neutral": {
+            "music_tracks": [
+              {
+                "sound": "tech_battle",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_0",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_1",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_2",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_3",
+                "weight": 1
+              }
+            ]
+          },
+          "battle_winning": {
+            "music_tracks": [
+              {
+                "sound": "tech_battle",
+                "weight": 1
+              },
+              {
+                "sound": "tech_battle_win",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_0",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_1",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_2",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_3",
+                "weight": 1
+              }
+            ]
+          },
+          "battle_losing": {
+            "music_tracks": [
+              {
+                "sound": "tech_battle",
+                "weight": 1
+              },
+              {
+                "sound": "tech_battle_loss",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_0",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_1",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_2",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_3",
+                "weight": 1
+              }
+            ]
+          },
+          "game_won": {
+            "first_music_track_index": 0,
+            "music_tracks": [
+              {
+                "sound": "tech_victory",
+                "weight": 1
+              },
+              {
+                "sound": "tech_mid_game_winning",
+                "weight": 1
+              },
+              {
+                "sound": "tech_late_game_winning",
+                "weight": 1
+              }
+            ]
+          },
+          "game_lost": {
+            "first_music_track_index": 0,
+            "music_tracks": [
+              {
+                "sound": "tech_loss",
+                "weight": 1
+              },
+              {
+                "sound": "tech_mid_game_losing",
+                "weight": 1
+              },
+              {
+                "sound": "tech_late_game_losing",
+                "weight": 1
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "sgr_ori",
+      "localized_name": "PlayerRace.ori",
+      "portraits": [
+        "Ori0",
+        "sgr_portrait_adria",
+        "sgr_portrait_doci",
+        "sgr_portrait_tomin"
+      ],
+      "icons": [
+        "advent_0",
+        "advent_1",
+        "advent_2",
+        "advent_3",
+        "advent_4",
+        "advent_5",
+        "advent_6",
+        "advent_7",
+        "advent_8",
+        "advent_9",
+        "advent_10",
+        "advent_11",
+        "advent_12",
+        "advent_13"
+      ],
+      "music": {
+        "in_game_music_pools": {
+          "front_end": {
+            "first_music_track_index": 0,
+            "exhaustive_shuffle": true,
+            "music_tracks": [
+              {
+                "sound": "sins2_title_track",
+                "weight": 1
+              },
+              {
+                "sound": "tech_ambient_1",
+                "weight": 1
+              },
+              {
+                "sound": "advent_ambient_1",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_ambient_8",
+                "weight": 1
+              }
+            ]
+          },
+          "loading": {
+            "music_tracks": [
+              {
+                "sound": "advent_ambient_1",
+                "weight": 1
+              }
+            ]
+          },
+          "ambient": {
+            "music_tracks": [
+              {
+                "sound": "advent_ambient_1",
+                "weight": 1
+              },
+              {
+                "sound": "advent_ambient_2",
+                "weight": 1
+              },
+              {
+                "sound": "advent_ambient_3",
+                "weight": 1
+              },
+              {
+                "sound": "advent_ambient_4",
+                "weight": 1
+              },
+              {
+                "sound": "advent_ambient_5",
+                "weight": 1
+              },
+              {
+                "sound": "advent_ambient_6",
+                "weight": 1
+              },
+              {
+                "sound": "advent_ambient_7",
+                "weight": 1
+              },
+              {
+                "sound": "advent_ambient_8",
+                "weight": 1
+              },
+              {
+                "sound": "advent_ambient_9",
+                "weight": 1
+              }
+            ]
+          },
+          "early_game_neutral": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "advent_theme",
+                "weight": 1
+              },
+              {
+                "sound": "advent_early_game_neutral",
+                "weight": 5
+              }
+            ]
+          },
+          "early_game_winning": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "advent_theme",
+                "weight": 1
+              },
+              {
+                "sound": "advent_early_game_neutral",
+                "weight": 5
+              }
+            ]
+          },
+          "early_game_losing": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "advent_theme",
+                "weight": 1
+              },
+              {
+                "sound": "advent_early_game_neutral",
+                "weight": 5
+              }
+            ]
+          },
+          "mid_game_neutral": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "advent_theme",
+                "weight": 1
+              },
+              {
+                "sound": "advent_early_game_neutral",
+                "weight": 5
+              }
+            ]
+          },
+          "mid_game_winning": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 2,
+            "music_tracks": [
+              {
+                "sound": "advent_theme",
+                "weight": 1
+              },
+              {
+                "sound": "advent_early_game_neutral",
+                "weight": 1
+              },
+              {
+                "sound": "advent_mid_game_winning",
+                "weight": 5
+              }
+            ]
+          },
+          "mid_game_losing": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 2,
+            "music_tracks": [
+              {
+                "sound": "advent_theme",
+                "weight": 1
+              },
+              {
+                "sound": "advent_early_game_neutral",
+                "weight": 1
+              },
+              {
+                "sound": "advent_mid_game_losing",
+                "weight": 5
+              }
+            ]
+          },
+          "late_game_neutral": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 1,
+            "music_tracks": [
+              {
+                "sound": "advent_theme",
+                "weight": 1
+              },
+              {
+                "sound": "advent_late_game_neutral",
+                "weight": 5
+              }
+            ]
+          },
+          "late_game_winning": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 3,
+            "music_tracks": [
+              {
+                "sound": "advent_theme",
+                "weight": 1
+              },
+              {
+                "sound": "advent_mid_game_winning",
+                "weight": 1
+              },
+              {
+                "sound": "advent_late_game_neutral",
+                "weight": 1
+              },
+              {
+                "sound": "advent_late_game_winning",
+                "weight": 3
+              }
+            ]
+          },
+          "late_game_losing": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 3,
+            "music_tracks": [
+              {
+                "sound": "advent_theme",
+                "weight": 1
+              },
+              {
+                "sound": "advent_mid_game_losing",
+                "weight": 1
+              },
+              {
+                "sound": "advent_late_game_neutral",
+                "weight": 1
+              },
+              {
+                "sound": "advent_late_game_losing",
+                "weight": 3
+              }
+            ]
+          },
+          "battle_neutral": {
+            "music_tracks": [
+              {
+                "sound": "advent_battle",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_0",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_1",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_2",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_3",
+                "weight": 1
+              }
+            ]
+          },
+          "battle_winning": {
+            "music_tracks": [
+              {
+                "sound": "advent_battle",
+                "weight": 1
+              },
+              {
+                "sound": "advent_battle_win",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_0",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_1",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_2",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_3",
+                "weight": 1
+              }
+            ]
+          },
+          "battle_losing": {
+            "music_tracks": [
+              {
+                "sound": "advent_battle",
+                "weight": 1
+              },
+              {
+                "sound": "advent_battle_loss",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_0",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_1",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_2",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_3",
+                "weight": 1
+              }
+            ]
+          },
+          "game_won": {
+            "first_music_track_index": 0,
+            "music_tracks": [
+              {
+                "sound": "advent_victory",
+                "weight": 1
+              },
+              {
+                "sound": "advent_mid_game_winning",
+                "weight": 1
+              },
+              {
+                "sound": "advent_late_game_winning",
+                "weight": 1
+              }
+            ]
+          },
+          "game_lost": {
+            "first_music_track_index": 0,
+            "music_tracks": [
+              {
+                "sound": "advent_loss",
+                "weight": 1
+              },
+              {
+                "sound": "advent_mid_game_losing",
+                "weight": 1
+              },
+              {
+                "sound": "advent_late_game_losing",
+                "weight": 1
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "sgr_wraith",
+      "localized_name": "PlayerRace.wraith",
+      "portraits": [
+        "Wraith0",
+        "Wraith1",
+        "Wraith2",
+        "sgr_portrait_todd",
+        "sgr_portrait_michael",
+        "sgr_portrait_reine",
+        "sgr_portrait_kenny"
+      ],
+      "icons": [
+        "vasari_0",
+        "vasari_1",
+        "vasari_2",
+        "vasari_3",
+        "vasari_4",
+        "vasari_5",
+        "vasari_6",
+        "vasari_7",
+        "vasari_8",
+        "vasari_9",
+        "vasari_10",
+        "vasari_11",
+        "vasari_12",
+        "vasari_13"
+      ],
+      "music": {
+        "in_game_music_pools": {
+          "front_end": {
+            "first_music_track_index": 0,
+            "exhaustive_shuffle": true,
+            "music_tracks": [
+              {
+                "sound": "sins2_title_track",
+                "weight": 1
+              },
+              {
+                "sound": "tech_ambient_1",
+                "weight": 1
+              },
+              {
+                "sound": "advent_ambient_1",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_ambient_8",
+                "weight": 1
+              }
+            ]
+          },
+          "loading": {
+            "music_tracks": [
+              {
+                "sound": "SGA_WraithLair",
+                "weight": 1
+              }
+            ]
+          },
+          "ambient": {
+            "music_tracks": [
+              {
+                "sound": "SGA_WraithLair",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_WithinTheSerpentsGrasp-e1",
+                "weight": 1
+              },
+              {
+                "sound": "SGA_WraithAbductions",
+                "weight": 1
+              },
+              {
+                "sound": "FMA_Audraulic_GardensAtImpossibleDistances",
+                "weight": 1
+              },
+              {
+                "sound": "FMA_Audraulic_ASoulTheSame",
+                "weight": 1
+              },
+              {
+                "sound": "FMA_CovenCvlt_Midnight",
+                "weight": 1
+              },
+              {
+                "sound": "FMA_CovenCvlt_SweetSummerChild",
+                "weight": 1
+              },
+              {
+                "sound": "FMA_Audraulic_LostMemories",
+                "weight": 1
+              },
+              {
+                "sound": "FMA_GrahamBole_ChillingOotAtSkynet",
+                "weight": 1
+              },
+              {
+                "sound": "FMA_GrahamBole_Circle",
+                "weight": 1
+              },
+              {
+                "sound": "FMA_GrahamBole_Lurking",
+                "weight": 1
+              },
+              {
+                "sound": "FMA_GrahamBole_NativeSun",
+                "weight": 1
+              },
+              {
+                "sound": "FMA_Incentive_LoveParadox",
+                "weight": 1
+              },
+              {
+                "sound": "FMA_Incentive_Patience",
+                "weight": 1
+              },
+              {
+                "sound": "FMA_OriFilmyGhost_GhostInTheNetwork",
+                "weight": 1
+              },
+              {
+                "sound": "SGU_DialingPittsburg",
+                "weight": 1
+              }
+            ]
+          },
+          "early_game_neutral": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SGA_WraithLair",
+                "weight": 1
+              }
+            ]
+          },
+          "early_game_winning": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SGA_WraithLair",
+                "weight": 1
+              }
+            ]
+          },
+          "early_game_losing": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SGA_WraithLair",
+                "weight": 1
+              }
+            ]
+          },
+          "mid_game_neutral": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SGA_WraithLair",
+                "weight": 1
+              }
+            ]
+          },
+          "mid_game_winning": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SGA_WraithLair",
+                "weight": 1
+              }
+            ]
+          },
+          "mid_game_losing": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SGA_WraithLair",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_early_game_neutral",
+                "weight": 1
+              }
+            ]
+          },
+          "late_game_neutral": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SGA_WraithLair",
+                "weight": 1
+              }
+            ]
+          },
+          "late_game_winning": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SGA_WraithLair",
+                "weight": 1
+              }
+            ]
+          },
+          "late_game_losing": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SGA_WraithLair",
+                "weight": 1
+              }
+            ]
+          },
+          "battle_neutral": {
+            "music_tracks": [
+              {
+                "sound": "SGA_DartBattle",
+                "weight": 1
+              },
+              {
+                "sound": "SGAOT_TheBattleBegins",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_TheEnemyWithin",
+                "weight": 1
+              },
+              {
+                "sound": "FMA_Incentive_Deathwail",
+                "weight": 1
+              },
+              {
+                "sound": "SGA_RogueDrone",
+                "weight": 1
+              }
+            ]
+          },
+          "battle_winning": {
+            "music_tracks": [
+              {
+                "sound": "SGA_DartBattle",
+                "weight": 1
+              },
+              {
+                "sound": "SGAOT_TheBattleBegins",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_TheEnemyWithin",
+                "weight": 1
+              },
+              {
+                "sound": "FMA_Incentive_Deathwail",
+                "weight": 1
+              },
+              {
+                "sound": "SGA_RogueDrone",
+                "weight": 1
+              }
+            ]
+          },
+          "battle_losing": {
+            "music_tracks": [
+              {
+                "sound": "SGA_DartBattle",
+                "weight": 1
+              },
+              {
+                "sound": "SGAOT_TheBattleBegins",
+                "weight": 1
+              },
+              {
+                "sound": "SG1_TheEnemyWithin",
+                "weight": 1
+              },
+              {
+                "sound": "FMA_Incentive_Deathwail",
+                "weight": 1
+              },
+              {
+                "sound": "SGA_RogueDrone",
+                "weight": 1
+              }
+            ]
+          },
+          "game_won": {
+            "first_music_track_index": 0,
+            "music_tracks": [
+              {
+                "sound": "vasari_victory",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_mid_game_winning",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_late_game_winning",
+                "weight": 1
+              }
+            ]
+          },
+          "game_lost": {
+            "first_music_track_index": 0,
+            "music_tracks": [
+              {
+                "sound": "vasari_loss",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_mid_game_winning",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_late_game_winning",
+                "weight": 1
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "sgr_asurans",
+      "localized_name": "sgr_asurans_race_name",
+      "portraits": [
+        "sgr_portrait_oberoth",
+        "sgr_portrait_niam",
+        "sgr_portrait_koracen",
+        "sgr_portrait_weir"
+      ],
+      "icons": [
+        "vasari_0",
+        "vasari_1",
+        "vasari_2",
+        "vasari_3",
+        "vasari_4",
+        "vasari_5",
+        "vasari_6",
+        "vasari_7",
+        "vasari_8",
+        "vasari_9",
+        "vasari_10",
+        "vasari_11",
+        "vasari_12",
+        "vasari_13"
+      ],
+      "music": {
+        "in_game_music_pools": {
+          "front_end": {
+            "first_music_track_index": 0,
+            "exhaustive_shuffle": true,
+            "music_tracks": [
+              {
+                "sound": "sins2_title_track",
+                "weight": 1
+              },
+              {
+                "sound": "tech_ambient_1",
+                "weight": 1
+              },
+              {
+                "sound": "advent_ambient_1",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_ambient_8",
+                "weight": 1
+              }
+            ]
+          },
+          "loading": {
+            "music_tracks": [
+              {
+                "sound": "SGA_AtlantisWakes",
+                "weight": 1
+              }
+            ]
+          },
+          "ambient": {
+            "music_tracks": [
+              {
+                "sound": "SGU_GauntletEndingTheme",
+                "weight": 1
+              },
+              {
+                "sound": "SGA_AtlantisWakes",
+                "weight": 1
+              },
+              {
+                "sound": "SGA_TheHologram",
+                "weight": 1
+              },
+              {
+                "sound": "SGU_AHauntingFarewell",
+                "weight": 1
+              },
+              {
+                "sound": "SGU_AHeavyBurden",
+                "weight": 1
+              },
+              {
+                "sound": "SGU_TJsFinalDays",
+                "weight": 1
+              },
+              {
+                "sound": "SGU_TwoGraves",
+                "weight": 1
+              },
+              {
+                "sound": "SGU_NickAndMandy",
+                "weight": 1
+              },
+              {
+                "sound": "SGU_RequitedUnrequited",
+                "weight": 1
+              },
+              {
+                "sound": "SGU_SittingInTheBackyard",
+                "weight": 1
+              }
+            ]
+          },
+          "early_game_neutral": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SGU_Light",
+                "weight": 1
+              },
+              {
+                "sound": "SGU_DialingEarth",
+                "weight": 1
+              }
+            ]
+          },
+          "early_game_winning": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SGA_AtlantisTakesFlight",
+                "weight": 1
+              },
+              {
+                "sound": "SGU_Light",
+                "weight": 1
+              }
+            ]
+          },
+          "early_game_losing": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SGU_Light",
+                "weight": 1
+              },
+              {
+                "sound": "SGA_WraithLair",
+                "weight": 1
+              }
+            ]
+          },
+          "mid_game_neutral": {
+            "extra_music_tracks_pool_type": "ambient",
+            "music_tracks": [
+              {
+                "sound": "SGU_Light",
+                "weight": 1
+              },
+              {
+                "sound": "SGA_ONeillInbound",
+                "weight": 1
+              }
+            ]
+          },
+          "mid_game_winning": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 2,
+            "music_tracks": [
+              {
+                "sound": "SGU_Light",
+                "weight": 1
+              },
+              {
+                "sound": "SGA_WeirSpeaks",
+                "weight": 1
+              },
+              {
+                "sound": "SGA_OurNewHomeAtlantis",
+                "weight": 1
+              }
+            ]
+          },
+          "mid_game_losing": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 2,
+            "music_tracks": [
+              {
+                "sound": "SGU_AwaitingTheAttack",
+                "weight": 1
+              },
+              {
+                "sound": "SGU_Light",
+                "weight": 1
+              },
+              {
+                "sound": "SGA_Messages",
+                "weight": 1
+              }
+            ]
+          },
+          "late_game_neutral": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 1,
+            "music_tracks": [
+              {
+                "sound": "SGU_Light",
+                "weight": 2
+              },
+              {
+                "sound": "SGU_DialingPittsburg",
+                "weight": 2
+              },
+              {
+                "sound": "SGU_TheChair",
+                "weight": 1
+              }
+            ]
+          },
+          "late_game_winning": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 3,
+            "music_tracks": [
+              {
+                "sound": "SGU_Light",
+                "weight": 2
+              },
+              {
+                "sound": "SGA_TheRising",
+                "weight": 2
+              },
+              {
+                "sound": "SGU_TheChair",
+                "weight": 1
+              },
+              {
+                "sound": "SGU_DestinysBridge",
+                "weight": 1
+              },
+              {
+                "sound": "SGU_SeekingJustice",
+                "weight": 2
+              }
+            ]
+          },
+          "late_game_losing": {
+            "extra_music_tracks_pool_type": "ambient",
+            "first_music_track_index": 3,
+            "music_tracks": [
+              {
+                "sound": "SGU_AwaitingTheAttack",
+                "weight": 1
+              },
+              {
+                "sound": "SGU_Light",
+                "weight": 1
+              },
+              {
+                "sound": "SGU_APleaForTheMission",
+                "weight": 1
+              },
+              {
+                "sound": "SGU_DialingPittsburg",
+                "weight": 1
+              }
+            ]
+          },
+          "battle_neutral": {
+            "music_tracks": [
+              {
+                "sound": "SGU_CountdownToDestiny",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_0",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_1",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_2",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_3",
+                "weight": 1
+              }
+            ]
+          },
+          "battle_winning": {
+            "music_tracks": [
+              {
+                "sound": "SGU_CountdownToDestiny",
+                "weight": 1
+              },
+              {
+                "sound": "SGA_RogueDrone",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_0",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_1",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_2",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_3",
+                "weight": 1
+              }
+            ]
+          },
+          "battle_losing": {
+            "music_tracks": [
+              {
+                "sound": "SGA_DartBattle",
+                "weight": 1
+              },
+              {
+                "sound": "SGA_RogueDrone",
+                "weight": 1
+              },
+              {
+                "sound": "SGA_WraithAbductions",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_1",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_2",
+                "weight": 1
+              },
+              {
+                "sound": "shared_battle_3",
+                "weight": 1
+              }
+            ]
+          },
+          "game_won": {
+            "first_music_track_index": 0,
+            "music_tracks": [
+              {
+                "sound": "vasari_victory",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_mid_game_winning",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_late_game_winning",
+                "weight": 1
+              }
+            ]
+          },
+          "game_lost": {
+            "first_music_track_index": 0,
+            "music_tracks": [
+              {
+                "sound": "vasari_loss",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_mid_game_winning",
+                "weight": 1
+              },
+              {
+                "sound": "vasari_late_game_winning",
+                "weight": 1
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

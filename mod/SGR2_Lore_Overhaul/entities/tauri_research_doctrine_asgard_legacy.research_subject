@@ -1,0 +1,62 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 3,
+    "field": "military_logistics",
+    "field_coord": [
+        7,
+        2
+    ],
+    "research_time": 590,
+    "price": {
+        "credits": 2350,
+        "metal": 480,
+        "crystal": 700
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "offense",
+            "count": 2
+        }
+    ],
+    "prerequisites": [
+        [
+            "tauri_research_asgard_legacy_beams"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_shield_points",
+            "value_behavior": "scalar",
+            "value": 0.07
+        },
+        {
+            "modifier_type": "spell_power",
+            "value_behavior": "additive",
+            "value": 25
+        }
+    ],
+    "weapon_modifiers": [
+        {
+            "modifier_type": "damage",
+            "value_behavior": "scalar",
+            "value": 0.09,
+            "tags": [
+                "beam"
+            ]
+        },
+        {
+            "modifier_type": "cooldown_duration",
+            "value_behavior": "scalar",
+            "value": -0.03,
+            "tags": [
+                "beam"
+            ]
+        }
+    ],
+    "name": "tauri_research_doctrine_asgard_legacy_name",
+    "name_uppercase": "tauri_research_doctrine_asgard_legacy_name_uppercase",
+    "description": "tauri_research_doctrine_asgard_legacy_description",
+    "hud_icon": "sgr_sgf_tauri_research_doctrine_asgard_legacy_hud_icon",
+    "tooltip_picture": "sgr_sgf_tauri_research_doctrine_asgard_legacy_tooltip_picture"
+}

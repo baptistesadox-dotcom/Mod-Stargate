@@ -1,0 +1,59 @@
+{
+    "version": 0,
+    "name": "weapon_name.ancients_beam",
+    "pitch_speed": 25,
+    "yaw_speed": 25,
+    "pitch_firing_tolerance": 5,
+    "yaw_firing_tolerance": 5,
+    "range": 15000,
+    "cooldown_duration": 7,
+    "uniforms_target_filter_id": "common_weapon",
+    "attack_target_type_groups": [
+        "heavy_capital",
+        "defense",
+        "lrm_flak"
+    ],
+    "weapon_type": "normal",
+    "damage_affect_type": "hull_and_armor_and_shields",
+    "damage": 700,
+    "penetration": 600,
+    "tags": [
+        "beam",
+        "energy"
+    ],
+    "acquire_target_logic": "order_target_or_best_target_in_range",
+    "target_acquired_duration_required_to_fire": 0.5,
+    "firing": {
+        "firing_type": "beam",
+        "beam_duration": 4
+    },
+    "effects": {
+        "muzzle_effect": "ancients_beam_muzzle",
+        "beam_effect": "ancients_beam",
+        "hit_hull_effect": "ancients_beam_hit_hull",
+        "hit_shield_effect": "ancients_beam_hit_shield",
+        "hit_shield_impact_radius_t": 0.5
+    },
+    "turret": {
+        "type": "biaxial",
+        "biaxial_base_mesh": "ancients_turret_starbase_beam_mount",
+        "biaxial_barrel_mesh": "ancients_turret_starbase_beam_barrel",
+        "barrel_position": [
+            0,
+            0,
+            0
+        ],
+        "muzzle_positions": [
+            [
+                20.1661,
+                0,
+                -92.4132
+            ],
+            [
+                -20.1661,
+                0,
+                92.4132
+            ]
+        ]
+    }
+}

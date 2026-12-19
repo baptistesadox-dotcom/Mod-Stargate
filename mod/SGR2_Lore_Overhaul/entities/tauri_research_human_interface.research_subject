@@ -1,0 +1,36 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 4,
+    "field": "military_energy",
+    "field_coord": [
+        9,
+        0
+    ],
+    "research_time": 810,
+    "price": {
+        "credits": 3000,
+        "metal": 500,
+        "crystal": 900
+    },
+    "unit_modifiers": [
+        {
+            "modifier_type": "ability_cooldown_duration",
+            "value_behavior": "scalar",
+            "value": -0.07,
+            "tags": [
+                "cruiser"
+            ]
+        }
+    ],
+    "prerequisites": [
+        [
+            "tauri_research_asgard_core_t3"
+        ]
+    ],
+    "name": "tauri_research_human_interface_name",
+    "name_uppercase": "tauri_research_human_interface_name_uppercase",
+    "description": "tauri_research_human_interface_description",
+    "hud_icon": "asgard_item_ancient_repository_hud_icon",
+    "tooltip_picture": "asgard_item_ancient_repository_tooltip_picture"
+}

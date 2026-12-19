@@ -1,0 +1,99 @@
+{
+    "version": 0,
+    "action_values": [
+        {
+            "action_value_id": "ac_am",
+            "action_value": {
+                "values": [
+                    100,
+                    110
+                ]
+            }
+        },
+        {
+            "action_value_id": "ac_cd",
+            "action_value": {
+                "values": [
+                    72,
+                    58
+                ]
+            }
+        },
+        {
+            "action_value_id": "ac_dur",
+            "action_value": {
+                "values": [
+                    16,
+                    22
+                ]
+            }
+        },
+        {
+            "action_value_id": "ac_wdmg",
+            "action_value": {
+                "values": [
+                    0.35,
+                    0.5
+                ]
+            }
+        },
+        {
+            "action_value_id": "ac_wcd",
+            "action_value": {
+                "values": [
+                    -0.25,
+                    -0.35
+                ]
+            }
+        },
+        {
+            "action_value_id": "ac_shreg",
+            "action_value": {
+                "values": [
+                    0.5,
+                    0.8
+                ]
+            }
+        }
+    ],
+    "buff_weapon_modifiers": [
+        {
+            "buff_weapon_modifier_id": "ac_w_dmg",
+            "buff_weapon_modifier": {
+                "modifier_type": "damage",
+                "value_behavior": "scalar",
+                "value_id": "ac_wdmg"
+            }
+        },
+        {
+            "buff_weapon_modifier_id": "ac_w_cd",
+            "buff_weapon_modifier": {
+                "modifier_type": "cooldown_duration",
+                "value_behavior": "scalar",
+                "value_id": "ac_wcd"
+            }
+        }
+    ],
+    "buff_unit_modifiers": [
+        {
+            "buff_unit_modifier_id": "ac_u_sh",
+            "buff_unit_modifier": {
+                "modifier_type": "shield_point_restore_rate",
+                "value_behavior": "scalar",
+                "value_id": "ac_shreg"
+            }
+        }
+    ],
+    "effect_alias_bindings": [
+        {
+            "alias_name": "ac_core_vfx",
+            "alias_binding": {
+                "particle_effect": "tauri_plasma_beam_impact",
+                "sounds": [
+                    "weapon_asgard_beam_travel"
+                ]
+            }
+        }
+    ],
+    "level_count": 2
+}

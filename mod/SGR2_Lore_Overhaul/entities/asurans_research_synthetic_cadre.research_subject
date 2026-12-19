@@ -1,0 +1,36 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 1,
+    "field": "military_mobilization",
+    "field_coord": [
+        3,
+        0
+    ],
+    "research_time": 185,
+    "price": {
+        "credits": 920,
+        "metal": 200,
+        "crystal": 320
+    },
+    "unit_modifiers": [
+        {
+            "modifier_type": "ability_cooldown_duration",
+            "value_behavior": "scalar",
+            "value": -0.05,
+            "tags": [
+                "cruiser"
+            ]
+        }
+    ],
+    "prerequisites": [
+        [
+            "asurans_research_cap_level_0"
+        ]
+    ],
+    "name": "asurans_research_synthetic_cadre_name",
+    "name_uppercase": "asurans_research_synthetic_cadre_name_uppercase",
+    "description": "asurans_research_synthetic_cadre_description",
+    "hud_icon": "vasari_unlock_phase_lane_detection_research_subject_hud_icon",
+    "tooltip_picture": "vasari_unlock_phase_lane_detection_research_subject_tooltip_picture"
+}

@@ -1,0 +1,56 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 4,
+    "field": "military_armament",
+    "field_coord": [
+        8,
+        1
+    ],
+    "research_time": 505,
+    "price": {
+        "credits": 2650,
+        "metal": 600,
+        "crystal": 780
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "ultimate",
+            "count": 1
+        },
+        {
+            "exotic_type": "offense",
+            "count": 1
+        }
+    ],
+    "prerequisites": [
+        [
+            "asurans_research_drone_2"
+        ]
+    ],
+    "weapon_modifiers": [
+        {
+            "modifier_type": "damage",
+            "value_behavior": "scalar",
+            "value": 0.07,
+            "tags": [
+                "mem_drone",
+                "pulse"
+            ]
+        },
+        {
+            "modifier_type": "cooldown_duration",
+            "value_behavior": "scalar",
+            "value": -0.05,
+            "tags": [
+                "pulse",
+                "point_defense"
+            ]
+        }
+    ],
+    "name": "asurans_research_anti_wraith_subroutines_name",
+    "name_uppercase": "asurans_research_anti_wraith_subroutines_name_uppercase",
+    "description": "asurans_research_anti_wraith_subroutines_description",
+    "hud_icon": "sgr_sgf_asurans_research_anti_wraith_subroutines_hud_icon",
+    "tooltip_picture": "sgr_sgf_asurans_research_anti_wraith_subroutines_tooltip_picture"
+}

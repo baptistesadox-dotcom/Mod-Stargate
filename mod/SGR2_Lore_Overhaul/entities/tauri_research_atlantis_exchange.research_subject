@@ -1,0 +1,38 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 2,
+    "field": "civilian_subspace",
+    "field_coord": [
+        4,
+        1
+    ],
+    "research_time": 375,
+    "price": {
+        "credits": 1400,
+        "metal": 240,
+        "crystal": 400
+    },
+    "prerequisites": [
+        [
+            "tauri_research_jaffa_alliance"
+        ]
+    ],
+    "empire_modifiers": [
+        {
+            "modifier_type": "military_research_rate",
+            "value_behavior": "scalar",
+            "value": 0.18
+        },
+        {
+            "modifier_type": "civilian_research_rate",
+            "value_behavior": "scalar",
+            "value": 0.18
+        }
+    ],
+    "name": "tauri_research_atlantis_exchange_name",
+    "name_uppercase": "tauri_research_atlantis_exchange_name_uppercase",
+    "description": "tauri_research_atlantis_exchange_description",
+    "hud_icon": "sgr_sgf_tauri_research_atlantis_exchange_hud_icon",
+    "tooltip_picture": "sgr_sgf_tauri_research_atlantis_exchange_tooltip_picture"
+}

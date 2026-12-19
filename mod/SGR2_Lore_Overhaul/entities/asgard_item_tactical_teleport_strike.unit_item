@@ -1,0 +1,38 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "trader_support_capital_ship_emp_charge_ability_hud_icon",
+    "tooltip_icon": "trader_support_capital_ship_emp_charge_ability_hud_icon",
+    "name": "asgard_item_tactical_teleport_strike_name",
+    "description": "asgard_item_tactical_teleport_strike_description",
+    "build_time": 40,
+    "price": {
+        "credits": 1650,
+        "metal": 280,
+        "crystal": 480
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "offense",
+            "count": 1
+        },
+        {
+            "exotic_type": "utility",
+            "count": 1
+        }
+    ],
+    "required_unit_tags": [
+        "capital_ship",
+        "mem_supercapital",
+        "cruiser",
+        "titan"
+    ],
+    "build_prerequisites": [
+        [
+            "asgard_research_vanir_raid_doctrine"
+        ]
+    ],
+    "max_count_on_unit": 1,
+    "build_group_id": "offense",
+    "ability": "asgard_item_tactical_teleport_strike"
+}

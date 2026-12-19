@@ -1,0 +1,152 @@
+{
+    "version": 0,
+    "spatial": {
+        "radius": 2178.48999,
+        "box": {
+            "center": [
+                -0.000031,
+                238.340027,
+                227.924316
+            ],
+            "extents": [
+                705.429688,
+                1410.519043,
+                1832.769043
+            ]
+        },
+        "can_be_displaced_on_collision": false
+    },
+    "physics": {},
+    "ai_attack_target": {
+        "attack_priority": 25,
+        "is_always_a_threat": false,
+        "attack_target_type": "civilian"
+    },
+    "user_interface": {
+        "can_be_controlled_by_selected_planet": true,
+        "pip_type": "capital_ship",
+        "can_ever_be_selected": true,
+        "selection_priority": 100,
+        "has_sub_selection_grouping": true,
+        "selection_group_unit_type": "factory_structure"
+    },
+    "structure": {
+        "slot_type": "civilian",
+        "slots_required": 2,
+        "roles": [
+            "unit_factory"
+        ],
+        "build_group_id": "civilian"
+    },
+    "formation": {
+        "leader_priority": 3,
+        "offsets_per_formation_type": {
+            "ships_and_structures": {
+                "rank": 4,
+                "group": 5
+            }
+        }
+    },
+    "spawn_debris": {
+        "spawn_debris_time": 1,
+        "generic_group_name": "trader",
+        "generic_counts": {
+            "small_debris": [
+                14,
+                18
+            ],
+            "large_debris": [
+                3,
+                5
+            ]
+        }
+    },
+    "health": {
+        "release_time_after_death": 60,
+        "can_collide_duration_after_death": 3.8,
+        "durability": 600,
+        "levels": [
+            {
+                "max_hull_points": 2500,
+                "hull_point_restore_rate": 5,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "max_armor_points": 1000,
+                "armor_point_restore_rate": 4,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 100,
+                "experience_given_on_death": 50
+            }
+        ]
+    },
+    "corruption": {
+        "max_corruption": 2000,
+        "corruption_decay_rate": 20,
+        "corruption_decay_delay_duration_after_gain": 60,
+        "corruption_thresholds": [
+            0.1,
+            0.5,
+            0.9
+        ]
+    },
+    "unit_factory": {
+        "build_kinds": [
+            "capital_ship",
+            "mem_limited_capital",
+            "mem_supercapital"
+        ],
+        "default_rally_point_offset": [
+            0,
+            0,
+            4000
+        ],
+        "base_build_point": {
+            "position": [
+                0,
+                0,
+                281.7901
+            ],
+            "rotation": [
+                1,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                1
+            ]
+        }
+    },
+    "build": {
+        "build_time": 60,
+        "price": {
+            "credits": 560,
+            "metal": 140,
+            "crystal": 85
+        },
+        "build_kind": "structure",
+        "build_radius": 1963.841431
+    },
+    "ship_component_shop": {},
+    "target_filter_unit_type": "structure",
+    "tags": [
+        "structure"
+    ],
+    "virtual_supply_cost": 10,
+    "abilities": [
+        {
+            "abilities": [
+                "ancients_orbital_factory_frigate_retrofit"
+            ]
+        }
+    ],
+    "skin_groups": [
+        {
+            "skins": [
+                "ancients_orbital_factory_capital"
+            ]
+        }
+    ],
+    "action_effect_size": "medium_unit"
+}

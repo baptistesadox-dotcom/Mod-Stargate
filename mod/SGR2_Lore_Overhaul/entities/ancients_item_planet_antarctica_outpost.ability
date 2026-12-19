@@ -1,0 +1,30 @@
+{
+    "version": 0,
+    "action_data_source": "ancients_item_planet_antarctica_outpost",
+    "level_source": "unit_item",
+    "passive_actions": {
+        "persistant_buff": "ancients_item_planet_antarctica_outpost_on_self"
+    },
+    "gui": {
+        "hud_icon": "ancients_item_control_chair_hud_icon",
+        "tooltip_picture": "ancients_item_control_chair_tooltip_picture",
+        "name": "ancients_item_planet_antarctica_outpost_name",
+        "description": "ancients_item_planet_antarctica_outpost_description",
+        "tooltip_line_groups": [
+            {
+                "lines": [
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.damage",
+                        "value_id": "antarctica_damage"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.radius",
+                        "value_id": "antarctica_radius"
+                    }
+                ]
+            }
+        ]
+    }
+}

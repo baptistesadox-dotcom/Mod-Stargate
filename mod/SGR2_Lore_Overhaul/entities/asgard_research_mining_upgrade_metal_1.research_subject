@@ -1,0 +1,38 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 1,
+    "field": "civilian_logistics",
+    "field_coord": [
+        3,
+        0
+    ],
+    "research_time": 110,
+    "price": {
+        "credits": 750,
+        "metal": 125,
+        "crystal": 150
+    },
+    "prerequisites": [
+        [
+            "asgard_research_mining_upgrade_metal_0"
+        ]
+    ],
+    "planet_modifiers": [
+        {
+            "modifier_type": "mining_track_metal_income_rate",
+            "value_behavior": "scalar",
+            "value": 0.1
+        },
+        {
+            "modifier_type": "mining_track_metal_income_rate_per_population",
+            "value_behavior": "scalar",
+            "value": 0.1
+        }
+    ],
+    "name": "trader_mining_track_metal_rate_1_research_subject_name",
+    "name_uppercase": "trader_mining_track_metal_rate_1_research_subject_name_uppercase",
+    "description": "trader_mining_track_metal_rate_1_research_subject_description",
+    "hud_icon": "trader_mining_track_metal_rate_1_research_subject_hud_icon",
+    "tooltip_picture": "trader_mining_track_metal_rate_1_research_subject_tooltip_picture"
+}

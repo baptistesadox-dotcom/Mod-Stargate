@@ -1,0 +1,42 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 1,
+    "field": "civilian_policy",
+    "field_coord": [
+        2,
+        5
+    ],
+    "research_time": 140,
+    "price": {
+        "credits": 600,
+        "metal": 100,
+        "crystal": 150
+    },
+    "buff_providers": [
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "planet"
+                ],
+                "ownerships": [
+                    "self"
+                ]
+            },
+            "action_data_source": "ancients_planets_phase_lane_detection",
+            "buff": "ancients_planets_phase_lane_detection_on_planet"
+        }
+    ],
+    "name": "ancients_research_unlock_phase_lane_detection_name",
+    "name_uppercase": "ancients_research_unlock_phase_lane_detection_name_uppercase",
+    "description": "ancients_research_unlock_phase_lane_detection_description",
+    "hud_icon": "vasari_unlock_phase_lane_detection_research_subject_hud_icon",
+    "tooltip_picture": "vasari_unlock_phase_lane_detection_research_subject_tooltip_picture",
+    "extra_text_filter_strings": [
+        "research_text_filter_detect"
+    ],
+    "arbitary_research_line": {
+        "unlock_label": "tooltip.research_subject.arbitary_unlock_label.unlock_phase_lane_detector"
+    }
+}

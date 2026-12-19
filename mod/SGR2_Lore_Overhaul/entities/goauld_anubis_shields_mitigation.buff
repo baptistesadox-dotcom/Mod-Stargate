@@ -1,0 +1,59 @@
+{
+    "version": 0,
+    "stacking_limit": {
+        "stacking_limit": "fixed_one",
+        "stacking_limit_met_behavior": "preserve_existing_buff"
+    },
+    "stacking_ownership_type": "for_all_players",
+    "restart_other_stacked_buffs_when_started": true,
+    "trigger_event_actions": [
+        {
+            "trigger_event_type": "on_try_prevent_damage",
+            "action_group": {
+                "constraint": {
+                    "constraint_type": "composite_and",
+                    "constraints": [
+                        {
+                            "constraint_type": "value_comparison",
+                            "value_a": "uniforms_current_spawner_current_shields",
+                            "comparison_type": "greater_than",
+                            "value_b": "fixed_zero"
+                        },
+                        {
+                            "constraint_type": "weapon_has_weapon_tag",
+                            "weapon": "trigger_event_weapon",
+                            "any_weapon_tags": [
+                                "mem_ion",
+                                "beam"
+                            ]
+                        }
+                    ]
+                },
+                "actions": [
+                    {
+                        "action_type": "prevent_damage",
+                        "damage_prevented_value": "anubis_shield_mitigation_value"
+                    }
+                ]
+            }
+        }
+    ],
+    "gui": {
+        "hud_icon": "trader_shields_1_research_subject_hud_icon",
+        "name": "goauld_anubis_shields_mitigation_buff_name",
+        "is_visible_within_unit_tooltip": true,
+        "visibility_scope": "positive",
+        "tooltip_line_groups": [
+            {
+                "lines": [
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "sgr.tooltip.ability.energy_resistance",
+                        "value_id": "anubis_shield_mitigation_value",
+                        "value_float_format": "percentage_one_decimal_place"
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,98 @@
+{
+    "version": 0,
+    "action_data_source": "asurans_ability_nanite_purge",
+    "level_source": "internal_level",
+    "min_required_unit_levels": [
+        0,
+        3,
+        6
+    ],
+    "active_actions": {
+        "cooldown_time": "purge_cd",
+        "antimatter_cost": "purge_am",
+        "actions": {
+            "actions": [
+                {
+                    "action_type": "use_unit_operators_on_single_unit",
+                    "destination_unit": {
+                        "unit_type": "current_spawner"
+                    },
+                    "operators": [
+                        {
+                            "operator_type": "play_point_effect",
+                            "effect_definition": {
+                                "binding": "action_data_source",
+                                "mesh_point": "center",
+                                "effect": "purge_vfx"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+                    "radius_origin_unit": {
+                        "unit_type": "current_spawner"
+                    },
+                    "radius_value": "purge_radius",
+                    "operators": [
+                        {
+                            "constraint": {
+                                "constraint_type": "unit_passes_target_filter",
+                                "unit": {
+                                    "unit_type": "operand_destination"
+                                },
+                                "target_filter_id": "purge_enemy_filter"
+                            },
+                            "operator_type": "apply_damage",
+                            "damage_source": "ability",
+                            "damage_affect_type": "hull_and_armor_and_shields",
+                            "damage_value": "purge_dmg",
+                            "penetration_value": "purge_pen"
+                        }
+                    ]
+                }
+            ]
+        },
+        "auto_cast": {
+            "enabled_by_default_behavior": "always",
+            "caster_constraint": {
+                "constraint_type": "unit_passes_unit_constraint",
+                "unit": {
+                    "unit_type": "current_spawner"
+                },
+                "unit_constraint": {
+                    "constraint_type": "weapon_has_target"
+                }
+            }
+        }
+    },
+    "gui": {
+        "hud_icon": "asurans_titan_epheus_hud_icon",
+        "tooltip_picture": "asurans_titan_epheus_tooltip_picture",
+        "name": "asurans_ability_nanite_purge_name",
+        "description": "asurans_ability_nanite_purge_description",
+        "targeting": {
+            "targeting_type": "radius",
+            "values": {
+                "radius": "purge_radius"
+            }
+        },
+        "tooltip_line_groups": [
+            {
+                "lines": [
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.damage",
+                        "value_id": "purge_dmg",
+                        "value_color": "negative"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.radius",
+                        "value_id": "purge_radius"
+                    }
+                ]
+            }
+        ]
+    }
+}

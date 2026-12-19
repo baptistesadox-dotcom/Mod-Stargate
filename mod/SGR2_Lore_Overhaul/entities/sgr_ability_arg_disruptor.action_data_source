@@ -1,0 +1,241 @@
+{
+  "version": 0,
+  "target_filters": [
+    {
+      "target_filter_id": "arg_enemy_filter",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan",
+          "starbase"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "sgr86_blocks",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan",
+          "starbase"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "composite_or",
+            "constraints": [
+              {
+                "constraint_type": "composite_or",
+                "constraints": [
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "asurans_replicator_cruiser"
+                  },
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "asurans_replicator_battlecruiser"
+                  },
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "asurans_replicator_swarm"
+                  },
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "asurans_replicator_corvette"
+                  }
+                ]
+              },
+              {
+                "constraint_type": "composite_or",
+                "constraints": [
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "asurans_replicator_hatak"
+                  },
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "asurans_replicator_beliskner"
+                  },
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "asurans_replicator_battleship"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "arg_am",
+      "action_value": {
+        "values": [
+          65
+        ]
+      }
+    },
+    {
+      "action_value_id": "arg_cd",
+      "action_value": {
+        "values": [
+          48
+        ]
+      }
+    },
+    {
+      "action_value_id": "arg_radius",
+      "action_value": {
+        "values": [
+          5600
+        ]
+      }
+    },
+    {
+      "action_value_id": "arg_dmg",
+      "action_value": {
+        "values": [
+          360
+        ]
+      }
+    },
+    {
+      "action_value_id": "arg_pen",
+      "action_value": {
+        "values": [
+          900
+        ]
+      }
+    },
+    {
+      "action_value_id": "arg_dur",
+      "action_value": {
+        "values": [
+          14
+        ]
+      }
+    },
+    {
+      "action_value_id": "arg_regen_pen",
+      "action_value": {
+        "values": [
+          -0.55
+        ]
+      }
+    },
+    {
+      "action_value_id": "arg_spd_pen",
+      "action_value": {
+        "values": [
+          -0.24
+        ]
+      }
+    },
+    {
+      "action_value_id": "arg_wcd_pen",
+      "action_value": {
+        "values": [
+          0.25
+        ]
+      }
+    },
+    {
+      "action_value_id": "sgr86_arg_extra",
+      "action_value": {
+        "values": [
+          120
+        ]
+      }
+    },
+    {
+      "action_value_id": "sgr86_arg_group",
+      "action_value": {
+        "values": [
+          3
+        ]
+      }
+    },
+    {
+      "action_value_id": "sgr86_current_am",
+      "action_value": {
+        "transform_type": "per_current_antimatter",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          1
+        ]
+      }
+    },
+    {
+      "action_value_id": "sgr86_required_am",
+      "action_value": {
+        "values": [
+          95
+        ]
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "arg_u_hreg",
+      "buff_unit_modifier": {
+        "modifier_type": "hull_point_restore_rate",
+        "value_behavior": "scalar",
+        "value_id": "arg_regen_pen"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "arg_u_areg",
+      "buff_unit_modifier": {
+        "modifier_type": "armor_point_restore_rate",
+        "value_behavior": "scalar",
+        "value_id": "arg_regen_pen"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "arg_u_spd",
+      "buff_unit_modifier": {
+        "modifier_type": "max_linear_speed",
+        "value_behavior": "scalar",
+        "value_id": "arg_spd_pen"
+      }
+    }
+  ],
+  "buff_weapon_modifiers": [
+    {
+      "buff_weapon_modifier_id": "arg_w_cd",
+      "buff_weapon_modifier": {
+        "modifier_type": "cooldown_duration",
+        "value_behavior": "scalar",
+        "value_id": "arg_wcd_pen"
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "arg_wave_vfx",
+      "alias_binding": {
+        "particle_effect": "vfx_arg_disruptor_wave",
+        "sounds": [
+          "weapon_impact_energy_heavy_hithull"
+        ]
+      }
+    }
+  ]
+}

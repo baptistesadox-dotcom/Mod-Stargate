@@ -1,0 +1,127 @@
+{
+    "version": 0,
+    "target_filters": [
+        {
+            "target_filter_id": "hack_enemy_filter",
+            "target_filter": {
+                "unit_types": [
+                    "corvette",
+                    "frigate",
+                    "cruiser",
+                    "capital_ship",
+                    "super_capital_ship",
+                    "titan",
+                    "starbase"
+                ],
+                "ownerships": [
+                    "enemy"
+                ]
+            }
+        }
+    ],
+    "action_values": [
+        {
+            "action_value_id": "hack_am",
+            "action_value": {
+                "values": [
+                    70
+                ]
+            }
+        },
+        {
+            "action_value_id": "hack_cd",
+            "action_value": {
+                "values": [
+                    50
+                ]
+            }
+        },
+        {
+            "action_value_id": "hack_range",
+            "action_value": {
+                "values": [
+                    6800
+                ]
+            }
+        },
+        {
+            "action_value_id": "hack_radius",
+            "action_value": {
+                "values": [
+                    3200
+                ]
+            }
+        },
+        {
+            "action_value_id": "hack_duration",
+            "action_value": {
+                "values": [
+                    14
+                ]
+            }
+        },
+        {
+            "action_value_id": "hack_cd_pen",
+            "action_value": {
+                "values": [
+                    0.35
+                ]
+            }
+        },
+        {
+            "action_value_id": "hack_speed_pen",
+            "action_value": {
+                "values": [
+                    -0.3
+                ]
+            }
+        },
+        {
+            "action_value_id": "hack_shield_regen_pen",
+            "action_value": {
+                "values": [
+                    -0.5
+                ]
+            }
+        }
+    ],
+    "buff_weapon_modifiers": [
+        {
+            "buff_weapon_modifier_id": "hack_w_cd",
+            "buff_weapon_modifier": {
+                "modifier_type": "cooldown_duration",
+                "value_behavior": "scalar",
+                "value_id": "hack_cd_pen"
+            }
+        }
+    ],
+    "buff_unit_modifiers": [
+        {
+            "buff_unit_modifier_id": "hack_u_spd",
+            "buff_unit_modifier": {
+                "modifier_type": "max_linear_speed",
+                "value_behavior": "scalar",
+                "value_id": "hack_speed_pen"
+            }
+        },
+        {
+            "buff_unit_modifier_id": "hack_u_sh",
+            "buff_unit_modifier": {
+                "modifier_type": "shield_point_restore_rate",
+                "value_behavior": "scalar",
+                "value_id": "hack_shield_regen_pen"
+            }
+        }
+    ],
+    "effect_alias_bindings": [
+        {
+            "alias_name": "hack_vfx",
+            "alias_binding": {
+                "particle_effect": "vfx_asurans_nanite_pulse",
+                "sounds": [
+                    "weapon_impact_generic_medium_hitshields"
+                ]
+            }
+        }
+    ]
+}

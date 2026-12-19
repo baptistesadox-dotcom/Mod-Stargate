@@ -1,0 +1,34 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "asurans_replicator_cruiser_hud_icon",
+    "tooltip_icon": "asurans_replicator_cruiser_hud_icon",
+    "tooltip_picture": "asurans_replicator_cruiser_tooltip_picture",
+    "name": "asurans_item_subspace_hack_name",
+    "description": "asurans_item_subspace_hack_description",
+    "build_time": 40,
+    "price": {
+        "credits": 950,
+        "metal": 200,
+        "crystal": 320
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "utility",
+            "count": 1
+        }
+    ],
+    "max_count_on_unit": 1,
+    "build_group_id": "utility",
+    "required_unit_tags": [
+        "capital_ship",
+        "mem_supercapital",
+        "titan"
+    ],
+    "build_prerequisites": [
+        [
+            "asurans_research_subspace_hacking"
+        ]
+    ],
+    "ability": "asurans_ability_subspace_hack"
+}

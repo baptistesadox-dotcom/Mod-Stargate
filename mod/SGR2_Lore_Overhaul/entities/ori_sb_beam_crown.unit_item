@@ -1,0 +1,55 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "ori_orbital_defense_flame_hud_icon",
+    "tooltip_icon": "ori_orbital_defense_flame_hud_icon",
+    "tooltip_picture": "ori_starbase_tooltip_picture",
+    "name": "ori_sb_beam_crown_name",
+    "description": "ori_sb_beam_crown_description",
+    "build_time": 55,
+    "price": {
+        "credits": 1450,
+        "metal": 280,
+        "crystal": 480
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "offense",
+            "count": 1
+        }
+    ],
+    "max_count_on_unit": 1,
+    "build_group_id": "offense",
+    "required_unit_tags": [
+        "starbase"
+    ],
+    "build_prerequisites": [
+        [
+            "ori_research_hallowed_beams"
+        ]
+    ],
+    "weapon_modifiers": [
+        {
+            "modifier_type": "damage",
+            "value_behavior": "scalar",
+            "values": [
+                0.35
+            ],
+            "tags": [
+                "beam",
+                "plasma",
+                "pulse"
+            ]
+        },
+        {
+            "modifier_type": "range",
+            "value_behavior": "scalar",
+            "values": [
+                0.2
+            ],
+            "tags": [
+                "beam"
+            ]
+        }
+    ]
+}

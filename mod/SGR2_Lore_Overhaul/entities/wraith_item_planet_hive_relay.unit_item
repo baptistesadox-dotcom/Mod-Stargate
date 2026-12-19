@@ -1,0 +1,50 @@
+{
+  "version": 0,
+  "item_type": "planet_component",
+  "build_group_id": "defense",
+  "hud_icon": "sgr_sgf_wraith_research_unlock_item_ambassador_hud_icon",
+  "tooltip_icon": "sgr_sgf_wraith_research_unlock_item_ambassador_hud_icon",
+  "tooltip_picture": "sgr_sgf_wraith_research_unlock_item_ambassador_tooltip_picture",
+  "name": "wraith_item_planet_hive_relay_name",
+  "description": "wraith_item_planet_hive_relay_description",
+  "build_time": 65,
+  "price": {
+    "credits": 950,
+    "metal": 200,
+    "crystal": 225
+  },
+  "max_count_on_unit": 1,
+  "planet_type_groups": [
+    {
+      "planet_types": [
+        "asteroid",
+        "barren",
+        "city",
+        "crystalline",
+        "desert",
+        "ferrous",
+        "ice",
+        "oceanic",
+        "swamp",
+        "terran",
+        "volcanic"
+      ]
+    }
+  ],
+  "planet_modifiers": [
+    {
+      "modifier_type": "max_health_points",
+      "value_behavior": "scalar",
+      "values": [
+        0.25
+      ]
+    },
+    {
+      "modifier_type": "factory_unit_build_time",
+      "value_behavior": "scalar",
+      "values": [
+        -0.12
+      ]
+    }
+  ]
+}

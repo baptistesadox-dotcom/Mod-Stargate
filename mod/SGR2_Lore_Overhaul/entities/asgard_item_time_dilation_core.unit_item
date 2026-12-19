@@ -1,0 +1,38 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "singularity_time_dilation_star_bonus_hud_icon",
+    "tooltip_icon": "singularity_time_dilation_star_bonus_hud_icon",
+    "tooltip_picture": "singularity_time_dilation_star_bonus_tooltip_picture",
+    "name": "asgard_item_time_dilation_core_name",
+    "description": "asgard_item_time_dilation_core_description",
+    "build_time": 50,
+    "price": {
+        "credits": 2200,
+        "metal": 350,
+        "crystal": 700
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "utility",
+            "count": 2
+        },
+        {
+            "exotic_type": "defense",
+            "count": 1
+        }
+    ],
+    "required_unit_tags": [
+        "capital_ship",
+        "mem_supercapital",
+        "titan"
+    ],
+    "build_prerequisites": [
+        [
+            "asgard_research_time_dilation_field"
+        ]
+    ],
+    "max_count_on_unit": 1,
+    "build_group_id": "utility",
+    "ability": "asgard_item_time_dilation_core"
+}

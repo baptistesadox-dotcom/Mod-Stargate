@@ -1,0 +1,52 @@
+{
+    "version": 0,
+    "item_type": "planet_component",
+    "build_group_id": "defense",
+    "hud_icon": "singularity_time_dilation_star_bonus_hud_icon",
+    "tooltip_icon": "singularity_time_dilation_star_bonus_hud_icon",
+    "tooltip_picture": "singularity_time_dilation_star_bonus_tooltip_picture",
+    "name": "asgard_item_planet_hala_projector_name",
+    "description": "asgard_item_planet_hala_projector_description",
+    "build_time": 105,
+    "price": {
+        "credits": 2600,
+        "metal": 450,
+        "crystal": 850
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "utility",
+            "count": 1
+        },
+        {
+            "exotic_type": "ultimate",
+            "count": 1
+        }
+    ],
+    "max_count_on_unit": 1,
+    "required_planet_level": 8,
+    "planet_type_groups": [
+        {
+            "planet_types": [
+                "barren",
+                "city",
+                "crystalline",
+                "desert",
+                "ferrous",
+                "ice",
+                "irradiated",
+                "magnetic",
+                "oceanic",
+                "swamp",
+                "terran",
+                "volcanic"
+            ],
+            "build_prerequisites": [
+                [
+                    "asgard_research_time_dilation_field"
+                ]
+            ]
+        }
+    ],
+    "ability": "asgard_item_planet_hala_projector"
+}

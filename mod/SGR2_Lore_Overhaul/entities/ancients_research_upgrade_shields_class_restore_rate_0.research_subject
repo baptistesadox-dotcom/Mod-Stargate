@@ -1,0 +1,47 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 2,
+    "field": "military_engineering",
+    "field_coord": [
+        5,
+        5
+    ],
+    "research_time": 365,
+    "price": {
+        "credits": 1250,
+        "metal": 225,
+        "crystal": 350
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "defense",
+            "count": 1
+        },
+        {
+            "exotic_type": "utility",
+            "count": 1
+        }
+    ],
+    "prerequisites": [
+        [
+            "ancients_research_upgrade_defense_shields_regen",
+            "ancients_research_upgrade_antimatter_1"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "shield_point_restore_rate",
+            "value_behavior": "additive",
+            "value": 3,
+            "tags": [
+                "mem_superheavy_cruiser"
+            ]
+        }
+    ],
+    "name": "ancients_research_upgrade_shields_class_restore_rate_0_name",
+    "name_uppercase": "ancients_research_upgrade_shields_class_restore_rate_0_name_uppercase",
+    "description": "ancients_research_upgrade_shields_class_restore_rate_0_description",
+    "hud_icon": "trader_shields_0_research_subject_hud_icon",
+    "tooltip_picture": "trader_shields_0_research_subject_tooltip_picture"
+}

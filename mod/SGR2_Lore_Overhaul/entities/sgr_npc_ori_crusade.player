@@ -1,0 +1,913 @@
+{
+  "version": 0,
+  "race": "sgr_ori",
+  "fleet": "trader_fleet",
+  "fleet_name_group": "fleet",
+  "default_starting_assets": {
+    "credits": 9000,
+    "metal": 2250,
+    "crystal": 1500
+  },
+  "home_planet": {
+    "random_fixture_filling": "random_terran_home_planet",
+    "levels": [
+      {
+        "income_rates": {
+          "credits": 90,
+          "metal": 25,
+          "crystal": 20
+        },
+        "modifier_values": {
+          "max_civilian_structure_slots": {
+            "additive": 10
+          },
+          "max_military_structure_slots": {
+            "additive": 20
+          },
+          "max_health_points": {
+            "additive": 6000
+          }
+        }
+      }
+    ],
+    "starting_planet_components": [
+      "sgr_npc_asuran_empire_ai_cleanse_area",
+      "sgr_npc_asuran_planet_shield_from_titan"
+    ]
+  },
+  "starting_units_in_gravity_well": {
+    "required_units": [
+      {
+        "unit": "ori_orbital_repair_platform",
+        "count": [
+          1,
+          2
+        ]
+      },
+      {
+        "unit": "ori_orbital_defense_flame",
+        "count": [
+          3,
+          4
+        ]
+      },
+      {
+        "unit": "ori_orbital_hangar_defense",
+        "count": [
+          1,
+          2
+        ]
+      },
+      {
+        "unit": "ori_orbital_factory_frigate",
+        "count": [
+          1,
+          1
+        ]
+      },
+      {
+        "unit": "ori_orbital_supergate",
+        "count": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "starting_units_in_formations": [
+    {
+      "required_units": [
+        {
+          "unit": "sgr87_aux_ori_inquisitor",
+          "count": [
+            3,
+            3
+          ]
+        },
+        {
+          "unit": "sgr87_aux_ori_cruiser_templar",
+          "count": [
+            7,
+            8
+          ]
+        },
+        {
+          "unit": "sgr87_aux_ori_frigate_knight",
+          "count": [
+            10,
+            12
+          ]
+        },
+        {
+          "unit": "sgr87_aux_ori_corvette_interceptor",
+          "count": [
+            8,
+            10
+          ]
+        }
+      ]
+    }
+  ],
+  "buildable_strikecraft": [
+    "ori_fighter"
+  ],
+  "unit_limits": {
+    "global": [
+      {
+        "tag": "titan",
+        "unit_limit": 1
+      },
+      {
+        "tag": "mem_limited1",
+        "unit_limit": 4
+      }
+    ],
+    "star": [
+      {
+        "tag": "starbase",
+        "unit_limit": 4
+      }
+    ],
+    "planet": [
+      {
+        "tag": "starbase",
+        "unit_limit": 1
+      },
+      {
+        "tag": "mem_structure_limited",
+        "unit_limit": 1
+      }
+    ]
+  },
+  "buildable_units": [
+    "sgr87_aux_ori_frigate_knight",
+    "sgr87_aux_ori_corvette_interceptor",
+    "sgr87_aux_ori_cruiser_templar",
+    "sgr87_aux_ori_inquisitor",
+    "ori_scout"
+  ],
+  "structure_builder": {
+    "ship": "ori_constructor",
+    "special_operation_unit_kind": "structure_builder"
+  },
+  "structures": [
+    "ori_orbital_factory_frigate",
+    "ori_orbital_repair_platform",
+    "ori_orbital_hangar_defense",
+    "ori_orbital_defense_flame",
+    "ori_orbital_supergate"
+  ],
+  "buildable_exotics": [
+    {
+      "exotic_name": "defense",
+      "exotic_definition": {
+        "factory_build_time": 120,
+        "factory_build_price": {
+          "credits": 400,
+          "metal": 125,
+          "crystal": 125
+        }
+      }
+    },
+    {
+      "exotic_name": "economic",
+      "exotic_definition": {
+        "factory_build_time": 120,
+        "factory_build_price": {
+          "credits": 400,
+          "metal": 125,
+          "crystal": 125
+        }
+      }
+    },
+    {
+      "exotic_name": "offense",
+      "exotic_definition": {
+        "factory_build_time": 120,
+        "factory_build_price": {
+          "credits": 400,
+          "metal": 125,
+          "crystal": 125
+        }
+      }
+    },
+    {
+      "exotic_name": "utility",
+      "exotic_definition": {
+        "factory_build_time": 120,
+        "factory_build_price": {
+          "credits": 400,
+          "metal": 125,
+          "crystal": 125
+        }
+      }
+    },
+    {
+      "exotic_name": "ultimate",
+      "exotic_definition": {
+        "factory_build_time": 240,
+        "factory_build_price": {
+          "credits": 800,
+          "metal": 250,
+          "crystal": 250
+        }
+      }
+    }
+  ],
+  "planet_component_build_groups": [
+    {
+      "id": "economy",
+      "name": "planet_component_build_group_name_economy",
+      "column_count": 5
+    },
+    {
+      "id": "defense",
+      "name": "planet_component_build_group_name_defense",
+      "column_count": 4
+    },
+    {
+      "id": "utility",
+      "name": "planet_component_build_group_name_utility",
+      "column_count": 4
+    }
+  ],
+  "corruption_thresholds": [
+    0.5,
+    0.75,
+    0.9
+  ],
+  "negative_corruption_buffs": [
+    "ancients_corruption_ship_penalty_mild",
+    "ancients_corruption_ship_penalty_moderate",
+    "ancients_corruption_ship_penalty_extreme"
+  ],
+  "npc": {
+    "can_survey_planets": false,
+    "visuals": [
+      {
+        "name": "npc_player.sgr_npc_ori_crusade.name",
+        "description": "npc_player.sgr_npc_ori_crusade.description",
+        "portrait": "Ori0",
+        "icon": "sgr_npc_ori_crusade",
+        "color_group": "sgr_npc_ori_crusade",
+        "reputation_panel": "sgr_npc_panel_ori_crusade"
+      }
+    ],
+    "sounds": {
+      "sounds": {
+        "use_ability_generic": "jiskun_npc_use_ability_generic_0",
+        "use_ability_raid_0": "jiskun_npc_use_ability_raid_0_0",
+        "use_ability_raid_1": "jiskun_npc_use_ability_raid_1_0",
+        "use_ability_purchase_item": "jiskun_npc_use_ability_purchase_item_0",
+        "reputation_level_increased": "jiskun_npc_reputation_level_increased_0",
+        "insufficient_influence_points": "jiskun_npc_insufficient_influence_points_0",
+        "auction_started": "jiskun_npc_auction_started_0",
+        "auction_won": "jiskun_npc_auction_won_0",
+        "auction_lost": "jiskun_npc_auction_lost_0",
+        "auction_ignored": "jiskun_npc_auction_ignored_0",
+        "attacking": "jiskun_npc_attacking_0"
+      }
+    },
+    "raid_arrival_taunt_chance": 0,
+    "raid_arrival_messages": [],
+    "max_concurrent_raids": 1,
+    "raid_types": [
+      {
+        "raid_type": "kill_population",
+        "awakening_cooldown": [
+          120,
+          240
+        ],
+        "standard_cooldown": [
+          600,
+          900
+        ],
+        "initial_delay_from_game_start": [
+          1500,
+          1800
+        ],
+        "dormant_target_search_interval": 10,
+        "max_jump_distance": 2,
+        "target_population_threshold": 50,
+        "arrival_delay_duration": 30,
+        "composition_brackets": [
+          {
+            "value_threshold": [
+              50,
+              100
+            ],
+            "units": {
+              "required_units": [
+                {
+                  "unit": "sgr87_aux_ori_frigate_knight",
+                  "count": [
+                    2,
+                    2
+                  ]
+                }
+              ],
+              "random_units": [
+                {
+                  "unit": "sgr87_aux_ori_frigate_knight",
+                  "weight": 5
+                },
+                {
+                  "unit": "sgr87_aux_ori_corvette_interceptor",
+                  "weight": 4
+                },
+                {
+                  "unit": "sgr87_aux_ori_cruiser_templar",
+                  "weight": 1
+                }
+              ]
+            },
+            "supply_cap": 150,
+            "threat_level": "low"
+          },
+          {
+            "value_threshold": [
+              101,
+              200
+            ],
+            "units": {
+              "required_units": [
+                {
+                  "unit": "sgr87_aux_ori_cruiser_templar",
+                  "count": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "unit": "sgr87_aux_ori_frigate_knight",
+                  "count": [
+                    2,
+                    2
+                  ]
+                }
+              ],
+              "random_units": [
+                {
+                  "unit": "sgr87_aux_ori_frigate_knight",
+                  "weight": 4
+                },
+                {
+                  "unit": "sgr87_aux_ori_corvette_interceptor",
+                  "weight": 3
+                },
+                {
+                  "unit": "sgr87_aux_ori_cruiser_templar",
+                  "weight": 2
+                }
+              ]
+            },
+            "supply_cap": 250,
+            "threat_level": "moderate"
+          },
+          {
+            "value_threshold": [
+              201,
+              350
+            ],
+            "units": {
+              "required_units": [
+                {
+                  "unit": "sgr87_aux_ori_inquisitor",
+                  "count": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "unit": "sgr87_aux_ori_cruiser_templar",
+                  "count": [
+                    1,
+                    1
+                  ]
+                }
+              ],
+              "random_units": [
+                {
+                  "unit": "sgr87_aux_ori_frigate_knight",
+                  "weight": 4
+                },
+                {
+                  "unit": "sgr87_aux_ori_corvette_interceptor",
+                  "weight": 3
+                },
+                {
+                  "unit": "sgr87_aux_ori_cruiser_templar",
+                  "weight": 3
+                },
+                {
+                  "unit": "sgr87_aux_ori_inquisitor",
+                  "weight": 1
+                }
+              ]
+            },
+            "supply_cap": 400,
+            "threat_level": "medium"
+          },
+          {
+            "value_threshold": [
+              351,
+              500
+            ],
+            "units": {
+              "required_units": [
+                {
+                  "unit": "sgr87_aux_ori_inquisitor",
+                  "count": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "unit": "sgr87_aux_ori_cruiser_templar",
+                  "count": [
+                    2,
+                    2
+                  ]
+                }
+              ],
+              "random_units": [
+                {
+                  "unit": "sgr87_aux_ori_cruiser_templar",
+                  "weight": 4
+                },
+                {
+                  "unit": "sgr87_aux_ori_frigate_knight",
+                  "weight": 3
+                },
+                {
+                  "unit": "sgr87_aux_ori_corvette_interceptor",
+                  "weight": 2
+                },
+                {
+                  "unit": "sgr87_aux_ori_inquisitor",
+                  "weight": 2
+                }
+              ]
+            },
+            "supply_cap": 600,
+            "threat_level": "high"
+          },
+          {
+            "value_threshold": [
+              501,
+              10000
+            ],
+            "units": {
+              "required_units": [
+                {
+                  "unit": "sgr87_aux_ori_inquisitor",
+                  "count": [
+                    2,
+                    2
+                  ]
+                },
+                {
+                  "unit": "sgr87_aux_ori_cruiser_templar",
+                  "count": [
+                    3,
+                    3
+                  ]
+                }
+              ],
+              "random_units": [
+                {
+                  "unit": "sgr87_aux_ori_cruiser_templar",
+                  "weight": 4
+                },
+                {
+                  "unit": "sgr87_aux_ori_inquisitor",
+                  "weight": 3
+                },
+                {
+                  "unit": "sgr87_aux_ori_frigate_knight",
+                  "weight": 3
+                },
+                {
+                  "unit": "sgr87_aux_ori_corvette_interceptor",
+                  "weight": 2
+                }
+              ]
+            },
+            "supply_cap": 900,
+            "threat_level": "extreme"
+          }
+        ]
+      },
+      {
+        "raid_type": "destroy_infrastructure",
+        "awakening_cooldown": [
+          120,
+          240
+        ],
+        "standard_cooldown": [
+          600,
+          900
+        ],
+        "initial_delay_from_game_start": [
+          2100,
+          2400
+        ],
+        "max_jump_distance": 1,
+        "dormant_target_search_interval": 10,
+        "target_structure_threshold": 5,
+        "arrival_delay_duration": 60,
+        "composition_brackets": [
+          {
+            "value_threshold": [
+              0,
+              5
+            ],
+            "units": {
+              "required_units": [
+                {
+                  "unit": "sgr87_aux_ori_frigate_knight",
+                  "count": [
+                    2,
+                    2
+                  ]
+                }
+              ],
+              "random_units": [
+                {
+                  "unit": "sgr87_aux_ori_frigate_knight",
+                  "weight": 5
+                },
+                {
+                  "unit": "sgr87_aux_ori_corvette_interceptor",
+                  "weight": 4
+                },
+                {
+                  "unit": "sgr87_aux_ori_cruiser_templar",
+                  "weight": 1
+                }
+              ]
+            },
+            "supply_cap": 150,
+            "threat_level": "low"
+          },
+          {
+            "value_threshold": [
+              6,
+              15
+            ],
+            "units": {
+              "required_units": [
+                {
+                  "unit": "sgr87_aux_ori_cruiser_templar",
+                  "count": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "unit": "sgr87_aux_ori_frigate_knight",
+                  "count": [
+                    2,
+                    2
+                  ]
+                }
+              ],
+              "random_units": [
+                {
+                  "unit": "sgr87_aux_ori_frigate_knight",
+                  "weight": 4
+                },
+                {
+                  "unit": "sgr87_aux_ori_corvette_interceptor",
+                  "weight": 3
+                },
+                {
+                  "unit": "sgr87_aux_ori_cruiser_templar",
+                  "weight": 2
+                }
+              ]
+            },
+            "supply_cap": 250,
+            "threat_level": "moderate"
+          },
+          {
+            "value_threshold": [
+              16,
+              25
+            ],
+            "units": {
+              "required_units": [
+                {
+                  "unit": "sgr87_aux_ori_inquisitor",
+                  "count": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "unit": "sgr87_aux_ori_cruiser_templar",
+                  "count": [
+                    1,
+                    1
+                  ]
+                }
+              ],
+              "random_units": [
+                {
+                  "unit": "sgr87_aux_ori_frigate_knight",
+                  "weight": 4
+                },
+                {
+                  "unit": "sgr87_aux_ori_corvette_interceptor",
+                  "weight": 3
+                },
+                {
+                  "unit": "sgr87_aux_ori_cruiser_templar",
+                  "weight": 3
+                },
+                {
+                  "unit": "sgr87_aux_ori_inquisitor",
+                  "weight": 1
+                }
+              ]
+            },
+            "supply_cap": 400,
+            "threat_level": "medium"
+          },
+          {
+            "value_threshold": [
+              26,
+              40
+            ],
+            "units": {
+              "required_units": [
+                {
+                  "unit": "sgr87_aux_ori_inquisitor",
+                  "count": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "unit": "sgr87_aux_ori_cruiser_templar",
+                  "count": [
+                    2,
+                    2
+                  ]
+                }
+              ],
+              "random_units": [
+                {
+                  "unit": "sgr87_aux_ori_cruiser_templar",
+                  "weight": 4
+                },
+                {
+                  "unit": "sgr87_aux_ori_frigate_knight",
+                  "weight": 3
+                },
+                {
+                  "unit": "sgr87_aux_ori_corvette_interceptor",
+                  "weight": 2
+                },
+                {
+                  "unit": "sgr87_aux_ori_inquisitor",
+                  "weight": 2
+                }
+              ]
+            },
+            "supply_cap": 600,
+            "threat_level": "high"
+          },
+          {
+            "value_threshold": [
+              41,
+              100000
+            ],
+            "units": {
+              "required_units": [
+                {
+                  "unit": "sgr87_aux_ori_inquisitor",
+                  "count": [
+                    2,
+                    2
+                  ]
+                },
+                {
+                  "unit": "sgr87_aux_ori_cruiser_templar",
+                  "count": [
+                    3,
+                    3
+                  ]
+                }
+              ],
+              "random_units": [
+                {
+                  "unit": "sgr87_aux_ori_cruiser_templar",
+                  "weight": 4
+                },
+                {
+                  "unit": "sgr87_aux_ori_inquisitor",
+                  "weight": 3
+                },
+                {
+                  "unit": "sgr87_aux_ori_frigate_knight",
+                  "weight": 3
+                },
+                {
+                  "unit": "sgr87_aux_ori_corvette_interceptor",
+                  "weight": 2
+                }
+              ]
+            },
+            "supply_cap": 900,
+            "threat_level": "extreme"
+          }
+        ]
+      }
+    ],
+    "ai_params": {
+      "will_fleet_colonize": false,
+      "max_jumps_from_home_planet_for_fleets": 1,
+      "will_fleet_retreat": false,
+      "fleet_will_probably_defeat_ratio_range": [
+        0.9,
+        1.1
+      ],
+      "pick_another_buildable_attack_ship_type_interval_in_minutes": [
+        5,
+        15
+      ],
+      "desired_explore_ship_count": {
+        "type": "constant",
+        "value": 4
+      }
+    },
+    "max_fleet_supply": {
+      "roam": [
+        200,
+        400,
+        650,
+        1000
+      ],
+      "defend": [
+        1200,
+        1600,
+        2200,
+        2800
+      ]
+    },
+    "start_allied_to_playable_players": false,
+    "start_allied_to_other_npc_players": false,
+    "start_allied_to_militia_npc_players": false,
+    "simple_can_ever_be_colonized_planet_types": [
+      "asteroid",
+      "barren",
+      "city",
+      "crystalline",
+      "desert",
+      "ferrous",
+      "gas_giant",
+      "hive_asteroid",
+      "ice_asteroid",
+      "ice",
+      "ice_moon",
+      "magnetic",
+      "moon",
+      "oceanic",
+      "pirate_base",
+      "ship_graveyard",
+      "swamp",
+      "terran",
+      "volcanic_moon",
+      "volcanic"
+    ],
+    "simple_planet_level": 10,
+    "simple_planet_tracks": {
+      "defense": {
+        "max_military_structure_slots": 10,
+        "max_health_points": 4000,
+        "health_points_restore_rate": 2
+      },
+      "logistics": {
+        "max_planet_component_slots": 2,
+        "max_civilian_structure_slots": 5,
+        "structure_builder_count": 2
+      },
+      "commerce": {
+        "credits_income_rate": 2.5
+      },
+      "mining": {
+        "metal_income_rate": 1,
+        "crystal_income_rate": 0.5
+      },
+      "research": {},
+      "corruption": {},
+      "industry": {},
+      "influence": {},
+      "culture": {},
+      "population": {},
+      "surveying": {},
+      "focus": {}
+    },
+    "reputation": {
+      "reward_between_gravity_well_range": 30,
+      "rewards": [
+        {
+          "reward": "sgr_npc_ori_crusade_feigned_conversion",
+          "required_reputation_level": 0,
+          "influence_point_cost": 4,
+          "cooldown_duration": 2400
+        },
+        {
+          "reward": "sgr_npc_ori_crusade_tithe_grant",
+          "required_reputation_level": 1,
+          "influence_point_cost": 5,
+          "cooldown_duration": 900
+        },
+        {
+          "reward": "sgr_npc_ori_crusade_holy_war",
+          "required_reputation_level": 2,
+          "influence_point_cost": 10,
+          "cooldown_duration": 2400
+        },
+        {
+          "reward": "sgr_npc_ori_crusade_sanctified_escort",
+          "required_reputation_level": 3,
+          "influence_point_cost": 9,
+          "cooldown_duration": 1500
+        }
+      ],
+      "levels": [
+        {
+          "influence_point_cost": 4,
+          "npc_modifiers": {}
+        },
+        {
+          "influence_point_cost": 6,
+          "npc_modifiers": {}
+        },
+        {
+          "influence_point_cost": 10,
+          "npc_modifiers": {}
+        },
+        {
+          "influence_point_cost": 15,
+          "npc_modifiers": {}
+        }
+      ]
+    },
+    "auctions": [
+      {
+        "weight": 1,
+        "bid_duration": 75,
+        "rewards": [
+          "ultimate_exotic_stockpile_0",
+          "ultimate_exotic_stockpile_1",
+          "ultimate_exotic_stockpile_2",
+          "ultimate_exotic_stockpile_3"
+        ]
+      },
+      {
+        "weight": 0.9,
+        "bid_duration": 75,
+        "rewards": [
+          "credits_stockpile_auction_0",
+          "credits_stockpile_auction_1",
+          "credits_stockpile_auction_2",
+          "credits_stockpile_auction_3"
+        ]
+      },
+      {
+        "weight": 0.9,
+        "bid_duration": 75,
+        "rewards": [
+          "crystal_stockpile_auction_0",
+          "crystal_stockpile_auction_1",
+          "crystal_stockpile_auction_2",
+          "crystal_stockpile_auction_3"
+        ]
+      }
+    ]
+  },
+  "planet_elevators": {
+    "elevator_meshes": [
+      "space_elevator"
+    ],
+    "starting_elevator_count": 3,
+    "per_level_elevator_count": 0.4,
+    "explosion_effect": "trader_planet_elevator_explosion",
+    "explosion_sound": "explosion_frigateshipdeath",
+    "car_count_per_elevator_connection": 35,
+    "car_max_travel_time": 80,
+    "car_max_travel_time_offset": 20,
+    "car_tangent_offset_distance": 2,
+    "car_path_count": 250,
+    "car_path_min_t_delta": 0.4,
+    "cars_texture_animation": "planet_elevator_cars_trader",
+    "car_width": 40,
+    "car_height": 64,
+    "car_basic_constants": {
+      "emissive_factor": 0.1
+    }
+  }
+}

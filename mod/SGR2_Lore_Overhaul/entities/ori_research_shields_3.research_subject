@@ -1,0 +1,44 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 3,
+    "field": "military_energy",
+    "field_coord": [
+        6,
+        0
+    ],
+    "research_time": 460,
+    "price": {
+        "credits": 2200,
+        "metal": 380,
+        "crystal": 700
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "defense",
+            "count": 2
+        }
+    ],
+    "prerequisites": [
+        [
+            "ori_research_shields_2"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_shield_points",
+            "value_behavior": "scalar",
+            "value": 0.08
+        },
+        {
+            "modifier_type": "shield_point_restore_rate",
+            "value_behavior": "scalar",
+            "value": 0.25
+        }
+    ],
+    "name": "ori_research_shields_3_name",
+    "name_uppercase": "ori_research_shields_3_name_uppercase",
+    "description": "ori_research_shields_3_description",
+    "hud_icon": "advent_upgrade_plasma_weapon_damage_2_research_subject_hud_icon",
+    "tooltip_picture": "advent_upgrade_plasma_weapon_damage_2_research_subject_tooltip_picture"
+}

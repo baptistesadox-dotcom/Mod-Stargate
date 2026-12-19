@@ -1,0 +1,1147 @@
+{
+  "version": 0,
+  "level_count": 2,
+  "target_filters": [
+    {
+      "target_filter_id": "aura_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "corvette",
+          "cruiser",
+          "frigate",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_fully_built"
+          },
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_buff",
+              "buff": "sgr86_recovered_hull",
+              "include_pending_buffs": true
+            }
+          },
+          {
+            "constraint_type": "composite_or",
+            "constraints": [
+              {
+                "constraint_type": "composite_or",
+                "constraints": [
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ancients_capital_colony"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ancients_cruiser_mirus"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ancients_cruiser_tantillus"
+                      }
+                    ]
+                  },
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ancients_battlecruiser"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ancients_aurora"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ancients_adamas"
+                      }
+                    ]
+                  },
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ancients_frigate_light"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ancients_frigate_destroyer"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ancients_frigate_colony"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "constraint_type": "composite_or",
+                "constraints": [
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ancients_frigate_scout"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ancients_seedship"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ancients_corvette_covert_puddlejumper"
+                      }
+                    ]
+                  },
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ancients_capital_carrier"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ancients_capital_support"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ancients_capital_siege"
+                      }
+                    ]
+                  },
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ancients_capital_battleship"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ancients_titan_atlantis"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ancients_orion"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "constraint_type": "composite_or",
+                "constraints": [
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ancients_cruiser_citadel_escort"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ancients_destiny"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ancients_cruiser_legatus"
+                      }
+                    ]
+                  },
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asgard_corvette_scout"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asgard_frigate_light"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asgard_frigate_antifighter"
+                      }
+                    ]
+                  },
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asgard_frigate_long_range"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asgard_frigate_colony"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asgard_cruiser_heavy"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "aura_target_filter_2",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "corvette",
+          "cruiser",
+          "frigate",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_fully_built"
+          },
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_buff",
+              "buff": "sgr86_recovered_hull",
+              "include_pending_buffs": true
+            }
+          },
+          {
+            "constraint_type": "composite_or",
+            "constraints": [
+              {
+                "constraint_type": "composite_or",
+                "constraints": [
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asgard_cruiser_siege"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asgard_cruiser_eir"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asgard_cruiser_vanir"
+                      }
+                    ]
+                  },
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asgard_capital_odin"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asgard_capital_beliskner"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asgard_capital_heimdall"
+                      }
+                    ]
+                  },
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asgard_capital_oneill"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asgard_capital_danieljackson"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asgard_capital_tyr"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "constraint_type": "composite_or",
+                "constraints": [
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asgard_titan_thor"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asgard_capital_oneill_mk2"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asgard_cruiser_vanir_raider"
+                      }
+                    ]
+                  },
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asgard_cruiser_forseti"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asgard_cruiser_freyr"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "goauld_corvette_scout"
+                      }
+                    ]
+                  },
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "goauld_corvette_teltak"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "goauld_corvette_alkesh"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "goauld_frigate_utility1"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "constraint_type": "composite_or",
+                "constraints": [
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "goauld_cruiser_colony"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "goauld_cruiser_antifighter"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "goauld_cruiser_hatak"
+                      }
+                    ]
+                  },
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "goauld_cruiser_jantak"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "goauld_capital_ra"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "goauld_capital_carrier"
+                      }
+                    ]
+                  },
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "goauld_capital_sokar"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "goauld_capital_apophis"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "goauld_titan_anubis"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "aura_target_filter_3",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "corvette",
+          "cruiser",
+          "frigate",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_fully_built"
+          },
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_buff",
+              "buff": "sgr86_recovered_hull",
+              "include_pending_buffs": true
+            }
+          },
+          {
+            "constraint_type": "composite_or",
+            "constraints": [
+              {
+                "constraint_type": "composite_or",
+                "constraints": [
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "goauld_cruiser_hatak_anubis"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "goauld_cruiser_kull_assault"
+                      }
+                    ]
+                  },
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "goauld_titan_baal"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "wraith_corvette_scout"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "wraith_corvette_anticorvette"
+                      }
+                    ]
+                  },
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "wraith_frigate_light"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "wraith_frigate_siege"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "wraith_cruiser_heavy"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "constraint_type": "composite_or",
+                "constraints": [
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "wraith_cruiser_support_marshal"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "wraith_cruiser_support_psionic"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "wraith_cruiser_battlecruiser"
+                      }
+                    ]
+                  },
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "wraith_cruiser_destroyer"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "wraith_capital_hiveship"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "wraith_titan_superhive"
+                      }
+                    ]
+                  },
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "wraith_capital_hiveship_kamikaze"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "wraith_cruiser_e2pz_heavy"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "wraith_frigate_scourge"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "constraint_type": "composite_or",
+                "constraints": [
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "wraith_cruiser_warmonger"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "wraith_cruiser_harbinger"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asurans_frigate_scout"
+                      }
+                    ]
+                  },
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asurans_frigate_colony"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asurans_frigate_light"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asurans_frigate_destroyer"
+                      }
+                    ]
+                  },
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asurans_cruiser_mirus"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asurans_cruiser_tantillus"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asurans_gate_satellite"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "aura_target_filter_4",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "corvette",
+          "cruiser",
+          "frigate",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_fully_built"
+          },
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_buff",
+              "buff": "sgr86_recovered_hull",
+              "include_pending_buffs": true
+            }
+          },
+          {
+            "constraint_type": "composite_or",
+            "constraints": [
+              {
+                "constraint_type": "composite_or",
+                "constraints": [
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asurans_cruiser_atropos"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asurans_replicator_cruiser"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asurans_battlecruiser"
+                      }
+                    ]
+                  },
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asurans_adamas"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asurans_capital_colony"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asurans_capital_battleship"
+                      }
+                    ]
+                  },
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asurans_capital_antaeus"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asurans_replicator_battlecruiser"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asurans_aurora"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "constraint_type": "composite_or",
+                "constraints": [
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asurans_titan_epheus"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asurans_replicator_swarm"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asurans_replicator_corvette"
+                      }
+                    ]
+                  },
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asurans_replicator_hatak"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asurans_replicator_beliskner"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asurans_replicator_battleship"
+                      }
+                    ]
+                  },
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ori_scout"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ori_prior_mission"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ori_prior_ship"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "constraint_type": "composite_or",
+                "constraints": [
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ori_frigate_knight"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ori_cruiser_templar"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ori_inquisitor"
+                      }
+                    ]
+                  },
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ori_cruiser_crusader"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ori_cruiser_champion"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ori_capital_expurgation"
+                      }
+                    ]
+                  },
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ori_mothership"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ori_ark"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ori_adria_titan"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "aura_target_filter_5",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "corvette",
+          "cruiser",
+          "frigate",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_fully_built"
+          },
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_buff",
+              "buff": "sgr86_recovered_hull",
+              "include_pending_buffs": true
+            }
+          },
+          {
+            "constraint_type": "composite_or",
+            "constraints": [
+              {
+                "constraint_type": "composite_or",
+                "constraints": [
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ori_corvette_interceptor"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ori_capital_deliverance"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "tauri_scout"
+                      }
+                    ]
+                  },
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "tauri_colony"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "tauri_civilian_demeter"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "tauri_cruiser_hera"
+                      }
+                    ]
+                  },
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "tauri_frigate_morpheus"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "tauri_corvette_railgun"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "tauri_frigate_tempest"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "constraint_type": "composite_or",
+                "constraints": [
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "tauri_frigate_zephyr"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "tauri_carrier"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "tauri_cruiser_phoenix"
+                      }
+                    ]
+                  },
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "tauri_cruiser_ares"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "tauri_cruiser_nyx"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "tauri_cruiser_hermes"
+                      }
+                    ]
+                  },
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "tauri_x303_prometheus"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "tauri_capital_concordia"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "tauri_bc304_daedalus"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "constraint_type": "composite_or",
+                "constraints": [
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "tauri_bc304_apollo"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "tauri_capital_scorpion"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "tauri_capital_poseidon"
+                      }
+                    ]
+                  },
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "tauri_capital_achilles"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "tauri_capital_excalibur"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "tauri_bc304_odyssey"
+                      }
+                    ]
+                  },
+                  {
+                    "constraint_type": "composite_or",
+                    "constraints": [
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "tauri_capital_heracles"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "tauri_bc305_titan"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "tauri_titan_hephestus"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "per_buff_memory_declaration": {
+    "float_variable_ids": [
+      "salvage_metal_available",
+      "salvage_crystal_available",
+      "salvage_metal_interval_value",
+      "salvage_crystal_interval_value"
+    ]
+  },
+  "action_values": [
+    {
+      "action_value_id": "aura_radius",
+      "action_value": {
+        "values": [
+          15000,
+          15000
+        ]
+      }
+    },
+    {
+      "action_value_id": "metal_income_interval_limit",
+      "action_value": {
+        "values": [
+          5,
+          10
+        ]
+      }
+    },
+    {
+      "action_value_id": "crystal_income_interval_limit",
+      "action_value": {
+        "values": [
+          5,
+          10
+        ]
+      }
+    },
+    {
+      "action_value_id": "nearby_hostiles",
+      "action_value": {
+        "transform_type": "pending_and_active_child_buff_count",
+        "values": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "action_value_id": "metal_value_of_destroyed_target",
+      "action_value": {
+        "transform_type": "per_metal_price",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          0.15,
+          0.2
+        ]
+      }
+    },
+    {
+      "action_value_id": "crystal_value_of_destroyed_target",
+      "action_value": {
+        "transform_type": "per_crystal_price",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          0.15,
+          0.2
+        ]
+      }
+    },
+    {
+      "action_value_id": "available_metal",
+      "action_value": {
+        "transform_type": "current_buff_memory_value",
+        "memory_float_variable_id": "salvage_metal_available",
+        "values": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "action_value_id": "available_crystal",
+      "action_value": {
+        "transform_type": "current_buff_memory_value",
+        "memory_float_variable_id": "salvage_crystal_available",
+        "values": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "action_value_id": "available_metal_interval",
+      "action_value": {
+        "transform_type": "current_buff_memory_value",
+        "memory_float_variable_id": "salvage_metal_interval_value",
+        "values": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "action_value_id": "available_crystal_interval",
+      "action_value": {
+        "transform_type": "current_buff_memory_value",
+        "memory_float_variable_id": "salvage_crystal_interval_value",
+        "values": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "action_value_id": "sgr87_limit_salvage_metal_available",
+      "action_value": {
+        "values": [
+          300,
+          600
+        ]
+      }
+    },
+    {
+      "action_value_id": "sgr87_limit_salvage_crystal_available",
+      "action_value": {
+        "values": [
+          300,
+          600
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 4,
+    "field": "civilian_subspace",
+    "field_coord": [
+        8,
+        0
+    ],
+    "research_time": 695,
+    "price": {
+        "credits": 2680,
+        "metal": 500,
+        "crystal": 740
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "ultimate",
+            "count": 1
+        },
+        {
+            "exotic_type": "utility",
+            "count": 1
+        }
+    ],
+    "prerequisites": [
+        [
+            "tauri_research_anti_prior_disruptor"
+        ]
+    ],
+    "planet_modifiers": [
+        {
+            "modifier_type": "culture_rate",
+            "value_behavior": "scalar",
+            "value": 0.65
+        },
+        {
+            "modifier_type": "commerce_track_credit_income_rate",
+            "value_behavior": "scalar",
+            "value": 0.25
+        }
+    ],
+    "empire_modifiers": [
+        {
+            "modifier_type": "max_influence_points",
+            "value_behavior": "additive",
+            "value": 3
+        },
+        {
+            "modifier_type": "military_research_rate",
+            "value_behavior": "scalar",
+            "value": 0.15
+        }
+    ],
+    "name": "tauri_research_galactic_federation_name",
+    "name_uppercase": "tauri_research_galactic_federation_name_uppercase",
+    "description": "tauri_research_galactic_federation_description",
+    "hud_icon": "sgr_sgf_tauri_research_galactic_federation_hud_icon",
+    "tooltip_picture": "sgr_sgf_tauri_research_galactic_federation_tooltip_picture"
+}

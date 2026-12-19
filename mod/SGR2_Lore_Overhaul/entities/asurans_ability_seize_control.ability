@@ -1,0 +1,133 @@
+{
+  "version": 0,
+  "action_data_source": "asurans_ability_seize_control",
+  "active_actions": {
+    "cooldown_time": "seize_cd",
+    "antimatter_cost": "seize_am",
+    "targeting_type": "unit_targeted",
+    "target_filters": [
+      "sgr_free_target"
+    ],
+    "range": "seize_range",
+    "actions": {
+      "actions": [
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "target"
+          },
+          "operators": [
+            {
+              "operator_type": "apply_buff",
+              "buff": "asurans_buff_seize_control"
+            },
+            {
+              "operator_type": "play_point_effect",
+              "effect_definition": {
+                "binding": "action_data_source",
+                "mesh_point": "center",
+                "effect": "seize_vfx"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "auto_cast": {
+      "enabled_by_default_behavior": "always",
+      "caster_constraint": {
+        "constraint_type": "composite_and",
+        "constraints": [
+          {
+            "constraint_type": "unit_passes_unit_constraint",
+            "unit": {
+              "unit_type": "current_spawner"
+            },
+            "unit_constraint": {
+              "constraint_type": "weapon_has_target"
+            }
+          },
+          {
+            "constraint_type": "value_comparison",
+            "value_a": "sgr86_current_am",
+            "comparison_type": "greater_than_equal_to",
+            "value_b": "sgr86_required_am"
+          }
+        ]
+      },
+      "target_definitions": [
+        {
+          "target_filter": "sgr_damaged_target"
+        }
+      ]
+    }
+  },
+  "gui": {
+    "hud_icon": "asurans_replicator_spider_hud_icon",
+    "tooltip_picture": "asurans_replicator_spider_tooltip_picture",
+    "name": "asurans_ability_seize_control_name",
+    "description": "asurans_ability_seize_control_description",
+    "targeting": {
+      "targeting_type": "range",
+      "values": {
+        "range": "seize_range"
+      }
+    },
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.hull_damage_rate",
+            "value_id": "seize_dps",
+            "value_suffix": "per_second",
+            "value_color": "negative"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.duration",
+            "value_id": "seize_dur",
+            "value_suffix": "seconds"
+          }
+        ]
+      },
+      {
+        "header_text": "tooltip.ability.on_target_death",
+        "lines": [
+          {
+            "rendering_type": "single_line",
+            "label_text": "tooltip.ability.unit_captured",
+            "value_color": "positive"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.hull_restore",
+            "value_id": "seize_hull_restore",
+            "value_float_format": "percentage",
+            "value_color": "positive"
+          }
+        ]
+      },
+      {
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.range",
+            "value_id": "seize_range"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.antimatter_cost",
+            "value_id": "seize_am"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.cooldown",
+            "value_id": "seize_cd",
+            "value_suffix": "seconds"
+          }
+        ]
+      }
+    ]
+  }
+}

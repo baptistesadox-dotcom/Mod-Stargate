@@ -1,0 +1,116 @@
+{
+    "version": 0,
+    "action_values": [
+        {
+            "action_value_id": "am",
+            "action_value": {
+                "values": [
+                    110,
+                    125
+                ]
+            }
+        },
+        {
+            "action_value_id": "cd",
+            "action_value": {
+                "values": [
+                    75,
+                    60
+                ]
+            }
+        },
+        {
+            "action_value_id": "dur",
+            "action_value": {
+                "values": [
+                    22,
+                    28
+                ]
+            }
+        },
+        {
+            "action_value_id": "v_dmg",
+            "action_value": {
+                "values": [
+                    0.45,
+                    0.65
+                ]
+            }
+        },
+        {
+            "action_value_id": "v_cd",
+            "action_value": {
+                "values": [
+                    -0.25,
+                    -0.35
+                ]
+            }
+        },
+        {
+            "action_value_id": "v_sh",
+            "action_value": {
+                "values": [
+                    40,
+                    65
+                ]
+            }
+        },
+        {
+            "action_value_id": "v_ar",
+            "action_value": {
+                "values": [
+                    35,
+                    55
+                ]
+            }
+        }
+    ],
+    "effect_alias_bindings": [
+        {
+            "alias_name": "cast_vfx",
+            "alias_binding": {
+                "particle_effect": "tauri_plasma_beam_impact",
+                "sounds": [
+                    "weapon_asgard_beam_travel"
+                ]
+            }
+        }
+    ],
+    "buff_weapon_modifiers": [
+        {
+            "buff_weapon_modifier_id": "her_dmg",
+            "buff_weapon_modifier": {
+                "modifier_type": "damage",
+                "value_behavior": "scalar",
+                "value_id": "v_dmg"
+            }
+        },
+        {
+            "buff_weapon_modifier_id": "her_cd",
+            "buff_weapon_modifier": {
+                "modifier_type": "cooldown_duration",
+                "value_behavior": "scalar",
+                "value_id": "v_cd"
+            }
+        }
+    ],
+    "buff_unit_modifiers": [
+        {
+            "buff_unit_modifier_id": "her_sh",
+            "buff_unit_modifier": {
+                "modifier_type": "shield_point_restore_rate",
+                "value_behavior": "additive",
+                "value_id": "v_sh"
+            }
+        },
+        {
+            "buff_unit_modifier_id": "her_ar",
+            "buff_unit_modifier": {
+                "modifier_type": "armor_strength",
+                "value_behavior": "additive",
+                "value_id": "v_ar"
+            }
+        }
+    ],
+    "level_count": 2
+}

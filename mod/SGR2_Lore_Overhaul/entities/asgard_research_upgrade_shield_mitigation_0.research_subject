@@ -1,0 +1,64 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 0,
+    "field": "military_energy",
+    "field_coord": [
+        1,
+        0
+    ],
+    "research_time": 55,
+    "price": {
+        "credits": 450,
+        "metal": 50,
+        "crystal": 75
+    },
+    "buff_providers": [
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "corvette",
+                    "cruiser",
+                    "frigate",
+                    "capital_ship",
+                    "titan",
+                    "starbase",
+                    "structure"
+                ],
+                "ownerships": [
+                    "self"
+                ]
+            },
+            "extra_level_prerequisites": [
+                [
+                    [
+                        "asgard_research_upgrade_shield_mitigation_1"
+                    ]
+                ],
+                [
+                    [
+                        "asgard_research_upgrade_shield_mitigation_2"
+                    ]
+                ],
+                [
+                    [
+                        "asgard_research_upgrade_shield_mitigation_3"
+                    ]
+                ],
+                [
+                    [
+                        "asgard_research_upgrade_shield_mitigation_4"
+                    ]
+                ]
+            ],
+            "action_data_source": "asgard_ability_shield_mitigation",
+            "buff": "asgard_ability_shield_mitigation"
+        }
+    ],
+    "name": "asgard_research_upgrade_shield_mitigation_0_name",
+    "name_uppercase": "asgard_research_upgrade_shield_mitigation_0_name_uppercase",
+    "description": "asgard_research_upgrade_shield_mitigation_0_description",
+    "hud_icon": "advent_starbase_shield_booster_unit_item_hud_icon",
+    "tooltip_picture": "advent_starbase_shield_booster_unit_item_tooltip_picture"
+}

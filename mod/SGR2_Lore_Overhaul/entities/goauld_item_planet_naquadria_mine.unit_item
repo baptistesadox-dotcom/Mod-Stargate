@@ -1,0 +1,76 @@
+{
+    "version": 0,
+    "item_type": "planet_component",
+    "build_group_id": "economy",
+    "hud_icon": "goauld_item_planet_naquadah_mine_hud_icon",
+    "tooltip_icon": "goauld_item_planet_naquadah_mine_hud_icon",
+    "tooltip_picture": "goauld_item_planet_naquadah_mine_tooltip_picture",
+    "name": "goauld_item_planet_naquadria_mine_name",
+    "description": "goauld_item_planet_naquadria_mine_description",
+    "build_time": 85,
+    "price": {
+        "credits": 1800,
+        "metal": 350,
+        "crystal": 350
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "economic",
+            "count": 1
+        }
+    ],
+    "max_count_on_unit": 1,
+    "required_planet_level": 6,
+    "planet_type_groups": [
+        {
+            "planet_types": [
+                "volcanic",
+                "ferrous",
+                "irradiated",
+                "magnetic"
+            ],
+            "build_prerequisites": [
+                [
+                    "goauld_research_sarcophagus_cult"
+                ]
+            ]
+        }
+    ],
+    "planet_modifiers": [
+        {
+            "modifier_type": "mining_track_metal_income_rate",
+            "value_behavior": "scalar",
+            "values": [
+                0.45
+            ]
+        },
+        {
+            "modifier_type": "mining_track_crystal_income_rate",
+            "value_behavior": "scalar",
+            "values": [
+                0.45
+            ]
+        },
+        {
+            "modifier_type": "commerce_track_credit_income_rate",
+            "value_behavior": "scalar",
+            "values": [
+                0.15
+            ]
+        },
+        {
+            "modifier_type": "population_growth_rate",
+            "value_behavior": "scalar",
+            "values": [
+                -0.25
+            ]
+        },
+        {
+            "modifier_type": "bombing_population_damage_taken",
+            "value_behavior": "scalar",
+            "values": [
+                0.25
+            ]
+        }
+    ]
+}

@@ -1,0 +1,62 @@
+{
+  "version": 0,
+  "item_type": "planet_component",
+  "build_group_id": "utility",
+  "hud_icon": "vasari_surface_civilian_lab_0_unit_item_hud_icon",
+  "tooltip_picture": "vasari_surface_civilian_lab_0_unit_item_tooltip_picture",
+  "name": "wraith_item_planet_lab_civilian_name",
+  "description": "wraith_item_planet_lab_civilian_description",
+  "build_time": 90,
+  "price": {
+    "credits": 1250,
+    "metal": 150,
+    "crystal": 275
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "utility",
+      "count": 1
+    }
+  ],
+  "max_count_on_unit": 1,
+  "planet_type_groups": [
+    {
+      "planet_types": [
+        "city",
+        "desert",
+        "ferrous",
+        "oceanic",
+        "swamp",
+        "terran"
+      ]
+    }
+  ],
+  "other_item_requirements": {
+    "mutually_exclusive_items": [
+      "wraith_item_planet_lab_military"
+    ]
+  },
+  "planet_modifiers": [
+    {
+      "modifier_type": "civilian_research_points",
+      "value_behavior": "additive",
+      "values": [
+        3
+      ]
+    },
+    {
+      "modifier_type": "civilian_research_rate",
+      "value_behavior": "scalar",
+      "values": [
+        0.5
+      ]
+    },
+    {
+      "modifier_type": "population_growth_rate",
+      "value_behavior": "scalar",
+      "values": [
+        0.08
+      ]
+    }
+  ]
+}

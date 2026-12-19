@@ -1,0 +1,43 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 2,
+    "field": "military_armament",
+    "field_coord": [
+        5,
+        2
+    ],
+    "research_time": 290,
+    "price": {
+        "credits": 1320,
+        "metal": 260,
+        "crystal": 360
+    },
+    "prerequisites": [
+        [
+            "ori_research_fighters_ori"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "strikecraft_build_time",
+            "value_behavior": "scalar",
+            "value": -0.22
+        }
+    ],
+    "weapon_modifiers": [
+        {
+            "modifier_type": "damage",
+            "value_behavior": "scalar",
+            "value": 0.08,
+            "tags": [
+                "point_defense"
+            ]
+        }
+    ],
+    "name": "ori_research_fighters_ori_1_name",
+    "name_uppercase": "ori_research_fighters_ori_1_name_uppercase",
+    "description": "ori_research_fighters_ori_1_description",
+    "hud_icon": "trader_reserve_squadron_hangar_unit_item_hud_icon",
+    "tooltip_picture": "trader_reserve_squadron_hangar_unit_item_tooltip_picture"
+}

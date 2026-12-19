@@ -1,0 +1,52 @@
+{
+    "version": 0,
+    "item_type": "planet_component",
+    "build_group_id": "utility",
+    "hud_icon": "vasari_upgrade_beam_weapons_0_research_subject_hud_icon",
+    "tooltip_icon": "vasari_upgrade_beam_weapons_0_research_subject_hud_icon",
+    "tooltip_picture": "vasari_upgrade_beam_weapons_0_research_subject_tooltip_picture",
+    "name": "ancients_item_planet_attero_device_name",
+    "description": "ancients_item_planet_attero_device_description",
+    "build_time": 120,
+    "price": {
+        "credits": 2600,
+        "metal": 450,
+        "crystal": 800
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "defense",
+            "count": 2
+        },
+        {
+            "exotic_type": "ultimate",
+            "count": 1
+        }
+    ],
+    "max_count_on_unit": 1,
+    "required_planet_level": 10,
+    "planet_type_groups": [
+        {
+            "planet_types": [
+                "barren",
+                "city",
+                "crystalline",
+                "desert",
+                "ferrous",
+                "ice",
+                "irradiated",
+                "magnetic",
+                "oceanic",
+                "swamp",
+                "terran",
+                "volcanic"
+            ],
+            "build_prerequisites": [
+                [
+                    "ancients_research_attero_device"
+                ]
+            ]
+        }
+    ],
+    "ability": "ancients_item_planet_attero_device"
+}

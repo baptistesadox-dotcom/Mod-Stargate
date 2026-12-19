@@ -1,0 +1,148 @@
+{
+    "version": 0,
+    "target_filters": [
+        {
+            "target_filter_id": "sgc_ecm_enemy_filter",
+            "target_filter": {
+                "unit_types": [
+                    "corvette",
+                    "frigate",
+                    "cruiser",
+                    "capital_ship",
+                    "super_capital_ship",
+                    "titan",
+                    "starbase"
+                ],
+                "ownerships": [
+                    "enemy"
+                ]
+            }
+        }
+    ],
+    "action_values": [
+        {
+            "action_value_id": "ecm_am",
+            "action_value": {
+                "values": [
+                    60,
+                    65,
+                    70,
+                    75,
+                    80
+                ]
+            }
+        },
+        {
+            "action_value_id": "ecm_cd",
+            "action_value": {
+                "values": [
+                    48,
+                    44,
+                    40,
+                    36,
+                    32
+                ]
+            }
+        },
+        {
+            "action_value_id": "ecm_radius",
+            "action_value": {
+                "values": [
+                    5000,
+                    5400,
+                    5800,
+                    6200,
+                    6600
+                ]
+            }
+        },
+        {
+            "action_value_id": "ecm_dur",
+            "action_value": {
+                "values": [
+                    12,
+                    14,
+                    16,
+                    18,
+                    20
+                ]
+            }
+        },
+        {
+            "action_value_id": "ecm_wcd",
+            "action_value": {
+                "values": [
+                    0.22,
+                    0.28,
+                    0.34,
+                    0.4,
+                    0.46
+                ]
+            }
+        },
+        {
+            "action_value_id": "ecm_spd",
+            "action_value": {
+                "values": [
+                    -0.2,
+                    -0.24,
+                    -0.28,
+                    -0.32,
+                    -0.36
+                ]
+            }
+        },
+        {
+            "action_value_id": "ecm_shreg",
+            "action_value": {
+                "values": [
+                    -0.3,
+                    -0.38,
+                    -0.46,
+                    -0.54,
+                    -0.62
+                ]
+            }
+        }
+    ],
+    "buff_weapon_modifiers": [
+        {
+            "buff_weapon_modifier_id": "ecm_w_cd",
+            "buff_weapon_modifier": {
+                "modifier_type": "cooldown_duration",
+                "value_behavior": "scalar",
+                "value_id": "ecm_wcd"
+            }
+        }
+    ],
+    "buff_unit_modifiers": [
+        {
+            "buff_unit_modifier_id": "ecm_u_spd",
+            "buff_unit_modifier": {
+                "modifier_type": "max_linear_speed",
+                "value_behavior": "scalar",
+                "value_id": "ecm_spd"
+            }
+        },
+        {
+            "buff_unit_modifier_id": "ecm_u_sh",
+            "buff_unit_modifier": {
+                "modifier_type": "shield_point_restore_rate",
+                "value_behavior": "scalar",
+                "value_id": "ecm_shreg"
+            }
+        }
+    ],
+    "effect_alias_bindings": [
+        {
+            "alias_name": "ecm_pulse_vfx",
+            "alias_binding": {
+                "particle_effect": "vfx_tauri_ecm_pulse",
+                "sounds": [
+                    "weapon_impact_generic_heavy_hitshields"
+                ]
+            }
+        }
+    ],
+    "level_count": 5
+}

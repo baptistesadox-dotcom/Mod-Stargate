@@ -1,0 +1,134 @@
+{
+  "version": 0,
+  "target_filters": [
+    {
+      "target_filter_id": "td_core_enemy_filter",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan",
+          "strikecraft"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_buff",
+              "buff": "sgr86_time_respite",
+              "include_pending_buffs": true
+            }
+          },
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_buff",
+              "buff": "asgard_item_planet_hala_projector_debuff",
+              "include_pending_buffs": true
+            }
+          },
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_buff",
+              "buff": "asgard_item_time_dilation_core_debuff",
+              "include_pending_buffs": true
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "td_core_am_cost",
+      "action_value": {
+        "values": [
+          85
+        ]
+      }
+    },
+    {
+      "action_value_id": "td_core_cooldown",
+      "action_value": {
+        "values": [
+          60
+        ]
+      }
+    },
+    {
+      "action_value_id": "td_core_duration",
+      "action_value": {
+        "values": [
+          16
+        ]
+      }
+    },
+    {
+      "action_value_id": "td_core_radius",
+      "action_value": {
+        "values": [
+          5500
+        ]
+      }
+    },
+    {
+      "action_value_id": "td_core_speed_debuff",
+      "action_value": {
+        "values": [
+          -0.35
+        ]
+      }
+    },
+    {
+      "action_value_id": "td_core_wpn_cd_debuff",
+      "action_value": {
+        "values": [
+          0.25
+        ]
+      }
+    },
+    {
+      "action_value_id": "td_core_min_targets",
+      "action_value": {
+        "values": [
+          2
+        ]
+      }
+    },
+    {
+      "action_value_id": "sgr86_respite_time",
+      "action_value": {
+        "values": [
+          10
+        ]
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "td_core_speed_mod",
+      "buff_unit_modifier": {
+        "modifier_type": "max_linear_speed",
+        "value_behavior": "scalar",
+        "value_id": "td_core_speed_debuff"
+      }
+    }
+  ],
+  "buff_weapon_modifiers": [
+    {
+      "buff_weapon_modifier_id": "td_core_wpn_cd_mod",
+      "buff_weapon_modifier": {
+        "modifier_type": "cooldown_duration",
+        "value_behavior": "scalar",
+        "value_id": "td_core_wpn_cd_debuff"
+      }
+    }
+  ]
+}

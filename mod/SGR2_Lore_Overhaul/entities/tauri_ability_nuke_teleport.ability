@@ -1,0 +1,85 @@
+{
+    "version": 0,
+    "action_data_source": "tauri_ability_nuke_teleport",
+    "level_source": "research_prerequisites_per_level",
+    "level_prerequisites": [
+        [
+            [
+                "tauri_research_asgard_beaming"
+            ]
+        ]
+    ],
+    "active_actions": {
+        "cooldown_time": "nuke_tp_cd",
+        "antimatter_cost": "nuke_tp_am",
+        "targeting_type": "unit_targeted",
+        "target_filters": [
+            "nuke_tp_target_filter"
+        ],
+        "range": "nuke_tp_range",
+        "actions": {
+            "actions": [
+                {
+                    "action_type": "use_unit_operators_on_single_unit",
+                    "destination_unit": {
+                        "unit_type": "target"
+                    },
+                    "operators": [
+                        {
+                            "operator_type": "apply_damage",
+                            "damage_source": "ability",
+                            "damage_affect_type": "hull_and_armor_only",
+                            "damage_value": "nuke_tp_dmg",
+                            "penetration_value": "nuke_tp_pen"
+                        },
+                        {
+                            "operator_type": "play_point_effect",
+                            "effect_definition": {
+                                "binding": "action_data_source",
+                                "mesh_point": "center",
+                                "effect": "nuke_tp_vfx"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        "auto_cast": {
+            "enabled_by_default_behavior": "always",
+            "target_definitions": [
+                {
+                    "target_filter": "nuke_tp_target_filter"
+                }
+            ]
+        }
+    },
+    "gui": {
+        "hud_icon": "trader_support_capital_ship_emp_charge_ability_hud_icon",
+        "name": "tauri_ability_nuke_teleport_name",
+        "description": "tauri_ability_nuke_teleport_description",
+        "targeting": {
+            "targeting_type": "range",
+            "values": {
+                "range": "nuke_tp_range"
+            }
+        },
+        "tooltip_line_groups": [
+            {
+                "lines": [
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.damage",
+                        "value_id": "nuke_tp_dmg",
+                        "value_color": "negative"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.armor_penetration",
+                        "value_id": "nuke_tp_pen",
+                        "value_color": "negative"
+                    }
+                ]
+            }
+        ]
+    }
+}

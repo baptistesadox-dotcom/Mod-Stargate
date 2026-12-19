@@ -1,0 +1,100 @@
+{
+    "version": 0,
+    "target_filters": [
+        {
+            "target_filter_id": "queen_link_friendly_filter",
+            "target_filter": {
+                "unit_types": [
+                    "corvette",
+                    "frigate",
+                    "cruiser",
+                    "capital_ship",
+                    "super_capital_ship",
+                    "titan",
+                    "strikecraft"
+                ],
+                "ownerships": [
+                    "friendly"
+                ]
+            }
+        }
+    ],
+    "action_values": [
+        {
+            "action_value_id": "queen_link_radius",
+            "action_value": {
+                "values": [
+                    7000
+                ]
+            }
+        },
+        {
+            "action_value_id": "queen_link_refresh",
+            "action_value": {
+                "values": [
+                    2
+                ]
+            }
+        },
+        {
+            "action_value_id": "queen_link_duration",
+            "action_value": {
+                "values": [
+                    3
+                ]
+            }
+        },
+        {
+            "action_value_id": "queen_link_wpn_cd_bonus",
+            "action_value": {
+                "values": [
+                    -0.12
+                ]
+            }
+        },
+        {
+            "action_value_id": "queen_link_speed_bonus",
+            "action_value": {
+                "values": [
+                    0.15
+                ]
+            }
+        },
+        {
+            "action_value_id": "queen_link_hull_regen_bonus",
+            "action_value": {
+                "values": [
+                    0.2
+                ]
+            }
+        }
+    ],
+    "buff_weapon_modifiers": [
+        {
+            "buff_weapon_modifier_id": "queen_link_wpn_cd_mod",
+            "buff_weapon_modifier": {
+                "modifier_type": "cooldown_duration",
+                "value_behavior": "scalar",
+                "value_id": "queen_link_wpn_cd_bonus"
+            }
+        }
+    ],
+    "buff_unit_modifiers": [
+        {
+            "buff_unit_modifier_id": "queen_link_speed_mod",
+            "buff_unit_modifier": {
+                "modifier_type": "max_linear_speed",
+                "value_behavior": "scalar",
+                "value_id": "queen_link_speed_bonus"
+            }
+        },
+        {
+            "buff_unit_modifier_id": "queen_link_hull_regen_mod",
+            "buff_unit_modifier": {
+                "modifier_type": "hull_point_restore_rate",
+                "value_behavior": "scalar",
+                "value_id": "queen_link_hull_regen_bonus"
+            }
+        }
+    ]
+}

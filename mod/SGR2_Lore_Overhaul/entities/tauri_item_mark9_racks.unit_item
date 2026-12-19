@@ -1,0 +1,55 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "tauri_bc304_daedalus_hud_icon",
+    "tooltip_icon": "tauri_bc304_daedalus_hud_icon",
+    "tooltip_picture": "tauri_bc304_daedalus_tooltip_picture",
+    "name": "tauri_item_mark9_racks_name",
+    "description": "tauri_item_mark9_racks_description",
+    "build_time": 34,
+    "price": {
+        "credits": 880,
+        "metal": 240,
+        "crystal": 220
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "offense",
+            "count": 1
+        }
+    ],
+    "max_count_on_unit": 1,
+    "build_group_id": "offense",
+    "required_unit_tags": [
+        "capital_ship",
+        "mem_supercapital",
+        "titan"
+    ],
+    "build_prerequisites": [
+        [
+            "tauri_research_missiles_1"
+        ]
+    ],
+    "weapon_modifiers": [
+        {
+            "modifier_type": "damage",
+            "value_behavior": "scalar",
+            "values": [
+                0.28
+            ],
+            "tags": [
+                "missile"
+            ]
+        },
+        {
+            "modifier_type": "range",
+            "value_behavior": "scalar",
+            "values": [
+                0.16
+            ],
+            "tags": [
+                "missile"
+            ]
+        }
+    ]
+}

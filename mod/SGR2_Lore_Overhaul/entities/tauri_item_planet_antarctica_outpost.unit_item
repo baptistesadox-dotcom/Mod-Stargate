@@ -1,0 +1,75 @@
+{
+    "version": 0,
+    "item_type": "planet_component",
+    "build_group_id": "defense",
+    "hud_icon": "ancients_item_control_chair_hud_icon",
+    "tooltip_icon": "ancients_item_control_chair_hud_icon",
+    "tooltip_picture": "ancients_item_control_chair_tooltip_picture",
+    "name": "tauri_item_planet_antarctica_outpost_name",
+    "description": "tauri_item_planet_antarctica_outpost_description",
+    "build_time": 110,
+    "price": {
+        "credits": 2800,
+        "metal": 500,
+        "crystal": 750
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "defense",
+            "count": 2
+        },
+        {
+            "exotic_type": "ultimate",
+            "count": 1
+        }
+    ],
+    "max_count_on_unit": 1,
+    "required_planet_level": 8,
+    "planet_type_groups": [
+        {
+            "planet_types": [
+                "barren",
+                "city",
+                "crystalline",
+                "desert",
+                "ferrous",
+                "ice",
+                "irradiated",
+                "magnetic",
+                "oceanic",
+                "swamp",
+                "terran",
+                "volcanic"
+            ],
+            "build_prerequisites": [
+                [
+                    "tauri_research_antarctica_defense"
+                ]
+            ]
+        }
+    ],
+    "planet_modifiers": [
+        {
+            "modifier_type": "max_health_points",
+            "value_behavior": "additive",
+            "values": [
+                500
+            ]
+        },
+        {
+            "modifier_type": "bombing_population_damage_taken",
+            "value_behavior": "scalar",
+            "values": [
+                -0.3
+            ]
+        },
+        {
+            "modifier_type": "max_military_structure_slots",
+            "value_behavior": "additive",
+            "values": [
+                3
+            ]
+        }
+    ],
+    "ability": "ancients_item_planet_antarctica_outpost"
+}

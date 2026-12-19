@@ -1,0 +1,110 @@
+{
+    "loadouts": [
+        {
+            "name": "default",
+            "ability_picking_order": [
+                0,
+                1,
+                2,
+                0,
+                2,
+                3,
+                1,
+                0,
+                2,
+                3
+            ],
+            "required_items": [
+                {
+                    "slot_index": 0,
+                    "candidates": [
+                        {
+                            "item": "asgard_item_emergency_armor",
+                            "priority": 1
+                        }
+                    ]
+                },
+                {
+                    "slot_index": 1,
+                    "candidates": [
+                        {
+                            "item": "asgard_item_additional_shield_emitters",
+                            "priority": 1
+                        }
+                    ]
+                },
+                {
+                    "slot_index": 2,
+                    "candidates": [
+                        {
+                            "item": "asgard_item_molecular_harvester",
+                            "priority": 1
+                        },
+                        {
+                            "item": "asgard_item_carbon_destabilizer",
+                            "priority": 2
+                        },
+                        {
+                            "item": "asgard_item_energy_booster",
+                            "priority": 3
+                        },
+                        {
+                            "item": "asgard_item_ion_disruptor",
+                            "priority": 4
+                        }
+                    ]
+                },
+                {
+                    "slot_index": 3,
+                    "candidates": [
+                        {
+                            "item": "asgard_item_plasma_beam_retrofit",
+                            "priority": 8
+                        },
+                        {
+                            "item": "asgard_item_energy_dissipator",
+                            "priority": 1
+                        },
+                        {
+                            "item": "asgard_item_shield_elasticizer",
+                            "priority": 2
+                        },
+                        {
+                            "item": "asgard_item_molecular_harvester",
+                            "priority": 3
+                        },
+                        {
+                            "item": "asgard_item_carbon_destabilizer",
+                            "priority": 4
+                        },
+                        {
+                            "item": "asgard_item_computer_core_ability",
+                            "priority": 5
+                        },
+                        {
+                            "item": "asgard_item_vampiric_reactor",
+                            "priority": 6
+                        },
+                        {
+                            "item": "asgard_item_missile_usurpation",
+                            "priority": 7
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "required_loadouts": [
+        {
+            "loadout": "default",
+            "priority": 1,
+            "target_count_in_empire": 1
+        }
+    ],
+    "weighted_random_loadouts": [
+        {
+            "loadout": "default",
+            "weight": 1
+        }
+    ]
+}

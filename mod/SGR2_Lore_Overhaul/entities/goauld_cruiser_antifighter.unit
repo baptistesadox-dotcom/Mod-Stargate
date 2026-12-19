@@ -1,0 +1,556 @@
+{
+    "version": 0,
+    "spatial": {
+        "radius": 321.147491,
+        "box": {
+            "center": [
+                0.000015,
+                42.400536,
+                -0.000008
+            ],
+            "extents": [
+                250.34285,
+                74.682297,
+                250.342834
+            ]
+        },
+        "collision_rank": 1
+    },
+    "physics": {
+        "can_move_linear": true,
+        "max_linear_speed": 650,
+        "time_to_max_linear_speed": 8,
+        "arrival_tolerance_spatial_radius_scalar": 0.25,
+        "death_linear_speed_range": [
+            0.75,
+            1.25
+        ],
+        "can_move_angular": true,
+        "max_angular_speed": 24,
+        "time_to_max_angular_speed": 10,
+        "max_bank_angle": 35,
+        "death_angular_speed_range": [
+            3,
+            6
+        ],
+        "linear_acceleration_angle": 90,
+        "can_strafe_linear": true,
+        "strafe_max_linear_speed": 218.75,
+        "time_to_strafe_max_linear_speed": 12.5,
+        "strafe_max_linear_distance_spatial_radius_scalar": 8,
+        "strafe_start_angle": 0,
+        "strafe_stop_angle": 180,
+        "strafe_speed_start_angle": 10,
+        "strafe_max_start_turning_angle": 170
+    },
+    "hyperspace": {
+        "speed": 170000,
+        "speed_between_stars": 560000,
+        "charge_time": 9,
+        "charge_time_variance": 1,
+        "min_charge_angle": 10,
+        "max_charge_angle": 45
+    },
+    "move": {
+        "follow_distance": 297.163025
+    },
+    "attack": {
+        "attack_pattern": {
+            "type": "stop_and_fire"
+        }
+    },
+    "ai": {
+        "attack_target_type_groups_to_ignore": [
+            "torpedo_strikecraft"
+        ],
+        "auto_follow_target_priority": 4,
+        "pursuit": {
+            "min_target_speed": 300,
+            "min_distance_to_target": 5000
+        },
+        "attack_target_type_range_scalar": 2
+    },
+    "ai_attack_target": {
+        "attack_priority": 50,
+        "is_always_a_threat": true,
+        "attack_target_type": "flak"
+    },
+    "player_ai": {
+        "max_empire_owned_count_percentage": 0.25,
+        "max_count_to_fleet_supply_ratio": 100,
+        "attack_ship_weight_scalar": 0.3
+    },
+    "user_interface": {
+        "pip_type": "cruiser",
+        "can_ever_be_selected": true,
+        "selection_priority": 300,
+        "has_sub_selection_grouping": true,
+        "selection_group_unit_type": "combat_ship",
+        "can_move": true,
+        "can_rotate": true,
+        "can_attack": true,
+        "can_show_distance_to_plane_line": true
+    },
+    "weapons": {
+        "weapons": [
+            {
+                "weapon": "goauld_cruiser_antifighter_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_00",
+                "weapon_position": [
+                    0.003399,
+                    38.908436,
+                    91.176323
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -50,
+                    "max_angle": 50
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_cruiser_antifighter_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_00",
+                "weapon_position": [
+                    -197.940002,
+                    9.82074,
+                    248.220993
+                ],
+                "forward": [
+                    -0.704627,
+                    -0.083678,
+                    0.704627
+                ],
+                "up": [
+                    -0.059169,
+                    0.996493,
+                    0.059169
+                ],
+                "yaw_arc": {
+                    "min_angle": -150,
+                    "max_angle": 150
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 0
+                }
+            },
+            {
+                "weapon": "goauld_cruiser_antifighter_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_01",
+                "weapon_position": [
+                    -248.222,
+                    9.97979,
+                    197.940002
+                ],
+                "forward": [
+                    -0.704627,
+                    -0.083678,
+                    0.704627
+                ],
+                "up": [
+                    -0.059169,
+                    0.996493,
+                    0.059169
+                ],
+                "yaw_arc": {
+                    "min_angle": -150,
+                    "max_angle": 150
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 0
+                }
+            },
+            {
+                "weapon": "goauld_cruiser_antifighter_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_02",
+                "weapon_position": [
+                    -225.487,
+                    -13.2847,
+                    225.477005
+                ],
+                "forward": [
+                    -0.704627,
+                    0.083678,
+                    0.704627
+                ],
+                "up": [
+                    -0.05917,
+                    -0.996493,
+                    0.059169
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 0
+                }
+            },
+            {
+                "weapon": "goauld_cruiser_antifighter_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_03",
+                "weapon_position": [
+                    -248.220978,
+                    9.820739,
+                    -197.940018
+                ],
+                "forward": [
+                    -0.707082,
+                    -0.008377,
+                    -0.707082
+                ],
+                "up": [
+                    -0.005924,
+                    0.999965,
+                    -0.005924
+                ],
+                "yaw_arc": {
+                    "min_angle": -150,
+                    "max_angle": 150
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 0
+                }
+            },
+            {
+                "weapon": "goauld_cruiser_antifighter_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_04",
+                "weapon_position": [
+                    -197.939987,
+                    9.979789,
+                    -248.222015
+                ],
+                "forward": [
+                    -0.704627,
+                    -0.083678,
+                    -0.704627
+                ],
+                "up": [
+                    -0.059169,
+                    0.996493,
+                    -0.059169
+                ],
+                "yaw_arc": {
+                    "min_angle": -150,
+                    "max_angle": 150
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 0
+                }
+            },
+            {
+                "weapon": "goauld_cruiser_antifighter_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_05",
+                "weapon_position": [
+                    -225.47699,
+                    -13.284699,
+                    -225.487015
+                ],
+                "forward": [
+                    -0.704627,
+                    0.083678,
+                    -0.704627
+                ],
+                "up": [
+                    -0.059169,
+                    -0.996493,
+                    -0.05917
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 0
+                }
+            },
+            {
+                "weapon": "goauld_cruiser_antifighter_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_06",
+                "weapon_position": [
+                    197.940033,
+                    9.820738,
+                    -248.220963
+                ],
+                "forward": [
+                    0.704627,
+                    -0.083678,
+                    -0.704627
+                ],
+                "up": [
+                    0.059169,
+                    0.996493,
+                    -0.059169
+                ],
+                "yaw_arc": {
+                    "min_angle": -150,
+                    "max_angle": 150
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 0
+                }
+            },
+            {
+                "weapon": "goauld_cruiser_antifighter_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_07",
+                "weapon_position": [
+                    248.222031,
+                    9.979788,
+                    -197.939972
+                ],
+                "forward": [
+                    0.704627,
+                    -0.083678,
+                    -0.704627
+                ],
+                "up": [
+                    0.059169,
+                    0.996493,
+                    -0.059169
+                ],
+                "yaw_arc": {
+                    "min_angle": -150,
+                    "max_angle": 150
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 0
+                }
+            },
+            {
+                "weapon": "goauld_cruiser_antifighter_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_08",
+                "weapon_position": [
+                    225.48703,
+                    -13.284698,
+                    -225.476974
+                ],
+                "forward": [
+                    0.704627,
+                    0.083678,
+                    -0.704627
+                ],
+                "up": [
+                    0.05917,
+                    -0.996493,
+                    -0.059168
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 0
+                }
+            },
+            {
+                "weapon": "goauld_cruiser_antifighter_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_09",
+                "weapon_position": [
+                    248.220947,
+                    9.820737,
+                    197.940048
+                ],
+                "forward": [
+                    0.704627,
+                    -0.083678,
+                    0.704627
+                ],
+                "up": [
+                    0.059169,
+                    0.996493,
+                    0.059169
+                ],
+                "yaw_arc": {
+                    "min_angle": -150,
+                    "max_angle": 150
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 0
+                }
+            },
+            {
+                "weapon": "goauld_cruiser_antifighter_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_10",
+                "weapon_position": [
+                    197.939957,
+                    9.979787,
+                    248.222046
+                ],
+                "forward": [
+                    0.704627,
+                    -0.083678,
+                    0.704627
+                ],
+                "up": [
+                    0.059169,
+                    0.996493,
+                    0.059169
+                ],
+                "yaw_arc": {
+                    "min_angle": -150,
+                    "max_angle": 150
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 0
+                }
+            },
+            {
+                "weapon": "goauld_cruiser_antifighter_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_11",
+                "weapon_position": [
+                    225.476959,
+                    -13.284698,
+                    225.487045
+                ],
+                "forward": [
+                    0.704627,
+                    0.083678,
+                    0.704627
+                ],
+                "up": [
+                    0.059168,
+                    -0.996493,
+                    0.05917
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 0
+                }
+            }
+        ],
+        "max_range_weapon_index": 0
+    },
+    "formation": {
+        "leader_priority": 1,
+        "offsets_per_formation_type": {
+            "ships_and_structures": {
+                "rank": 2,
+                "group": 0
+            }
+        }
+    },
+    "health": {
+        "release_time_after_death": 60,
+        "can_collide_duration_after_death": 3.95,
+        "durability": 350,
+        "can_ever_be_resurrected": true,
+        "levels": [
+            {
+                "max_hull_points": 2400,
+                "hull_point_restore_rate": 2,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "max_armor_points": 1000,
+                "armor_point_restore_rate": 3,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 40,
+                "max_shield_points": 1600,
+                "shield_point_restore_rate": 4,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 40,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 85
+            }
+        ]
+    },
+    "unit_factory": {
+        "build_kinds": [
+            "corvette"
+        ],
+        "required_mutation": "mobile_unit_factory_enabled",
+        "build_rate_scalar": 0.5,
+        "base_build_point": {
+            "position": [
+                0,
+                -20,
+                0
+            ],
+            "rotation": [
+                1,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                1
+            ]
+        }
+    },
+    "corruption": {
+        "max_corruption": 1200,
+        "corruption_decay_rate": 10,
+        "corruption_decay_delay_duration_after_gain": 60,
+        "corruption_thresholds": [
+            0.1,
+            0.5,
+            0.9
+        ],
+        "negative_corruption_buffs": [
+            "goauld_corruption_ship_penalty_mild",
+            "goauld_corruption_ship_penalty_moderate",
+            "goauld_corruption_ship_penalty_extreme"
+        ]
+    },
+    "build": {
+        "build_time": 45,
+        "price": {
+            "credits": 800,
+            "metal": 225,
+            "crystal": 100
+        },
+        "prerequisites": [
+            [
+                "goauld_research_unlock_ship_cruiser_antifighter"
+            ]
+        ],
+        "build_kind": "cruiser",
+        "supply_cost": 18,
+        "build_group_id": "cruiser"
+    },
+    "target_filter_unit_type": "cruiser",
+    "tags": [
+        "cruiser"
+    ],
+    "ship_roles": [
+        "attack_ship"
+    ],
+    "skin_groups": [
+        {
+            "skins": [
+                "goauld_cruiser_antifighter"
+            ]
+        }
+    ],
+    "action_effect_size": "medium_unit",
+    "can_join_fleet": true
+}

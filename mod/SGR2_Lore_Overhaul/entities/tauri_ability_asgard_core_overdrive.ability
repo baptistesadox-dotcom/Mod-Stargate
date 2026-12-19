@@ -1,0 +1,80 @@
+{
+    "version": 0,
+    "action_data_source": "tauri_ability_asgard_core_overdrive",
+    "is_ultimate_ability": true,
+    "level_source": "internal_level",
+    "min_required_unit_levels": [
+        5,
+        9
+    ],
+    "active_actions": {
+        "cooldown_time": "ac_cd",
+        "antimatter_cost": "ac_am",
+        "actions": {
+            "actions": [
+                {
+                    "action_type": "use_unit_operators_on_single_unit",
+                    "destination_unit": {
+                        "unit_type": "current_spawner"
+                    },
+                    "operators": [
+                        {
+                            "operator_type": "apply_buff",
+                            "buff": "tauri_buff_asgard_core_overdrive"
+                        },
+                        {
+                            "operator_type": "play_point_effect",
+                            "effect_definition": {
+                                "binding": "action_data_source",
+                                "mesh_point": "center",
+                                "effect": "ac_core_vfx"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        "auto_cast": {
+            "enabled_by_default_behavior": "always",
+            "caster_constraint": {
+                "constraint_type": "unit_passes_unit_constraint",
+                "unit": {
+                    "unit_type": "current_spawner"
+                },
+                "unit_constraint": {
+                    "constraint_type": "weapon_has_target"
+                }
+            }
+        }
+    },
+    "gui": {
+        "hud_icon": "tauri_bc304_odyssey_hud_icon",
+        "tooltip_picture": "tauri_bc304_odyssey_tooltip_picture",
+        "name": "tauri_ability_asgard_core_overdrive_name",
+        "description": "tauri_ability_asgard_core_overdrive_description",
+        "tooltip_line_groups": [
+            {
+                "lines": [
+                    {
+                        "rendering_type": "buff_weapon_modifier",
+                        "weapon_modifier_id": "ac_w_dmg"
+                    },
+                    {
+                        "rendering_type": "buff_weapon_modifier",
+                        "weapon_modifier_id": "ac_w_cd"
+                    },
+                    {
+                        "rendering_type": "buff_unit_modifier",
+                        "unit_modifier_id": "ac_u_sh"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.duration",
+                        "value_id": "ac_dur",
+                        "value_suffix": "seconds"
+                    }
+                ]
+            }
+        ]
+    }
+}

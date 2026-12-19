@@ -1,0 +1,36 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "tauri_starbase_hades_hud_icon",
+    "tooltip_icon": "tauri_starbase_hades_hud_icon",
+    "tooltip_picture": "tauri_starbase_hades_tooltip_picture",
+    "name": "tauri_item_deploy_starbase_name",
+    "description": "tauri_item_deploy_starbase_description",
+    "build_time": 30,
+    "price": {
+        "credits": 4000,
+        "metal": 1200,
+        "crystal": 800
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "defense",
+            "count": 2
+        }
+    ],
+    "required_unit_tags": [
+        "capital_ship",
+        "mem_supercapital"
+    ],
+    "consumable_stack_count": [
+        1
+    ],
+    "max_count_on_unit": 1,
+    "build_prerequisites": [
+        [
+            "tauri_research_unlock_starbase_hades"
+        ]
+    ],
+    "build_group_id": "consumable",
+    "ability": "tauri_item_deploy_starbase"
+}

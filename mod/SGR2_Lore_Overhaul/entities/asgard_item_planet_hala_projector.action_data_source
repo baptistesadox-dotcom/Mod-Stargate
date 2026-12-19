@@ -1,0 +1,154 @@
+{
+  "version": 0,
+  "target_filters": [
+    {
+      "target_filter_id": "hala_enemy_filter",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan",
+          "strikecraft"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_buff",
+              "buff": "sgr86_time_respite",
+              "include_pending_buffs": true
+            }
+          },
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_buff",
+              "buff": "asgard_item_planet_hala_projector_debuff",
+              "include_pending_buffs": true
+            }
+          },
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_buff",
+              "buff": "asgard_item_time_dilation_core_debuff",
+              "include_pending_buffs": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "sgr86_hala_aid",
+      "target_filter": {
+        "unit_types": [
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "friendly"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "has_missing_shields",
+            "percentage_missing_threshold": 0.25
+          }
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "hala_cooldown",
+      "action_value": {
+        "values": [
+          90
+        ]
+      }
+    },
+    {
+      "action_value_id": "hala_duration",
+      "action_value": {
+        "values": [
+          30
+        ]
+      }
+    },
+    {
+      "action_value_id": "hala_radius",
+      "action_value": {
+        "values": [
+          22000
+        ]
+      }
+    },
+    {
+      "action_value_id": "hala_speed_debuff",
+      "action_value": {
+        "values": [
+          -0.4
+        ]
+      }
+    },
+    {
+      "action_value_id": "hala_wpn_cd_debuff",
+      "action_value": {
+        "values": [
+          0.35
+        ]
+      }
+    },
+    {
+      "action_value_id": "hala_min_targets",
+      "action_value": {
+        "values": [
+          2
+        ]
+      }
+    },
+    {
+      "action_value_id": "sgr86_respite_time",
+      "action_value": {
+        "values": [
+          10
+        ]
+      }
+    },
+    {
+      "action_value_id": "sgr86_hala_restore",
+      "action_value": {
+        "values": [
+          350
+        ]
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "hala_speed_mod",
+      "buff_unit_modifier": {
+        "modifier_type": "max_linear_speed",
+        "value_behavior": "scalar",
+        "value_id": "hala_speed_debuff"
+      }
+    }
+  ],
+  "buff_weapon_modifiers": [
+    {
+      "buff_weapon_modifier_id": "hala_wpn_cd_mod",
+      "buff_weapon_modifier": {
+        "modifier_type": "cooldown_duration",
+        "value_behavior": "scalar",
+        "value_id": "hala_wpn_cd_debuff"
+      }
+    }
+  ]
+}

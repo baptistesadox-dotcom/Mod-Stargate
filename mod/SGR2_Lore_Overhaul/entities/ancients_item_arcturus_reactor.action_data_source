@@ -1,0 +1,89 @@
+{
+    "version": 0,
+    "action_values": [
+        {
+            "action_value_id": "arcturus_antimatter_cost",
+            "action_value": {
+                "values": [
+                    120
+                ]
+            }
+        },
+        {
+            "action_value_id": "arcturus_cooldown",
+            "action_value": {
+                "values": [
+                    75
+                ]
+            }
+        },
+        {
+            "action_value_id": "arcturus_duration",
+            "action_value": {
+                "values": [
+                    18
+                ]
+            }
+        },
+        {
+            "action_value_id": "arcturus_weapon_damage_bonus",
+            "action_value": {
+                "values": [
+                    0.4
+                ]
+            }
+        },
+        {
+            "action_value_id": "arcturus_ability_cd_bonus",
+            "action_value": {
+                "values": [
+                    -0.25
+                ]
+            }
+        },
+        {
+            "action_value_id": "arcturus_shield_regen_penalty",
+            "action_value": {
+                "values": [
+                    -1
+                ]
+            }
+        },
+        {
+            "action_value_id": "arcturus_am_drain_value",
+            "action_value": {
+                "values": [
+                    250
+                ]
+            }
+        }
+    ],
+    "buff_weapon_modifiers": [
+        {
+            "buff_weapon_modifier_id": "arcturus_weapon_dmg_mod",
+            "buff_weapon_modifier": {
+                "modifier_type": "damage",
+                "value_behavior": "scalar",
+                "value_id": "arcturus_weapon_damage_bonus"
+            }
+        }
+    ],
+    "buff_unit_modifiers": [
+        {
+            "buff_unit_modifier_id": "arcturus_ability_cd_mod",
+            "buff_unit_modifier": {
+                "modifier_type": "ability_cooldown_duration",
+                "value_behavior": "scalar",
+                "value_id": "arcturus_ability_cd_bonus"
+            }
+        },
+        {
+            "buff_unit_modifier_id": "arcturus_shield_regen_mod",
+            "buff_unit_modifier": {
+                "modifier_type": "shield_point_restore_rate",
+                "value_behavior": "scalar",
+                "value_id": "arcturus_shield_regen_penalty"
+            }
+        }
+    ]
+}

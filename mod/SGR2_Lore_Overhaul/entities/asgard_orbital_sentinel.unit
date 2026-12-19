@@ -1,0 +1,1549 @@
+{
+    "version": 0,
+    "spatial": {
+        "radius": 1106.6427,
+        "box": {
+            "center": [
+                0,
+                -0.002563,
+                0
+            ],
+            "extents": [
+                984.03009,
+                1088.732422,
+                984.03009
+            ]
+        },
+        "can_be_displaced_on_collision": false
+    },
+    "physics": {
+        "can_move_angular": true,
+        "max_angular_speed": 2,
+        "death_angular_speed_range": [
+            5,
+            10
+        ]
+    },
+    "attack": {
+        "attack_pattern": {
+            "type": "immobile"
+        }
+    },
+    "ai": {
+        "attack_target_type_groups": [
+            "heavy_capital",
+            "defense"
+        ],
+        "attack_target_type_groups_to_ignore": [
+            "torpedo_strikecraft_corvette"
+        ],
+        "attack_target_type_groups_matching_weapon": "asgard_orbital_sentinel_ion",
+        "auto_follow_target_priority": 1
+    },
+    "ai_attack_target": {
+        "attack_priority": 50,
+        "is_always_a_threat": true,
+        "attack_target_type": "defense"
+    },
+    "user_interface": {
+        "pip_type": "frigate",
+        "can_ever_be_selected": true,
+        "selection_priority": 100,
+        "has_sub_selection_grouping": true,
+        "selection_group_unit_type": "military_structure",
+        "can_rotate": true,
+        "can_attack": true,
+        "can_show_max_weapon_range_in_tactical_view": true
+    },
+    "structure": {
+        "slot_type": "military",
+        "slots_required": 10,
+        "roles": [
+            "defense"
+        ],
+        "build_group_id": "military"
+    },
+    "weapons": {
+        "weapons": [
+            {
+                "weapon": "asgard_orbital_sentinel_ion",
+                "mesh_point": "weapon.ion_0",
+                "weapon_position": [
+                    -621.140442,
+                    94.822639,
+                    638.791809
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -621.140442,
+                        94.822639,
+                        638.791809
+                    ]
+                ],
+                "forward": [
+                    -0.707107,
+                    0,
+                    0.707107
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -30,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_ion",
+                "mesh_point": "weapon.ion_1",
+                "weapon_position": [
+                    -638.791809,
+                    94.822632,
+                    -621.140442
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -638.791809,
+                        94.822632,
+                        -621.140442
+                    ]
+                ],
+                "forward": [
+                    -0.707107,
+                    0,
+                    -0.707107
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -30,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_ion",
+                "mesh_point": "weapon.ion_2",
+                "weapon_position": [
+                    621.140442,
+                    94.822624,
+                    -638.791809
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        621.140442,
+                        94.822624,
+                        -638.791809
+                    ]
+                ],
+                "forward": [
+                    0.707107,
+                    0,
+                    -0.707107
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -30,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_ion",
+                "mesh_point": "weapon.ion_3",
+                "weapon_position": [
+                    638.791809,
+                    94.822617,
+                    621.140442
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        638.791809,
+                        94.822617,
+                        621.140442
+                    ]
+                ],
+                "forward": [
+                    0.707107,
+                    0,
+                    0.707107
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -30,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_ion",
+                "mesh_point": "weapon.ion_4",
+                "weapon_position": [
+                    -627.703796,
+                    -168.151001,
+                    306.474701
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -627.703796,
+                        -168.151001,
+                        306.474701
+                    ]
+                ],
+                "forward": [
+                    -0.906308,
+                    0,
+                    0.422618
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -30,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_ion",
+                "mesh_point": "weapon.ion_5",
+                "weapon_position": [
+                    48.437012,
+                    -168.150925,
+                    -696.844727
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        48.437012,
+                        -168.150925,
+                        -696.844727
+                    ]
+                ],
+                "forward": [
+                    0.087156,
+                    0,
+                    -0.996195
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -30,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_ion",
+                "mesh_point": "weapon.ion_6",
+                "weapon_position": [
+                    579.266663,
+                    -168.151077,
+                    390.370117
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        579.266663,
+                        -168.151077,
+                        390.370117
+                    ]
+                ],
+                "forward": [
+                    0.819152,
+                    0,
+                    0.573577
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -30,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_laser",
+                "mesh_point": "weapon.laser_00",
+                "weapon_position": [
+                    -370.024811,
+                    108.351845,
+                    793.564819
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -365.860474,
+                        108.351845,
+                        795.506653
+                    ],
+                    [
+                        -374.189148,
+                        108.351845,
+                        791.622925
+                    ]
+                ],
+                "forward": [
+                    -0.422618,
+                    0,
+                    0.906308
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_laser",
+                "mesh_point": "weapon.laser_01",
+                "weapon_position": [
+                    -793.549133,
+                    108.351845,
+                    370.058441
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -791.6073,
+                        108.351845,
+                        374.222748
+                    ],
+                    [
+                        -795.490967,
+                        108.351845,
+                        365.894135
+                    ]
+                ],
+                "forward": [
+                    -0.906308,
+                    0,
+                    0.422618
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_laser",
+                "mesh_point": "weapon.laser_02",
+                "weapon_position": [
+                    -793.564819,
+                    108.351837,
+                    -370.024994
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -795.506714,
+                        108.351837,
+                        -365.860657
+                    ],
+                    [
+                        -791.622986,
+                        108.351837,
+                        -374.189331
+                    ]
+                ],
+                "forward": [
+                    -0.906308,
+                    0,
+                    -0.422618
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_laser",
+                "mesh_point": "weapon.laser_03",
+                "weapon_position": [
+                    -370.058411,
+                    108.351837,
+                    -793.549133
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -374.222717,
+                        108.351837,
+                        -791.6073
+                    ],
+                    [
+                        -365.894104,
+                        108.351837,
+                        -795.490967
+                    ]
+                ],
+                "forward": [
+                    -0.422618,
+                    0,
+                    -0.906308
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_laser",
+                "mesh_point": "weapon.laser_04",
+                "weapon_position": [
+                    370.025055,
+                    108.35183,
+                    -793.564819
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        365.860718,
+                        108.35183,
+                        -795.506714
+                    ],
+                    [
+                        374.189392,
+                        108.35183,
+                        -791.622986
+                    ]
+                ],
+                "forward": [
+                    0.422618,
+                    0,
+                    -0.906308
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_laser",
+                "mesh_point": "weapon.laser_05",
+                "weapon_position": [
+                    793.549133,
+                    108.35183,
+                    -370.05838
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        791.607361,
+                        108.35183,
+                        -374.222687
+                    ],
+                    [
+                        795.490906,
+                        108.35183,
+                        -365.894073
+                    ]
+                ],
+                "forward": [
+                    0.906308,
+                    0,
+                    -0.422618
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_laser",
+                "mesh_point": "weapon.laser_06",
+                "weapon_position": [
+                    793.564819,
+                    108.351822,
+                    370.025055
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        795.506714,
+                        108.351822,
+                        365.860718
+                    ],
+                    [
+                        791.622986,
+                        108.351822,
+                        374.189392
+                    ]
+                ],
+                "forward": [
+                    0.906308,
+                    0,
+                    0.422618
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_laser",
+                "mesh_point": "weapon.laser_07",
+                "weapon_position": [
+                    370.05835,
+                    108.351822,
+                    793.549194
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        374.222656,
+                        108.351822,
+                        791.607422
+                    ],
+                    [
+                        365.894043,
+                        108.351822,
+                        795.490967
+                    ]
+                ],
+                "forward": [
+                    0.422618,
+                    0,
+                    0.906308
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_laser",
+                "mesh_point": "weapon.laser_08",
+                "weapon_position": [
+                    -437.481201,
+                    -181.844757,
+                    521.398682
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -433.961365,
+                        -181.844757,
+                        524.352173
+                    ],
+                    [
+                        -441.001068,
+                        -181.844757,
+                        518.44519
+                    ]
+                ],
+                "forward": [
+                    -0.642788,
+                    0,
+                    0.766044
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_laser",
+                "mesh_point": "weapon.laser_09",
+                "weapon_position": [
+                    -678.030518,
+                    -181.844757,
+                    59.338608
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -677.630005,
+                        -181.844757,
+                        63.915924
+                    ],
+                    [
+                        -678.430969,
+                        -181.844757,
+                        54.761288
+                    ]
+                ],
+                "forward": [
+                    -0.996195,
+                    0,
+                    0.087156
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_laser",
+                "mesh_point": "weapon.laser_10",
+                "weapon_position": [
+                    -232.803802,
+                    -181.844635,
+                    -639.569336
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -237.121536,
+                        -181.844635,
+                        -637.997803
+                    ],
+                    [
+                        -228.486084,
+                        -181.844635,
+                        -641.140869
+                    ]
+                ],
+                "forward": [
+                    -0.34202,
+                    0,
+                    -0.939693
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_laser",
+                "mesh_point": "weapon.laser_11",
+                "weapon_position": [
+                    287.626495,
+                    -181.844696,
+                    -616.860962
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        283.462158,
+                        -181.844696,
+                        -618.802734
+                    ],
+                    [
+                        291.790833,
+                        -181.844696,
+                        -614.919128
+                    ]
+                ],
+                "forward": [
+                    0.422618,
+                    0,
+                    -0.906308
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_laser",
+                "mesh_point": "weapon.laser_12",
+                "weapon_position": [
+                    670.285156,
+                    -181.844818,
+                    118.170654
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        671.083008,
+                        -181.844818,
+                        113.64563
+                    ],
+                    [
+                        669.487244,
+                        -181.844818,
+                        122.695679
+                    ]
+                ],
+                "forward": [
+                    0.984808,
+                    0,
+                    0.173648
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_laser",
+                "mesh_point": "weapon.laser_13",
+                "weapon_position": [
+                    390.4039,
+                    -181.844849,
+                    557.522339
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        394.167725,
+                        -181.844849,
+                        554.886841
+                    ],
+                    [
+                        386.640076,
+                        -181.844849,
+                        560.157776
+                    ]
+                ],
+                "forward": [
+                    0.573576,
+                    0,
+                    0.819152
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_pulse_pd",
+                "mesh_point": "weapon.pulse_pd_00",
+                "weapon_position": [
+                    -0.000117,
+                    38.267838,
+                    984.03009
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -0.000117,
+                        38.267838,
+                        984.03009
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_pulse_pd",
+                "mesh_point": "weapon.pulse_pd_01",
+                "weapon_position": [
+                    -0.000117,
+                    -38.267838,
+                    984.03009
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -0.000117,
+                        -38.267838,
+                        984.03009
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_pulse_pd",
+                "mesh_point": "weapon.pulse_pd_02",
+                "weapon_position": [
+                    -695.814331,
+                    38.267838,
+                    695.814331
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -695.814331,
+                        38.267838,
+                        695.814331
+                    ]
+                ],
+                "forward": [
+                    -0.707107,
+                    0,
+                    0.707107
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_pulse_pd",
+                "mesh_point": "weapon.pulse_pd_03",
+                "weapon_position": [
+                    -695.814331,
+                    -38.267838,
+                    695.814331
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -695.814331,
+                        -38.267838,
+                        695.814331
+                    ]
+                ],
+                "forward": [
+                    -0.707107,
+                    0,
+                    0.707107
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_pulse_pd",
+                "mesh_point": "weapon.pulse_pd_04",
+                "weapon_position": [
+                    -984.030029,
+                    38.267838,
+                    0
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -984.030029,
+                        38.267838,
+                        0
+                    ]
+                ],
+                "forward": [
+                    -1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_pulse_pd",
+                "mesh_point": "weapon.pulse_pd_05",
+                "weapon_position": [
+                    -984.030029,
+                    -38.267838,
+                    0
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -984.030029,
+                        -38.267838,
+                        0
+                    ]
+                ],
+                "forward": [
+                    -1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_pulse_pd",
+                "mesh_point": "weapon.pulse_pd_06",
+                "weapon_position": [
+                    -695.81427,
+                    38.267838,
+                    -695.81427
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -695.81427,
+                        38.267838,
+                        -695.81427
+                    ]
+                ],
+                "forward": [
+                    -0.707107,
+                    0,
+                    -0.707107
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_pulse_pd",
+                "mesh_point": "weapon.pulse_pd_07",
+                "weapon_position": [
+                    -695.81427,
+                    -38.267838,
+                    -695.81427
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -695.81427,
+                        -38.267838,
+                        -695.81427
+                    ]
+                ],
+                "forward": [
+                    -0.707107,
+                    0,
+                    -0.707107
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_pulse_pd",
+                "mesh_point": "weapon.pulse_pd_08",
+                "weapon_position": [
+                    0,
+                    38.267838,
+                    -984.029968
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        0,
+                        38.267838,
+                        -984.029968
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    -1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_pulse_pd",
+                "mesh_point": "weapon.pulse_pd_09",
+                "weapon_position": [
+                    0,
+                    -38.267838,
+                    -984.029968
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        0,
+                        -38.267838,
+                        -984.029968
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    -1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_pulse_pd",
+                "mesh_point": "weapon.pulse_pd_10",
+                "weapon_position": [
+                    695.81427,
+                    38.267838,
+                    -695.81427
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        695.81427,
+                        38.267838,
+                        -695.81427
+                    ]
+                ],
+                "forward": [
+                    0.707107,
+                    0,
+                    -0.707107
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_pulse_pd",
+                "mesh_point": "weapon.pulse_pd_11",
+                "weapon_position": [
+                    695.81427,
+                    -38.267838,
+                    -695.81427
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        695.81427,
+                        -38.267838,
+                        -695.81427
+                    ]
+                ],
+                "forward": [
+                    0.707107,
+                    0,
+                    -0.707107
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_pulse_pd",
+                "mesh_point": "weapon.pulse_pd_12",
+                "weapon_position": [
+                    984.029968,
+                    38.267838,
+                    0
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        984.029968,
+                        38.267838,
+                        0
+                    ]
+                ],
+                "forward": [
+                    1,
+                    0,
+                    0.000001
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_pulse_pd",
+                "mesh_point": "weapon.pulse_pd_13",
+                "weapon_position": [
+                    984.029968,
+                    -38.267838,
+                    0
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        984.029968,
+                        -38.267838,
+                        0
+                    ]
+                ],
+                "forward": [
+                    1,
+                    0,
+                    0.000001
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_pulse_pd",
+                "mesh_point": "weapon.pulse_pd_14",
+                "weapon_position": [
+                    695.81427,
+                    38.267838,
+                    695.81427
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        695.81427,
+                        38.267838,
+                        695.81427
+                    ]
+                ],
+                "forward": [
+                    0.707106,
+                    0,
+                    0.707107
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "asgard_orbital_sentinel_pulse_pd",
+                "mesh_point": "weapon.pulse_pd_15",
+                "weapon_position": [
+                    695.81427,
+                    -38.267838,
+                    695.81427
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        695.81427,
+                        -38.267838,
+                        695.81427
+                    ]
+                ],
+                "forward": [
+                    0.707106,
+                    0,
+                    0.707107
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            }
+        ],
+        "max_range_weapon_index": 0
+    },
+    "formation": {
+        "leader_priority": 3,
+        "offsets_per_formation_type": {
+            "ships_and_structures": {
+                "rank": 4,
+                "group": 5
+            }
+        }
+    },
+    "spawn_debris": {
+        "spawn_debris_time": 1,
+        "generic_group_name": "advent",
+        "generic_counts": {
+            "small_debris": [
+                10,
+                12
+            ],
+            "large_debris": [
+                1,
+                2
+            ]
+        }
+    },
+    "health": {
+        "release_time_after_death": 60,
+        "can_collide_duration_after_death": 3.8,
+        "durability": 750,
+        "levels": [
+            {
+                "max_hull_points": 2000,
+                "hull_point_restore_rate": 9,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 1,
+                "max_armor_points": 2000,
+                "armor_point_restore_rate": 12,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 100,
+                "max_shield_points": 20000,
+                "shield_point_restore_rate": 20,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_point_restore_scalar_after_damage_taken": 0.25,
+                "shield_burst_restore": {
+                    "cooldown_duration": 60,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 1800
+            }
+        ]
+    },
+    "corruption": {
+        "max_corruption": 6000,
+        "corruption_decay_rate": 35,
+        "corruption_decay_delay_duration_after_gain": 60,
+        "corruption_thresholds": [
+            0.1,
+            0.5,
+            0.9
+        ],
+        "show_main_view_icon_alert_fill": true
+    },
+    "build": {
+        "build_time": 180,
+        "price": {
+            "credits": 2000,
+            "metal": 500,
+            "crystal": 500
+        },
+        "exotic_price": [
+            {
+                "exotic_type": "defense",
+                "count": 2
+            }
+        ],
+        "prerequisites": [
+            [
+                "asgard_research_unlock_orbital_sentinel"
+            ]
+        ],
+        "build_kind": "structure",
+        "build_radius": 1391.628662,
+        "build_group_id": "structure"
+    },
+    "items": {
+        "levels": [
+            {
+                "max_ship_component_count": 2
+            }
+        ],
+        "requires_ship_component_shop_to_purchase_items": false
+    },
+    "item_builds": [
+        {
+            "weight": 10,
+            "build_group": [
+                "asgard_item_additional_shield_emitters"
+            ]
+        },
+        {
+            "weight": 8,
+            "build_group": [
+                "asgard_item_emergency_armor",
+                "asgard_item_missile_usurpation",
+                "asgard_item_shield_elasticizer",
+                "asgard_item_ion_disruptor"
+            ]
+        },
+        {
+            "weight": 5,
+            "build_group": [
+                "asgard_item_energy_booster",
+                "asgard_item_laser_optics"
+            ]
+        },
+        {
+            "weight": 4,
+            "build_group": [
+                "asgard_item_energy_dissipator"
+            ]
+        }
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "min_detection_level",
+            "value_behavior": "additive",
+            "value": 1
+        }
+    ],
+    "target_filter_unit_type": "structure",
+    "tags": [
+        "structure",
+        "mem_structure_limited",
+        "mem_advanced_station"
+    ],
+    "virtual_supply_cost": 125,
+    "abilities": [
+        {
+            "abilities": [
+                "asgard_orbital_sentinel_planetary_shield_array",
+                "sgr_ability_hyperspace_jamming"
+            ]
+        }
+    ],
+    "skin_groups": [
+        {
+            "skins": [
+                "asgard_orbital_sentinel"
+            ]
+        }
+    ],
+    "action_effect_size": "large_unit"
+}

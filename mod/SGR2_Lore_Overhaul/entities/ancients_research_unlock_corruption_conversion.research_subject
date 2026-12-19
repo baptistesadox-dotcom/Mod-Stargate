@@ -1,0 +1,84 @@
+{
+    "version": 0,
+    "required_product": "dlc_Herald",
+    "domain": "military",
+    "tier": 3,
+    "field": "military_armament",
+    "field_coord": [
+        7,
+        0
+    ],
+    "research_time": 610,
+    "price": {
+        "credits": 1750,
+        "metal": 325,
+        "crystal": 550
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "offense",
+            "count": 1
+        },
+        {
+            "exotic_type": "defense",
+            "count": 1
+        },
+        {
+            "exotic_type": "ultimate",
+            "count": 1
+        }
+    ],
+    "buff_providers": [
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "capital_ship",
+                    "corvette",
+                    "cruiser",
+                    "frigate",
+                    "starbase",
+                    "structure",
+                    "super_capital_ship",
+                    "titan"
+                ],
+                "ownerships": [
+                    "self"
+                ]
+            },
+            "action_data_source": "ancients_research_unlock_corruption_conversion",
+            "buff": "ancients_research_unlock_corruption_conversion_on_unit"
+        },
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "capital_ship",
+                    "corvette",
+                    "cruiser",
+                    "frigate",
+                    "starbase",
+                    "structure",
+                    "super_capital_ship",
+                    "titan"
+                ],
+                "ownerships": [
+                    "self"
+                ],
+                "constraints": [
+                    {
+                        "constraint_type": "has_weapon",
+                        "tag": "mem_drone"
+                    }
+                ]
+            },
+            "action_data_source": "ancients_research_unlock_corruption_conversion_drones",
+            "buff": "ancients_research_unlock_corruption_conversion_drones_on_unit"
+        }
+    ],
+    "name": "ancients_research_unlock_corruption_conversion_name",
+    "name_uppercase": "ancients_research_unlock_corruption_conversion_uppercase",
+    "description": "ancients_research_unlock_corruption_conversion_description",
+    "hud_icon": "dlc3_herald_corruptor_cruiser_purge_corruption_ability_hud_icon",
+    "tooltip_picture": "dlc3_herald_corruptor_cruiser_purge_corruption_ability_tooltip_picture"
+}

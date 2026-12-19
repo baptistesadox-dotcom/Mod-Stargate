@@ -1,0 +1,41 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "ori_fighter_hud_icon",
+    "tooltip_icon": "ori_fighter_hud_icon",
+    "tooltip_picture": "ori_orbital_hangar_defense_tooltip_picture",
+    "name": "ori_sb_hangar_name",
+    "description": "ori_sb_hangar_description",
+    "build_time": 50,
+    "price": {
+        "credits": 1150,
+        "metal": 280,
+        "crystal": 300
+    },
+    "max_count_on_unit": 1,
+    "build_group_id": "offense",
+    "required_unit_tags": [
+        "starbase"
+    ],
+    "build_prerequisites": [
+        [
+            "ori_research_fighters_ori_1"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_squadron_capacity",
+            "value_behavior": "additive",
+            "values": [
+                6
+            ]
+        },
+        {
+            "modifier_type": "strikecraft_build_time",
+            "value_behavior": "scalar",
+            "values": [
+                -0.3
+            ]
+        }
+    ]
+}

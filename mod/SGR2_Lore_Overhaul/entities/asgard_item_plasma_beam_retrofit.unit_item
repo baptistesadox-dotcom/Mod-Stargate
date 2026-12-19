@@ -1,0 +1,37 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "advent_upgrade_beam_weapon_damage_1_research_subject_hud_icon",
+    "tooltip_icon": "advent_upgrade_beam_weapon_damage_1_research_subject_hud_icon",
+    "tooltip_picture": "advent_upgrade_beam_weapon_damage_1_research_subject_tooltip_picture",
+    "name": "asgard_item_plasma_beam_retrofit_name",
+    "description": "asgard_item_plasma_beam_retrofit_description",
+    "build_time": 50,
+    "price": {
+        "credits": 2200,
+        "metal": 350,
+        "crystal": 550
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "offense",
+            "count": 2
+        },
+        {
+            "exotic_type": "utility",
+            "count": 1
+        }
+    ],
+    "required_unit_tags": [
+        "capital_ship",
+        "titan"
+    ],
+    "build_prerequisites": [
+        [
+            "asgard_research_unlock_weapon_beam"
+        ]
+    ],
+    "max_count_on_unit": 1,
+    "build_group_id": "offense",
+    "ability": "asgard_item_plasma_beam_retrofit"
+}

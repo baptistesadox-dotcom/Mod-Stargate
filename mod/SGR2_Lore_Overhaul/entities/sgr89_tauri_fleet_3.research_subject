@@ -1,0 +1,62 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 3,
+    "field": "military_engineering",
+    "field_coord": [
+        7,
+        0
+    ],
+    "research_time": 420,
+    "price": {
+        "credits": 1660,
+        "metal": 320,
+        "crystal": 450
+    },
+    "prerequisites": [
+        [
+            "sgr89_tauri_fleet_2",
+            "tauri_research_era2_bc304_program",
+            "tauri_research_asgard_beaming"
+        ]
+    ],
+    "name": "sgr89_tauri_fleet_3_name",
+    "name_uppercase": "sgr89_tauri_fleet_3_uppercase",
+    "description": "sgr89_tauri_fleet_3_description",
+    "hud_icon": "trader_unstoppable_phase_jump_research_subject_hud_icon",
+    "tooltip_picture": "trader_unstoppable_phase_jump_research_subject_tooltip_picture",
+    "buff_providers": [
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "capital_ship"
+                ],
+                "ownerships": [
+                    "self"
+                ],
+                "constraints": [
+                    {
+                        "constraint_type": "composite_or",
+                        "constraints": [
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "tauri_bc304_daedalus"
+                            },
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "tauri_bc304_apollo"
+                            },
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "tauri_bc304_odyssey"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "action_data_source": "sgr89_tauri_fleet_3_effect",
+            "buff": "sgr89_tauri_fleet_3_effect"
+        }
+    ]
+}

@@ -1,0 +1,56 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 3,
+    "field": "military_mobilization",
+    "field_coord": [
+        7,
+        2
+    ],
+    "research_time": 430,
+    "price": {
+        "credits": 2300,
+        "metal": 560,
+        "crystal": 680
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "offense",
+            "count": 2
+        }
+    ],
+    "prerequisites": [
+        [
+            "asurans_research_unlock_starbase_gaia"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "spell_power",
+            "value_behavior": "additive",
+            "value": 25
+        }
+    ],
+    "weapon_modifiers": [
+        {
+            "modifier_type": "damage",
+            "value_behavior": "scalar",
+            "value": 0.07,
+            "tags": [
+                "beam",
+                "mem_drone"
+            ]
+        },
+        {
+            "modifier_type": "damage",
+            "value_behavior": "scalar",
+            "value": 0.4,
+            "weapon_type": "planet_bombing"
+        }
+    ],
+    "name": "asurans_research_directive_oberoth_name",
+    "name_uppercase": "asurans_research_directive_oberoth_name_uppercase",
+    "description": "asurans_research_directive_oberoth_description",
+    "hud_icon": "sgr_sgf_asurans_research_directive_oberoth_hud_icon",
+    "tooltip_picture": "sgr_sgf_asurans_research_directive_oberoth_tooltip_picture"
+}

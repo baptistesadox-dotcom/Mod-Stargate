@@ -1,0 +1,76 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 3,
+    "field": "military_armament",
+    "field_coord": [
+        6,
+        4
+    ],
+    "research_time": 280,
+    "price": {
+        "credits": 1700,
+        "metal": 300,
+        "crystal": 500
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "offense",
+            "count": 1
+        },
+        {
+            "exotic_type": "utility",
+            "count": 1
+        }
+    ],
+    "buff_providers": [
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "capital_ship",
+                    "cruiser"
+                ],
+                "ownerships": [
+                    "self"
+                ],
+                "constraints": [
+                    {
+                        "constraint_type": "composite_or",
+                        "constraints": [
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "goauld_capital_apophis"
+                            },
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "goauld_capital_sokar"
+                            },
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "goauld_cruiser_jantak"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "extra_level_prerequisites": [
+                [
+                    [
+                        "goauld_research_upgrade_plasma_bomb_demolition_1"
+                    ]
+                ]
+            ],
+            "action_data_source": "goauld_ability_plasma_bomb_demolition",
+            "buff": "goauld_ability_plasma_bomb_demolition"
+        }
+    ],
+    "name": "goauld_research_upgrade_plasma_bomb_demolition_0_name",
+    "name_uppercase": "goauld_research_upgrade_plasma_bomb_demolition_0_uppercase",
+    "description": "goauld_research_upgrade_plasma_bomb_demolition_0_description",
+    "hud_icon": "goauld_research_upgrade_plasma_bomb_demolition_0_hud_icon",
+    "tooltip_picture": "goauld_research_upgrade_plasma_bomb_demolition_0_tooltip_picture",
+    "extra_text_filter_strings": [
+        "research_text_filter_plasma"
+    ]
+}

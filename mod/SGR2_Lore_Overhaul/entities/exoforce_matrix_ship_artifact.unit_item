@@ -1,0 +1,30 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "is_artifact": true,
+    "is_finite": true,
+    "hud_icon": "ancients_item_neural_interface_chair_hud_icon",
+    "tooltip_picture": "ancients_item_neural_interface_chair_tooltip_picture",
+    "tooltip_icon": "ancients_item_neural_interface_chair_hud_icon",
+    "name": "sgr_artifact.mind_interface.name",
+    "description": "sgr_artifact.mind_interface.desc",
+    "required_unit_tags": [
+        "capital_ship",
+        "super_capital_ship",
+        "titan"
+    ],
+    "max_count_on_unit": 1,
+    "build_group_id": "utility",
+    "unit_modifiers": [
+    {
+        "modifier_type": "ability_cooldown_duration",
+        "value_behavior": "scalar",
+        "values": [-0.5]
+    },
+    {
+        "modifier_type": "max_antimatter",
+        "value_behavior": "scalar",
+        "values": [1.0]
+    }],
+    "item_ai_valuation": 7500.0
+}

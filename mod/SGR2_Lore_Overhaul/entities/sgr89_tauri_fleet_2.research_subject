@@ -1,0 +1,57 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 2,
+    "field": "military_engineering",
+    "field_coord": [
+        5,
+        0
+    ],
+    "research_time": 260,
+    "price": {
+        "credits": 950,
+        "metal": 190,
+        "crystal": 260
+    },
+    "prerequisites": [
+        [
+            "tauri_research_era1_trinium_railguns"
+        ]
+    ],
+    "name": "sgr89_tauri_fleet_2_name",
+    "name_uppercase": "sgr89_tauri_fleet_2_uppercase",
+    "description": "sgr89_tauri_fleet_2_description",
+    "hud_icon": "trader_unstoppable_phase_jump_research_subject_hud_icon",
+    "tooltip_picture": "trader_unstoppable_phase_jump_research_subject_tooltip_picture",
+    "buff_providers": [
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "capital_ship",
+                    "frigate"
+                ],
+                "ownerships": [
+                    "self"
+                ],
+                "constraints": [
+                    {
+                        "constraint_type": "composite_or",
+                        "constraints": [
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "tauri_x303_prometheus"
+                            },
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "tauri_frigate_morpheus"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "action_data_source": "sgr89_tauri_fleet_2_effect",
+            "buff": "sgr89_tauri_fleet_2_effect"
+        }
+    ]
+}

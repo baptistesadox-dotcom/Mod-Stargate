@@ -1,0 +1,44 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 2,
+    "field": "civilian_industry",
+    "field_coord": [
+        4,
+        1
+    ],
+    "research_time": 300,
+    "price": {
+        "credits": 1350,
+        "metal": 220,
+        "crystal": 380
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "economic",
+            "count": 1
+        }
+    ],
+    "prerequisites": [
+        [
+            "ori_research_unlock_trade_port"
+        ]
+    ],
+    "planet_modifiers": [
+        {
+            "modifier_type": "commerce_track_credit_income_rate",
+            "value_behavior": "scalar",
+            "value": 0.25
+        },
+        {
+            "modifier_type": "mining_track_crystal_income_rate",
+            "value_behavior": "scalar",
+            "value": 0.22
+        }
+    ],
+    "name": "ori_research_prior_tithe_name",
+    "name_uppercase": "ori_research_prior_tithe_name_uppercase",
+    "description": "ori_research_prior_tithe_description",
+    "hud_icon": "trader_trade_port_income_rate_0_research_subject_hud_icon",
+    "tooltip_picture": "trader_trade_port_income_rate_0_research_subject_tooltip_picture"
+}

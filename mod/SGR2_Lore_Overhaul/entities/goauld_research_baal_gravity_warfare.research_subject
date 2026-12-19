@@ -1,0 +1,100 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 4,
+    "field": "military_development",
+    "field_coord": [
+        8,
+        6
+    ],
+    "research_time": 420,
+    "price": {
+        "credits": 2600,
+        "metal": 500,
+        "crystal": 750
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "ultimate",
+            "count": 1
+        },
+        {
+            "exotic_type": "defense",
+            "count": 2
+        }
+    ],
+    "prerequisites": [
+        [
+            "goauld_research_baal_crystals",
+            "goauld_research_unlock_ability_jump_interference"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_hull_points",
+            "value_behavior": "scalar",
+            "value": 0.15
+        },
+        {
+            "modifier_type": "max_shield_points",
+            "value_behavior": "scalar",
+            "value": 0.15
+        },
+        {
+            "modifier_type": "hyperspace_speed",
+            "value_behavior": "scalar",
+            "value": 0.25
+        },
+        {
+            "modifier_type": "spell_power",
+            "value_behavior": "additive",
+            "value": 25
+        }
+    ],
+    "weapon_modifiers": [
+        {
+            "value_behavior": "scalar",
+            "modifier_type": "damage",
+            "value": 0.12,
+            "tags": [
+                "plasma"
+            ]
+        },
+        {
+            "value_behavior": "scalar",
+            "modifier_type": "range",
+            "value": 0.15,
+            "tags": [
+                "plasma"
+            ]
+        },
+        {
+            "value_behavior": "scalar",
+            "modifier_type": "damage",
+            "value": 0.25,
+            "tags": [
+                "mem_weapon_custom"
+            ]
+        },
+        {
+            "value_behavior": "scalar",
+            "modifier_type": "range",
+            "value": 0.15,
+            "tags": [
+                "mem_weapon_custom"
+            ]
+        }
+    ],
+    "planet_modifiers": [
+        {
+            "modifier_type": "culture_rate",
+            "value_behavior": "scalar",
+            "value": 0.2
+        }
+    ],
+    "name": "goauld_research_baal_gravity_warfare_name",
+    "name_uppercase": "goauld_research_baal_gravity_warfare_name_uppercase",
+    "description": "goauld_research_baal_gravity_warfare_description",
+    "hud_icon": "vasari_rebel_titan_gravity_pulse_ability_hud_icon",
+    "tooltip_picture": "goauld_titan_baal_tooltip_picture"
+}

@@ -1,0 +1,37 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 3,
+    "field": "military_mobilization",
+    "field_coord": [
+        7,
+        0
+    ],
+    "research_time": 385,
+    "price": {
+        "credits": 1980,
+        "metal": 420,
+        "crystal": 520
+    },
+    "unit_modifiers": [
+        {
+            "modifier_type": "hyperspace_charge_time",
+            "value_behavior": "scalar",
+            "value": -0.1,
+            "tags": [
+                "mem_superheavy_cruiser"
+            ]
+        }
+    ],
+    "prerequisites": [
+        [
+            "asurans_research_unlock_aurora",
+            "asurans_research_niam_treaty"
+        ]
+    ],
+    "name": "asurans_research_aurora_vanish_name",
+    "name_uppercase": "asurans_research_aurora_vanish_name_uppercase",
+    "description": "asurans_research_aurora_vanish_description",
+    "hud_icon": "sgr_sgf_tauri_research_midway_station_hud_icon",
+    "tooltip_picture": "sgr_sgf_tauri_research_midway_station_tooltip_picture"
+}

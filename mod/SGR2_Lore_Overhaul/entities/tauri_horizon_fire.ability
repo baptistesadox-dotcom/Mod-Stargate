@@ -1,0 +1,93 @@
+{
+    "version": 0,
+    "action_data_source": "tauri_horizon_fire",
+    "level_source": "research_prerequisites_per_level",
+    "level_prerequisites": [
+        []
+    ],
+    "active_actions": {
+        "cooldown_time": "ability_cooldown_time_value",
+        "stop_use_type": "on_spawned_buff_removed",
+        "actions": {
+            "actions": [
+                {
+                    "action_type": "use_unit_operators_on_single_unit",
+                    "destination_unit": {
+                        "unit_type": "current_spawner"
+                    },
+                    "operators": [
+                        {
+                            "operator_type": "apply_buff",
+                            "buff": "trader_orbital_cannon_on_self"
+                        }
+                    ]
+                }
+            ]
+        },
+        "targeting_type": "unit_targeted",
+        "targeting_ui": "pick_gravity_well",
+        "target_filters": [
+            "common_planet_bombing"
+        ],
+        "between_gravity_well_range": "range_value",
+        "move_alignment": {
+            "type": "yaw",
+            "angle": 0,
+            "allow_opposite_angle": false
+        },
+        "firing_angle": 2,
+        "auto_cast": {
+            "type": "pick_planet_within_gravity_well_distance",
+            "target_definitions": [
+                {
+                    "target_filter": "trader_orbital_cannon_auto_cast_high_priority_target_filter"
+                },
+                {
+                    "target_filter": "trader_orbital_cannon_auto_cast_low_priority_target_filter"
+                },
+                {
+                    "target_filter": "common_planet_bombing"
+                }
+            ],
+            "gravity_well_distance_range": "range_value"
+        },
+        "watched_buff": "trader_orbital_cannon_on_self"
+    },
+    "gui": {
+        "hud_icon": "tauri_orbital_horizon_cannon_hud_icon",
+        "name": "tauri_horizon_fire_ability_name",
+        "description": "tauri_horizon_fire_ability_description",
+        "targeting": {
+            "targeting_type": "between_gravity_well_range",
+            "values": {
+                "range": "range_value"
+            }
+        },
+        "tooltip_line_groups": [
+            {
+                "lines": [
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.planet_bombing_damage",
+                        "value_id": "planet_bombing_damage_value"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.duration",
+                        "value_id": "trader_orbital_cannon_disable_duration_value",
+                        "value_suffix": "seconds"
+                    }
+                ]
+            }
+        ]
+    },
+    "ability_positions": [
+        {
+            "position": [
+                0.000014,
+                0.000103,
+                240.376282
+            ]
+        }
+    ]
+}

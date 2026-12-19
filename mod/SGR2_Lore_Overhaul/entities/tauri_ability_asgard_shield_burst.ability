@@ -1,0 +1,97 @@
+{
+    "version": 0,
+    "action_data_source": "asgard_capital_oneill_emergency_burst_shield_restore_greater",
+    "level_source": "internal_level",
+    "min_required_unit_levels": [
+        0,
+        2,
+        4,
+        6,
+        8
+    ],
+    "active_actions": {
+        "cooldown_time": "cooldown_time_value",
+        "antimatter_cost": "antimatter_cost_value",
+        "actions": {
+            "actions": [
+                {
+                    "action_type": "use_unit_operators_on_single_unit",
+                    "destination_unit": {
+                        "unit_type": "current_spawner"
+                    },
+                    "operators": [
+                        {
+                            "operator_type": "repair_damage",
+                            "affect_type": "shields_only",
+                            "repair_value": "shield_restore_amount"
+                        }
+                    ]
+                }
+            ]
+        },
+        "auto_cast": {
+            "enabled_by_default_behavior": "always",
+            "caster_constraint": {
+                "constraint_type": "composite_or",
+                "constraints": [
+                    {
+                        "constraint_type": "unit_passes_unit_constraint",
+                        "unit": {
+                            "unit_type": "current_spawner"
+                        },
+                        "unit_constraint": {
+                            "constraint_type": "composite_and",
+                            "constraints": [
+                                {
+                                    "constraint_type": "weapon_has_target"
+                                },
+                                {
+                                    "constraint_type": "has_missing_shields",
+                                    "percentage_missing_threshold": 0.9
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "constraint_type": "unit_passes_unit_constraint",
+                        "unit": {
+                            "unit_type": "current_spawner"
+                        },
+                        "unit_constraint": {
+                            "constraint_type": "composite_and",
+                            "constraints": [
+                                {
+                                    "constraint_type": "composite_not",
+                                    "constraint": {
+                                        "constraint_type": "weapon_has_target"
+                                    }
+                                },
+                                {
+                                    "constraint_type": "has_missing_shields",
+                                    "percentage_missing_threshold": 0.2
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "gui": {
+        "hud_icon": "trader_support_capital_ship_energy_transfer_ability_hud_icon",
+        "name": "tauri_ability_asgard_shield_burst_name",
+        "description": "tauri_ability_asgard_shield_burst_description",
+        "tooltip_line_groups": [
+            {
+                "lines": [
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.shield_restore",
+                        "value_id": "shield_restore_amount",
+                        "value_color": "positive"
+                    }
+                ]
+            }
+        ]
+    }
+}

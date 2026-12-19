@@ -1,0 +1,241 @@
+{
+    "version": 0,
+    "spatial": {
+        "radius": 268.172058,
+        "box": {
+            "center": [
+                0,
+                26.573128,
+                21.072136
+            ],
+            "extents": [
+                240.021423,
+                83.809669,
+                246.890869
+            ]
+        },
+        "collision_rank": 1
+    },
+    "physics": {
+        "can_move_linear": true,
+        "max_linear_speed": 650,
+        "time_to_max_linear_speed": 8,
+        "arrival_tolerance_spatial_radius_scalar": 0.25,
+        "death_linear_speed_range": [
+            0.75,
+            1.25
+        ],
+        "can_move_angular": true,
+        "max_angular_speed": 24,
+        "time_to_max_angular_speed": 10,
+        "max_bank_angle": 35,
+        "death_angular_speed_range": [
+            3,
+            6
+        ],
+        "linear_acceleration_angle": 90,
+        "can_strafe_linear": true,
+        "strafe_max_linear_speed": 218.75,
+        "time_to_strafe_max_linear_speed": 12.5,
+        "strafe_max_linear_distance_spatial_radius_scalar": 8,
+        "strafe_start_angle": 0,
+        "strafe_stop_angle": 180,
+        "strafe_speed_start_angle": 10,
+        "strafe_max_start_turning_angle": 170
+    },
+    "hyperspace": {
+        "speed": 165000,
+        "speed_between_stars": 550000,
+        "charge_time": 9.5,
+        "charge_time_variance": 1,
+        "min_charge_angle": 10,
+        "max_charge_angle": 45
+    },
+    "move": {
+        "follow_distance": 417.358398
+    },
+    "attack": {
+        "attack_pattern": {
+            "type": "stop_and_fire"
+        }
+    },
+    "ai": {
+        "attack_target_type_groups": [
+            "heavy",
+            "antistructure",
+            "capital_supercapital",
+            "defense",
+            "carrier_support",
+            "light"
+        ],
+        "attack_target_type_groups_to_ignore": [
+            "torpedo_strikecraft"
+        ],
+        "attack_target_type_groups_matching_weapon": "goauld_cruiser_jantak_plasma_bomb",
+        "auto_follow_target_priority": 5,
+        "pursuit": {
+            "min_target_speed": 100,
+            "min_distance_to_target": 6000
+        },
+        "attack_target_type_range_scalar": 1.5
+    },
+    "ai_attack_target": {
+        "attack_priority": 50,
+        "is_always_a_threat": true,
+        "attack_target_type": "antiarmor"
+    },
+    "player_ai": {
+        "max_empire_owned_count_percentage": 0.25,
+        "max_count_to_fleet_supply_ratio": 120,
+        "attack_ship_weight_scalar": 1.5
+    },
+    "user_interface": {
+        "pip_type": "cruiser",
+        "can_ever_be_selected": true,
+        "selection_priority": 300,
+        "has_sub_selection_grouping": true,
+        "selection_group_unit_type": "combat_ship",
+        "can_move": true,
+        "can_rotate": true,
+        "can_attack": true,
+        "can_show_max_weapon_range_in_tactical_view": true,
+        "can_show_distance_to_plane_line": true
+    },
+    "weapons": {
+        "weapons": [
+            {
+                "weapon": "goauld_cruiser_jantak_plasma_bomb__goauld_cruiser_jantak",
+                "mesh_point": "weapon.plasma_bomb_0",
+                "weapon_position": [
+                    -0.000011,
+                    -5.602749,
+                    236.750229
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -53.52475,
+                        -5.60275,
+                        236.750229
+                    ],
+                    [
+                        53.524727,
+                        -5.602748,
+                        236.750229
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -15,
+                    "max_angle": 15
+                },
+                "pitch_arc": {
+                    "min_angle": -5,
+                    "max_angle": 5
+                }
+            }
+        ],
+        "max_range_weapon_index": 0
+    },
+    "formation": {
+        "leader_priority": 1,
+        "offsets_per_formation_type": {
+            "ships_and_structures": {
+                "rank": 3,
+                "group": 0
+            }
+        }
+    },
+    "health": {
+        "release_time_after_death": 60,
+        "can_collide_duration_after_death": 3.95,
+        "durability": 300,
+        "can_ever_be_resurrected": true,
+        "levels": [
+            {
+                "max_hull_points": 3700,
+                "hull_point_restore_rate": 2,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "max_armor_points": 925,
+                "armor_point_restore_rate": 3,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 60,
+                "max_shield_points": 2775,
+                "shield_point_restore_rate": 4,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 60,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 90
+            }
+        ]
+    },
+    "corruption": {
+        "max_corruption": 1000,
+        "corruption_decay_rate": 10,
+        "corruption_decay_delay_duration_after_gain": 60,
+        "corruption_thresholds": [
+            0.1,
+            0.5,
+            0.9
+        ],
+        "negative_corruption_buffs": [
+            "goauld_corruption_ship_penalty_mild",
+            "goauld_corruption_ship_penalty_moderate",
+            "goauld_corruption_ship_penalty_extreme"
+        ]
+    },
+    "antimatter": {
+        "max_antimatter": 150,
+        "antimatter_restore_rate": 0.5
+    },
+    "build": {
+        "build_time": 55,
+        "price": {
+            "credits": 900,
+            "metal": 175,
+            "crystal": 150
+        },
+        "prerequisites": [
+            [
+                "goauld_research_v7_osiris_horkesh"
+            ]
+        ],
+        "build_kind": "cruiser",
+        "supply_cost": 15,
+        "build_group_id": "cruiser"
+    },
+    "target_filter_unit_type": "cruiser",
+    "tags": [
+        "cruiser"
+    ],
+    "abilities": [
+        {
+            "abilities": [
+                "goauld_cruiser_jantak_ion_bolt"
+            ]
+        }
+    ],
+    "ship_roles": [
+        "anti_structure",
+        "attack_ship"
+    ],
+    "skin_groups": [
+        {
+            "skins": [
+                "goauld_cruiser_jantak"
+            ]
+        }
+    ],
+    "action_effect_size": "medium_unit",
+    "can_join_fleet": true
+}

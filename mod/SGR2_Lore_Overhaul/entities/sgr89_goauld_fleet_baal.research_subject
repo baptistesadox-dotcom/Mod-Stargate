@@ -1,0 +1,64 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 4,
+    "field": "military_engineering",
+    "field_coord": [
+        9,
+        6
+    ],
+    "research_time": 310,
+    "price": {
+        "credits": 2700,
+        "metal": 480,
+        "crystal": 735
+    },
+    "prerequisites": [
+        [
+            "sgr89_goauld_fleet_3",
+            "goauld_research_baal_crystals"
+        ]
+    ],
+    "name": "sgr89_goauld_fleet_baal_name",
+    "name_uppercase": "sgr89_goauld_fleet_baal_uppercase",
+    "description": "sgr89_goauld_fleet_baal_description",
+    "hud_icon": "goauld_item_control_crystal_purple_hud_icon",
+    "tooltip_picture": "goauld_item_control_crystal_purple_tooltip_picture",
+    "exotic_price": [
+        {
+            "exotic_type": "utility",
+            "count": 1
+        }
+    ],
+    "buff_providers": [
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "titan",
+                    "cruiser"
+                ],
+                "ownerships": [
+                    "self"
+                ],
+                "constraints": [
+                    {
+                        "constraint_type": "composite_or",
+                        "constraints": [
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "goauld_titan_baal"
+                            },
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "goauld_cruiser_hatak"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "action_data_source": "sgr89_goauld_fleet_baal_effect",
+            "buff": "sgr89_goauld_fleet_baal_effect"
+        }
+    ]
+}

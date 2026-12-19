@@ -1,0 +1,50 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 2,
+    "field": "civilian_imperialism",
+    "field_coord": [
+        4,
+        2
+    ],
+    "research_time": 180,
+    "price": {
+        "credits": 1200,
+        "metal": 200,
+        "crystal": 300
+    },
+    "prerequisites": [
+        [
+            "wraith_research_unlock_item_queen"
+        ]
+    ],
+    "planet_modifiers": [
+        {
+            "modifier_type": "culture_rate",
+            "value_behavior": "scalar",
+            "value": 0.06
+        },
+        {
+            "modifier_type": "max_allied_population_factor",
+            "value_behavior": "additive",
+            "value": 0.06
+        },
+        {
+            "modifier_type": "neutral_population_assimilation_rate",
+            "value_behavior": "scalar",
+            "value": 0.06
+        }
+    ],
+    "empire_modifiers": [
+        {
+            "value_behavior": "scalar",
+            "modifier_type": "influence_points_recharge_rate",
+            "value": 0.06
+        }
+    ],
+    "name": "wraith_research_upgrade_culture_rate_0_name",
+    "name_uppercase": "wraith_research_upgrade_culture_rate_0_name_uppercase",
+    "description": "wraith_research_upgrade_culture_rate_0_description",
+    "hud_icon": "vasari_loyalist_culture_rate_1_research_subject_hud_icon",
+    "tooltip_picture": "vasari_loyalist_culture_rate_1_research_subject_tooltip_picture"
+}

@@ -1,0 +1,30 @@
+{
+    "version": 0,
+    "active_duration": "ferv_dur",
+    "stacking_limit": {
+        "stacking_limit": "fixed_one",
+        "stacking_limit_met_behavior": "replace_existing_buff"
+    },
+    "stacking_ownership_type": "for_all_players",
+    "restart_other_stacked_buffs_when_started": true,
+    "weapon_modifiers": [
+        {
+            "buff_weapon_modifier_id": "ferv_w_cd"
+        }
+    ],
+    "gui": {
+        "hud_icon": "ori_cruiser_champion_hud_icon",
+        "name": "ori_ability_crusade_fervor_name",
+        "visibility_scope": "positive",
+        "tooltip_line_groups": [
+            {
+                "lines": [
+                    {
+                        "rendering_type": "buff_weapon_modifier",
+                        "weapon_modifier_id": "ferv_w_cd"
+                    }
+                ]
+            }
+        ]
+    }
+}

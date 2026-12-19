@@ -1,0 +1,230 @@
+{
+    "version": 0,
+    "spatial": {
+        "radius": 9.154312,
+        "box": {
+            "center": [
+                0,
+                1.300525,
+                1.138514
+            ],
+            "extents": [
+                5.263696,
+                3.718268,
+                8.008855
+            ]
+        },
+        "collision_rank": 1
+    },
+    "physics": {
+        "can_move_linear": true,
+        "max_linear_speed": 1000,
+        "time_to_max_linear_speed": 2.5,
+        "arrival_tolerance_spatial_radius_scalar": 1.5,
+        "death_linear_speed_range": [
+            0.75,
+            1.25
+        ],
+        "can_move_angular": true,
+        "max_angular_speed": 100,
+        "time_to_max_angular_speed": 2,
+        "max_bank_angle": 90,
+        "death_angular_speed_range": [
+            5,
+            10
+        ],
+        "linear_acceleration_angle": 180,
+        "can_strafe_linear": true,
+        "strafe_max_linear_speed": 375,
+        "time_to_strafe_max_linear_speed": 7.5,
+        "strafe_max_linear_distance_spatial_radius_scalar": 10,
+        "strafe_start_angle": 0,
+        "strafe_stop_angle": 180,
+        "strafe_speed_start_angle": 10,
+        "strafe_max_start_turning_angle": 170
+    },
+    "hyperspace": {
+        "speed": 185000,
+        "speed_between_stars": 620000,
+        "charge_time": 8,
+        "charge_time_variance": 1,
+        "min_charge_angle": 10,
+        "max_charge_angle": 45
+    },
+    "move": {
+        "follow_distance": 245.912949
+    },
+    "attack": {
+        "attack_pattern": {
+            "type": "strafe_and_pull_away",
+            "use_weapon_cooldown": true,
+            "weapon_cooldown_percent_to_start_strafe": 0.8,
+            "pull_away_angle_range": 15
+        }
+    },
+    "ai": {
+        "attack_target_type_groups": [
+            "light_flak",
+            "corvette"
+        ],
+        "attack_target_type_groups_to_ignore": [
+            "torpedo_strikecraft"
+        ],
+        "attack_target_type_groups_matching_weapon": "goauld_corvette_teltak_plasma_light",
+        "auto_follow_target_priority": 2,
+        "pursuit": {
+            "min_target_speed": 500,
+            "min_distance_to_target": 500
+        },
+        "attack_target_type_range_scalar": 3
+    },
+    "ai_attack_target": {
+        "attack_priority": 50,
+        "is_always_a_threat": true,
+        "attack_target_type": "corvette"
+    },
+    "player_ai": {
+        "max_empire_owned_count_percentage": 0.15,
+        "max_count_to_fleet_supply_ratio": 50
+    },
+    "user_interface": {
+        "pip_type": "strikecraft",
+        "can_ever_be_selected": true,
+        "selection_priority": 300,
+        "has_sub_selection_grouping": true,
+        "selection_group_unit_type": "combat_ship",
+        "can_move": true,
+        "can_rotate": true,
+        "can_attack": true,
+        "can_show_distance_to_plane_line": true
+    },
+    "weapons": {
+        "weapons": [
+            {
+                "weapon": "goauld_corvette_teltak_plasma_light",
+                "mesh_point": "weapon.plasma_0",
+                "weapon_position": [
+                    0,
+                    0.179663,
+                    5.271557
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -2.398507,
+                        0.179663,
+                        5.271557
+                    ],
+                    [
+                        2.398507,
+                        0.179663,
+                        5.271557
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -10,
+                    "max_angle": 10
+                },
+                "pitch_arc": {
+                    "min_angle": -10,
+                    "max_angle": 10
+                }
+            }
+        ],
+        "max_range_weapon_index": 0
+    },
+    "formation": {
+        "leader_priority": 1,
+        "offsets_per_formation_type": {
+            "ships_and_structures": {
+                "rank": 2,
+                "group": 0
+            }
+        }
+    },
+    "spawn_debris": {
+        "spawn_debris_time": 1,
+        "generic_group_name": "trader",
+        "generic_counts": {
+            "small_debris": [
+                1,
+                2
+            ]
+        }
+    },
+    "health": {
+        "release_time_after_death": 60,
+        "can_collide_duration_after_death": 0.8,
+        "durability": 50,
+        "can_ever_be_resurrected": true,
+        "levels": [
+            {
+                "max_hull_points": 540,
+                "hull_point_restore_rate": 1,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "max_armor_points": 135,
+                "armor_point_restore_rate": 1.5,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 30,
+                "max_shield_points": 405,
+                "shield_point_restore_rate": 2,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 20,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 20
+            }
+        ]
+    },
+    "corruption": {
+        "max_corruption": 300,
+        "corruption_decay_rate": 5,
+        "corruption_decay_delay_duration_after_gain": 60,
+        "corruption_thresholds": [
+            0.1,
+            0.5,
+            0.9
+        ],
+        "negative_corruption_buffs": [
+            "goauld_corruption_ship_penalty_mild",
+            "goauld_corruption_ship_penalty_moderate",
+            "goauld_corruption_ship_penalty_extreme"
+        ]
+    },
+    "build": {
+        "build_time": 20,
+        "price": {
+            "credits": 300,
+            "metal": 25
+        },
+        "build_kind": "corvette",
+        "supply_cost": 4,
+        "build_group_id": "corvette"
+    },
+    "target_filter_unit_type": "corvette",
+    "tags": [
+        "corvette"
+    ],
+    "ship_roles": [
+        "attack_ship"
+    ],
+    "skin_groups": [
+        {
+            "skins": [
+                "goauld_corvette_teltak"
+            ]
+        }
+    ],
+    "action_effect_size": "small_unit",
+    "can_join_fleet": true
+}

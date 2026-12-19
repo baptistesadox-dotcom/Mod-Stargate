@@ -1,0 +1,38 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 3,
+    "field": "civilian_imperialism",
+    "field_coord": [
+        7,
+        5
+    ],
+    "research_time": 360,
+    "price": {
+        "credits": 1750,
+        "metal": 325,
+        "crystal": 550
+    },
+    "prerequisites": [
+        [
+            "wraith_research_mining_upgrade_metal_rate_1"
+        ]
+    ],
+    "planet_modifiers": [
+        {
+            "modifier_type": "mining_track_metal_income_rate",
+            "value_behavior": "scalar",
+            "value": 0.1
+        },
+        {
+            "modifier_type": "mining_track_metal_income_rate_per_population",
+            "value_behavior": "scalar",
+            "value": 0.1
+        }
+    ],
+    "name": "advent_upgrade_metal_extraction_2_research_subject_name",
+    "name_uppercase": "advent_upgrade_metal_extraction_2_research_subject_name_uppercase",
+    "description": "advent_upgrade_metal_extraction_2_research_subject_description",
+    "hud_icon": "advent_upgrade_metal_extraction_2_research_subject_hud_icon",
+    "tooltip_picture": "advent_upgrade_metal_extraction_2_research_subject_tooltip_picture"
+}

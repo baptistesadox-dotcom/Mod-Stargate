@@ -1,0 +1,57 @@
+{
+    "tooltip_picture": "sgr_sgf_sgr89_ancients_fleet_3_tooltip_picture",
+    "version": 0,
+    "domain": "military",
+    "tier": 3,
+    "field": "military_experimental",
+    "field_coord": [
+        7,
+        6
+    ],
+    "research_time": 265,
+    "price": {
+        "credits": 1660,
+        "metal": 320,
+        "crystal": 450
+    },
+    "prerequisites": [
+        [
+            "sgr89_ancients_fleet_2",
+            "ancients_research_unlock_ship_aurora"
+        ]
+    ],
+    "name": "sgr89_ancients_fleet_3_name",
+    "name_uppercase": "sgr89_ancients_fleet_3_uppercase",
+    "description": "sgr89_ancients_fleet_3_description",
+    "hud_icon": "sgr_sgf_sgr89_ancients_fleet_3_hud_icon",
+    "buff_providers": [
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "cruiser"
+                ],
+                "ownerships": [
+                    "self"
+                ],
+                "constraints": [
+                    {
+                        "constraint_type": "composite_or",
+                        "constraints": [
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "ancients_aurora"
+                            },
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "ancients_adamas"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "action_data_source": "sgr89_ancients_fleet_3_effect",
+            "buff": "sgr89_ancients_fleet_3_effect"
+        }
+    ]
+}

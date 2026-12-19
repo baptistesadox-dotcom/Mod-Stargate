@@ -1,0 +1,93 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 3,
+    "field": "military_armament",
+    "field_coord": [
+        6,
+        0
+    ],
+    "research_time": 330,
+    "price": {
+        "credits": 2300,
+        "metal": 450,
+        "crystal": 650
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "offense",
+            "count": 2
+        },
+        {
+            "exotic_type": "utility",
+            "count": 1
+        }
+    ],
+    "prerequisites": [
+        [
+            "goauld_research_unlock_ship_titan_anubis",
+            "goauld_research_upgrade_plasma_damage_2"
+        ]
+    ],
+    "weapon_modifiers": [
+        {
+            "value_behavior": "scalar",
+            "modifier_type": "damage",
+            "value": 0.08,
+            "tags": [
+                "plasma"
+            ]
+        },
+        {
+            "value_behavior": "scalar",
+            "modifier_type": "cooldown_duration",
+            "value": -0.05,
+            "tags": [
+                "plasma"
+            ]
+        },
+        {
+            "value_behavior": "scalar",
+            "modifier_type": "range",
+            "value": 0.12,
+            "tags": [
+                "plasma"
+            ]
+        },
+        {
+            "weapon_type": "planet_bombing",
+            "value_behavior": "scalar",
+            "modifier_type": "damage",
+            "value": 0.25,
+            "tags": [
+                "plasma"
+            ]
+        }
+    ],
+    "buff_providers": [
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "corvette",
+                    "frigate",
+                    "cruiser",
+                    "capital_ship",
+                    "titan",
+                    "starbase",
+                    "structure"
+                ],
+                "ownerships": [
+                    "self"
+                ]
+            },
+            "action_data_source": "goauld_anubis_plasma_overcharge",
+            "buff": "goauld_anubis_plasma_overcharge"
+        }
+    ],
+    "name": "goauld_research_anubis_weapons_name",
+    "name_uppercase": "goauld_research_anubis_weapons_name_uppercase",
+    "description": "goauld_research_anubis_weapons_description",
+    "hud_icon": "goauld_research_upgrade_plasma_damage_2_hud_icon",
+    "tooltip_picture": "goauld_research_upgrade_plasma_damage_2_tooltip_picture"
+}

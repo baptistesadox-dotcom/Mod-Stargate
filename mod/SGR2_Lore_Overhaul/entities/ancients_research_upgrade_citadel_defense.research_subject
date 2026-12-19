@@ -1,0 +1,47 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 3,
+    "field": "military_engineering",
+    "field_coord": [
+        7,
+        1
+    ],
+    "research_time": 310,
+    "price": {
+        "credits": 1615,
+        "metal": 340,
+        "crystal": 425
+    },
+    "prerequisites": [
+        [
+            "ancients_research_citadel_defense"
+        ]
+    ],
+    "name": "ancients_research_upgrade_citadel_defense_name",
+    "name_uppercase": "ancients_research_upgrade_citadel_defense_name_uppercase",
+    "description": "ancients_research_upgrade_citadel_defense_description",
+    "hud_icon": "ancients_item_control_chair_hud_icon",
+    "tooltip_picture": "ancients_item_control_chair_tooltip_picture",
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_shield_points",
+            "value_behavior": "scalar",
+            "value": 0.25,
+            "tags": [
+                "starbase",
+                "structure"
+            ]
+        }
+    ],
+    "weapon_modifiers": [
+        {
+            "modifier_type": "damage",
+            "value_behavior": "scalar",
+            "value": 0.12,
+            "tags": [
+                "mem_drone"
+            ]
+        }
+    ]
+}

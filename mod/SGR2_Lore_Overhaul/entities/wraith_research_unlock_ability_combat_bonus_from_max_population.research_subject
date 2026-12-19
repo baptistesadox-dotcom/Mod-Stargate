@@ -1,0 +1,50 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 2,
+    "field": "military_logistics",
+    "field_coord": [
+        4,
+        2
+    ],
+    "research_time": 180,
+    "price": {
+        "credits": 1200,
+        "metal": 200,
+        "crystal": 300
+    },
+    "buff_providers": [
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "capital_ship",
+                    "titan"
+                ],
+                "ownerships": [
+                    "self"
+                ],
+                "constraints": [
+                    {
+                        "constraint_type": "has_mutation",
+                        "mutation": "mem_has_on_board_population"
+                    }
+                ]
+            },
+            "extra_level_prerequisites": [
+                [
+                    [
+                        "wraith_research_upgrade_ability_combat_bonus_from_max_population"
+                    ]
+                ]
+            ],
+            "action_data_source": "wraith_ability_combat_bonus_from_max_population",
+            "buff": "wraith_ability_combat_bonus_from_max_population"
+        }
+    ],
+    "name": "wraith_research_unlock_ability_combat_bonus_from_max_population_name",
+    "name_uppercase": "wraith_research_unlock_ability_combat_bonus_from_max_population_uppercase",
+    "description": "wraith_research_unlock_ability_combat_bonus_from_max_population_description",
+    "hud_icon": "dlc3_herald_starting_experience_1_research_subject_hud_icon",
+    "tooltip_picture": "dlc3_herald_starting_experience_1_research_subject_tooltip_picture"
+}

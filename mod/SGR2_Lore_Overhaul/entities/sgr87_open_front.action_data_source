@@ -1,0 +1,47 @@
+{
+  "version": 0,
+  "action_values": [
+    {
+      "action_value_id": "duration",
+      "action_value": {
+        "values": [
+          59
+        ]
+      }
+    },
+    {
+      "action_value_id": "bombing_damage_taken_amt",
+      "action_value": {
+        "values": [
+          -0.08
+        ]
+      }
+    },
+    {
+      "action_value_id": "structure_build_time_amt",
+      "action_value": {
+        "values": [
+          -0.05
+        ]
+      }
+    }
+  ],
+  "buff_planet_modifiers": [
+    {
+      "buff_planet_modifier_id": "bombing_damage_taken",
+      "buff_planet_modifier": {
+        "modifier_type": "bombing_damage_taken",
+        "value_behavior": "scalar",
+        "value_id": "bombing_damage_taken_amt"
+      }
+    },
+    {
+      "buff_planet_modifier_id": "structure_build_time",
+      "buff_planet_modifier": {
+        "modifier_type": "structure_build_time",
+        "value_behavior": "scalar",
+        "value_id": "structure_build_time_amt"
+      }
+    }
+  ]
+}

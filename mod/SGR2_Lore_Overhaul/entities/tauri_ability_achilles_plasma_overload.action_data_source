@@ -1,0 +1,95 @@
+{
+    "version": 0,
+    "action_values": [
+        {
+            "action_value_id": "am",
+            "action_value": {
+                "values": [
+                    55,
+                    60,
+                    65,
+                    70,
+                    75
+                ]
+            }
+        },
+        {
+            "action_value_id": "cd",
+            "action_value": {
+                "values": [
+                    42,
+                    39,
+                    36,
+                    33,
+                    30
+                ]
+            }
+        },
+        {
+            "action_value_id": "dur",
+            "action_value": {
+                "values": [
+                    14,
+                    16,
+                    18,
+                    20,
+                    22
+                ]
+            }
+        },
+        {
+            "action_value_id": "v_dmg",
+            "action_value": {
+                "values": [
+                    0.22,
+                    0.28,
+                    0.34,
+                    0.4,
+                    0.48
+                ]
+            }
+        },
+        {
+            "action_value_id": "v_cd",
+            "action_value": {
+                "values": [
+                    -0.12,
+                    -0.16,
+                    -0.2,
+                    -0.24,
+                    -0.28
+                ]
+            }
+        }
+    ],
+    "effect_alias_bindings": [
+        {
+            "alias_name": "cast_vfx",
+            "alias_binding": {
+                "particle_effect": "tauri_plasma_beam_impact",
+                "sounds": [
+                    "weapon_asgard_beam_travel"
+                ]
+            }
+        }
+    ],
+    "buff_weapon_modifiers": [
+        {
+            "buff_weapon_modifier_id": "ach_dmg",
+            "buff_weapon_modifier": {
+                "modifier_type": "damage",
+                "value_behavior": "scalar",
+                "value_id": "v_dmg"
+            }
+        },
+        {
+            "buff_weapon_modifier_id": "ach_cd",
+            "buff_weapon_modifier": {
+                "modifier_type": "cooldown_duration",
+                "value_behavior": "scalar",
+                "value_id": "v_cd"
+            }
+        }
+    ],
+    "level_count": 5
+}

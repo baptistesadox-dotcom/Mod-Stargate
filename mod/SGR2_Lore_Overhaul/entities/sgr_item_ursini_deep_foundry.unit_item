@@ -1,0 +1,63 @@
+{
+    "version": 0,
+    "item_type": "planet_component",
+    "hud_icon": "npc_ursini_cruiser_hud_icon",
+    "tooltip_picture": "npc_ursini_cruiser_tooltip_picture",
+    "name": "sgr_item_ursini_deep_foundry_name",
+    "description": "sgr_item_ursini_deep_foundry_description",
+    "always_show_in_shop": true,
+    "is_finite": true,
+    "max_count_on_unit": 1,
+    "build_group_id": "economy",
+    "item_ai_valuation": 550,
+    "planet_type_groups": [
+        {
+            "planet_types": [
+                "asteroid",
+                "barren",
+                "city",
+                "crystalline",
+                "desert",
+                "ferrous",
+                "gas_giant",
+                "hive_asteroid",
+                "ice_asteroid",
+                "ice",
+                "ice_moon",
+                "irradiated",
+                "magnetic",
+                "moon",
+                "oceanic",
+                "pirate_base",
+                "ship_graveyard",
+                "swamp",
+                "terran",
+                "volcanic_moon",
+                "volcanic"
+            ]
+        }
+    ],
+    "planet_modifiers": [
+        {
+            "modifier_type": "mining_track_metal_income_rate",
+            "value_behavior": "additive",
+            "values": [
+                1.8
+            ]
+        },
+        {
+            "modifier_type": "mining_track_crystal_income_rate",
+            "value_behavior": "additive",
+            "values": [
+                1.2
+            ]
+        },
+        {
+            "modifier_type": "factory_unit_build_time",
+            "value_behavior": "scalar",
+            "values": [
+                -0.2
+            ]
+        }
+    ]
+}

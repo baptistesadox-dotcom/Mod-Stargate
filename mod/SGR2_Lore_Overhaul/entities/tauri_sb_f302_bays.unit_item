@@ -1,0 +1,41 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "tauri_orbital_hangar_defense_hud_icon",
+    "tooltip_icon": "tauri_orbital_hangar_defense_hud_icon",
+    "tooltip_picture": "tauri_f302_tooltip_picture",
+    "name": "tauri_sb_f302_bays_name",
+    "description": "tauri_sb_f302_bays_description",
+    "build_time": 38,
+    "price": {
+        "credits": 840,
+        "metal": 240,
+        "crystal": 180
+    },
+    "max_count_on_unit": 1,
+    "build_group_id": "utility",
+    "required_unit_tags": [
+        "starbase"
+    ],
+    "build_prerequisites": [
+        [
+            "tauri_research_f302_wings"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_squadron_capacity",
+            "value_behavior": "additive",
+            "values": [
+                3
+            ]
+        },
+        {
+            "modifier_type": "strikecraft_build_time",
+            "value_behavior": "scalar",
+            "values": [
+                -0.3
+            ]
+        }
+    ]
+}

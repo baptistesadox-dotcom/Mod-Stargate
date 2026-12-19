@@ -1,0 +1,37 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 2,
+    "field": "civilian_annexation",
+    "field_coord": [
+        4,
+        3
+    ],
+    "research_time": 280,
+    "price": {
+        "credits": 1250,
+        "metal": 220,
+        "crystal": 360
+    },
+    "planet_modifiers": [
+        {
+            "modifier_type": "population_growth_rate",
+            "value_behavior": "scalar",
+            "value": 0.07,
+            "planet_types": [
+                "oceanic",
+                "swamp"
+            ]
+        }
+    ],
+    "prerequisites": [
+        [
+            "ori_research_mass_conversion"
+        ]
+    ],
+    "name": "ori_research_isca_converts_name",
+    "name_uppercase": "ori_research_isca_converts_name_uppercase",
+    "description": "ori_research_isca_converts_description",
+    "hud_icon": "sgr_sgf_ori_research_mass_conversion_hud_icon",
+    "tooltip_picture": "sgr_sgf_ori_research_mass_conversion_tooltip_picture"
+}

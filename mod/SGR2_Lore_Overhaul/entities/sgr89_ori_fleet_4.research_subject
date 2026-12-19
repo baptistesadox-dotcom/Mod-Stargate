@@ -1,0 +1,64 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 4,
+    "field": "military_energy",
+    "field_coord": [
+        9,
+        0
+    ],
+    "research_time": 535,
+    "price": {
+        "credits": 2700,
+        "metal": 480,
+        "crystal": 735
+    },
+    "prerequisites": [
+        [
+            "sgr89_ori_fleet_3",
+            "ori_research_book_of_origin"
+        ]
+    ],
+    "name": "sgr89_ori_fleet_4_name",
+    "name_uppercase": "sgr89_ori_fleet_4_uppercase",
+    "description": "sgr89_ori_fleet_4_description",
+    "hud_icon": "ori_adria_titan_hud_icon",
+    "tooltip_picture": "ori_adria_titan_tooltip_picture",
+    "exotic_price": [
+        {
+            "exotic_type": "utility",
+            "count": 1
+        }
+    ],
+    "buff_providers": [
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "capital_ship",
+                    "titan"
+                ],
+                "ownerships": [
+                    "self"
+                ],
+                "constraints": [
+                    {
+                        "constraint_type": "composite_or",
+                        "constraints": [
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "ori_ark"
+                            },
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "ori_adria_titan"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "action_data_source": "sgr89_ori_fleet_4_effect",
+            "buff": "sgr89_ori_fleet_4_effect"
+        }
+    ]
+}

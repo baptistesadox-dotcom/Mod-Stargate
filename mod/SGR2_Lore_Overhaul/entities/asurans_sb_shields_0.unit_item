@@ -1,0 +1,41 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "asurans_orbital_shield_regenerator_hud_icon",
+    "tooltip_icon": "asurans_orbital_shield_regenerator_hud_icon",
+    "tooltip_picture": "asurans_starbase_gaia_tooltip_picture",
+    "name": "asurans_sb_shields_0_name",
+    "description": "asurans_sb_shields_0_description",
+    "build_time": 50,
+    "price": {
+        "credits": 1150,
+        "metal": 240,
+        "crystal": 380
+    },
+    "max_count_on_unit": 1,
+    "build_group_id": "defense",
+    "required_unit_tags": [
+        "starbase"
+    ],
+    "build_prerequisites": [
+        [
+            "asurans_research_unlock_starbase_gaia"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_shield_points",
+            "value_behavior": "additive",
+            "values": [
+                4500
+            ]
+        },
+        {
+            "modifier_type": "shield_point_restore_rate",
+            "value_behavior": "additive",
+            "values": [
+                8
+            ]
+        }
+    ]
+}

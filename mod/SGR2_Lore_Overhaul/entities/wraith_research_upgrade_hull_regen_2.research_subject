@@ -1,0 +1,65 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 3,
+    "field": "military_bioengineering",
+    "field_coord": [
+        7,
+        7
+    ],
+    "research_time": 360,
+    "price": {
+        "credits": 1750,
+        "metal": 325,
+        "crystal": 550
+    },
+    "prerequisites": [
+        [
+            "wraith_research_upgrade_hull_regen_1"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "hull_point_restore_rate",
+            "value_behavior": "additive",
+            "value": 2,
+            "tags": [
+                "titan",
+                "capital_ship",
+                "mem_superheavy_cruiser",
+                "starbase",
+                "structure"
+            ]
+        },
+        {
+            "modifier_type": "hull_point_restore_rate",
+            "value_behavior": "additive",
+            "value": 1.5,
+            "tags": [
+                "cruiser"
+            ]
+        },
+        {
+            "modifier_type": "hull_point_restore_rate",
+            "value_behavior": "additive",
+            "value": 1,
+            "tags": [
+                "frigate"
+            ]
+        },
+        {
+            "modifier_type": "hull_point_restore_rate",
+            "value_behavior": "additive",
+            "value": 0.25,
+            "tags": [
+                "corvette",
+                "strikecraft"
+            ]
+        }
+    ],
+    "name": "wraith_research_upgrade_hull_regen_2_name",
+    "name_uppercase": "wraith_research_upgrade_hull_regen_2_name_uppercase",
+    "description": "wraith_research_upgrade_hull_regen_2_description",
+    "hud_icon": "vasari_upgrade_hull_point_restore_rate_1_research_subject_hud_icon",
+    "tooltip_picture": "vasari_upgrade_hull_point_restore_rate_1_research_subject_tooltip_picture"
+}

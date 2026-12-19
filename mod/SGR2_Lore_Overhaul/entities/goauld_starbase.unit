@@ -1,0 +1,2669 @@
+{
+    "version": 0,
+    "spatial": {
+        "radius": 890.707886,
+        "box": {
+            "center": [
+                0.652771,
+                -105.942688,
+                63.858002
+            ],
+            "extents": [
+                854.522949,
+                594.665588,
+                822.874756
+            ]
+        },
+        "collision_rank": 3,
+        "can_be_displaced_on_collision": false
+    },
+    "physics": {
+        "can_move_angular": true,
+        "max_angular_speed": 0.5,
+        "death_angular_speed_range": [
+            1.5,
+            1.5
+        ]
+    },
+    "attack": {
+        "attack_pattern": {
+            "type": "immobile",
+            "rotate_only_on_plane": true
+        }
+    },
+    "ai": {
+        "attack_target_type_groups": [
+            "light_flak"
+        ],
+        "attack_target_type_groups_to_ignore": [
+            "torpedo_strikecraft_corvette"
+        ],
+        "attack_target_type_groups_matching_weapon": "goauld_starbase_plasma_medium",
+        "auto_follow_target_priority": 2
+    },
+    "ai_attack_target": {
+        "attack_priority": 50,
+        "is_always_a_threat": true,
+        "attack_target_type": "starbase"
+    },
+    "user_interface": {
+        "can_be_controlled_by_selected_planet": true,
+        "pip_type": "starbase",
+        "can_ever_be_selected": true,
+        "selection_priority": 600,
+        "selection_group_unit_type": "combat_ship",
+        "can_rotate": true,
+        "can_attack": true,
+        "can_show_max_weapon_range_in_tactical_view": true,
+        "can_show_distance_to_plane_line": true
+    },
+    "structure": {
+        "virtual_slot_type": "military",
+        "build_group_id": "military"
+    },
+    "weapons": {
+        "weapons": [
+            {
+                "weapon": "goauld_starbase_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_00",
+                "weapon_position": [
+                    -78.974831,
+                    -36.448029,
+                    861.299622
+                ],
+                "forward": [
+                    -0.34202,
+                    0,
+                    0.939693
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_01",
+                "weapon_position": [
+                    78.9748,
+                    -36.448029,
+                    861.299622
+                ],
+                "forward": [
+                    0.34202,
+                    0,
+                    0.939693
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_02",
+                "weapon_position": [
+                    -78.974831,
+                    -85.041237,
+                    861.299622
+                ],
+                "forward": [
+                    -0.34202,
+                    0,
+                    0.939693
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_03",
+                "weapon_position": [
+                    78.9748,
+                    -85.041237,
+                    861.299622
+                ],
+                "forward": [
+                    0.34202,
+                    0,
+                    0.939693
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_04",
+                "weapon_position": [
+                    -843.549255,
+                    -36.448029,
+                    191.046631
+                ],
+                "forward": [
+                    -0.999391,
+                    0,
+                    -0.0349
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_05",
+                "weapon_position": [
+                    -794.740234,
+                    -36.448029,
+                    341.265625
+                ],
+                "forward": [
+                    -0.788011,
+                    0,
+                    0.615661
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_06",
+                "weapon_position": [
+                    -843.549194,
+                    -85.041237,
+                    191.046692
+                ],
+                "forward": [
+                    -0.999391,
+                    0,
+                    -0.034899
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_07",
+                "weapon_position": [
+                    -794.740234,
+                    -85.041237,
+                    341.265625
+                ],
+                "forward": [
+                    -0.788011,
+                    0,
+                    0.615661
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_08",
+                "weapon_position": [
+                    -442.367188,
+                    -36.448029,
+                    -743.22644
+                ],
+                "forward": [
+                    -0.275637,
+                    0,
+                    -0.961262
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_09",
+                "weapon_position": [
+                    -570.151123,
+                    -36.448029,
+                    -650.386047
+                ],
+                "forward": [
+                    -0.829037,
+                    0,
+                    -0.559193
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_10",
+                "weapon_position": [
+                    -442.367249,
+                    -85.041237,
+                    -743.226318
+                ],
+                "forward": [
+                    -0.275637,
+                    0,
+                    -0.961262
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_11",
+                "weapon_position": [
+                    -570.151123,
+                    -85.041237,
+                    -650.386047
+                ],
+                "forward": [
+                    -0.829037,
+                    0,
+                    -0.559193
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_12",
+                "weapon_position": [
+                    570.151367,
+                    -36.448029,
+                    -650.385803
+                ],
+                "forward": [
+                    0.829038,
+                    0,
+                    -0.559193
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_13",
+                "weapon_position": [
+                    442.367554,
+                    -36.448029,
+                    -743.226318
+                ],
+                "forward": [
+                    0.275638,
+                    0,
+                    -0.961262
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_14",
+                "weapon_position": [
+                    570.151306,
+                    -85.041237,
+                    -650.385803
+                ],
+                "forward": [
+                    0.829038,
+                    0,
+                    -0.559193
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_15",
+                "weapon_position": [
+                    442.367554,
+                    -85.041237,
+                    -743.226318
+                ],
+                "forward": [
+                    0.275638,
+                    0,
+                    -0.961262
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_16",
+                "weapon_position": [
+                    794.740112,
+                    -36.448029,
+                    341.266052
+                ],
+                "forward": [
+                    0.78801,
+                    0,
+                    0.615662
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_17",
+                "weapon_position": [
+                    843.549377,
+                    -36.448029,
+                    191.046997
+                ],
+                "forward": [
+                    0.999391,
+                    0,
+                    -0.034899
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_18",
+                "weapon_position": [
+                    794.740112,
+                    -85.041237,
+                    341.266052
+                ],
+                "forward": [
+                    0.78801,
+                    -0.000001,
+                    0.615662
+                ],
+                "up": [
+                    -0.000001,
+                    -1,
+                    0.000001
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_19",
+                "weapon_position": [
+                    843.549377,
+                    -85.041237,
+                    191.046997
+                ],
+                "forward": [
+                    0.999391,
+                    -0.000001,
+                    -0.034899
+                ],
+                "up": [
+                    -0.000001,
+                    -1,
+                    0.000001
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_00",
+                "weapon_position": [
+                    -125.227158,
+                    276.89975,
+                    316.175232
+                ],
+                "forward": [
+                    -0.34202,
+                    0,
+                    0.939693
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -85,
+                    "max_angle": 65
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_01",
+                "weapon_position": [
+                    -159.523163,
+                    276.89975,
+                    300.206085
+                ],
+                "forward": [
+                    -0.5,
+                    0,
+                    0.866025
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -85,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_02",
+                "weapon_position": [
+                    -239.279129,
+                    276.89975,
+                    241.419235
+                ],
+                "forward": [
+                    -0.707107,
+                    0,
+                    0.707107
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -70,
+                    "max_angle": 85
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_03",
+                "weapon_position": [
+                    -258.351166,
+                    276.89978,
+                    220.941269
+                ],
+                "forward": [
+                    -0.766044,
+                    0,
+                    0.642788
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -65,
+                    "max_angle": 85
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_04",
+                "weapon_position": [
+                    -185.616928,
+                    -81.078377,
+                    343.760681
+                ],
+                "forward": [
+                    -0.587785,
+                    0,
+                    0.809017
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -40,
+                    "max_angle": 45
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_05",
+                "weapon_position": [
+                    -269.159271,
+                    -81.078484,
+                    284.045929
+                ],
+                "forward": [
+                    -0.587785,
+                    0,
+                    0.809017
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -45,
+                    "max_angle": 40
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_06",
+                "weapon_position": [
+                    -339.397888,
+                    276.89975,
+                    -21.394623
+                ],
+                "forward": [
+                    -0.999391,
+                    0,
+                    -0.0349
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -85,
+                    "max_angle": 65
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_07",
+                "weapon_position": [
+                    -334.80835,
+                    276.89975,
+                    -58.946777
+                ],
+                "forward": [
+                    -0.978148,
+                    0,
+                    -0.207912
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -85,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_08",
+                "weapon_position": [
+                    -303.544678,
+                    276.89975,
+                    -152.965347
+                ],
+                "forward": [
+                    -0.891006,
+                    0,
+                    -0.453991
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -70,
+                    "max_angle": 85
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_09",
+                "weapon_position": [
+                    -289.962524,
+                    276.89978,
+                    -177.431961
+                ],
+                "forward": [
+                    -0.848048,
+                    0,
+                    -0.529919
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -65,
+                    "max_angle": 85
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_10",
+                "weapon_position": [
+                    -384.294617,
+                    -81.078377,
+                    -70.304321
+                ],
+                "forward": [
+                    -0.951056,
+                    0,
+                    -0.309017
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -40,
+                    "max_angle": 45
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_11",
+                "weapon_position": [
+                    -353.318512,
+                    -81.078484,
+                    -168.210663
+                ],
+                "forward": [
+                    -0.951056,
+                    0,
+                    -0.309017
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -45,
+                    "max_angle": 40
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_12",
+                "weapon_position": [
+                    -84.532211,
+                    276.89975,
+                    -329.397888
+                ],
+                "forward": [
+                    -0.275637,
+                    0,
+                    -0.961262
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -85,
+                    "max_angle": 65
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_13",
+                "weapon_position": [
+                    -47.39975,
+                    276.89975,
+                    -336.637207
+                ],
+                "forward": [
+                    -0.104529,
+                    0,
+                    -0.994522
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -85,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_14",
+                "weapon_position": [
+                    51.678223,
+                    276.89975,
+                    -335.957031
+                ],
+                "forward": [
+                    0.156435,
+                    0,
+                    -0.987688
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -70,
+                    "max_angle": 85
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_15",
+                "weapon_position": [
+                    79.144531,
+                    276.89978,
+                    -330.60025
+                ],
+                "forward": [
+                    0.241922,
+                    0,
+                    -0.970296
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -65,
+                    "max_angle": 85
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_16",
+                "weapon_position": [
+                    -51.890137,
+                    -81.078377,
+                    -387.211151
+                ],
+                "forward": [
+                    0,
+                    0,
+                    -1
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -40,
+                    "max_angle": 45
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_17",
+                "weapon_position": [
+                    50.796478,
+                    -81.078484,
+                    -388.005859
+                ],
+                "forward": [
+                    0,
+                    0,
+                    -1
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -45,
+                    "max_angle": 40
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_18",
+                "weapon_position": [
+                    287.154114,
+                    276.89975,
+                    -182.184448
+                ],
+                "forward": [
+                    0.829038,
+                    0,
+                    -0.559193
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -85,
+                    "max_angle": 65
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_19",
+                "weapon_position": [
+                    305.513672,
+                    276.89975,
+                    -149.106445
+                ],
+                "forward": [
+                    0.913546,
+                    0,
+                    -0.406736
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -85,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_20",
+                "weapon_position": [
+                    335.483582,
+                    276.89975,
+                    -54.667511
+                ],
+                "forward": [
+                    0.987688,
+                    0,
+                    -0.156434
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -70,
+                    "max_angle": 85
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_21",
+                "weapon_position": [
+                    338.876526,
+                    276.89978,
+                    -26.890167
+                ],
+                "forward": [
+                    0.997564,
+                    0,
+                    -0.069756
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -65,
+                    "max_angle": 85
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_22",
+                "weapon_position": [
+                    352.224762,
+                    -81.078377,
+                    -169.005264
+                ],
+                "forward": [
+                    0.951057,
+                    0,
+                    -0.309017
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -40,
+                    "max_angle": 45
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_23",
+                "weapon_position": [
+                    384.712463,
+                    -81.078484,
+                    -71.590088
+                ],
+                "forward": [
+                    0.951057,
+                    0,
+                    -0.309017
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -45,
+                    "max_angle": 40
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_24",
+                "weapon_position": [
+                    262.003204,
+                    276.89975,
+                    216.801758
+                ],
+                "forward": [
+                    0.78801,
+                    0,
+                    0.615662
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -85,
+                    "max_angle": 65
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_25",
+                "weapon_position": [
+                    236.21756,
+                    276.89975,
+                    244.484344
+                ],
+                "forward": [
+                    0.66913,
+                    0,
+                    0.743145
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -85,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_26",
+                "weapon_position": [
+                    155.662018,
+                    276.89975,
+                    302.170654
+                ],
+                "forward": [
+                    0.45399,
+                    0,
+                    0.891007
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -70,
+                    "max_angle": 85
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_27",
+                "weapon_position": [
+                    130.292664,
+                    276.89978,
+                    313.981232
+                ],
+                "forward": [
+                    0.374606,
+                    0,
+                    0.927184
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -65,
+                    "max_angle": 85
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_28",
+                "weapon_position": [
+                    269.576996,
+                    -81.078377,
+                    282.760254
+                ],
+                "forward": [
+                    0.587785,
+                    0,
+                    0.809017
+                ],
+                "up": [
+                    -0.000001,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -40,
+                    "max_angle": 45
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_29",
+                "weapon_position": [
+                    186.968872,
+                    -81.078484,
+                    343.760803
+                ],
+                "forward": [
+                    0.587785,
+                    0,
+                    0.809017
+                ],
+                "up": [
+                    -0.000001,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -45,
+                    "max_angle": 40
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_heavy",
+                "required_unit_item": "goauld_starbase_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_00",
+                "weapon_position": [
+                    -108.374603,
+                    -35.698059,
+                    633.980713
+                ],
+                "forward": [
+                    -1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -20,
+                    "max_angle": 70
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_heavy",
+                "required_unit_item": "goauld_starbase_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_01",
+                "weapon_position": [
+                    108.375,
+                    -35.698059,
+                    633.980713
+                ],
+                "forward": [
+                    1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -70,
+                    "max_angle": 20
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_heavy",
+                "required_unit_item": "goauld_starbase_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_02",
+                "weapon_position": [
+                    0,
+                    -276.501495,
+                    158.395996
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -90,
+                    "max_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_heavy",
+                "required_unit_item": "goauld_starbase_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_03",
+                "weapon_position": [
+                    -636.44104,
+                    -35.698059,
+                    92.840454
+                ],
+                "forward": [
+                    -0.309017,
+                    0,
+                    -0.951056
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -20,
+                    "max_angle": 70
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_heavy",
+                "required_unit_item": "goauld_starbase_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_04",
+                "weapon_position": [
+                    -569.461792,
+                    -35.698059,
+                    298.981567
+                ],
+                "forward": [
+                    0.309017,
+                    0,
+                    0.951057
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -70,
+                    "max_angle": 20
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_heavy",
+                "required_unit_item": "goauld_starbase_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_05",
+                "weapon_position": [
+                    -150.643555,
+                    -276.501495,
+                    48.947052
+                ],
+                "forward": [
+                    -0.951057,
+                    0,
+                    0.309017
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -90,
+                    "max_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_heavy",
+                "required_unit_item": "goauld_starbase_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_06",
+                "weapon_position": [
+                    -284.96756,
+                    -35.698059,
+                    -576.602234
+                ],
+                "forward": [
+                    0.809017,
+                    0,
+                    -0.587785
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -20,
+                    "max_angle": 70
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_heavy",
+                "required_unit_item": "goauld_starbase_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_07",
+                "weapon_position": [
+                    -460.321747,
+                    -35.698059,
+                    -449.199951
+                ],
+                "forward": [
+                    -0.809017,
+                    0,
+                    0.587785
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -70,
+                    "max_angle": 20
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_heavy",
+                "required_unit_item": "goauld_starbase_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_08",
+                "weapon_position": [
+                    -93.102821,
+                    -276.501495,
+                    -128.145081
+                ],
+                "forward": [
+                    -0.587785,
+                    -0.000001,
+                    -0.809017
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0.000001
+                ],
+                "yaw_arc": {
+                    "min_angle": -90,
+                    "max_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_heavy",
+                "required_unit_item": "goauld_starbase_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_09",
+                "weapon_position": [
+                    460.321503,
+                    -35.698059,
+                    -449.200134
+                ],
+                "forward": [
+                    0.809017,
+                    0,
+                    0.587785
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -20,
+                    "max_angle": 70
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_heavy",
+                "required_unit_item": "goauld_starbase_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_10",
+                "weapon_position": [
+                    284.967316,
+                    -35.698059,
+                    -576.602417
+                ],
+                "forward": [
+                    -0.809017,
+                    0,
+                    -0.587785
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -70,
+                    "max_angle": 20
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_heavy",
+                "required_unit_item": "goauld_starbase_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_11",
+                "weapon_position": [
+                    93.102867,
+                    -276.501495,
+                    -128.14505
+                ],
+                "forward": [
+                    0.587785,
+                    -0.000001,
+                    -0.809017
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0.000001
+                ],
+                "yaw_arc": {
+                    "min_angle": -90,
+                    "max_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_heavy",
+                "required_unit_item": "goauld_starbase_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_12",
+                "weapon_position": [
+                    569.461914,
+                    -35.698059,
+                    298.981323
+                ],
+                "forward": [
+                    -0.309017,
+                    0,
+                    0.951056
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -20,
+                    "max_angle": 70
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_heavy",
+                "required_unit_item": "goauld_starbase_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_13",
+                "weapon_position": [
+                    636.441223,
+                    -35.698059,
+                    92.840088
+                ],
+                "forward": [
+                    0.309017,
+                    0,
+                    -0.951056
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -70,
+                    "max_angle": 20
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_heavy",
+                "required_unit_item": "goauld_starbase_unlock_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_14",
+                "weapon_position": [
+                    150.643555,
+                    -276.501495,
+                    48.947098
+                ],
+                "forward": [
+                    0.951056,
+                    0,
+                    0.309017
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -90,
+                    "max_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_light",
+                "required_unit_item": "goauld_starbase_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_00",
+                "weapon_position": [
+                    -38.505146,
+                    273.441986,
+                    377.357452
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -120,
+                    "max_angle": 15
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_light",
+                "required_unit_item": "goauld_starbase_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_01",
+                "weapon_position": [
+                    38.5051,
+                    273.441986,
+                    377.357452
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -15,
+                    "max_angle": 120
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_light",
+                "required_unit_item": "goauld_starbase_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_02",
+                "weapon_position": [
+                    -10.307576,
+                    -126.360626,
+                    359.653778
+                ],
+                "forward": [
+                    0,
+                    -0.373498,
+                    0.927631
+                ],
+                "up": [
+                    0,
+                    -0.927631,
+                    -0.373498
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_light",
+                "required_unit_item": "goauld_starbase_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_03",
+                "weapon_position": [
+                    10.3076,
+                    -126.360626,
+                    359.653778
+                ],
+                "forward": [
+                    0,
+                    -0.373498,
+                    0.927631
+                ],
+                "up": [
+                    0,
+                    -0.927631,
+                    -0.373498
+                ],
+                "yaw_arc": {
+                    "min_angle": -90,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_light",
+                "required_unit_item": "goauld_starbase_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_04",
+                "weapon_position": [
+                    -370.787018,
+                    273.441986,
+                    79.989288
+                ],
+                "forward": [
+                    -0.951057,
+                    0,
+                    0.309017
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -120,
+                    "max_angle": 15
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_light",
+                "required_unit_item": "goauld_starbase_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_05",
+                "weapon_position": [
+                    -346.989532,
+                    273.441986,
+                    153.230377
+                ],
+                "forward": [
+                    -0.951057,
+                    0,
+                    0.309017
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -15,
+                    "max_angle": 120
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_light",
+                "required_unit_item": "goauld_starbase_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_06",
+                "weapon_position": [
+                    -345.236298,
+                    -126.360619,
+                    101.335999
+                ],
+                "forward": [
+                    -0.882229,
+                    -0.373498,
+                    0.286654
+                ],
+                "up": [
+                    0.355218,
+                    -0.927631,
+                    -0.115417
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_light",
+                "required_unit_item": "goauld_starbase_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_07",
+                "weapon_position": [
+                    -338.865875,
+                    -126.360619,
+                    120.9422
+                ],
+                "forward": [
+                    -0.882229,
+                    -0.373498,
+                    0.286654
+                ],
+                "up": [
+                    0.355218,
+                    -0.927631,
+                    -0.115417
+                ],
+                "yaw_arc": {
+                    "min_angle": -90,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_light",
+                "required_unit_item": "goauld_starbase_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_08",
+                "weapon_position": [
+                    -190.653809,
+                    273.441986,
+                    -327.921356
+                ],
+                "forward": [
+                    -0.587785,
+                    0,
+                    -0.809017
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -120,
+                    "max_angle": 15
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_light",
+                "required_unit_item": "goauld_starbase_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_09",
+                "weapon_position": [
+                    -252.956421,
+                    273.441986,
+                    -282.655853
+                ],
+                "forward": [
+                    -0.587785,
+                    0,
+                    -0.809017
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -15,
+                    "max_angle": 120
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_light",
+                "required_unit_item": "goauld_starbase_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_10",
+                "weapon_position": [
+                    -203.06015,
+                    -126.360619,
+                    -297.02475
+                ],
+                "forward": [
+                    -0.545248,
+                    -0.373498,
+                    -0.750469
+                ],
+                "up": [
+                    0.219537,
+                    -0.927631,
+                    0.302167
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_light",
+                "required_unit_item": "goauld_starbase_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_11",
+                "weapon_position": [
+                    -219.73819,
+                    -126.360619,
+                    -284.907471
+                ],
+                "forward": [
+                    -0.545248,
+                    -0.373498,
+                    -0.750469
+                ],
+                "up": [
+                    0.219537,
+                    -0.927631,
+                    0.302167
+                ],
+                "yaw_arc": {
+                    "min_angle": -90,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_light",
+                "required_unit_item": "goauld_starbase_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_12",
+                "weapon_position": [
+                    252.956482,
+                    273.441986,
+                    -282.655823
+                ],
+                "forward": [
+                    0.587786,
+                    0,
+                    -0.809017
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -120,
+                    "max_angle": 15
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_light",
+                "required_unit_item": "goauld_starbase_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_13",
+                "weapon_position": [
+                    190.65387,
+                    273.441986,
+                    -327.921326
+                ],
+                "forward": [
+                    0.587786,
+                    0,
+                    -0.809017
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -15,
+                    "max_angle": 120
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_light",
+                "required_unit_item": "goauld_starbase_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_14",
+                "weapon_position": [
+                    219.738312,
+                    -126.360619,
+                    -284.907379
+                ],
+                "forward": [
+                    0.545247,
+                    -0.373499,
+                    -0.750469
+                ],
+                "up": [
+                    -0.219537,
+                    -0.927631,
+                    0.302167
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_light",
+                "required_unit_item": "goauld_starbase_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_15",
+                "weapon_position": [
+                    203.060272,
+                    -126.360619,
+                    -297.024689
+                ],
+                "forward": [
+                    0.545247,
+                    -0.373499,
+                    -0.750469
+                ],
+                "up": [
+                    -0.219537,
+                    -0.927631,
+                    0.302167
+                ],
+                "yaw_arc": {
+                    "min_angle": -90,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_light",
+                "required_unit_item": "goauld_starbase_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_16",
+                "weapon_position": [
+                    346.989502,
+                    273.441986,
+                    153.230469
+                ],
+                "forward": [
+                    0.951056,
+                    0,
+                    0.309018
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -120,
+                    "max_angle": 15
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_light",
+                "required_unit_item": "goauld_starbase_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_17",
+                "weapon_position": [
+                    370.787018,
+                    273.441986,
+                    79.98938
+                ],
+                "forward": [
+                    0.951056,
+                    0,
+                    0.309018
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -15,
+                    "max_angle": 120
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_light",
+                "required_unit_item": "goauld_starbase_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_18",
+                "weapon_position": [
+                    338.865875,
+                    -126.360619,
+                    120.942352
+                ],
+                "forward": [
+                    0.882229,
+                    -0.373499,
+                    0.286653
+                ],
+                "up": [
+                    -0.355218,
+                    -0.927631,
+                    -0.115417
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "goauld_starbase_plasma_light",
+                "required_unit_item": "goauld_starbase_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_19",
+                "weapon_position": [
+                    345.236328,
+                    -126.360619,
+                    101.336121
+                ],
+                "forward": [
+                    0.882229,
+                    -0.373499,
+                    0.286653
+                ],
+                "up": [
+                    -0.355218,
+                    -0.927631,
+                    -0.115417
+                ],
+                "yaw_arc": {
+                    "min_angle": -90,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 20
+                }
+            }
+        ],
+        "max_range_weapon_index": 8
+    },
+    "formation": {
+        "leader_priority": 3,
+        "offsets_per_formation_type": {
+            "ships_and_structures": {
+                "rank": 5,
+                "group": 5
+            }
+        }
+    },
+    "spawn_debris": {
+        "spawn_debris_time": 6.5,
+        "generic_group_name": "trader",
+        "generic_counts": {
+            "small_debris": [
+                20,
+                24
+            ],
+            "large_debris": [
+                10,
+                12
+            ]
+        },
+        "spawn_loot": {
+            "loot_unit": "ship_loot_trader",
+            "loot_name": "goauld_starbase_loot",
+            "loot_level": 1,
+            "experience_given": 500,
+            "exotics": [
+                {
+                    "bundles": [
+                        {
+                            "types": [
+                                "defense"
+                            ],
+                            "counts": [
+                                1,
+                                1
+                            ]
+                        }
+                    ],
+                    "weight": 1
+                }
+            ],
+            "assets": {
+                "metal": [
+                    200,
+                    400
+                ],
+                "crystal": [
+                    200,
+                    400
+                ]
+            }
+        }
+    },
+    "health": {
+        "release_time_after_death": 60,
+        "can_collide_duration_after_death": 6,
+        "durability": 1000,
+        "levels": [
+            {
+                "max_hull_points": 8260,
+                "hull_point_restore_rate": 9,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 1,
+                "max_armor_points": 4130,
+                "armor_point_restore_rate": 12,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 100,
+                "max_shield_points": 7080,
+                "shield_point_restore_rate": 15,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 120,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 2000
+            }
+        ]
+    },
+    "corruption": {
+        "max_corruption": 10000,
+        "corruption_decay_rate": 50,
+        "corruption_decay_delay_duration_after_gain": 60,
+        "corruption_thresholds": [
+            0.1,
+            0.5,
+            0.9
+        ],
+        "show_main_view_icon_alert_fill": true
+    },
+    "build": {
+        "build_time": 180,
+        "price": {
+            "credits": 2000,
+            "metal": 585,
+            "crystal": 415
+        },
+        "prerequisites": [
+            [
+                "goauld_research_unlock_starbase"
+            ]
+        ],
+        "exotic_price": [
+            {
+                "exotic_type": "defense",
+                "count": 2
+            }
+        ],
+        "build_kind": "starbase",
+        "build_radius": 1186.310425,
+        "self_build_time_gravity_well_scalars": {
+            "enemy": [
+                {
+                    "value": 2.5
+                }
+            ],
+            "neutral": [
+                {
+                    "value": 1
+                }
+            ]
+        },
+        "can_update_build_progress_by_default": true,
+        "build_group_id": "starbase"
+    },
+    "carrier": {
+        "base_max_squadron_capacity": 6,
+        "strikecraft_kinds": [
+            "interceptor"
+        ],
+        "launch_destination_formation": "trader_starbase_strikecraft",
+        "launch_destination_formation_offset": {
+            "rank": 2,
+            "group": 0
+        },
+        "hangar_data": [
+            {
+                "launch_basis": {
+                    "position": [
+                        0.000087,
+                        -600.752319,
+                        0
+                    ],
+                    "rotation": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        -1,
+                        0
+                    ]
+                },
+                "land_basis": {
+                    "position": [
+                        0.000087,
+                        -600.752319,
+                        0
+                    ],
+                    "rotation": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        -1,
+                        0
+                    ]
+                }
+            }
+        ]
+    },
+    "items": {
+        "levels": [
+            {
+                "max_ship_component_count": 8
+            }
+        ],
+        "requires_ship_component_shop_to_purchase_items": false
+    },
+    "item_builds": [
+        {
+            "weight": 10,
+            "build_group": [
+                "goauld_starbase_structural_integrity_0",
+                "goauld_starbase_structural_integrity_1",
+                "goauld_starbase_planetary_shield_array"
+            ]
+        },
+        {
+            "weight": 9,
+            "build_group": [
+                "goauld_starbase_unlock_plasma_heavy",
+                "goauld_starbase_unlock_plasma_light",
+                "goauld_item_additional_armor"
+            ]
+        },
+        {
+            "weight": 8,
+            "build_group": [
+                "goauld_item_control_crystal_shield",
+                "goauld_item_control_crystal_weapon",
+                "goauld_item_emergency_shield_storage"
+            ]
+        },
+        {
+            "weight": 6,
+            "build_group": [
+                "goauld_starbase_salvage_crew"
+            ]
+        },
+        {
+            "weight": 5,
+            "build_group": [
+                "goauld_starbase_structural_integrity_2",
+                "goauld_starbase_hangar_0",
+                "goauld_starbase_hangar_1",
+                "goauld_starbase_planetary_overlord"
+            ]
+        },
+        {
+            "weight": 2,
+            "build_group": [
+                "goauld_item_control_crystal_generator"
+            ]
+        }
+    ],
+    "trade_port": {
+        "max_trade_ship_count": 4,
+        "trade_ship_construction_time": 60,
+        "trade_ship": "trader_trade_ship",
+        "special_operation_unit_kind": "trade_ship",
+        "create_trade_ship_offset": [
+            0,
+            0,
+            1500
+        ]
+    },
+    "unit_modifiers": [
+        {
+            "modifier_type": "min_detection_level",
+            "value_behavior": "additive",
+            "value": 1
+        }
+    ],
+    "target_filter_unit_type": "starbase",
+    "tags": [
+        "starbase"
+    ],
+    "virtual_supply_cost": 200,
+    "abilities": [
+        {
+            "abilities": [
+                "sgr_ability_hyperspace_jamming"
+            ]
+        }
+    ],
+    "skin_groups": [
+        {
+            "skins": [
+                "goauld_starbase"
+            ]
+        }
+    ],
+    "action_effect_size": "large_unit"
+}

@@ -1,0 +1,50 @@
+{
+    "version": 0,
+    "item_type": "planet_component",
+    "hud_icon": "asurans_orbital_lab_civilian_hud_icon",
+    "tooltip_icon": "asurans_orbital_lab_civilian_hud_icon",
+    "tooltip_picture": "asurans_orbital_lab_civilian_tooltip_picture",
+    "name": "asurans_planet_crystal_vat_name",
+    "description": "asurans_planet_crystal_vat_description",
+    "build_time": 55,
+    "price": {
+        "credits": 760,
+        "metal": 160,
+        "crystal": 220
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "economic",
+            "count": 1
+        }
+    ],
+    "max_count_on_unit": 1,
+    "build_group_id": "economy",
+    "planet_type_groups": [
+        {
+            "planet_types": [
+                "crystalline",
+                "magnetic",
+                "irradiated",
+                "gas_giant",
+                "volcanic",
+                "ice",
+                "oceanic"
+            ],
+            "build_prerequisites": [
+                [
+                    "asurans_research_crystal_synthesis"
+                ]
+            ]
+        }
+    ],
+    "planet_modifiers": [
+        {
+            "modifier_type": "mining_track_crystal_income_rate",
+            "value_behavior": "scalar",
+            "values": [
+                0.45
+            ]
+        }
+    ]
+}

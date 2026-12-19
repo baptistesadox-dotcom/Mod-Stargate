@@ -1,0 +1,64 @@
+{
+  "version": 0,
+  "active_duration": "hala_duration",
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "preserve_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "hala_speed_mod"
+    }
+  ],
+  "weapon_modifiers": [
+    {
+      "buff_weapon_modifier_id": "hala_wpn_cd_mod"
+    }
+  ],
+  "gui": {
+    "hud_icon": "singularity_time_dilation_star_bonus_hud_icon",
+    "name": "asgard_item_planet_hala_projector_name",
+    "visibility_scope": "negative",
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "hala_speed_mod"
+          },
+          {
+            "rendering_type": "buff_weapon_modifier",
+            "weapon_modifier_id": "hala_wpn_cd_mod"
+          }
+        ]
+      }
+    ]
+  },
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_buff_made_dead",
+      "action_group": {
+        "constraint": {
+          "constraint_type": "buff_made_dead_has_context",
+          "buff_made_dead_context": "duration_expired"
+        },
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr86_time_respite"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

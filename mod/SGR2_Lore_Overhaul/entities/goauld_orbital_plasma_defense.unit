@@ -1,0 +1,182 @@
+{
+    "version": 0,
+    "spatial": {
+        "radius": 88.311211,
+        "box": {
+            "center": [
+                0,
+                -0.056653,
+                16.136101
+            ],
+            "extents": [
+                37.107994,
+                24.776299,
+                68.411118
+            ]
+        },
+        "can_be_displaced_on_collision": false
+    },
+    "physics": {
+        "can_move_angular": true,
+        "max_angular_speed": 8,
+        "death_angular_speed_range": [
+            5,
+            10
+        ]
+    },
+    "attack": {
+        "attack_pattern": {
+            "type": "immobile"
+        }
+    },
+    "ai": {
+        "attack_target_type_groups": [
+            "heavy_capital"
+        ],
+        "attack_target_type_groups_to_ignore": [
+            "torpedo_strikecraft"
+        ],
+        "attack_target_type_groups_matching_weapon": "goauld_orbital_plasma_defense_plasma_heavy",
+        "auto_follow_target_priority": 1
+    },
+    "ai_attack_target": {
+        "attack_priority": 50,
+        "is_always_a_threat": true,
+        "attack_target_type": "defense"
+    },
+    "user_interface": {
+        "pip_type": "frigate",
+        "can_ever_be_selected": true,
+        "selection_priority": 100,
+        "has_sub_selection_grouping": true,
+        "selection_group_unit_type": "military_structure",
+        "can_rotate": true,
+        "can_attack": true,
+        "can_show_max_weapon_range_in_tactical_view": true
+    },
+    "structure": {
+        "slot_type": "military",
+        "slots_required": 2,
+        "roles": [
+            "defense"
+        ],
+        "build_group_id": "military"
+    },
+    "weapons": {
+        "weapons": [
+            {
+                "weapon": "goauld_orbital_plasma_defense_plasma_heavy__goauld_orbital_plasma_defense",
+                "mesh_point": "weapon.plasma_heavy_0",
+                "weapon_position": [
+                    -0.000004,
+                    -0.044138,
+                    84.547218
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -24.578585,
+                        -0.044138,
+                        84.547218
+                    ],
+                    [
+                        24.578577,
+                        -0.044138,
+                        84.547218
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -5,
+                    "max_angle": 5
+                },
+                "pitch_arc": {
+                    "min_angle": -5,
+                    "max_angle": 5
+                }
+            }
+        ],
+        "max_range_weapon_index": 0
+    },
+    "formation": {
+        "leader_priority": 3,
+        "offsets_per_formation_type": {
+            "ships_and_structures": {
+                "rank": 4,
+                "group": 5
+            }
+        }
+    },
+    "spawn_debris": {
+        "spawn_debris_time": 1,
+        "generic_group_name": "trader",
+        "generic_counts": {
+            "small_debris": [
+                10,
+                12
+            ],
+            "large_debris": [
+                1,
+                2
+            ]
+        }
+    },
+    "health": {
+        "release_time_after_death": 60,
+        "can_collide_duration_after_death": 3.8,
+        "durability": 600,
+        "levels": [
+            {
+                "max_hull_points": 2000,
+                "hull_point_restore_rate": 3,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "max_armor_points": 1750,
+                "armor_point_restore_rate": 4,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 75,
+                "experience_given_on_death": 50
+            }
+        ]
+    },
+    "corruption": {
+        "max_corruption": 1000,
+        "corruption_decay_rate": 12.5,
+        "corruption_decay_delay_duration_after_gain": 60,
+        "corruption_thresholds": [
+            0.1,
+            0.5,
+            0.9
+        ]
+    },
+    "build": {
+        "build_time": 75,
+        "price": {
+            "credits": 750,
+            "metal": 150,
+            "crystal": 125
+        },
+        "build_kind": "structure",
+        "build_radius": 77.827271
+    },
+    "target_filter_unit_type": "structure",
+    "tags": [
+        "structure"
+    ],
+    "virtual_supply_cost": 10,
+    "skin_groups": [
+        {
+            "skins": [
+                "goauld_orbital_plasma_defense"
+            ]
+        }
+    ],
+    "action_effect_size": "medium_unit"
+}

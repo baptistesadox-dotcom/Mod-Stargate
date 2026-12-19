@@ -1,0 +1,50 @@
+{
+  "version": 0,
+  "item_type": "ship_component",
+  "hud_icon": "asurans_starbase_gaia_hud_icon",
+  "tooltip_picture": "asurans_starbase_gaia_tooltip_picture",
+  "name": "asurans_sb_faction_objective_name",
+  "description": "asurans_sb_faction_objective_description",
+  "build_time": 120,
+  "price": {
+    "credits": 23500,
+    "metal": 38000,
+    "crystal": 38000
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "utility",
+      "count": 10
+    },
+    {
+      "exotic_type": "economic",
+      "count": 10
+    },
+    {
+      "exotic_type": "ultimate",
+      "count": 5
+    }
+  ],
+  "required_unit_tags": [
+    "starbase"
+  ],
+  "max_count_on_unit": 1,
+  "build_prerequisites": [
+    [
+      "asurans_research_asuras_megacity"
+    ]
+  ],
+  "build_group_id": "utility",
+  "ability": "asgard_item_ancient_repository",
+  "is_factional_victory_item": true,
+  "unit_modifiers": [
+    {
+      "modifier_type": "hull_point_restore_rate",
+      "value_behavior": "scalar",
+      "values": [
+        0.1
+      ]
+    }
+  ],
+  "tooltip_icon": "asurans_starbase_gaia_hud_icon"
+}

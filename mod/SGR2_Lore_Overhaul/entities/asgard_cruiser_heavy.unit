@@ -1,0 +1,339 @@
+{
+    "version": 0,
+    "spatial": {
+        "radius": 343.522491,
+        "box": {
+            "center": [
+                0,
+                15.417526,
+                7.983154
+            ],
+            "extents": [
+                320.047089,
+                218.470062,
+                304.922241
+            ]
+        },
+        "collision_rank": 1
+    },
+    "physics": {
+        "can_move_linear": true,
+        "max_linear_speed": 1000,
+        "time_to_max_linear_speed": 3.2,
+        "arrival_tolerance_spatial_radius_scalar": 0.25,
+        "death_linear_speed_range": [
+            0.75,
+            1.25
+        ],
+        "can_move_angular": true,
+        "max_angular_speed": 100,
+        "time_to_max_angular_speed": 2,
+        "max_bank_angle": 65,
+        "death_angular_speed_range": [
+            5,
+            10
+        ],
+        "linear_acceleration_angle": 120,
+        "can_strafe_linear": true,
+        "strafe_max_linear_speed": 400,
+        "time_to_strafe_max_linear_speed": 10,
+        "strafe_max_linear_distance_spatial_radius_scalar": 10,
+        "strafe_start_angle": 0,
+        "strafe_stop_angle": 180,
+        "strafe_speed_start_angle": 10,
+        "strafe_max_start_turning_angle": 170
+    },
+    "hyperspace": {
+        "speed": 430000,
+        "speed_between_stars": 2450000,
+        "charge_time": 3.8,
+        "charge_time_variance": 1,
+        "min_charge_angle": 10,
+        "max_charge_angle": 45
+    },
+    "move": {
+        "follow_distance": 810.194336
+    },
+    "attack": {
+        "attack_pattern": {
+            "type": "stop_and_fire"
+        }
+    },
+    "ai": {
+        "attack_target_type_groups": [
+            "heavy_capital",
+            "defense"
+        ],
+        "attack_target_type_groups_to_ignore": [
+            "torpedo_strikecraft_corvette"
+        ],
+        "attack_target_type_groups_matching_weapon": "asgard_cruiser_heavy_ion",
+        "auto_follow_target_priority": 5,
+        "pursuit": {
+            "min_distance_to_target": 6500
+        }
+    },
+    "ai_attack_target": {
+        "attack_priority": 50,
+        "is_always_a_threat": true,
+        "attack_target_type": "heavy"
+    },
+    "player_ai": {
+        "attack_ship_weight_scalar": 2.63
+    },
+    "user_interface": {
+        "pip_type": "cruiser",
+        "can_ever_be_selected": true,
+        "selection_priority": 300,
+        "has_sub_selection_grouping": true,
+        "selection_group_unit_type": "combat_ship",
+        "can_move": true,
+        "can_rotate": true,
+        "can_attack": true,
+        "can_show_distance_to_plane_line": true
+    },
+    "weapons": {
+        "weapons": [
+            {
+                "weapon": "asgard_cruiser_heavy_ion",
+                "mesh_point": "weapon.ion_0",
+                "weapon_position": [
+                    -239.041031,
+                    21.027496,
+                    10.748329
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -239.041031,
+                        32.917992,
+                        10.748329
+                    ],
+                    [
+                        -239.041031,
+                        9.137003,
+                        10.748329
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -5,
+                    "max_angle": 15
+                },
+                "pitch_arc": {
+                    "min_angle": -5,
+                    "max_angle": 5
+                }
+            },
+            {
+                "weapon": "asgard_cruiser_heavy_ion",
+                "mesh_point": "weapon.ion_1",
+                "weapon_position": [
+                    239.041031,
+                    21.027496,
+                    10.74835
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        239.041031,
+                        32.917992,
+                        10.74835
+                    ],
+                    [
+                        239.041031,
+                        9.137003,
+                        10.74835
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -15,
+                    "max_angle": 5
+                },
+                "pitch_arc": {
+                    "min_angle": -5,
+                    "max_angle": 5
+                }
+            },
+            {
+                "weapon": "asgard_cruiser_heavy_pulse_pd",
+                "mesh_point": "weapon.pulse_pd_0",
+                "weapon_position": [
+                    -134.803116,
+                    20.426287,
+                    233.954132
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -134.803116,
+                        20.426287,
+                        233.954132
+                    ]
+                ],
+                "forward": [
+                    -0.866025,
+                    0,
+                    0.5
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 55
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "asgard_cruiser_heavy_pulse_pd",
+                "mesh_point": "weapon.pulse_pd_1",
+                "weapon_position": [
+                    134.802994,
+                    20.426287,
+                    233.953995
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        134.802994,
+                        20.426287,
+                        233.953995
+                    ]
+                ],
+                "forward": [
+                    0.866025,
+                    0,
+                    0.5
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -55,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            }
+        ],
+        "max_range_weapon_index": 0
+    },
+    "formation": {
+        "leader_priority": 1,
+        "offsets_per_formation_type": {
+            "ships_and_structures": {
+                "rank": 1,
+                "group": 0
+            }
+        }
+    },
+    "health": {
+        "release_time_after_death": 60,
+        "can_collide_duration_after_death": 3.95,
+        "durability": 400,
+        "can_ever_be_resurrected": true,
+        "levels": [
+            {
+                "max_hull_points": 710,
+                "hull_point_restore_rate": 2,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "max_armor_points": 710,
+                "armor_point_restore_rate": 3,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 100,
+                "max_shield_points": 5665,
+                "shield_point_restore_rate": 8,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_point_restore_scalar_after_damage_taken": 0.25,
+                "shield_burst_restore": {
+                    "cooldown_duration": 40,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 125
+            }
+        ]
+    },
+    "corruption": {
+        "max_corruption": 1500,
+        "corruption_decay_rate": 15,
+        "corruption_decay_delay_duration_after_gain": 60,
+        "corruption_thresholds": [
+            0.1,
+            0.5,
+            0.9
+        ],
+        "negative_corruption_buffs": [
+            "asgard_corruption_ship_penalty_mild",
+            "asgard_corruption_ship_penalty_moderate",
+            "asgard_corruption_ship_penalty_extreme"
+        ]
+    },
+    "antimatter": {
+        "max_antimatter": 180,
+        "antimatter_restore_rate": 0.65
+    },
+    "build": {
+        "build_time": 55,
+        "price": {
+            "credits": 1000,
+            "metal": 180,
+            "crystal": 200
+        },
+        "prerequisites": [
+            [
+                "asgard_research_unlock_ship_cruiser_heavy"
+            ]
+        ],
+        "build_kind": "cruiser",
+        "supply_cost": 25,
+        "build_group_id": "cruiser"
+    },
+    "target_filter_unit_type": "cruiser",
+    "tags": [
+        "cruiser"
+    ],
+    "abilities": [
+        {
+            "abilities": [
+                "asgard_cruiser_heavy_propagative_blast"
+            ]
+        }
+    ],
+    "ship_roles": [
+        "attack_ship"
+    ],
+    "skin_groups": [
+        {
+            "skins": [
+                "asgard_cruiser_heavy"
+            ]
+        }
+    ],
+    "action_effect_size": "small_unit",
+    "can_join_fleet": true
+}

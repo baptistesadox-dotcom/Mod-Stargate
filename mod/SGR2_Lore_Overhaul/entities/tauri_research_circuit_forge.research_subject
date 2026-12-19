@@ -1,0 +1,36 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 4,
+    "field": "military_engineering",
+    "field_coord": [
+        9,
+        1
+    ],
+    "research_time": 690,
+    "price": {
+        "credits": 2650,
+        "metal": 640,
+        "crystal": 580
+    },
+    "unit_factory_modifiers": [
+        {
+            "modifier_type": "build_time",
+            "value_behavior": "scalar",
+            "value": -0.08,
+            "build_kinds": [
+                "frigate"
+            ]
+        }
+    ],
+    "prerequisites": [
+        [
+            "tauri_research_sgc_yards_2"
+        ]
+    ],
+    "name": "tauri_research_circuit_forge_name",
+    "name_uppercase": "tauri_research_circuit_forge_name_uppercase",
+    "description": "tauri_research_circuit_forge_description",
+    "hud_icon": "sgr_sgf_tauri_research_doctrine_earth_coalition_hud_icon",
+    "tooltip_picture": "sgr_sgf_tauri_research_doctrine_earth_coalition_tooltip_picture"
+}

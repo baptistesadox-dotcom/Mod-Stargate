@@ -1,0 +1,38 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 2,
+    "field": "military_engineering",
+    "field_coord": [
+        4,
+        2
+    ],
+    "research_time": 340,
+    "price": {
+        "credits": 1250,
+        "metal": 330,
+        "crystal": 240
+    },
+    "prerequisites": [
+        [
+            "tauri_research_damage_control"
+        ]
+    ],
+    "planet_modifiers": [
+        {
+            "modifier_type": "factory_unit_build_time",
+            "value_behavior": "scalar",
+            "value": -0.12
+        },
+        {
+            "modifier_type": "factory_unit_build_price",
+            "value_behavior": "scalar",
+            "value": -0.06
+        }
+    ],
+    "name": "tauri_research_sgc_yards_1_name",
+    "name_uppercase": "tauri_research_sgc_yards_1_name_uppercase",
+    "description": "tauri_research_sgc_yards_1_description",
+    "hud_icon": "trader_starbase_unit_factory_unit_item_hud_icon",
+    "tooltip_picture": "trader_starbase_unit_factory_unit_item_tooltip_picture"
+}

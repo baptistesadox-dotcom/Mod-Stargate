@@ -1,0 +1,46 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 3,
+    "field": "military_armament",
+    "field_coord": [
+        6,
+        1
+    ],
+    "research_time": 415,
+    "price": {
+        "credits": 1850,
+        "metal": 360,
+        "crystal": 540
+    },
+    "prerequisites": [
+        [
+            "ori_research_pulse_1"
+        ]
+    ],
+    "weapon_modifiers": [
+        {
+            "modifier_type": "damage",
+            "value_behavior": "scalar",
+            "value": 0.07,
+            "tags": [
+                "plasma",
+                "pulse"
+            ]
+        },
+        {
+            "modifier_type": "cooldown_duration",
+            "value_behavior": "scalar",
+            "value": -0.04,
+            "tags": [
+                "plasma",
+                "pulse"
+            ]
+        }
+    ],
+    "name": "ori_research_pulse_2_name",
+    "name_uppercase": "ori_research_pulse_2_name_uppercase",
+    "description": "ori_research_pulse_2_description",
+    "hud_icon": "advent_upgrade_plasma_weapon_damage_2_research_subject_hud_icon",
+    "tooltip_picture": "advent_upgrade_plasma_weapon_damage_2_research_subject_tooltip_picture"
+}

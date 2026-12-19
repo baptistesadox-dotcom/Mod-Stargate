@@ -1,0 +1,54 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "ori_adria_titan_hud_icon",
+    "tooltip_icon": "ori_adria_titan_hud_icon",
+    "tooltip_picture": "ori_starbase_tooltip_picture",
+    "name": "ori_sb_shields_1_name",
+    "description": "ori_sb_shields_1_description",
+    "build_time": 65,
+    "price": {
+        "credits": 1850,
+        "metal": 260,
+        "crystal": 640
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "defense",
+            "count": 1
+        }
+    ],
+    "max_count_on_unit": 1,
+    "build_group_id": "defense",
+    "required_unit_tags": [
+        "starbase"
+    ],
+    "build_prerequisites": [
+        [
+            "ori_research_shields_3"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_shield_points",
+            "value_behavior": "additive",
+            "values": [
+                9000
+            ]
+        },
+        {
+            "modifier_type": "shield_point_restore_rate",
+            "value_behavior": "additive",
+            "values": [
+                18
+            ]
+        },
+        {
+            "modifier_type": "shield_point_restore_scalar_after_damage_taken",
+            "value_behavior": "additive",
+            "values": [
+                0.25
+            ]
+        }
+    ]
+}

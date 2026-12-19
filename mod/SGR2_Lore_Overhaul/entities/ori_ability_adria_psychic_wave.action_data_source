@@ -1,0 +1,91 @@
+{
+    "version": 0,
+    "target_filters": [
+        {
+            "target_filter_id": "adria_wave_enemy_filter",
+            "target_filter": {
+                "unit_types": [
+                    "corvette",
+                    "frigate",
+                    "cruiser",
+                    "capital_ship",
+                    "super_capital_ship",
+                    "titan",
+                    "strikecraft"
+                ],
+                "ownerships": [
+                    "enemy"
+                ]
+            }
+        }
+    ],
+    "action_values": [
+        {
+            "action_value_id": "adria_wave_am",
+            "action_value": {
+                "values": [
+                    110
+                ]
+            }
+        },
+        {
+            "action_value_id": "adria_wave_cd",
+            "action_value": {
+                "values": [
+                    65
+                ]
+            }
+        },
+        {
+            "action_value_id": "adria_wave_radius",
+            "action_value": {
+                "values": [
+                    6500
+                ]
+            }
+        },
+        {
+            "action_value_id": "adria_wave_dmg",
+            "action_value": {
+                "values": [
+                    550
+                ]
+            }
+        },
+        {
+            "action_value_id": "adria_wave_pen",
+            "action_value": {
+                "values": [
+                    1200
+                ]
+            }
+        },
+        {
+            "action_value_id": "adria_wave_stun_dur",
+            "action_value": {
+                "values": [
+                    4.5
+                ]
+            }
+        },
+        {
+            "action_value_id": "adria_wave_min_targets",
+            "action_value": {
+                "values": [
+                    2
+                ]
+            }
+        }
+    ],
+    "effect_alias_bindings": [
+        {
+            "alias_name": "adria_wave_vfx",
+            "alias_binding": {
+                "particle_effect": "vfx_ori_psychic_wave",
+                "sounds": [
+                    "weapon_impact_energy_heavy_hithull"
+                ]
+            }
+        }
+    ]
+}

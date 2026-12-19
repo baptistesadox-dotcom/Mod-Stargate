@@ -1,0 +1,37 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 2,
+    "field": "military_energy",
+    "field_coord": [
+        5,
+        0
+    ],
+    "research_time": 355,
+    "price": {
+        "credits": 1320,
+        "metal": 260,
+        "crystal": 360
+    },
+    "unit_modifiers": [
+        {
+            "modifier_type": "antimatter_restore_rate",
+            "value_behavior": "scalar",
+            "value": 0.1,
+            "tags": [
+                "structure"
+            ]
+        }
+    ],
+    "prerequisites": [
+        [
+            "tauri_research_antimatter_1",
+            "tauri_research_unlock_orbital_repair"
+        ]
+    ],
+    "name": "tauri_research_capacitor_banks_name",
+    "name_uppercase": "tauri_research_capacitor_banks_name_uppercase",
+    "description": "tauri_research_capacitor_banks_description",
+    "hud_icon": "sgr_sgf_tauri_research_antimatter_1_hud_icon",
+    "tooltip_picture": "sgr_sgf_tauri_research_antimatter_1_tooltip_picture"
+}

@@ -1,0 +1,56 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 3,
+    "field": "civilian_indoctrination",
+    "field_coord": [
+        6,
+        0
+    ],
+    "research_time": 265,
+    "price": {
+        "credits": 1700,
+        "metal": 300,
+        "crystal": 450
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "economic",
+            "count": 2
+        }
+    ],
+    "planet_modifiers": [
+        {
+            "modifier_type": "culture_rate",
+            "value_behavior": "scalar",
+            "value": 0.2
+        },
+        {
+            "modifier_type": "commerce_track_credit_income_rate",
+            "value_behavior": "scalar",
+            "value": 0.12
+        }
+    ],
+    "buff_providers": [
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "capital_ship",
+                    "super_capital_ship",
+                    "titan"
+                ],
+                "ownerships": [
+                    "self"
+                ]
+            },
+            "action_data_source": "goauld_sarcophagus_xp_boost",
+            "buff": "goauld_sarcophagus_xp_boost"
+        }
+    ],
+    "name": "goauld_research_sarcophagus_cult_name",
+    "name_uppercase": "goauld_research_sarcophagus_cult_name_uppercase",
+    "description": "goauld_research_sarcophagus_cult_description",
+    "hud_icon": "goauld_item_planet_naquadah_mine_hud_icon",
+    "tooltip_picture": "goauld_item_planet_naquadah_mine_tooltip_picture"
+}

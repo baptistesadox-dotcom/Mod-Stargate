@@ -1,0 +1,43 @@
+{
+  "version": 0,
+  "item_type": "planet_component",
+  "build_group_id": "economy",
+  "hud_icon": "sgr_sgf_wraith_research_unlock_item_growth_stimulator_hud_icon",
+  "tooltip_icon": "sgr_sgf_wraith_research_unlock_item_growth_stimulator_hud_icon",
+  "tooltip_picture": "sgr_sgf_wraith_research_unlock_item_growth_stimulator_tooltip_picture",
+  "name": "wraith_item_planet_biomass_conduit_name",
+  "description": "wraith_item_planet_biomass_conduit_description",
+  "build_time": 60,
+  "price": {
+    "credits": 850,
+    "metal": 150,
+    "crystal": 150
+  },
+  "max_count_on_unit": 1,
+  "planet_type_groups": [
+    {
+      "planet_types": [
+        "asteroid",
+        "barren",
+        "crystalline",
+        "ferrous",
+        "ice",
+        "volcanic"
+      ]
+    }
+  ],
+  "player_modifiers": {
+    "empire_modifiers": [
+      {
+        "modifier_type": "metal_income_rate",
+        "value_behavior": "additive",
+        "value": 0.45
+      },
+      {
+        "modifier_type": "crystal_income_rate",
+        "value_behavior": "additive",
+        "value": 0.45
+      }
+    ]
+  }
+}

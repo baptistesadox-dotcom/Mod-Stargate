@@ -1,0 +1,77 @@
+{
+    "version": 0,
+    "action_data_source": "asgard_item_time_dilation_core",
+    "level_source": "unit_item",
+    "active_actions": {
+        "cooldown_time": "td_core_cooldown",
+        "antimatter_cost": "td_core_am_cost",
+        "actions": {
+            "actions": [
+                {
+                    "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+                    "radius_origin_unit": {
+                        "unit_type": "current_spawner"
+                    },
+                    "radius_value": "td_core_radius",
+                    "operators": [
+                        {
+                            "constraint": {
+                                "constraint_type": "unit_passes_target_filter",
+                                "unit": {
+                                    "unit_type": "operand_destination"
+                                },
+                                "target_filter_id": "td_core_enemy_filter"
+                            },
+                            "operator_type": "apply_buff",
+                            "buff": "asgard_item_time_dilation_core_debuff"
+                        }
+                    ]
+                }
+            ]
+        },
+        "auto_cast": {
+            "enabled_by_default_behavior": "always",
+            "caster_constraint": {
+                "constraint_type": "has_valid_targets_in_radius",
+                "radius_origin_unit": {
+                    "unit_type": "current_spawner"
+                },
+                "target_filter_id": "td_core_enemy_filter",
+                "radius_value": "td_core_radius",
+                "target_count_value": "td_core_min_targets"
+            }
+        }
+    },
+    "gui": {
+        "hud_icon": "singularity_time_dilation_star_bonus_hud_icon",
+        "tooltip_picture": "singularity_time_dilation_star_bonus_tooltip_picture",
+        "name": "asgard_item_time_dilation_core_name",
+        "description": "asgard_item_time_dilation_core_description",
+        "targeting": {
+            "targeting_type": "radius",
+            "values": {
+                "radius": "td_core_radius"
+            }
+        },
+        "tooltip_line_groups": [
+            {
+                "lines": [
+                    {
+                        "rendering_type": "buff_unit_modifier",
+                        "unit_modifier_id": "td_core_speed_mod"
+                    },
+                    {
+                        "rendering_type": "buff_weapon_modifier",
+                        "weapon_modifier_id": "td_core_wpn_cd_mod"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.duration",
+                        "value_id": "td_core_duration",
+                        "value_suffix": "seconds"
+                    }
+                ]
+            }
+        ]
+    }
+}

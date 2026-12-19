@@ -1,0 +1,39 @@
+{
+    "version": 0,
+    "required_product": "dlc_Herald",
+    "domain": "civilian",
+    "tier": 3,
+    "field": "civilian_adaptation",
+    "field_coord": [
+        6,
+        6
+    ],
+    "research_time": 325,
+    "price": {
+        "credits": 1700,
+        "metal": 300,
+        "crystal": 500
+    },
+    "prerequisites": [
+        [
+            "wraith_research_planet_shroud_mitigation_0"
+        ]
+    ],
+    "planet_modifiers": [
+        {
+            "modifier_type": "planet_corruption_debuff_strength",
+            "value_behavior": "scalar",
+            "value": -0.15
+        },
+        {
+            "modifier_type": "ignore_shroud_limit",
+            "value_behavior": "additive",
+            "value": 1
+        }
+    ],
+    "name": "wraith_research_planet_shroud_mitigation_1_name",
+    "name_uppercase": "wraith_research_planet_shroud_mitigation_1_uppercase",
+    "description": "wraith_research_planet_shroud_mitigation_description",
+    "hud_icon": "dlc3_trader_shroud_mitigation_research_subject_hud_icon",
+    "tooltip_picture": "dlc3_trader_shroud_mitigation_research_subject_tooltip_picture"
+}

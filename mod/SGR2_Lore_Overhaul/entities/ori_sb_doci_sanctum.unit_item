@@ -1,0 +1,56 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "ori_orbital_culture_hud_icon",
+    "tooltip_icon": "ori_orbital_culture_hud_icon",
+    "tooltip_picture": "ori_orbital_culture_tooltip_picture",
+    "name": "ori_sb_doci_sanctum_name",
+    "description": "ori_sb_doci_sanctum_description",
+    "build_time": 65,
+    "price": {
+        "credits": 1150,
+        "metal": 220,
+        "crystal": 380
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "utility",
+            "count": 1
+        }
+    ],
+    "max_count_on_unit": 1,
+    "build_group_id": "utility",
+    "required_unit_tags": [
+        "starbase"
+    ],
+    "build_prerequisites": [
+        [
+            "ori_research_inquisition_tithes"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "military_research_points",
+            "value_behavior": "additive",
+            "values": [
+                2
+            ]
+        },
+        {
+            "modifier_type": "civilian_research_points",
+            "value_behavior": "additive",
+            "values": [
+                2
+            ]
+        }
+    ],
+    "player_modifiers": {
+        "empire_modifiers": [
+            {
+                "modifier_type": "civilian_research_rate",
+                "value_behavior": "scalar",
+                "value": 0.12
+            }
+        ]
+    }
+}

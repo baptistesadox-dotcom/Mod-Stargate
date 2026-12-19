@@ -1,0 +1,38 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 1,
+    "field": "military_energy",
+    "field_coord": [
+        2,
+        1
+    ],
+    "research_time": 250,
+    "price": {
+        "credits": 880,
+        "metal": 180,
+        "crystal": 260
+    },
+    "prerequisites": [
+        [
+            "tauri_research_antimatter_0"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "ability_cooldown_duration",
+            "value_behavior": "scalar",
+            "value": -0.1
+        },
+        {
+            "modifier_type": "spell_power",
+            "value_behavior": "additive",
+            "value": 15
+        }
+    ],
+    "name": "tauri_research_area51_ecm_name",
+    "name_uppercase": "tauri_research_area51_ecm_name_uppercase",
+    "description": "tauri_research_area51_ecm_description",
+    "hud_icon": "sgr_sgf_tauri_research_area51_ecm_hud_icon",
+    "tooltip_picture": "sgr_sgf_tauri_research_area51_ecm_tooltip_picture"
+}

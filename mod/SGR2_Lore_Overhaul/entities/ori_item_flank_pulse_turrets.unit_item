@@ -1,0 +1,52 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "ori_inquisitor_hud_icon",
+    "tooltip_icon": "ori_inquisitor_hud_icon",
+    "tooltip_picture": "ori_inquisitor_tooltip_picture",
+    "name": "ori_item_flank_pulse_turrets_name",
+    "description": "ori_item_flank_pulse_turrets_description",
+    "build_time": 32,
+    "price": {
+        "credits": 740,
+        "metal": 180,
+        "crystal": 220
+    },
+    "max_count_on_unit": 1,
+    "build_group_id": "offense",
+    "required_unit_tags": [
+        "capital_ship",
+        "mem_supercapital",
+        "titan"
+    ],
+    "build_prerequisites": [
+        [
+            "ori_research_pulse_1"
+        ]
+    ],
+    "weapon_modifiers": [
+        {
+            "modifier_type": "damage",
+            "value_behavior": "scalar",
+            "values": [
+                0.3
+            ],
+            "tags": [
+                "plasma",
+                "pulse",
+                "point_defense"
+            ]
+        },
+        {
+            "modifier_type": "range",
+            "value_behavior": "scalar",
+            "values": [
+                0.18
+            ],
+            "tags": [
+                "point_defense",
+                "pulse"
+            ]
+        }
+    ]
+}

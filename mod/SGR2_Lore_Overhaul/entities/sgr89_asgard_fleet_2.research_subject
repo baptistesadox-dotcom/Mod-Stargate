@@ -1,0 +1,57 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 2,
+    "field": "military_energy",
+    "field_coord": [
+        5,
+        2
+    ],
+    "research_time": 100,
+    "price": {
+        "credits": 950,
+        "metal": 190,
+        "crystal": 260
+    },
+    "prerequisites": [
+        [
+            "asgard_research_upgrade_shield_mitigation_0",
+            "asgard_research_v7_protected_planets_cruisers"
+        ]
+    ],
+    "name": "sgr89_asgard_fleet_2_name",
+    "name_uppercase": "sgr89_asgard_fleet_2_uppercase",
+    "description": "sgr89_asgard_fleet_2_description",
+    "hud_icon": "sgr_sgf_sgr89_asgard_fleet_2_hud_icon",
+    "tooltip_picture": "sgr_sgf_sgr89_asgard_fleet_2_tooltip_picture",
+    "buff_providers": [
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "cruiser"
+                ],
+                "ownerships": [
+                    "self"
+                ],
+                "constraints": [
+                    {
+                        "constraint_type": "composite_or",
+                        "constraints": [
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "asgard_cruiser_forseti"
+                            },
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "asgard_cruiser_freyr"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "action_data_source": "sgr89_asgard_fleet_2_effect",
+            "buff": "sgr89_asgard_fleet_2_effect"
+        }
+    ]
+}

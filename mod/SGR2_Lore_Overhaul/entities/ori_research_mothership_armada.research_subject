@@ -1,0 +1,50 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 4,
+    "field": "military_engineering",
+    "field_coord": [
+        9,
+        1
+    ],
+    "research_time": 600,
+    "price": {
+        "credits": 2800,
+        "metal": 560,
+        "crystal": 860
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "ultimate",
+            "count": 1
+        },
+        {
+            "exotic_type": "defense",
+            "count": 1
+        }
+    ],
+    "prerequisites": [
+        [
+            "ori_research_unlock_ark"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_hull_points",
+            "value_behavior": "scalar",
+            "value": 0.06
+        }
+    ],
+    "planet_modifiers": [
+        {
+            "modifier_type": "factory_unit_build_time",
+            "value_behavior": "scalar",
+            "value": -0.18
+        }
+    ],
+    "name": "ori_research_mothership_armada_name",
+    "name_uppercase": "ori_research_mothership_armada_name_uppercase",
+    "description": "ori_research_mothership_armada_description",
+    "hud_icon": "sgr_sgf_ori_research_mothership_armada_hud_icon",
+    "tooltip_picture": "sgr_sgf_ori_research_mothership_armada_tooltip_picture"
+}

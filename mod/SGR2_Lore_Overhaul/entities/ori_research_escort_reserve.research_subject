@@ -1,0 +1,36 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 2,
+    "field": "military_engineering",
+    "field_coord": [
+        4,
+        3
+    ],
+    "research_time": 290,
+    "price": {
+        "credits": 1320,
+        "metal": 260,
+        "crystal": 360
+    },
+    "unit_modifiers": [
+        {
+            "modifier_type": "strikecraft_build_time",
+            "value_behavior": "scalar",
+            "value": -0.1,
+            "tags": [
+                "capital_ship"
+            ]
+        }
+    ],
+    "prerequisites": [
+        [
+            "ori_research_unlock_mothership"
+        ]
+    ],
+    "name": "ori_research_escort_reserve_name",
+    "name_uppercase": "ori_research_escort_reserve_name_uppercase",
+    "description": "ori_research_escort_reserve_description",
+    "hud_icon": "trader_reserve_squadron_hangar_unit_item_hud_icon",
+    "tooltip_picture": "trader_reserve_squadron_hangar_unit_item_tooltip_picture"
+}

@@ -1,0 +1,44 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 3,
+    "field": "military_energy",
+    "field_coord": [
+        6,
+        1
+    ],
+    "research_time": 370,
+    "price": {
+        "credits": 1900,
+        "metal": 420,
+        "crystal": 580
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "utility",
+            "count": 1
+        }
+    ],
+    "prerequisites": [
+        [
+            "asurans_research_antimatter_1"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "spell_power",
+            "value_behavior": "additive",
+            "value": 25
+        },
+        {
+            "modifier_type": "ability_cooldown_duration",
+            "value_behavior": "scalar",
+            "value": -0.12
+        }
+    ],
+    "name": "asurans_research_ew_countermeasures_name",
+    "name_uppercase": "asurans_research_ew_countermeasures_name_uppercase",
+    "description": "asurans_research_ew_countermeasures_description",
+    "hud_icon": "sgr_sgf_asurans_research_ew_countermeasures_hud_icon",
+    "tooltip_picture": "sgr_sgf_asurans_research_ew_countermeasures_tooltip_picture"
+}

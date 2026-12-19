@@ -1,0 +1,45 @@
+{
+    "version": 0,
+    "item_type": "planet_component",
+    "hud_icon": "asurans_orbital_trade_port_hud_icon",
+    "tooltip_icon": "asurans_orbital_trade_port_hud_icon",
+    "tooltip_picture": "asurans_orbital_trade_port_tooltip_picture",
+    "name": "asurans_planet_logistics_core_name",
+    "description": "asurans_planet_logistics_core_description",
+    "build_time": 48,
+    "price": {
+        "credits": 620,
+        "metal": 160,
+        "crystal": 120
+    },
+    "max_count_on_unit": 1,
+    "build_group_id": "economy",
+    "planet_type_groups": [
+        {
+            "planet_types": [
+                "terran",
+                "city",
+                "oceanic",
+                "swamp",
+                "desert",
+                "ice",
+                "moon",
+                "ice_moon"
+            ],
+            "build_prerequisites": [
+                [
+                    "asurans_research_commerce_0"
+                ]
+            ]
+        }
+    ],
+    "planet_modifiers": [
+        {
+            "modifier_type": "commerce_track_credit_income_rate",
+            "value_behavior": "scalar",
+            "values": [
+                0.35
+            ]
+        }
+    ]
+}

@@ -1,0 +1,51 @@
+{
+    "version": 0,
+    "action_data_source": "asgard_orbital_shield_regenerator_regenerate_shields",
+    "level_source": "research_prerequisites_per_level",
+    "level_prerequisites": [
+        [
+            [
+                "asurans_research_unlock_orbital_shield"
+            ]
+        ],
+        [
+            [
+                "asurans_research_shields_2"
+            ]
+        ]
+    ],
+    "passive_actions": {
+        "persistant_buff": "asgard_orbital_shield_regenerator_regenerate_shields_on_self"
+    },
+    "gui": {
+        "hud_icon": "advent_colony_capital_ship_shield_regeneration_ability_hud_icon",
+        "tooltip_picture": "advent_colony_capital_ship_shield_regeneration_ability_tooltip_picture",
+        "name": "asgard_orbital_shield_regenerator_regenerate_shields_name",
+        "description": "asgard_orbital_shield_regenerator_regenerate_shields_description",
+        "targeting": {
+            "targeting_type": "radius",
+            "values": {
+                "radius": "shield_regeneration_range"
+            }
+        },
+        "tooltip_line_groups": [
+            {
+                "header_text": "tooltip.aura_tooltip_lines_sub_header_label",
+                "lines": [
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.radius",
+                        "value_id": "shield_regeneration_range"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.shield_restore",
+                        "value_id": "shield_regeneration_rate",
+                        "value_color": "positive",
+                        "value_suffix": "per_second"
+                    }
+                ]
+            }
+        ]
+    }
+}

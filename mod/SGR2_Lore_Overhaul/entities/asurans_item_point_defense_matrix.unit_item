@@ -1,0 +1,50 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "asurans_frigate_destroyer_hud_icon",
+    "tooltip_icon": "asurans_frigate_destroyer_hud_icon",
+    "tooltip_picture": "asurans_frigate_destroyer_tooltip_picture",
+    "name": "asurans_item_point_defense_matrix_name",
+    "description": "asurans_item_point_defense_matrix_description",
+    "build_time": 28,
+    "price": {
+        "credits": 620,
+        "metal": 200,
+        "crystal": 160
+    },
+    "max_count_on_unit": 1,
+    "build_group_id": "defense",
+    "required_unit_tags": [
+        "capital_ship",
+        "mem_supercapital",
+        "titan"
+    ],
+    "build_prerequisites": [
+        [
+            "asurans_research_pulse_0"
+        ]
+    ],
+    "weapon_modifiers": [
+        {
+            "modifier_type": "damage",
+            "value_behavior": "scalar",
+            "values": [
+                0.35
+            ],
+            "tags": [
+                "point_defense",
+                "pulse"
+            ]
+        },
+        {
+            "modifier_type": "range",
+            "value_behavior": "scalar",
+            "values": [
+                0.2
+            ],
+            "tags": [
+                "point_defense"
+            ]
+        }
+    ]
+}

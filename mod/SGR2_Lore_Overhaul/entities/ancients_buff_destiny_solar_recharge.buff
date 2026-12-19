@@ -1,0 +1,46 @@
+{
+    "version": 0,
+    "active_duration": "dest_dur",
+    "stacking_limit": {
+        "stacking_limit": "fixed_one",
+        "stacking_limit_met_behavior": "replace_existing_buff"
+    },
+    "stacking_ownership_type": "for_all_players",
+    "restart_other_stacked_buffs_when_started": true,
+    "unit_modifiers": [
+        {
+            "buff_unit_modifier_id": "dest_u_shreg"
+        },
+        {
+            "buff_unit_modifier_id": "dest_u_amreg"
+        }
+    ],
+    "weapon_modifiers": [
+        {
+            "buff_weapon_modifier_id": "dest_w_cdmod"
+        }
+    ],
+    "gui": {
+        "hud_icon": "ancients_destiny_hud_icon",
+        "name": "ancients_ability_destiny_solar_recharge_name",
+        "visibility_scope": "positive",
+        "tooltip_line_groups": [
+            {
+                "lines": [
+                    {
+                        "rendering_type": "buff_unit_modifier",
+                        "unit_modifier_id": "dest_u_shreg"
+                    },
+                    {
+                        "rendering_type": "buff_unit_modifier",
+                        "unit_modifier_id": "dest_u_amreg"
+                    },
+                    {
+                        "rendering_type": "buff_weapon_modifier",
+                        "weapon_modifier_id": "dest_w_cdmod"
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,44 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 3,
+    "field": "military_armament",
+    "field_coord": [
+        7,
+        2
+    ],
+    "research_time": 370,
+    "price": {
+        "credits": 1920,
+        "metal": 480,
+        "crystal": 480
+    },
+    "prerequisites": [
+        [
+            "asurans_research_orbital_purge"
+        ]
+    ],
+    "weapon_modifiers": [
+        {
+            "modifier_type": "range",
+            "value_behavior": "scalar",
+            "value": 0.14,
+            "tags": [
+                "beam",
+                "laser",
+                "pulse"
+            ]
+        },
+        {
+            "modifier_type": "damage",
+            "value_behavior": "scalar",
+            "value": 0.35,
+            "weapon_type": "planet_bombing"
+        }
+    ],
+    "name": "asurans_research_subspace_artillery_name",
+    "name_uppercase": "asurans_research_subspace_artillery_name_uppercase",
+    "description": "asurans_research_subspace_artillery_description",
+    "hud_icon": "sgr_sgf_asurans_research_subspace_artillery_hud_icon",
+    "tooltip_picture": "sgr_sgf_asurans_research_subspace_artillery_tooltip_picture"
+}

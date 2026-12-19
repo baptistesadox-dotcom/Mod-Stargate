@@ -1,0 +1,37 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 2,
+    "field": "civilian_colonization",
+    "field_coord": [
+        5,
+        2
+    ],
+    "research_time": 435,
+    "price": {
+        "credits": 1250,
+        "metal": 225,
+        "crystal": 350
+    },
+    "planet_modifiers": [
+        {
+            "modifier_type": "max_planet_component_slots",
+            "value_behavior": "additive",
+            "value": 1,
+            "planet_types": [
+                "irradiated"
+            ]
+        }
+    ],
+    "prerequisites": [
+        [
+            "tauri_research_malp_survey",
+            "tauri_research_planet_unlock_irradiated"
+        ]
+    ],
+    "name": "tauri_research_particle_clearance_name",
+    "name_uppercase": "tauri_research_particle_clearance_name_uppercase",
+    "description": "tauri_research_particle_clearance_description",
+    "hud_icon": "trader_planet_civilian_slots_research_subject_hud_icon",
+    "tooltip_picture": "trader_planet_civilian_slots_research_subject_tooltip_picture"
+}

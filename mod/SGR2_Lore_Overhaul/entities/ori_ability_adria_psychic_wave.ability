@@ -1,0 +1,102 @@
+{
+    "version": 0,
+    "action_data_source": "ori_ability_adria_psychic_wave",
+    "active_actions": {
+        "cooldown_time": "adria_wave_cd",
+        "antimatter_cost": "adria_wave_am",
+        "actions": {
+            "actions": [
+                {
+                    "action_type": "use_unit_operators_on_single_unit",
+                    "destination_unit": {
+                        "unit_type": "current_spawner"
+                    },
+                    "operators": [
+                        {
+                            "operator_type": "play_point_effect",
+                            "effect_definition": {
+                                "binding": "action_data_source",
+                                "mesh_point": "center",
+                                "effect": "adria_wave_vfx"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+                    "radius_origin_unit": {
+                        "unit_type": "current_spawner"
+                    },
+                    "radius_value": "adria_wave_radius",
+                    "operators": [
+                        {
+                            "constraint": {
+                                "constraint_type": "unit_passes_target_filter",
+                                "unit": {
+                                    "unit_type": "operand_destination"
+                                },
+                                "target_filter_id": "adria_wave_enemy_filter"
+                            },
+                            "operator_type": "apply_damage",
+                            "damage_source": "ability",
+                            "damage_affect_type": "hull_and_armor_and_shields",
+                            "damage_value": "adria_wave_dmg",
+                            "penetration_value": "adria_wave_pen"
+                        },
+                        {
+                            "constraint": {
+                                "constraint_type": "unit_passes_target_filter",
+                                "unit": {
+                                    "unit_type": "operand_destination"
+                                },
+                                "target_filter_id": "adria_wave_enemy_filter"
+                            },
+                            "operator_type": "apply_buff",
+                            "buff": "ori_ability_adria_psychic_wave_debuff"
+                        }
+                    ]
+                }
+            ]
+        },
+        "auto_cast": {
+            "enabled_by_default_behavior": "always",
+            "caster_constraint": {
+                "constraint_type": "has_valid_targets_in_radius",
+                "radius_origin_unit": {
+                    "unit_type": "current_spawner"
+                },
+                "target_filter_id": "adria_wave_enemy_filter",
+                "radius_value": "adria_wave_radius",
+                "target_count_value": "adria_wave_min_targets"
+            }
+        }
+    },
+    "gui": {
+        "hud_icon": "advent_battle_psionic_capital_ship_mind_fracture_ability_hud_icon",
+        "name": "ori_ability_adria_psychic_wave_name",
+        "description": "ori_ability_adria_psychic_wave_description",
+        "targeting": {
+            "targeting_type": "radius",
+            "values": {
+                "radius": "adria_wave_radius"
+            }
+        },
+        "tooltip_line_groups": [
+            {
+                "lines": [
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.damage",
+                        "value_id": "adria_wave_dmg"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.duration",
+                        "value_id": "adria_wave_stun_dur",
+                        "value_suffix": "seconds"
+                    }
+                ]
+            }
+        ]
+    }
+}

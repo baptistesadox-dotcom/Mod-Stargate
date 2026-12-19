@@ -1,0 +1,48 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "tauri_starbase_hades_hud_icon",
+    "tooltip_icon": "tauri_starbase_hades_hud_icon",
+    "tooltip_picture": "tauri_starbase_hades_tooltip_picture",
+    "name": "tauri_sb_trinium_hull_1_name",
+    "description": "tauri_sb_trinium_hull_1_description",
+    "build_time": 36,
+    "price": {
+        "credits": 760,
+        "metal": 280,
+        "crystal": 140
+    },
+    "max_count_on_unit": 1,
+    "build_group_id": "defense",
+    "required_unit_tags": [
+        "starbase"
+    ],
+    "build_prerequisites": [
+        [
+            "tauri_research_unlock_starbase_hades"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_hull_points",
+            "value_behavior": "scalar",
+            "values": [
+                0.35
+            ]
+        },
+        {
+            "modifier_type": "max_armor_points",
+            "value_behavior": "scalar",
+            "values": [
+                0.35
+            ]
+        },
+        {
+            "modifier_type": "armor_strength",
+            "value_behavior": "additive",
+            "values": [
+                40
+            ]
+        }
+    ]
+}

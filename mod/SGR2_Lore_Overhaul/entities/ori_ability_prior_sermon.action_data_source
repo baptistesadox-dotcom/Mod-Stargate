@@ -1,0 +1,207 @@
+{
+  "version": 0,
+  "target_filters": [
+    {
+      "target_filter_id": "sermon_enemy_filter",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan",
+          "starbase"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "sermon_ally_filter",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan",
+          "starbase"
+        ],
+        "ownerships": [
+          "friendly"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "sgr85_sermon_auto",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan",
+          "starbase"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_buff",
+              "buff": "ori_buff_prior_sermon",
+              "include_pending_buffs": true
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "sermon_am",
+      "action_value": {
+        "values": [
+          65
+        ]
+      }
+    },
+    {
+      "action_value_id": "sermon_cd",
+      "action_value": {
+        "values": [
+          50
+        ]
+      }
+    },
+    {
+      "action_value_id": "sermon_range",
+      "action_value": {
+        "values": [
+          6800
+        ]
+      }
+    },
+    {
+      "action_value_id": "sermon_radius",
+      "action_value": {
+        "values": [
+          3600
+        ]
+      }
+    },
+    {
+      "action_value_id": "sermon_dur",
+      "action_value": {
+        "values": [
+          14
+        ]
+      }
+    },
+    {
+      "action_value_id": "sermon_spd_pen",
+      "action_value": {
+        "values": [
+          -0.25
+        ]
+      }
+    },
+    {
+      "action_value_id": "sermon_wcd_pen",
+      "action_value": {
+        "values": [
+          0.25
+        ]
+      }
+    },
+    {
+      "action_value_id": "sermon_shreg_pen",
+      "action_value": {
+        "values": [
+          -0.4
+        ]
+      }
+    },
+    {
+      "action_value_id": "sermon_ally_sh",
+      "action_value": {
+        "values": [
+          650
+        ]
+      }
+    },
+    {
+      "action_value_id": "sgr86_sermon_min",
+      "action_value": {
+        "values": [
+          2
+        ]
+      }
+    },
+    {
+      "action_value_id": "sgr86_current_am",
+      "action_value": {
+        "transform_type": "per_current_antimatter",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          1
+        ]
+      }
+    },
+    {
+      "action_value_id": "sgr86_required_am",
+      "action_value": {
+        "values": [
+          90
+        ]
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "sermon_u_spd",
+      "buff_unit_modifier": {
+        "modifier_type": "max_linear_speed",
+        "value_behavior": "scalar",
+        "value_id": "sermon_spd_pen"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "sermon_u_shreg",
+      "buff_unit_modifier": {
+        "modifier_type": "shield_point_restore_rate",
+        "value_behavior": "scalar",
+        "value_id": "sermon_shreg_pen"
+      }
+    }
+  ],
+  "buff_weapon_modifiers": [
+    {
+      "buff_weapon_modifier_id": "sermon_w_cd",
+      "buff_weapon_modifier": {
+        "modifier_type": "cooldown_duration",
+        "value_behavior": "scalar",
+        "value_id": "sermon_wcd_pen"
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "sermon_aura_vfx",
+      "alias_binding": {
+        "particle_effect": "vfx_ori_holy_aura",
+        "sounds": [
+          "weapon_impact_generic_heavy_hitshields"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 3,
+    "field": "military_engineering",
+    "field_coord": [
+        6,
+        2
+    ],
+    "research_time": 180,
+    "price": {
+        "credits": 1530,
+        "metal": 298,
+        "crystal": 425
+    },
+    "prerequisites": [
+        [
+            "asgard_research_vanir_raid_doctrine"
+        ]
+    ],
+    "name": "asgard_research_upgrade_vanir_raid_doctrine_name",
+    "name_uppercase": "asgard_research_upgrade_vanir_raid_doctrine_name_uppercase",
+    "description": "asgard_research_upgrade_vanir_raid_doctrine_description",
+    "hud_icon": "asgard_cruiser_vanir_hud_icon",
+    "tooltip_picture": "asgard_cruiser_vanir_tooltip_picture",
+    "unit_modifiers": [
+        {
+            "modifier_type": "ability_cooldown_duration",
+            "value_behavior": "scalar",
+            "value": -0.1,
+            "tags": [
+                "cruiser",
+                "frigate"
+            ]
+        },
+        {
+            "modifier_type": "max_linear_speed",
+            "value_behavior": "scalar",
+            "value": 0.1,
+            "tags": [
+                "cruiser",
+                "frigate"
+            ]
+        }
+    ]
+}

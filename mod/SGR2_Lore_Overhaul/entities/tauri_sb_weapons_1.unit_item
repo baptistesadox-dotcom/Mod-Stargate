@@ -1,0 +1,50 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "tauri_orbital_defense_railgun_hud_icon",
+    "tooltip_icon": "tauri_orbital_defense_railgun_hud_icon",
+    "tooltip_picture": "tauri_orbital_defense_railgun_tooltip_picture",
+    "name": "tauri_sb_weapons_1_name",
+    "description": "tauri_sb_weapons_1_description",
+    "build_time": 40,
+    "price": {
+        "credits": 900,
+        "metal": 280,
+        "crystal": 220
+    },
+    "max_count_on_unit": 1,
+    "build_group_id": "offense",
+    "required_unit_tags": [
+        "starbase"
+    ],
+    "build_prerequisites": [
+        [
+            "tauri_research_unlock_starbase_hades"
+        ]
+    ],
+    "weapon_modifiers": [
+        {
+            "modifier_type": "damage",
+            "value_behavior": "scalar",
+            "values": [
+                0.35
+            ],
+            "tags": [
+                "gauss",
+                "missile",
+                "point_defense"
+            ]
+        },
+        {
+            "modifier_type": "range",
+            "value_behavior": "scalar",
+            "values": [
+                0.16
+            ],
+            "tags": [
+                "gauss",
+                "missile"
+            ]
+        }
+    ]
+}

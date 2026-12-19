@@ -1,0 +1,26 @@
+{
+  "kind": "strategy",
+  "strategy_policy": {
+    "priority_scheduler_overrides": {
+      "early_game_defenses": true
+    },
+    "fleet_topology": {
+      "max_combat_fleets": 3,
+      "home_fleet": true,
+      "defend_fleets": true,
+      "capture_holders": true,
+      "relief_fleets": true,
+      "early_game": {
+        "combat_fleets": 2,
+        "equal_order_shares": true,
+        "merge_after_minutes": 14,
+        "release_wait_seconds": 75
+      },
+      "capture_hold": {
+        "track_levels": 1,
+        "needs_defense": true,
+        "max_hold_minutes": 3
+      }
+    }
+  }
+}

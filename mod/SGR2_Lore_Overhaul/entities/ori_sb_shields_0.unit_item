@@ -1,0 +1,41 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "advent_starbase_shield_booster_unit_item_hud_icon",
+    "tooltip_icon": "advent_starbase_shield_booster_unit_item_hud_icon",
+    "tooltip_picture": "ori_starbase_tooltip_picture",
+    "name": "ori_sb_shields_0_name",
+    "description": "ori_sb_shields_0_description",
+    "build_time": 50,
+    "price": {
+        "credits": 1200,
+        "metal": 200,
+        "crystal": 420
+    },
+    "max_count_on_unit": 1,
+    "build_group_id": "defense",
+    "required_unit_tags": [
+        "starbase"
+    ],
+    "build_prerequisites": [
+        [
+            "ori_research_unlock_starbase"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_shield_points",
+            "value_behavior": "additive",
+            "values": [
+                5500
+            ]
+        },
+        {
+            "modifier_type": "shield_point_restore_rate",
+            "value_behavior": "additive",
+            "values": [
+                10
+            ]
+        }
+    ]
+}

@@ -1,0 +1,135 @@
+{
+  "version": 0,
+  "action_values": [
+    {
+      "action_value_id": "dest_am",
+      "action_value": {
+        "values": [
+          75
+        ]
+      }
+    },
+    {
+      "action_value_id": "dest_cd",
+      "action_value": {
+        "values": [
+          55
+        ]
+      }
+    },
+    {
+      "action_value_id": "dest_sh_burst",
+      "action_value": {
+        "values": [
+          3800
+        ]
+      }
+    },
+    {
+      "action_value_id": "dest_dur",
+      "action_value": {
+        "values": [
+          14
+        ]
+      }
+    },
+    {
+      "action_value_id": "dest_sh_regen",
+      "action_value": {
+        "values": [
+          0.6
+        ]
+      }
+    },
+    {
+      "action_value_id": "dest_am_regen",
+      "action_value": {
+        "values": [
+          1.5
+        ]
+      }
+    },
+    {
+      "action_value_id": "dest_w_cd",
+      "action_value": {
+        "values": [
+          -0.2
+        ]
+      }
+    },
+    {
+      "action_value_id": "sgr86_star_shields",
+      "action_value": {
+        "values": [
+          1200
+        ]
+      }
+    },
+    {
+      "action_value_id": "sgr86_star_am",
+      "action_value": {
+        "values": [
+          25
+        ]
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "dest_u_shreg",
+      "buff_unit_modifier": {
+        "modifier_type": "shield_point_restore_rate",
+        "value_behavior": "scalar",
+        "value_id": "dest_sh_regen"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "dest_u_amreg",
+      "buff_unit_modifier": {
+        "modifier_type": "antimatter_restore_rate",
+        "value_behavior": "scalar",
+        "value_id": "dest_am_regen"
+      }
+    }
+  ],
+  "buff_weapon_modifiers": [
+    {
+      "buff_weapon_modifier_id": "dest_w_cdmod",
+      "buff_weapon_modifier": {
+        "modifier_type": "cooldown_duration",
+        "value_behavior": "scalar",
+        "value_id": "dest_w_cd"
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "dest_solar_vfx",
+      "alias_binding": {
+        "particle_effect": "sgr85_solar",
+        "sounds": [
+          "weapon_impact_generic_heavy_hitshields"
+        ]
+      }
+    }
+  ],
+  "target_filters": [
+    {
+      "target_filter_id": "sgr86_star",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship"
+        ],
+        "ownerships": [
+          "self"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "gravity_well_contains_unit_type",
+            "unit_type": "star"
+          }
+        ]
+      }
+    }
+  ]
+}

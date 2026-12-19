@@ -1,0 +1,59 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 4,
+    "field": "civilian_logistics",
+    "field_coord": [
+        8,
+        5
+    ],
+    "research_time": 520,
+    "price": {
+        "credits": 2200,
+        "metal": 400,
+        "crystal": 700
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "ultimate",
+            "count": 1
+        },
+        {
+            "exotic_type": "economic",
+            "count": 1
+        },
+        {
+            "exotic_type": "utility",
+            "count": 1
+        }
+    ],
+    "prerequisites": [
+        [
+            "asgard_research_unlock_cloning"
+        ]
+    ],
+    "empire_modifiers": [
+        {
+            "value_behavior": "scalar",
+            "modifier_type": "civilian_research_rate",
+            "value": 1.5
+        },
+        {
+            "value_behavior": "scalar",
+            "modifier_type": "military_research_rate",
+            "value": 1.5
+        }
+    ],
+    "planet_modifiers": [
+        {
+            "modifier_type": "commerce_track_credit_income_rate_per_population",
+            "value_behavior": "scalar",
+            "value": 0.1
+        }
+    ],
+    "name": "asgard_research_upgrade_cloning_name",
+    "name_uppercase": "asgard_research_upgrade_cloning_name_uppercase",
+    "description": "asgard_research_upgrade_cloning_description",
+    "hud_icon": "sgr_sgf_asgard_research_upgrade_cloning_hud_icon",
+    "tooltip_picture": "sgr_sgf_asgard_research_upgrade_cloning_tooltip_picture"
+}

@@ -1,0 +1,36 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 1,
+    "field": "civilian_annexation",
+    "field_coord": [
+        3,
+        2
+    ],
+    "research_time": 90,
+    "price": {
+        "credits": 750,
+        "metal": 125,
+        "crystal": 150
+    },
+    "planet_modifiers": [
+        {
+            "modifier_type": "max_civilian_structure_slots",
+            "value_behavior": "additive",
+            "value": 1,
+            "planet_types": [
+                "oceanic"
+            ]
+        }
+    ],
+    "prerequisites": [
+        [
+            "asurans_research_planet_unlock_oceanic"
+        ]
+    ],
+    "name": "asurans_research_four_bridges_name",
+    "name_uppercase": "asurans_research_four_bridges_name_uppercase",
+    "description": "asurans_research_four_bridges_description",
+    "hud_icon": "advent_colony_capital_ship_colonize_ability_hud_icon",
+    "tooltip_picture": "advent_colony_capital_ship_colonize_ability_tooltip_picture"
+}

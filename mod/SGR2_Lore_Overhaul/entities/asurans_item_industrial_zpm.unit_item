@@ -1,0 +1,79 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "ancients_item_zpm_hud_icon",
+    "tooltip_icon": "ancients_item_zpm_hud_icon",
+    "tooltip_picture": "ancients_item_zpm_tooltip_picture",
+    "name": "asurans_item_industrial_zpm_name",
+    "description": "asurans_item_industrial_zpm_description",
+    "build_time": 28,
+    "price": {
+        "credits": 1250,
+        "metal": 220,
+        "crystal": 380
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "utility",
+            "count": 1
+        }
+    ],
+    "max_count_on_unit": 1,
+    "build_group_id": "utility",
+    "required_unit_tags": [
+        "capital_ship",
+        "mem_superheavy_cruiser",
+        "mem_supercapital",
+        "titan"
+    ],
+    "build_prerequisites": [
+        [
+            "asurans_research_industrial_zpm"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_shield_points",
+            "value_behavior": "scalar",
+            "values": [
+                0.18
+            ]
+        },
+        {
+            "modifier_type": "shield_point_restore_rate",
+            "value_behavior": "scalar",
+            "values": [
+                0.28
+            ]
+        },
+        {
+            "modifier_type": "max_antimatter",
+            "value_behavior": "scalar",
+            "values": [
+                0.28
+            ]
+        },
+        {
+            "modifier_type": "ability_cooldown_duration",
+            "value_behavior": "scalar",
+            "values": [
+                -0.12
+            ]
+        }
+    ],
+    "weapon_modifiers": [
+        {
+            "modifier_type": "damage",
+            "value_behavior": "scalar",
+            "values": [
+                0.1
+            ],
+            "tags": [
+                "mem_drone",
+                "beam",
+                "laser",
+                "pulse"
+            ]
+        }
+    ]
+}

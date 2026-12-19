@@ -1,0 +1,63 @@
+{
+    "version": 0,
+    "item_type": "planet_component",
+    "hud_icon": "ori_inquisitor_hud_icon",
+    "tooltip_icon": "ori_inquisitor_hud_icon",
+    "tooltip_picture": "ori_starbase_tooltip_picture",
+    "name": "ori_planet_crusader_barracks_name",
+    "description": "ori_planet_crusader_barracks_description",
+    "build_time": 54,
+    "price": {
+        "credits": 800,
+        "metal": 240,
+        "crystal": 180
+    },
+    "max_count_on_unit": 1,
+    "build_group_id": "defense",
+    "planet_type_groups": [
+        {
+            "planet_types": [
+                "asteroid",
+                "ice_asteroid",
+                "hive_asteroid",
+                "barren",
+                "city",
+                "crystalline",
+                "desert",
+                "ferrous",
+                "gas_giant",
+                "ice",
+                "irradiated",
+                "magnetic",
+                "moon",
+                "ice_moon",
+                "volcanic_moon",
+                "oceanic",
+                "swamp",
+                "terran",
+                "volcanic"
+            ],
+            "build_prerequisites": [
+                [
+                    "ori_research_crusader_garrisons"
+                ]
+            ]
+        }
+    ],
+    "planet_modifiers": [
+        {
+            "modifier_type": "max_garrison_supply",
+            "value_behavior": "additive",
+            "values": [
+                125
+            ]
+        },
+        {
+            "modifier_type": "bombing_population_damage_taken",
+            "value_behavior": "scalar",
+            "values": [
+                -0.35
+            ]
+        }
+    ]
+}

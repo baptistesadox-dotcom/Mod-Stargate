@@ -1,0 +1,53 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 3,
+    "field": "military_armament",
+    "field_coord": [
+        7,
+        0
+    ],
+    "research_time": 500,
+    "price": {
+        "credits": 1900,
+        "metal": 460,
+        "crystal": 360
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "offense",
+            "count": 1
+        }
+    ],
+    "prerequisites": [
+        [
+            "tauri_research_railgun_2"
+        ]
+    ],
+    "weapon_modifiers": [
+        {
+            "modifier_type": "damage",
+            "value_behavior": "scalar",
+            "value": 0.05,
+            "tags": [
+                "gauss",
+                "autocannon",
+                "point_defense"
+            ]
+        },
+        {
+            "modifier_type": "cooldown_duration",
+            "value_behavior": "scalar",
+            "value": -0.03,
+            "tags": [
+                "gauss",
+                "point_defense"
+            ]
+        }
+    ],
+    "name": "tauri_research_railgun_3_name",
+    "name_uppercase": "tauri_research_railgun_3_name_uppercase",
+    "description": "tauri_research_railgun_3_description",
+    "hud_icon": "trader_autocannon_weapon_damage_3_research_subject_hud_icon",
+    "tooltip_picture": "trader_autocannon_weapon_damage_3_research_subject_tooltip_picture"
+}

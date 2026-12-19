@@ -1,0 +1,69 @@
+{
+    "version": 0,
+    "name": "weapon_name.asurans_pulse_pd",
+    "pitch_speed": 25,
+    "yaw_speed": 25,
+    "pitch_firing_tolerance": 1,
+    "yaw_firing_tolerance": 1,
+    "range": 5000,
+    "cooldown_duration": 8,
+    "uniforms_target_filter_id": "common_weapon",
+    "attack_target_type_groups": [
+        "light_flak",
+        "lrm_flak"
+    ],
+    "weapon_type": "normal",
+    "damage_affect_type": "hull_and_armor_and_shields",
+    "damage": 56.16,
+    "penetration": 215,
+    "tags": [
+        "plasma",
+        "energy"
+    ],
+    "acquire_target_logic": "order_target_or_best_target_in_range",
+    "target_acquired_duration_required_to_fire": 0.25,
+    "firing": {
+        "firing_type": "projectile",
+        "travel_speed": 4000
+    },
+    "burst_pattern": [
+        0,
+        0.4,
+        0.8
+    ],
+    "effects": {
+        "muzzle_picking_behavior": "sequential",
+        "muzzle_effect": "asurans_disruptor_muzzle",
+        "projectile_travel_effect": "asurans_disruptor_travel",
+        "hit_hull_effect": "asurans_disruptor_hit_hull",
+        "hit_shield_effect": "asurans_disruptor_hit_shield",
+        "hit_shield_impact_radius_t": 0.25
+    },
+    "turret": {
+        "type": "biaxial",
+        "biaxial_base_mesh": "ancients_turret_destiny_pulse_large_mount",
+        "biaxial_barrel_mesh": "ancients_turret_destiny_pulse_large_barrel",
+        "barrel_position": [
+            0,
+            2.29057,
+            -3.56845
+        ],
+        "muzzle_positions": [
+            [
+                0.000001,
+                0.742216,
+                -25.8774
+            ],
+            [
+                -2.14856,
+                -0.00882,
+                -23.1327
+            ],
+            [
+                2.14856,
+                -0.00882,
+                -23.1327
+            ]
+        ]
+    }
+}

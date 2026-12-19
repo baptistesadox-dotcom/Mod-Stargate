@@ -1,0 +1,367 @@
+{
+    "version": 0,
+    "spatial": {
+        "radius": 14.393741,
+        "box": {
+            "center": [
+                0,
+                0.304936,
+                2.209816
+            ],
+            "extents": [
+                8.424181,
+                1.748512,
+                12.183901
+            ]
+        },
+        "collision_rank": 1
+    },
+    "physics": {
+        "can_move_linear": true,
+        "max_linear_speed": 960,
+        "time_to_max_linear_speed": 2,
+        "arrival_tolerance_spatial_radius_scalar": 0.25,
+        "death_linear_speed_range": [
+            0.75,
+            1.25
+        ],
+        "can_move_angular": true,
+        "max_angular_speed": 108,
+        "time_to_max_angular_speed": 1.8,
+        "max_bank_angle": 60,
+        "death_angular_speed_range": [
+            5,
+            10
+        ],
+        "linear_acceleration_angle": 180,
+        "can_strafe_linear": true,
+        "strafe_max_linear_speed": 420,
+        "time_to_strafe_max_linear_speed": 7.5,
+        "strafe_max_linear_distance_spatial_radius_scalar": 10,
+        "strafe_start_angle": 0,
+        "strafe_stop_angle": 180,
+        "strafe_speed_start_angle": 10,
+        "strafe_max_start_turning_angle": 170
+    },
+    "hyperspace": {
+        "speed": 155000,
+        "speed_between_stars": 500000,
+        "charge_time": 10.5,
+        "charge_time_variance": 2,
+        "min_charge_angle": 10,
+        "max_charge_angle": 45
+    },
+    "move": {
+        "follow_distance": 157.817703
+    },
+    "attack": {
+        "attack_pattern": {
+            "type": "circle_strafe",
+            "angle_range_off_gravity_well_plane": [
+                -45,
+                45
+            ]
+        }
+    },
+    "ai": {
+        "attack_target_type_groups": [
+            "corvette_light"
+        ],
+        "attack_target_type_groups_to_ignore": [
+            "torpedo_strikecraft"
+        ],
+        "attack_target_type_groups_matching_weapon": "wraith_corvette_anticorvette_plasma_light",
+        "auto_follow_target_priority": 2,
+        "pursuit": {
+            "min_target_speed": 300,
+            "min_distance_to_target": 1000
+        }
+    },
+    "ai_attack_target": {
+        "attack_priority": 50,
+        "is_always_a_threat": true,
+        "attack_target_type": "corvette"
+    },
+    "player_ai": {
+        "max_empire_owned_count_percentage": 0.2,
+        "max_count_to_fleet_supply_ratio": 80,
+        "attack_ship_weight_scalar": 0.1
+    },
+    "user_interface": {
+        "pip_type": "strikecraft",
+        "can_ever_be_selected": true,
+        "selection_priority": 300,
+        "has_sub_selection_grouping": true,
+        "selection_group_unit_type": "combat_ship",
+        "can_move": true,
+        "can_rotate": true,
+        "can_attack": true,
+        "can_show_distance_to_plane_line": true
+    },
+    "weapons": {
+        "weapons": [
+            {
+                "weapon": "wraith_corvette_anticorvette_plasma_light",
+                "mesh_point": "weapon.plasma_light_0",
+                "weapon_position": [
+                    0,
+                    -0.83171,
+                    0.499979
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -5.811203,
+                        -0.83171,
+                        0.499979
+                    ],
+                    [
+                        5.811203,
+                        -0.83171,
+                        0.499979
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -10,
+                    "max_angle": 10
+                },
+                "pitch_arc": {
+                    "min_angle": -10,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "wraith_corvette_anticorvette_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_0",
+                "weapon_position": [
+                    -1.777422,
+                    -0.207161,
+                    5.763773
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1.777422,
+                        -0.207161,
+                        5.763773
+                    ]
+                ],
+                "forward": [
+                    -0.707107,
+                    0,
+                    0.707107
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -75,
+                    "max_angle": 52
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_corvette_anticorvette_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_1",
+                "weapon_position": [
+                    1.77742,
+                    -0.207161,
+                    5.763773
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        1.77742,
+                        -0.207161,
+                        5.763773
+                    ]
+                ],
+                "forward": [
+                    0.707107,
+                    0,
+                    0.707107
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -52,
+                    "max_angle": 75
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_corvette_anticorvette_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_2",
+                "weapon_position": [
+                    -8.424182,
+                    -0.333513,
+                    -5.879967
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -8.424182,
+                        -0.333513,
+                        -5.879967
+                    ]
+                ],
+                "forward": [
+                    -1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -90,
+                    "max_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_corvette_anticorvette_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_3",
+                "weapon_position": [
+                    8.424181,
+                    -0.333513,
+                    -5.879964
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        8.424181,
+                        -0.333513,
+                        -5.879964
+                    ]
+                ],
+                "forward": [
+                    1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -90,
+                    "max_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            }
+        ],
+        "max_range_weapon_index": 0
+    },
+    "formation": {
+        "leader_priority": 1,
+        "offsets_per_formation_type": {
+            "ships_and_structures": {
+                "rank": 1,
+                "group": 0
+            }
+        }
+    },
+    "spawn_debris": {
+        "spawn_debris_time": 1,
+        "generic_group_name": "vasari",
+        "generic_counts": {
+            "small_debris": [
+                1,
+                2
+            ]
+        }
+    },
+    "health": {
+        "release_time_after_death": 60,
+        "can_collide_duration_after_death": 0.8,
+        "can_ever_be_resurrected": true,
+        "levels": [
+            {
+                "max_hull_points": 440,
+                "hull_point_restore_rate": 1,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "max_armor_points": 220,
+                "armor_point_restore_rate": 1,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 30,
+                "armor_strength": 32,
+                "experience_given_on_death": 27,
+                "hull_point_restore_scalar_after_damage_taken": 1,
+                "armor_point_restore_scalar_after_damage_taken": 0.5,
+                "shield_point_restore_scalar_after_damage_taken": 0
+            }
+        ]
+    },
+    "corruption": {
+        "max_corruption": 300,
+        "corruption_decay_rate": 5,
+        "corruption_decay_delay_duration_after_gain": 60,
+        "corruption_thresholds": [
+            0.1,
+            0.5,
+            0.9
+        ],
+        "negative_corruption_buffs": [
+            "wraith_corruption_ship_penalty_mild",
+            "wraith_corruption_ship_penalty_moderate",
+            "wraith_corruption_ship_penalty_extreme"
+        ]
+    },
+    "build": {
+        "build_time": 18,
+        "price": {
+            "credits": 265,
+            "metal": 35,
+            "crystal": 15
+        },
+        "prerequisites": [
+            [
+                "wraith_research_unlock_ship_corvette_anticorvette"
+            ]
+        ],
+        "build_kind": "corvette",
+        "supply_cost": 6,
+        "build_group_id": "corvette"
+    },
+    "target_filter_unit_type": "corvette",
+    "tags": [
+        "corvette"
+    ],
+    "ship_roles": [
+        "attack_ship"
+    ],
+    "skin_groups": [
+        {
+            "skins": [
+                "wraith_corvette_anticorvette"
+            ]
+        }
+    ],
+    "action_effect_size": "small_unit",
+    "can_join_fleet": true
+}

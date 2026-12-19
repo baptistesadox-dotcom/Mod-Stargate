@@ -1,0 +1,40 @@
+{
+    "version": 0,
+    "name": "weapon_name.ancients_drone_siege",
+    "pitch_speed": 0,
+    "yaw_speed": 0,
+    "range": 8000,
+    "cooldown_duration": 6,
+    "uniforms_target_filter_id": "common_weapon",
+    "attack_target_type_groups": [
+        "capital_supercapital_heavy",
+        "defense_starbase_titan"
+    ],
+    "weapon_type": "normal",
+    "damage_affect_type": "hull_and_armor_and_shields",
+    "damage": 75.8,
+    "penetration": 1200,
+    "tags": [
+        "mem_drone",
+        "phasemissile",
+        "missile",
+        "physical"
+    ],
+    "acquire_target_logic": "order_target_or_best_target_in_range",
+    "firing": {
+        "firing_type": "spawn_torpedo",
+        "torpedo_firing_definition": {
+            "spawned_unit": "ancients_drone_siege",
+            "duration": 24,
+            "bypass_shields_chance": 0.7
+        }
+    },
+    "effects": {
+        "muzzle_effect": "ancients_drone_muzzle",
+        "hit_shield_impact_radius_t": 1
+    },
+    "burst_pattern": [
+        0,
+        0.22
+    ]
+}

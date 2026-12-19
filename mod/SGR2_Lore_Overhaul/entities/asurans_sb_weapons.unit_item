@@ -1,0 +1,56 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "asurans_orbital_defense_beam_hud_icon",
+    "tooltip_icon": "asurans_orbital_defense_beam_hud_icon",
+    "tooltip_picture": "asurans_starbase_gaia_tooltip_picture",
+    "name": "asurans_sb_weapons_name",
+    "description": "asurans_sb_weapons_description",
+    "build_time": 55,
+    "price": {
+        "credits": 1350,
+        "metal": 320,
+        "crystal": 420
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "offense",
+            "count": 1
+        }
+    ],
+    "max_count_on_unit": 1,
+    "build_group_id": "offense",
+    "required_unit_tags": [
+        "starbase"
+    ],
+    "build_prerequisites": [
+        [
+            "asurans_research_beam_2"
+        ]
+    ],
+    "weapon_modifiers": [
+        {
+            "modifier_type": "damage",
+            "value_behavior": "scalar",
+            "values": [
+                0.35
+            ],
+            "tags": [
+                "beam",
+                "mem_drone",
+                "pulse"
+            ]
+        },
+        {
+            "modifier_type": "range",
+            "value_behavior": "scalar",
+            "values": [
+                0.2
+            ],
+            "tags": [
+                "beam",
+                "mem_drone"
+            ]
+        }
+    ]
+}

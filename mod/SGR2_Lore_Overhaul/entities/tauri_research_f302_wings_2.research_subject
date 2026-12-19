@@ -1,0 +1,52 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 2,
+    "field": "military_armament",
+    "field_coord": [
+        5,
+        2
+    ],
+    "research_time": 350,
+    "price": {
+        "credits": 1280,
+        "metal": 300,
+        "crystal": 250
+    },
+    "prerequisites": [
+        [
+            "tauri_research_f302_wings"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "strikecraft_build_time",
+            "value_behavior": "scalar",
+            "value": -0.22
+        }
+    ],
+    "weapon_modifiers": [
+        {
+            "modifier_type": "damage",
+            "value_behavior": "scalar",
+            "value": 0.04,
+            "tags": [
+                "autocannon",
+                "point_defense"
+            ]
+        },
+        {
+            "modifier_type": "range",
+            "value_behavior": "scalar",
+            "value": 0.12,
+            "tags": [
+                "point_defense"
+            ]
+        }
+    ],
+    "name": "tauri_research_f302_wings_2_name",
+    "name_uppercase": "tauri_research_f302_wings_2_name_uppercase",
+    "description": "tauri_research_f302_wings_2_description",
+    "hud_icon": "sgr_sgf_tauri_research_f302_wings_2_hud_icon",
+    "tooltip_picture": "sgr_sgf_tauri_research_f302_wings_2_tooltip_picture"
+}

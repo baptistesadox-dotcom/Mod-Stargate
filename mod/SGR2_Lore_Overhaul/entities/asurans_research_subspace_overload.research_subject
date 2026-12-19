@@ -1,0 +1,48 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 4,
+    "field": "military_energy",
+    "field_coord": [
+        8,
+        1
+    ],
+    "research_time": 505,
+    "price": {
+        "credits": 2600,
+        "metal": 540,
+        "crystal": 820
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "ultimate",
+            "count": 1
+        },
+        {
+            "exotic_type": "utility",
+            "count": 1
+        }
+    ],
+    "prerequisites": [
+        [
+            "asurans_research_ew_countermeasures"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "spell_power",
+            "value_behavior": "additive",
+            "value": 30
+        },
+        {
+            "modifier_type": "hyperspace_charge_time",
+            "value_behavior": "scalar",
+            "value": -0.2
+        }
+    ],
+    "name": "asurans_research_subspace_overload_name",
+    "name_uppercase": "asurans_research_subspace_overload_name_uppercase",
+    "description": "asurans_research_subspace_overload_description",
+    "hud_icon": "vasari_unlock_phase_lane_detection_research_subject_hud_icon",
+    "tooltip_picture": "vasari_unlock_phase_lane_detection_research_subject_tooltip_picture"
+}

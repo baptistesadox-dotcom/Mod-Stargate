@@ -1,0 +1,36 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 3,
+    "field": "military_logistics",
+    "field_coord": [
+        7,
+        0
+    ],
+    "research_time": 500,
+    "price": {
+        "credits": 1920,
+        "metal": 380,
+        "crystal": 460
+    },
+    "planet_modifiers": [
+        {
+            "modifier_type": "max_military_structure_slots",
+            "value_behavior": "additive",
+            "value": 1,
+            "planet_types": [
+                "terran"
+            ]
+        }
+    ],
+    "prerequisites": [
+        [
+            "tauri_research_v7_orbital_fortifications"
+        ]
+    ],
+    "name": "tauri_research_defcon_grid_name",
+    "name_uppercase": "tauri_research_defcon_grid_name_uppercase",
+    "description": "tauri_research_defcon_grid_description",
+    "hud_icon": "sgr_sgf_tauri_research_homeworld_security_hud_icon",
+    "tooltip_picture": "sgr_sgf_tauri_research_homeworld_security_tooltip_picture"
+}

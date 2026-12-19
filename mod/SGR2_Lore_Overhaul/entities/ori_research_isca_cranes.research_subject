@@ -1,0 +1,34 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 2,
+    "field": "civilian_industry",
+    "field_coord": [
+        5,
+        0
+    ],
+    "research_time": 300,
+    "price": {
+        "credits": 1350,
+        "metal": 280,
+        "crystal": 380
+    },
+    "planet_modifiers": [
+        {
+            "modifier_type": "factory_unit_build_price",
+            "value_behavior": "scalar",
+            "value": -0.04
+        }
+    ],
+    "prerequisites": [
+        [
+            "ori_research_pilgrim_housing",
+            "ori_research_unlock_mothership"
+        ]
+    ],
+    "name": "ori_research_isca_cranes_name",
+    "name_uppercase": "ori_research_isca_cranes_name_uppercase",
+    "description": "ori_research_isca_cranes_description",
+    "hud_icon": "trader_starbase_unit_factory_unit_item_hud_icon",
+    "tooltip_picture": "trader_starbase_unit_factory_unit_item_tooltip_picture"
+}

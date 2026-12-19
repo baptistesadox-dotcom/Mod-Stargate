@@ -1,0 +1,966 @@
+{
+  "version": 0,
+  "spatial": {
+    "radius": 410,
+    "box": {
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "extents": [
+        134.74,
+        114.56,
+        409.23
+      ]
+    },
+    "collision_rank": 3
+  },
+  "physics": {
+    "can_move_linear": true,
+    "max_linear_speed": 740,
+    "time_to_max_linear_speed": 6,
+    "arrival_tolerance_spatial_radius_scalar": 0.25,
+    "death_linear_speed_range": [
+      0.75,
+      1.25
+    ],
+    "can_move_angular": true,
+    "max_angular_speed": 34,
+    "time_to_max_angular_speed": 15,
+    "max_bank_angle": 15,
+    "death_angular_speed_range": [
+      2,
+      4
+    ],
+    "linear_acceleration_angle": 75,
+    "can_strafe_linear": true,
+    "strafe_max_linear_speed": 262.5,
+    "time_to_strafe_max_linear_speed": 15,
+    "strafe_max_linear_distance_spatial_radius_scalar": 5,
+    "strafe_start_angle": 0,
+    "strafe_stop_angle": 180,
+    "strafe_speed_start_angle": 10,
+    "strafe_max_start_turning_angle": 170
+  },
+  "hyperspace": {
+    "speed": 255000,
+    "speed_between_stars": 1120000,
+    "charge_time": 6.2,
+    "charge_time_variance": 1,
+    "min_charge_angle": 10,
+    "max_charge_angle": 45
+  },
+  "move": {
+    "follow_distance": 902
+  },
+  "attack": {
+    "attack_pattern": {
+      "type": "stop_and_fire",
+      "rotate_only_on_plane": true
+    }
+  },
+  "ai": {
+    "attack_target_type_groups": [
+      "capital_supercapital_heavy",
+      "defense"
+    ],
+    "attack_target_type_groups_to_ignore": [
+      "torpedo_strikecraft_corvette"
+    ],
+    "attack_target_type_groups_matching_weapon": "asurans_gate_satellite_beam",
+    "auto_follow_target_priority": 5,
+    "pursuit": {
+      "min_distance_to_target": 5500
+    }
+  },
+  "ai_attack_target": {
+    "attack_priority": 50,
+    "is_always_a_threat": true,
+    "attack_target_type": "capital"
+  },
+  "player_ai": {
+    "max_count_to_fleet_supply_ratio": 1450,
+    "attack_ship_weight_scalar": 1.5
+  },
+  "user_interface": {
+    "pip_type": "capital_ship",
+    "can_ever_be_selected": true,
+    "selection_priority": 460,
+    "selection_group_unit_type": "combat_ship",
+    "can_move": true,
+    "can_rotate": true,
+    "can_attack": true,
+    "can_show_max_weapon_range_in_tactical_view": true,
+    "can_show_distance_to_plane_line": true,
+    "bar_size": "large"
+  },
+  "weapons": {
+    "weapons": [
+      {
+        "weapon": "asurans_gate_satellite_beam",
+        "mesh_point": "center",
+        "weapon_position": [
+          -59.29,
+          16.04,
+          266
+        ],
+        "non_turret_muzzle_positions": [
+          [
+            -59.29,
+            16.04,
+            266
+          ]
+        ],
+        "forward": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "yaw_arc": {
+          "min_angle": -180,
+          "max_angle": 180
+        },
+        "pitch_arc": {
+          "min_angle": -75,
+          "max_angle": 75
+        }
+      },
+      {
+        "weapon": "asurans_gate_satellite_beam",
+        "mesh_point": "center",
+        "weapon_position": [
+          59.29,
+          16.04,
+          266
+        ],
+        "non_turret_muzzle_positions": [
+          [
+            59.29,
+            16.04,
+            266
+          ]
+        ],
+        "forward": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "yaw_arc": {
+          "min_angle": -180,
+          "max_angle": 180
+        },
+        "pitch_arc": {
+          "min_angle": -75,
+          "max_angle": 75
+        }
+      },
+      {
+        "weapon": "asurans_replicator_pulse",
+        "mesh_point": "center",
+        "weapon_position": [
+          -59.29,
+          16.04,
+          175.97
+        ],
+        "non_turret_muzzle_positions": [
+          [
+            -59.29,
+            16.04,
+            175.97
+          ]
+        ],
+        "forward": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "yaw_arc": {
+          "min_angle": -180,
+          "max_angle": 180
+        },
+        "pitch_arc": {
+          "min_angle": -75,
+          "max_angle": 75
+        }
+      },
+      {
+        "weapon": "asurans_replicator_pulse",
+        "mesh_point": "center",
+        "weapon_position": [
+          59.29,
+          16.04,
+          175.97
+        ],
+        "non_turret_muzzle_positions": [
+          [
+            59.29,
+            16.04,
+            175.97
+          ]
+        ],
+        "forward": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "yaw_arc": {
+          "min_angle": -180,
+          "max_angle": 180
+        },
+        "pitch_arc": {
+          "min_angle": -75,
+          "max_angle": 75
+        }
+      },
+      {
+        "weapon": "asurans_replicator_pulse",
+        "mesh_point": "center",
+        "weapon_position": [
+          -59.29,
+          16.04,
+          85.94
+        ],
+        "non_turret_muzzle_positions": [
+          [
+            -59.29,
+            16.04,
+            85.94
+          ]
+        ],
+        "forward": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "yaw_arc": {
+          "min_angle": -180,
+          "max_angle": 180
+        },
+        "pitch_arc": {
+          "min_angle": -75,
+          "max_angle": 75
+        }
+      },
+      {
+        "weapon": "asurans_replicator_pulse",
+        "mesh_point": "center",
+        "weapon_position": [
+          59.29,
+          16.04,
+          85.94
+        ],
+        "non_turret_muzzle_positions": [
+          [
+            59.29,
+            16.04,
+            85.94
+          ]
+        ],
+        "forward": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "yaw_arc": {
+          "min_angle": -180,
+          "max_angle": 180
+        },
+        "pitch_arc": {
+          "min_angle": -75,
+          "max_angle": 75
+        }
+      },
+      {
+        "weapon": "asurans_pulse_pd",
+        "mesh_point": "center",
+        "weapon_position": [
+          -59.29,
+          16.04,
+          -4.09
+        ],
+        "non_turret_muzzle_positions": [
+          [
+            -59.29,
+            16.04,
+            -4.09
+          ]
+        ],
+        "forward": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "yaw_arc": {
+          "min_angle": -180,
+          "max_angle": 180
+        },
+        "pitch_arc": {
+          "min_angle": -75,
+          "max_angle": 75
+        }
+      },
+      {
+        "weapon": "asurans_pulse_pd",
+        "mesh_point": "center",
+        "weapon_position": [
+          59.29,
+          16.04,
+          -4.09
+        ],
+        "non_turret_muzzle_positions": [
+          [
+            59.29,
+            16.04,
+            -4.09
+          ]
+        ],
+        "forward": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "yaw_arc": {
+          "min_angle": -180,
+          "max_angle": 180
+        },
+        "pitch_arc": {
+          "min_angle": -75,
+          "max_angle": 75
+        }
+      },
+      {
+        "weapon": "ancients_aurora_planet_bombing",
+        "mesh_point": "center",
+        "weapon_position": [
+          -59.29,
+          16.04,
+          -94.12
+        ],
+        "non_turret_muzzle_positions": [
+          [
+            -59.29,
+            16.04,
+            -94.12
+          ]
+        ],
+        "forward": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "yaw_arc": {
+          "min_angle": -180,
+          "max_angle": 180
+        },
+        "pitch_arc": {
+          "min_angle": -75,
+          "max_angle": 75
+        }
+      }
+    ],
+    "max_range_weapon_index": 0
+  },
+  "formation": {
+    "leader_priority": 0,
+    "offsets_per_formation_type": {}
+  },
+  "spawn_debris": {
+    "spawn_debris_time": 5.98,
+    "generic_group_name": "trader",
+    "generic_counts": {
+      "small_debris": [
+        16,
+        28
+      ],
+      "large_debris": [
+        4,
+        7
+      ]
+    },
+    "custom_debris": [
+      {
+        "unit": "trader_large_debris",
+        "basis": {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      }
+    ],
+    "spawn_loot": {
+      "loot_unit": "ship_loot_trader",
+      "loot_name": "ancients_capital_battleship_ship_loot_name",
+      "experience_given": 960,
+      "exotics": [
+        {
+          "bundles": [
+            {
+              "types": [
+                "offense"
+              ],
+              "counts": [
+                4,
+                5
+              ]
+            }
+          ],
+          "weight": 1
+        },
+        {
+          "bundles": [
+            {
+              "types": [
+                "ultimate"
+              ],
+              "counts": [
+                1,
+                1
+              ]
+            }
+          ],
+          "weight": 1
+        }
+      ],
+      "assets": {
+        "credits": [
+          2000,
+          3500
+        ],
+        "metal": [
+          1500,
+          2500
+        ],
+        "crystal": [
+          1200,
+          2000
+        ]
+      }
+    }
+  },
+  "health": {
+    "release_time_after_death": 60,
+    "can_collide_duration_after_death": 6,
+    "durability": 780,
+    "can_ever_be_resurrected": true,
+    "levels": [
+      {
+        "max_hull_points": 15500,
+        "hull_point_restore_rate": 22,
+        "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+        "hull_crippled_percentage": 0.55,
+        "max_armor_points": 11500,
+        "armor_point_restore_rate": 16,
+        "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+        "armor_strength": 105,
+        "max_shield_points": 12000,
+        "shield_point_restore_rate": 46,
+        "shield_point_restore_cooldown_duration_after_damage_taken": 0,
+        "shield_burst_restore": {
+          "cooldown_duration": 50,
+          "restore_percentage": 0.3
+        },
+        "experience_given_on_death": 650,
+        "hull_point_restore_scalar_after_damage_taken": 0.65,
+        "armor_point_restore_scalar_after_damage_taken": 0.65,
+        "shield_point_restore_scalar_after_damage_taken": 1
+      },
+      {
+        "max_hull_points": 16740,
+        "hull_point_restore_rate": 23.8,
+        "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+        "hull_crippled_percentage": 0.6,
+        "max_armor_points": 12420,
+        "armor_point_restore_rate": 17.3,
+        "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+        "armor_strength": 109,
+        "max_shield_points": 12960,
+        "shield_point_restore_rate": 49.7,
+        "shield_point_restore_cooldown_duration_after_damage_taken": 0,
+        "shield_burst_restore": {
+          "cooldown_duration": 48,
+          "restore_percentage": 0.32
+        },
+        "experience_given_on_death": 747,
+        "hull_point_restore_scalar_after_damage_taken": 0.65,
+        "armor_point_restore_scalar_after_damage_taken": 0.65,
+        "shield_point_restore_scalar_after_damage_taken": 1
+      },
+      {
+        "max_hull_points": 17980,
+        "hull_point_restore_rate": 25.5,
+        "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+        "hull_crippled_percentage": 0.65,
+        "max_armor_points": 13340,
+        "armor_point_restore_rate": 18.6,
+        "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+        "armor_strength": 113,
+        "max_shield_points": 13920,
+        "shield_point_restore_rate": 53.4,
+        "shield_point_restore_cooldown_duration_after_damage_taken": 0,
+        "shield_burst_restore": {
+          "cooldown_duration": 46,
+          "restore_percentage": 0.34
+        },
+        "experience_given_on_death": 845,
+        "hull_point_restore_scalar_after_damage_taken": 0.65,
+        "armor_point_restore_scalar_after_damage_taken": 0.65,
+        "shield_point_restore_scalar_after_damage_taken": 1
+      },
+      {
+        "max_hull_points": 19220,
+        "hull_point_restore_rate": 27.3,
+        "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+        "hull_crippled_percentage": 0.7,
+        "max_armor_points": 14260,
+        "armor_point_restore_rate": 19.8,
+        "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+        "armor_strength": 117,
+        "max_shield_points": 14880,
+        "shield_point_restore_rate": 57,
+        "shield_point_restore_cooldown_duration_after_damage_taken": 0,
+        "shield_burst_restore": {
+          "cooldown_duration": 44,
+          "restore_percentage": 0.36
+        },
+        "experience_given_on_death": 943,
+        "hull_point_restore_scalar_after_damage_taken": 0.65,
+        "armor_point_restore_scalar_after_damage_taken": 0.65,
+        "shield_point_restore_scalar_after_damage_taken": 1
+      },
+      {
+        "max_hull_points": 20460,
+        "hull_point_restore_rate": 29,
+        "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+        "hull_crippled_percentage": 0.75,
+        "max_armor_points": 15180,
+        "armor_point_restore_rate": 21.1,
+        "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+        "armor_strength": 121,
+        "max_shield_points": 15840,
+        "shield_point_restore_rate": 60.7,
+        "shield_point_restore_cooldown_duration_after_damage_taken": 0,
+        "shield_burst_restore": {
+          "cooldown_duration": 42,
+          "restore_percentage": 0.38
+        },
+        "experience_given_on_death": 1040,
+        "hull_point_restore_scalar_after_damage_taken": 0.65,
+        "armor_point_restore_scalar_after_damage_taken": 0.65,
+        "shield_point_restore_scalar_after_damage_taken": 1
+      },
+      {
+        "max_hull_points": 21700,
+        "hull_point_restore_rate": 30.8,
+        "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+        "hull_crippled_percentage": 0.8,
+        "max_armor_points": 16100,
+        "armor_point_restore_rate": 22.4,
+        "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+        "armor_strength": 125,
+        "max_shield_points": 16800,
+        "shield_point_restore_rate": 64.4,
+        "shield_point_restore_cooldown_duration_after_damage_taken": 0,
+        "shield_burst_restore": {
+          "cooldown_duration": 40,
+          "restore_percentage": 0.4
+        },
+        "experience_given_on_death": 1138,
+        "hull_point_restore_scalar_after_damage_taken": 0.65,
+        "armor_point_restore_scalar_after_damage_taken": 0.65,
+        "shield_point_restore_scalar_after_damage_taken": 1
+      },
+      {
+        "max_hull_points": 22940,
+        "hull_point_restore_rate": 32.6,
+        "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+        "hull_crippled_percentage": 0.85,
+        "max_armor_points": 17020,
+        "armor_point_restore_rate": 23.7,
+        "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+        "armor_strength": 129,
+        "max_shield_points": 17760,
+        "shield_point_restore_rate": 68.1,
+        "shield_point_restore_cooldown_duration_after_damage_taken": 0,
+        "shield_burst_restore": {
+          "cooldown_duration": 38,
+          "restore_percentage": 0.42
+        },
+        "experience_given_on_death": 1235,
+        "hull_point_restore_scalar_after_damage_taken": 0.65,
+        "armor_point_restore_scalar_after_damage_taken": 0.65,
+        "shield_point_restore_scalar_after_damage_taken": 1
+      },
+      {
+        "max_hull_points": 24180,
+        "hull_point_restore_rate": 34.3,
+        "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+        "hull_crippled_percentage": 0.9,
+        "max_armor_points": 17940,
+        "armor_point_restore_rate": 25,
+        "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+        "armor_strength": 133,
+        "max_shield_points": 18720,
+        "shield_point_restore_rate": 71.8,
+        "shield_point_restore_cooldown_duration_after_damage_taken": 0,
+        "shield_burst_restore": {
+          "cooldown_duration": 36,
+          "restore_percentage": 0.44
+        },
+        "experience_given_on_death": 1332,
+        "hull_point_restore_scalar_after_damage_taken": 0.65,
+        "armor_point_restore_scalar_after_damage_taken": 0.65,
+        "shield_point_restore_scalar_after_damage_taken": 1
+      },
+      {
+        "max_hull_points": 25420,
+        "hull_point_restore_rate": 36.1,
+        "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+        "hull_crippled_percentage": 0.95,
+        "max_armor_points": 18860,
+        "armor_point_restore_rate": 26.2,
+        "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+        "armor_strength": 137,
+        "max_shield_points": 19680,
+        "shield_point_restore_rate": 75.4,
+        "shield_point_restore_cooldown_duration_after_damage_taken": 0,
+        "shield_burst_restore": {
+          "cooldown_duration": 33,
+          "restore_percentage": 0.47
+        },
+        "experience_given_on_death": 1430,
+        "hull_point_restore_scalar_after_damage_taken": 0.65,
+        "armor_point_restore_scalar_after_damage_taken": 0.65,
+        "shield_point_restore_scalar_after_damage_taken": 1
+      },
+      {
+        "max_hull_points": 26660,
+        "hull_point_restore_rate": 37.8,
+        "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+        "hull_crippled_percentage": 1,
+        "max_armor_points": 19780,
+        "armor_point_restore_rate": 27.5,
+        "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+        "armor_strength": 141,
+        "max_shield_points": 20640,
+        "shield_point_restore_rate": 79.1,
+        "shield_point_restore_cooldown_duration_after_damage_taken": 0,
+        "shield_burst_restore": {
+          "cooldown_duration": 30,
+          "restore_percentage": 0.5
+        },
+        "experience_given_on_death": 1527,
+        "hull_point_restore_scalar_after_damage_taken": 0.65,
+        "armor_point_restore_scalar_after_damage_taken": 0.65,
+        "shield_point_restore_scalar_after_damage_taken": 1
+      }
+    ]
+  },
+  "corruption": {
+    "max_corruption": 14000,
+    "corruption_decay_rate": 50,
+    "corruption_decay_delay_duration_after_gain": 60
+  },
+  "antimatter": {
+    "max_antimatter": 0,
+    "antimatter_restore_rate": 0
+  },
+  "levels": {
+    "type": "experience",
+    "levels": [
+      {
+        "experience_to_next_level": 960,
+        "unit_modifiers": {
+          "additive_values": {
+            "max_antimatter": 750,
+            "antimatter_restore_rate": 1.75
+          },
+          "scalar_values": {}
+        }
+      },
+      {
+        "experience_to_next_level": 2400,
+        "unit_modifiers": {
+          "additive_values": {
+            "max_antimatter": 800,
+            "antimatter_restore_rate": 2.0125
+          },
+          "scalar_values": {}
+        },
+        "weapon_modifiers": {
+          "additive_values": {},
+          "scalar_values": {
+            "damage": 0.03,
+            "cooldown_duration": -0.02
+          }
+        }
+      },
+      {
+        "experience_to_next_level": 4320,
+        "unit_modifiers": {
+          "additive_values": {
+            "max_antimatter": 850,
+            "antimatter_restore_rate": 2.275
+          },
+          "scalar_values": {}
+        },
+        "weapon_modifiers": {
+          "additive_values": {},
+          "scalar_values": {
+            "damage": 0.06,
+            "cooldown_duration": -0.04
+          }
+        }
+      },
+      {
+        "experience_to_next_level": 7200,
+        "unit_modifiers": {
+          "additive_values": {
+            "max_antimatter": 900,
+            "antimatter_restore_rate": 2.5375
+          },
+          "scalar_values": {}
+        },
+        "weapon_modifiers": {
+          "additive_values": {},
+          "scalar_values": {
+            "damage": 0.09,
+            "cooldown_duration": -0.06
+          }
+        }
+      },
+      {
+        "experience_to_next_level": 11040,
+        "unit_modifiers": {
+          "additive_values": {
+            "max_antimatter": 950,
+            "antimatter_restore_rate": 2.8
+          },
+          "scalar_values": {}
+        },
+        "weapon_modifiers": {
+          "additive_values": {},
+          "scalar_values": {
+            "damage": 0.12,
+            "cooldown_duration": -0.08
+          }
+        }
+      },
+      {
+        "experience_to_next_level": 15840,
+        "unit_modifiers": {
+          "additive_values": {
+            "max_antimatter": 1000,
+            "antimatter_restore_rate": 3.0625
+          },
+          "scalar_values": {}
+        },
+        "weapon_modifiers": {
+          "additive_values": {},
+          "scalar_values": {
+            "damage": 0.15,
+            "cooldown_duration": -0.1
+          }
+        }
+      },
+      {
+        "experience_to_next_level": 21600,
+        "unit_modifiers": {
+          "additive_values": {
+            "max_antimatter": 1050,
+            "antimatter_restore_rate": 3.325
+          },
+          "scalar_values": {}
+        },
+        "weapon_modifiers": {
+          "additive_values": {},
+          "scalar_values": {
+            "damage": 0.18,
+            "cooldown_duration": -0.12
+          }
+        }
+      },
+      {
+        "experience_to_next_level": 28800,
+        "unit_modifiers": {
+          "additive_values": {
+            "max_antimatter": 1100,
+            "antimatter_restore_rate": 3.5875
+          },
+          "scalar_values": {}
+        },
+        "weapon_modifiers": {
+          "additive_values": {},
+          "scalar_values": {
+            "damage": 0.21,
+            "cooldown_duration": -0.14
+          }
+        }
+      },
+      {
+        "experience_to_next_level": 37440,
+        "unit_modifiers": {
+          "additive_values": {
+            "max_antimatter": 1150,
+            "antimatter_restore_rate": 3.85
+          },
+          "scalar_values": {}
+        },
+        "weapon_modifiers": {
+          "additive_values": {},
+          "scalar_values": {
+            "damage": 0.24,
+            "cooldown_duration": -0.16
+          }
+        }
+      },
+      {
+        "unit_modifiers": {
+          "additive_values": {
+            "max_antimatter": 1200,
+            "antimatter_restore_rate": 4.1125
+          },
+          "scalar_values": {}
+        },
+        "weapon_modifiers": {
+          "additive_values": {},
+          "scalar_values": {
+            "damage": 0.27,
+            "cooldown_duration": -0.18
+          }
+        }
+      }
+    ]
+  },
+  "build": {
+    "build_time": 135,
+    "price": {
+      "credits": 5800,
+      "metal": 2100,
+      "crystal": 1350
+    },
+    "supply_cost": 195,
+    "build_group_id": "mem_supercapital",
+    "build_kind": "capital_ship",
+    "exotic_price": [
+      {
+        "exotic_type": "offense",
+        "count": 2
+      },
+      {
+        "exotic_type": "defense",
+        "count": 1
+      }
+    ],
+    "prerequisites": [
+      [
+        "asurans_research_unlock_replicator_battlecruiser"
+      ]
+    ]
+  },
+  "items": {
+    "levels": [
+      {
+        "max_ship_component_count": 6
+      }
+    ]
+  },
+  "item_builds": [
+    {
+      "weight": 10,
+      "build_group": [
+        "asurans_item_industrial_zpm",
+        "asurans_item_nanite_dispenser",
+        "asurans_item_collective_overclock"
+      ]
+    }
+  ],
+  "target_filter_unit_type": "capital_ship",
+  "tags": [
+    "capital_ship",
+    "mem_supercapital"
+  ],
+  "is_loot_collector": true,
+  "capture_points": 24,
+  "abilities": [
+    {
+      "abilities": [
+        "asurans_ability_block_reconstruct",
+        "asurans_ability_energy_absorb",
+        "asurans_ability_nanite_corrode",
+        "asurans_ability_seize_control_capital"
+      ]
+    }
+  ],
+  "ship_roles": [
+    "attack_ship",
+    "bomb_planet"
+  ],
+  "skin_groups": [
+    {
+      "skins": [
+        "asurans_replicator_battleship"
+      ]
+    }
+  ],
+  "action_effect_size": "large_unit",
+  "can_join_fleet": true
+}

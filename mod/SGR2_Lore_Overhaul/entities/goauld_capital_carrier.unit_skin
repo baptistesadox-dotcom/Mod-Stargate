@@ -1,0 +1,485 @@
+{
+  "version": 0,
+  "name": {
+    "group": "capital_ship"
+  },
+  "skin_stages": [
+    {
+      "is_main_view_icon_visible_camera_distance": 65000,
+      "min_camera_distance": 800,
+      "gui": {
+        "hud_icon": "goauld_capital_carrier_hud_icon",
+        "hud_monochrome_icon": "goauld_capital_carrier_main_view_icon",
+        "hud_picture": "goauld_capital_carrier_hud_picture",
+        "tooltip_picture": "goauld_capital_carrier_tooltip_picture",
+        "name": "goauld_capital_carrier_name",
+        "description": "goauld_capital_carrier_description"
+      },
+      "unit_mesh": {
+        "mesh": "goauld_capital_carrier",
+        "shader": "ship",
+        "is_shadow_blocker": true
+      },
+      "child_mesh_alias_bindings": {
+        "map": [
+          {
+            "mesh_alias_name": "goauld_turret_plasma_heavy_mount",
+            "mesh_definition": {
+              "mesh": "goauld_turret_plasma_heavy_mount",
+              "shader": "ship",
+              "is_shadow_blocker": true
+            }
+          },
+          {
+            "mesh_alias_name": "goauld_turret_plasma_heavy_barrel",
+            "mesh_definition": {
+              "mesh": "goauld_turret_plasma_heavy_barrel",
+              "shader": "ship",
+              "is_shadow_blocker": true
+            }
+          },
+          {
+            "mesh_alias_name": "goauld_turret_plasma_medium_mount",
+            "mesh_definition": {
+              "mesh": "goauld_turret_plasma_medium_mount",
+              "shader": "ship",
+              "is_shadow_blocker": true
+            }
+          },
+          {
+            "mesh_alias_name": "goauld_turret_plasma_medium_barrel",
+            "mesh_definition": {
+              "mesh": "goauld_turret_plasma_medium_barrel",
+              "shader": "ship",
+              "is_shadow_blocker": true
+            }
+          },
+          {
+            "mesh_alias_name": "goauld_turret_plasma_pd_mount",
+            "mesh_definition": {
+              "mesh": "goauld_turret_plasma_pd_mount",
+              "shader": "ship",
+              "is_shadow_blocker": true
+            }
+          },
+          {
+            "mesh_alias_name": "goauld_turret_plasma_pd_barrel",
+            "mesh_definition": {
+              "mesh": "goauld_turret_plasma_pd_barrel",
+              "shader": "ship",
+              "is_shadow_blocker": true
+            }
+          }
+        ]
+      },
+      "main_view_icon": {
+        "group": "capital_ship",
+        "icon": "goauld_capital_carrier_main_view_icon",
+        "selected_icon": "goauld_capital_carrier_main_view_icon_selected",
+        "sub_selected_icon": "goauld_capital_carrier_main_view_icon_sub_selected"
+      },
+      "effects": {
+        "hyperspace_effects": {
+          "charge_effect": "hyperspace_tech_capital_chargeup",
+          "charge_effect_between_stars": "hyperspace_tech_capital_chargeup_interstellar",
+          "charge_effect_destabilized": "hyperspace_tech_capital_chargeup_unstable",
+          "travel_effect": "hyperspace_tech_capital_travel",
+          "travel_effect_between_stars": "hyperspace_tech_capital_travel_interstellar",
+          "travel_effect_destabilized": "hyperspace_tech_capital_travel_unstable",
+          "exit_effect": "hyperspace_tech_capital_exit",
+          "charge_sound": "hyperspace_chargeup",
+          "enter_sound": "hyperspace_entry",
+          "exit_sound": "hyperspace_exit"
+        },
+        "damage_effects": {
+          "max_damage_effect_count": 20,
+          "damage_effects": [
+            {
+              "max_count": 3,
+              "weight": 8,
+              "hull_percentage_threshold": 0.99,
+              "particle_effect": "damage_air_decompression",
+              "sound": "ambient_loop_airdecompression"
+            },
+            {
+              "max_count": 2,
+              "weight": 4,
+              "hull_percentage_threshold": 0.99,
+              "particle_effect": "damage_smoke_2"
+            },
+            {
+              "max_count": 2,
+              "weight": 4,
+              "hull_percentage_threshold": 0.75,
+              "particle_effect": "damage_smoke_3"
+            },
+            {
+              "max_count": 4,
+              "weight": 15,
+              "hull_percentage_threshold": 0.4,
+              "particle_effect": "tec_damage_escaping_gas",
+              "sound": "ambient_loop_tech_escaping_gas"
+            },
+            {
+              "max_count": 2,
+              "weight": 10,
+              "hull_percentage_threshold": 0.75,
+              "particle_effect": "damage_electricity",
+              "sound": "ambient_loop_electrical_damage"
+            },
+            {
+              "max_count": 2,
+              "weight": 10,
+              "hull_percentage_threshold": 0.5,
+              "particle_effect": "damage_electricity_2",
+              "sound": "ambient_loop_electrical_damage_01"
+            },
+            {
+              "max_count": 5,
+              "weight": 9,
+              "hull_percentage_threshold": 0.99,
+              "particle_effect": "tec_damage_embers"
+            },
+            {
+              "max_count": 7,
+              "weight": 25,
+              "hull_percentage_threshold": 0.35,
+              "particle_effect": "damage_fire",
+              "sound": "ambient_loop_firedamage"
+            },
+            {
+              "max_count": 3,
+              "weight": 15,
+              "hull_percentage_threshold": 0.25,
+              "particle_effect": "damage_fire_pillar",
+              "sound": "ambient_loop_firepillar_damage"
+            }
+          ]
+        },
+        "flair_effects": [],
+        "level_up_effect": "capitalship_levelup",
+        "level_up_sound": "capitalship_levelup",
+        "shield_effect": "goauld_capital_carrier_shield",
+        "effect_alias_bindings": [
+          {
+            "alias_name": "goauld_plasma_heavy_muzzle",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_heavy_muzzle",
+              "sounds": [
+                "sgr893_weapon_goauld_plasma_heavy_muzzle",
+                "sgr893_weapon_goauld_plasma_heavy_muzzle_alt1",
+                "sgr893_weapon_goauld_plasma_heavy_muzzle_alt2"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_heavy_travel",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_heavy"
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_heavy_hit_hull",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_heavy_impact",
+              "sounds": [
+                "weapon_impact_energy_medium_hithull",
+                "weapon_impact_energy_medium_hithull_01",
+                "weapon_impact_energy_medium_hithull_02"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_heavy_hit_shield",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_heavy_impact",
+              "sounds": [
+                "weapon_impact_generic_medium_hitshields",
+                "weapon_impact_generic_medium_hitshields_01",
+                "weapon_impact_generic_medium_hitshields_02",
+                "weapon_impact_generic_medium_hitshields_03"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_medium_muzzle",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_medium_muzzle",
+              "sounds": [
+                "sgr893_weapon_goauld_plasma_heavy_muzzle",
+                "sgr893_weapon_goauld_plasma_heavy_muzzle_alt1",
+                "sgr893_weapon_goauld_plasma_heavy_muzzle_alt2"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_medium_travel",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_medium"
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_medium_hit_hull",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_medium_impact",
+              "sounds": [
+                "weapon_impact_energy_medium_hithull",
+                "weapon_impact_energy_medium_hithull_01",
+                "weapon_impact_energy_medium_hithull_02"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_medium_hit_shield",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_medium_impact",
+              "sounds": [
+                "weapon_impact_generic_medium_hitshields",
+                "weapon_impact_generic_medium_hitshields_01",
+                "weapon_impact_generic_medium_hitshields_02",
+                "weapon_impact_generic_medium_hitshields_03"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_pd_muzzle",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_pd_muzzle",
+              "sounds": [
+                "sgr893_weapon_goauld_plasma_staff_muzzle",
+                "sgr893_weapon_goauld_plasma_staff_muzzle_alt1",
+                "sgr893_weapon_goauld_plasma_staff_muzzle_alt2"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_pd_travel",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_pd"
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_pd_hit_hull",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_pd_impact",
+              "sounds": [
+                "weapon_impact_energy_medium_hithull",
+                "weapon_impact_energy_medium_hithull_01",
+                "weapon_impact_energy_medium_hithull_02"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_pd_hit_shield",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_pd_impact",
+              "sounds": [
+                "weapon_impact_generic_medium_hitshields",
+                "weapon_impact_generic_medium_hitshields_01",
+                "weapon_impact_generic_medium_hitshields_02",
+                "weapon_impact_generic_medium_hitshields_03"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_planet_bombing_muzzle",
+            "alias_binding": {
+              "particle_effect": "goauld_planet_bombing_muzzle",
+              "sounds": [
+                "sgr893_weapon_goauld_plasma_heavybomb_muzzle"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_planet_bombing_travel",
+            "alias_binding": {
+              "particle_effect": "goauld_planet_bombing"
+            }
+          },
+          {
+            "alias_name": "goauld_planet_bombing_hit_hull",
+            "alias_binding": {
+              "particle_effect": "nuke",
+              "sounds": [
+                "weapon_impact_tech_planetbomb"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_planet_bombing_hit_shield",
+            "alias_binding": {
+              "particle_effect": "nuke",
+              "sounds": [
+                "weapon_impact_tech_planetbomb"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_capital_carrier_blockade_on_planet",
+            "alias_binding": {
+              "particle_effect": "pirate_pillage_military_status_effects"
+            }
+          },
+          {
+            "alias_name": "goauld_capital_carrier_pharoahs_shield_active",
+            "alias_binding": {
+              "particle_effect": "advent_greater_temple_of_pur_on_large"
+            }
+          },
+          {
+            "alias_name": "goauld_capital_carrier_wings_of_doom_on_target_small",
+            "alias_binding": {
+              "particle_effect": "battle_meditation_on_small"
+            }
+          },
+          {
+            "alias_name": "goauld_capital_carrier_wings_of_doom_on_target_medium",
+            "alias_binding": {
+              "particle_effect": "battle_meditation_on_medium"
+            }
+          },
+          {
+            "alias_name": "goauld_capital_carrier_wings_of_doom_on_target_large",
+            "alias_binding": {
+              "particle_effect": "battle_meditation_on_large"
+            }
+          }
+        ]
+      },
+      "sounds": {
+        "move_sounds": {
+          "engine": "engine_techcapitalship",
+          "hyperspace_travel": "hyperspace_travel"
+        },
+        "dialogue": {
+          "spawned": {
+            "neutral": [
+              "sgr893_goauld_osiris_spawn1"
+            ]
+          },
+          "selected": {
+            "neutral": [
+              "sgr893_goauld_osiris_select1",
+              "sgr893_goauld_osiris_select2",
+              "sgr893_goauld_osiris_select3"
+            ],
+            "scared": [
+              "sgr893_goauld_osiris_select3",
+              "sgr893_goauld_osiris_select1",
+              "sgr893_goauld_osiris_select2"
+            ]
+          },
+          "order_issued": {
+            "neutral": [
+              "sgr893_goauld_osiris_order1",
+              "sgr893_goauld_osiris_order2",
+              "sgr893_goauld_osiris_order3",
+              "sgr893_goauld_osiris_order4"
+            ],
+            "scared": [
+              "sgr893_goauld_osiris_order3",
+              "sgr893_goauld_osiris_order4",
+              "sgr893_goauld_osiris_order1",
+              "sgr893_goauld_osiris_order2"
+            ]
+          },
+          "attack_order_issued": {
+            "neutral": [
+              "sgr893_goauld_osiris_attack1",
+              "sgr893_goauld_osiris_attack2"
+            ],
+            "scared": [
+              "sgr893_goauld_osiris_attack1",
+              "sgr893_goauld_osiris_attack2"
+            ],
+            "smug": [
+              "sgr893_goauld_osiris_attack1",
+              "sgr893_goauld_osiris_attack2"
+            ]
+          },
+          "retreat": {
+            "neutral": [
+              "goauld_osiris_order1",
+              "goauld_osiris_order2",
+              "goauld_osiris_order3",
+              "goauld_osiris_order4"
+            ],
+            "scared": [
+              "goauld_osiris_order1",
+              "goauld_osiris_order2",
+              "goauld_osiris_order3",
+              "goauld_osiris_order4"
+            ]
+          },
+          "hyperspace_charge_started": {
+            "neutral": [
+              "goauld_heruur_statement"
+            ]
+          },
+          "cannot_hyperspace": {
+            "neutral": [
+              "goauld_cronus_notpossible"
+            ],
+            "scared": [
+              "goauld_cronus_notpossible"
+            ]
+          },
+          "shields_down": {
+            "neutral": [
+              "goauld_jaffa8_shieldsdown"
+            ],
+            "scared": [
+              "goauld_jaffa8_shieldsdown"
+            ]
+          },
+          "armor_down": {
+            "neutral": [
+              "goauld_heruur_warning"
+            ],
+            "scared": [
+              "goauld_heruur_warning"
+            ]
+          },
+          "became_crippled": {
+            "neutral": [
+              "goauld_jaffa8_controlsoffline"
+            ],
+            "scared": [
+              "goauld_jaffa8_controlsoffline"
+            ]
+          },
+          "destroyed": {
+            "neutral": [
+              "goauld_sokar_roar"
+            ],
+            "scared": [
+              "goauld_sokar_roar"
+            ]
+          },
+          "ship_component_finished_building": {
+            "neutral": [
+              "goauld_apophis_donewell"
+            ]
+          },
+          "ability_cooldown_is_not_completed": {
+            "neutral": [
+              "goauld_cronus_notpossible"
+            ],
+            "scared": [
+              "goauld_cronus_notpossible"
+            ]
+          },
+          "insufficient_antimatter": {
+            "neutral": [
+              "goauld_cronus_notpossible"
+            ],
+            "scared": [
+              "goauld_cronus_notpossible"
+            ]
+          }
+        }
+      },
+      "death_sequence_group": "capitalship0"
+    }
+  ]
+}

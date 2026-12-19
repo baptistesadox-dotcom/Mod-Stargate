@@ -1,0 +1,50 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "tauri_scout_hud_icon",
+    "tooltip_icon": "tauri_scout_hud_icon",
+    "tooltip_picture": "tauri_bc304_daedalus_tooltip_picture",
+    "name": "tauri_item_asgard_hyperdrive_name",
+    "description": "tauri_item_asgard_hyperdrive_description",
+    "build_time": 30,
+    "price": {
+        "credits": 760,
+        "metal": 180,
+        "crystal": 240
+    },
+    "max_count_on_unit": 1,
+    "build_group_id": "utility",
+    "required_unit_tags": [
+        "capital_ship",
+        "mem_supercapital",
+        "titan"
+    ],
+    "build_prerequisites": [
+        [
+            "tauri_research_hyperdrive_1"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "hyperspace_speed",
+            "value_behavior": "scalar",
+            "values": [
+                0.3
+            ]
+        },
+        {
+            "modifier_type": "hyperspace_charge_time",
+            "value_behavior": "scalar",
+            "values": [
+                -0.25
+            ]
+        },
+        {
+            "modifier_type": "max_linear_speed",
+            "value_behavior": "scalar",
+            "values": [
+                0.14
+            ]
+        }
+    ]
+}

@@ -1,0 +1,50 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "trader_beam_armor_unit_item_hud_icon",
+    "tooltip_icon": "trader_beam_armor_unit_item_hud_icon",
+    "tooltip_picture": "tauri_x303_prometheus_tooltip_picture",
+    "name": "tauri_item_trinium_armor_name",
+    "description": "tauri_item_trinium_armor_description",
+    "build_time": 26,
+    "price": {
+        "credits": 580,
+        "metal": 220,
+        "crystal": 80
+    },
+    "max_count_on_unit": 1,
+    "build_group_id": "defense",
+    "required_unit_tags": [
+        "capital_ship",
+        "mem_supercapital",
+        "titan"
+    ],
+    "build_prerequisites": [
+        [
+            "tauri_research_armor_0"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_armor_points",
+            "value_behavior": "scalar",
+            "values": [
+                0.24
+            ]
+        },
+        {
+            "modifier_type": "armor_strength",
+            "value_behavior": "additive",
+            "values": [
+                38
+            ]
+        },
+        {
+            "modifier_type": "max_hull_points",
+            "value_behavior": "scalar",
+            "values": [
+                0.12
+            ]
+        }
+    ]
+}

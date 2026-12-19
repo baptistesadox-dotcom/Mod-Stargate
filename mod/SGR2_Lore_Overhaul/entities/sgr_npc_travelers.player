@@ -1,0 +1,716 @@
+{
+    "version": 0,
+    "race": "trader",
+    "fleet": "trader_fleet",
+    "fleet_name_group": "fleet",
+    "default_starting_assets": {
+        "credits": 5000,
+        "metal": 1250,
+        "crystal": 900
+    },
+    "default_starting_exotics": [
+        {
+            "exotic_type": "defense",
+            "count": 100
+        }
+    ],
+    "home_planet": {
+        "random_fixture_filling": "random_terran_planet",
+        "levels": [
+            {
+                "income_rates": {
+                    "credits": 50,
+                    "metal": 18,
+                    "crystal": 10
+                },
+                "modifier_values": {
+                    "max_civilian_structure_slots": {
+                        "additive": 4
+                    },
+                    "max_military_structure_slots": {
+                        "additive": 20
+                    }
+                }
+            }
+        ],
+        "starting_planet_components": []
+    },
+    "starting_units_in_gravity_well": {
+        "required_units": [
+            {
+                "unit": "tollan_ion_cannon",
+                "count": [
+                    4,
+                    5
+                ]
+            },
+            {
+                "unit": "trader_capital_ship_factory_structure",
+                "count": [
+                    1,
+                    1
+                ]
+            }
+        ]
+    },
+    "starting_units_in_formations": [
+        {
+            "required_units": [
+                {
+                    "unit": "npc_traveler_flagship",
+                    "count": [
+                        1,
+                        2
+                    ]
+                },
+                {
+                    "unit": "npc_traveler_frigate",
+                    "count": [
+                        3,
+                        4
+                    ]
+                },
+                {
+                    "unit": "npc_traveler_corvette",
+                    "count": [
+                        4,
+                        6
+                    ]
+                }
+            ]
+        }
+    ],
+    "unit_limits": {
+        "planet": [
+            {
+                "tag": "starbase",
+                "unit_limit": 1
+            }
+        ]
+    },
+    "buildable_units": [
+        "npc_traveler_corvette",
+        "npc_traveler_frigate",
+        "npc_traveler_flagship"
+    ],
+    "structure_builder": {
+        "ship": "trader_constructor_ship",
+        "special_operation_unit_kind": "structure_builder"
+    },
+    "structures": [
+        "tollan_ion_cannon",
+        "trader_capital_ship_factory_structure"
+    ],
+    "ability_created_units": [],
+    "buildable_exotics": [
+        {
+            "exotic_name": "defense",
+            "exotic_definition": {
+                "factory_build_time": 120,
+                "factory_build_price": {
+                    "credits": 400,
+                    "metal": 125,
+                    "crystal": 125
+                }
+            }
+        },
+        {
+            "exotic_name": "economic",
+            "exotic_definition": {
+                "factory_build_time": 120,
+                "factory_build_price": {
+                    "credits": 400,
+                    "metal": 125,
+                    "crystal": 125
+                }
+            }
+        },
+        {
+            "exotic_name": "offense",
+            "exotic_definition": {
+                "factory_build_time": 120,
+                "factory_build_price": {
+                    "credits": 400,
+                    "metal": 125,
+                    "crystal": 125
+                }
+            }
+        },
+        {
+            "exotic_name": "utility",
+            "exotic_definition": {
+                "factory_build_time": 120,
+                "factory_build_price": {
+                    "credits": 400,
+                    "metal": 125,
+                    "crystal": 125
+                }
+            }
+        },
+        {
+            "exotic_name": "ultimate",
+            "exotic_definition": {
+                "factory_build_time": 240,
+                "factory_build_price": {
+                    "credits": 800,
+                    "metal": 250,
+                    "crystal": 250
+                }
+            }
+        }
+    ],
+    "planet_component_build_groups": [
+        {
+            "id": "economy",
+            "name": "planet_component_build_group_name_economy",
+            "column_count": 5
+        },
+        {
+            "id": "defense",
+            "name": "planet_component_build_group_name_defense",
+            "column_count": 4
+        },
+        {
+            "id": "utility",
+            "name": "planet_component_build_group_name_utility",
+            "column_count": 4
+        }
+    ],
+    "corruption_thresholds": [
+        0.5,
+        0.75,
+        0.9
+    ],
+    "negative_corruption_buffs": [
+        "dlc3_herald_ship_corruption_penalty_mild",
+        "dlc3_herald_ship_corruption_penalty_moderate",
+        "dlc3_herald_ship_corruption_penalty_extreme"
+    ],
+    "npc": {
+        "can_survey_planets": false,
+        "visuals": [
+            {
+                "name": "npc_player.sgr_npc_travelers.name",
+                "description": "npc_player.sgr_npc_travelers.description",
+                "portrait": "sgr_npc_travelers_0",
+                "icon": "sgr_npc_travelers",
+                "color_group": "sgr_npc_travelers",
+                "reputation_panel": "sgr_npc_panel_aschen"
+            }
+        ],
+        "sounds": {
+            "sounds": {
+                "use_ability_generic": "viturak_npc_use_ability_generic_0",
+                "use_ability_raid_0": "viturak_npc_use_ability_raid_0_0",
+                "use_ability_raid_1": "viturak_npc_use_ability_raid_1_0",
+                "use_ability_purchase_item": "viturak_npc_use_ability_purchase_item_0",
+                "reputation_level_increased": "viturak_npc_reputation_level_increased_0",
+                "insufficient_influence_points": "viturak_npc_insufficient_influence_points_0",
+                "auction_started": "viturak_npc_auction_started_0",
+                "auction_won": "viturak_npc_auction_won_0",
+                "auction_lost": "viturak_npc_auction_lost_0",
+                "auction_ignored": "viturak_npc_auction_ignored_0",
+                "attacking": "viturak_npc_attacking_0"
+            }
+        },
+        "raid_arrival_taunt_chance": 0.75,
+        "raid_arrival_messages": [
+            "sgr_npc_travelers_raid_taunt.0",
+            "sgr_npc_travelers_raid_taunt.1"
+        ],
+        "max_concurrent_raids": 1,
+        "raid_types": [
+            {
+                "raid_type": "claim_planet",
+                "awakening_cooldown": [
+                    120,
+                    180
+                ],
+                "standard_cooldown": [
+                    480,
+                    720
+                ],
+                "initial_delay_from_game_start": [
+                    480,
+                    720
+                ],
+                "max_jump_distance": 4,
+                "dormant_target_search_interval": 10,
+                "arrival_delay_duration": 30,
+                "composition_brackets": [
+                    {
+                        "value_threshold": [
+                            0,
+                            100
+                        ],
+                        "units": {
+                            "required_units": [
+                                {
+                                    "unit": "npc_traveler_frigate",
+                                    "count": [
+                                        1,
+                                        2
+                                    ]
+                                },
+                                {
+                                    "unit": "npc_traveler_corvette",
+                                    "count": [
+                                        2,
+                                        3
+                                    ]
+                                }
+                            ],
+                            "random_units": [
+                                {
+                                    "unit": "npc_traveler_corvette",
+                                    "weight": 5
+                                },
+                                {
+                                    "unit": "npc_traveler_frigate",
+                                    "weight": 4
+                                },
+                                {
+                                    "unit": "npc_traveler_flagship",
+                                    "weight": 2
+                                }
+                            ]
+                        },
+                        "supply_cap": 140,
+                        "threat_level": "low"
+                    },
+                    {
+                        "value_threshold": [
+                            101,
+                            200
+                        ],
+                        "units": {
+                            "required_units": [
+                                {
+                                    "unit": "npc_traveler_frigate",
+                                    "count": [
+                                        1,
+                                        2
+                                    ]
+                                },
+                                {
+                                    "unit": "npc_traveler_corvette",
+                                    "count": [
+                                        2,
+                                        3
+                                    ]
+                                }
+                            ],
+                            "random_units": [
+                                {
+                                    "unit": "npc_traveler_corvette",
+                                    "weight": 5
+                                },
+                                {
+                                    "unit": "npc_traveler_frigate",
+                                    "weight": 4
+                                },
+                                {
+                                    "unit": "npc_traveler_flagship",
+                                    "weight": 2
+                                }
+                            ]
+                        },
+                        "supply_cap": 280,
+                        "threat_level": "moderate"
+                    },
+                    {
+                        "value_threshold": [
+                            201,
+                            400
+                        ],
+                        "units": {
+                            "required_units": [
+                                {
+                                    "unit": "npc_traveler_frigate",
+                                    "count": [
+                                        1,
+                                        2
+                                    ]
+                                },
+                                {
+                                    "unit": "npc_traveler_corvette",
+                                    "count": [
+                                        2,
+                                        3
+                                    ]
+                                }
+                            ],
+                            "random_units": [
+                                {
+                                    "unit": "npc_traveler_corvette",
+                                    "weight": 5
+                                },
+                                {
+                                    "unit": "npc_traveler_frigate",
+                                    "weight": 4
+                                },
+                                {
+                                    "unit": "npc_traveler_flagship",
+                                    "weight": 2
+                                }
+                            ]
+                        },
+                        "supply_cap": 490,
+                        "threat_level": "medium"
+                    },
+                    {
+                        "value_threshold": [
+                            401,
+                            750
+                        ],
+                        "units": {
+                            "required_units": [
+                                {
+                                    "unit": "npc_traveler_frigate",
+                                    "count": [
+                                        1,
+                                        2
+                                    ]
+                                },
+                                {
+                                    "unit": "npc_traveler_corvette",
+                                    "count": [
+                                        2,
+                                        3
+                                    ]
+                                }
+                            ],
+                            "random_units": [
+                                {
+                                    "unit": "npc_traveler_corvette",
+                                    "weight": 5
+                                },
+                                {
+                                    "unit": "npc_traveler_frigate",
+                                    "weight": 4
+                                },
+                                {
+                                    "unit": "npc_traveler_flagship",
+                                    "weight": 2
+                                }
+                            ]
+                        },
+                        "supply_cap": 840,
+                        "threat_level": "high"
+                    },
+                    {
+                        "value_threshold": [
+                            751,
+                            10000
+                        ],
+                        "units": {
+                            "required_units": [
+                                {
+                                    "unit": "npc_traveler_frigate",
+                                    "count": [
+                                        1,
+                                        2
+                                    ]
+                                },
+                                {
+                                    "unit": "npc_traveler_corvette",
+                                    "count": [
+                                        2,
+                                        3
+                                    ]
+                                }
+                            ],
+                            "random_units": [
+                                {
+                                    "unit": "npc_traveler_corvette",
+                                    "weight": 5
+                                },
+                                {
+                                    "unit": "npc_traveler_frigate",
+                                    "weight": 4
+                                },
+                                {
+                                    "unit": "npc_traveler_flagship",
+                                    "weight": 2
+                                }
+                            ]
+                        },
+                        "supply_cap": 1120,
+                        "threat_level": "extreme"
+                    }
+                ]
+            }
+        ],
+        "ai_params": {
+            "will_fleet_colonize": true,
+            "max_jumps_from_home_planet_for_fleets": 4,
+            "pick_another_buildable_attack_ship_type_interval_in_minutes": [
+                0,
+                0
+            ],
+            "enable_build_starbase_delay_in_minutes": [
+                0,
+                0
+            ],
+            "fleet_attack_timeout_duration_in_minutes": 8,
+            "fleet_colonize_timeout_duration_in_minutes": 8,
+            "desired_explore_ship_count": {
+                "type": "constant",
+                "value": 0
+            }
+        },
+        "max_fleet_supply": {
+            "roam": [
+                120,
+                200,
+                280,
+                400
+            ],
+            "defend": [
+                400,
+                600,
+                900,
+                1300
+            ]
+        },
+        "start_allied_to_playable_players": true,
+        "start_allied_to_other_npc_players": false,
+        "start_allied_to_militia_npc_players": false,
+        "simple_can_ever_be_colonized_planet_types": [
+            "asteroid",
+            "barren",
+            "city",
+            "crystalline",
+            "desert",
+            "ferrous",
+            "gas_giant",
+            "hive_asteroid",
+            "ice_asteroid",
+            "ice",
+            "ice_moon",
+            "irradiated",
+            "magnetic",
+            "moon",
+            "oceanic",
+            "pirate_base",
+            "ship_graveyard",
+            "swamp",
+            "terran",
+            "volcanic_moon",
+            "volcanic"
+        ],
+        "simple_planet_level": 10,
+        "simple_planet_tracks": {
+            "defense": {
+                "max_military_structure_slots": 10,
+                "max_health_points": 3000,
+                "health_points_restore_rate": 2
+            },
+            "logistics": {
+                "max_planet_component_slots": 1,
+                "max_civilian_structure_slots": 6,
+                "structure_builder_count": 2
+            },
+            "commerce": {
+                "credits_income_rate": 5
+            },
+            "mining": {
+                "metal_income_rate": 3,
+                "crystal_income_rate": 1.5
+            },
+            "research": {},
+            "corruption": {},
+            "industry": {},
+            "influence": {},
+            "culture": {},
+            "population": {},
+            "surveying": {},
+            "focus": {}
+        },
+        "simple_trade_capacity": {
+            "export_points": {
+                "credits": 1,
+                "metal": 2
+            }
+        },
+        "reputation": {
+            "reward_between_gravity_well_range": 15,
+            "rewards": [
+                {
+                    "reward": "sgr_npc_travelers_escort_raid",
+                    "required_reputation_level": 0,
+                    "influence_point_cost": 3,
+                    "cooldown_duration": 720
+                },
+                {
+                    "reward": "sgr_npc_travelers_plasma_array_reward",
+                    "required_reputation_level": 1,
+                    "influence_point_cost": 5,
+                    "cooldown_duration": 900
+                },
+                {
+                    "reward": "sgr_npc_travelers_hyperdrive_reward",
+                    "required_reputation_level": 2,
+                    "influence_point_cost": 6,
+                    "cooldown_duration": 1200
+                },
+                {
+                    "reward": "sgr_npc_travelers_armada_raid",
+                    "required_reputation_level": 3,
+                    "influence_point_cost": 11,
+                    "cooldown_duration": 1500
+                }
+            ],
+            "levels": [
+                {
+                    "influence_point_cost": 2,
+                    "npc_modifiers": {}
+                },
+                {
+                    "influence_point_cost": 5,
+                    "npc_modifiers": {}
+                },
+                {
+                    "influence_point_cost": 6,
+                    "npc_modifiers": {}
+                },
+                {
+                    "influence_point_cost": 9,
+                    "npc_modifiers": {}
+                }
+            ]
+        },
+        "auctions": [
+            {
+                "weight": 1,
+                "bid_duration": 75,
+                "rewards": [
+                    "utility_exotic_stockpile_0",
+                    "utility_exotic_stockpile_1",
+                    "utility_exotic_stockpile_2",
+                    "utility_exotic_stockpile_3"
+                ]
+            },
+            {
+                "weight": 0.9,
+                "bid_duration": 75,
+                "rewards": [
+                    "credits_stockpile_auction_0",
+                    "credits_stockpile_auction_1",
+                    "credits_stockpile_auction_2",
+                    "credits_stockpile_auction_3"
+                ]
+            },
+            {
+                "weight": 1.1,
+                "bid_duration": 90,
+                "rewards": [
+                    "sgr_npc_travelers_plasma_array_reward",
+                    "sgr_npc_travelers_plasma_array_reward",
+                    "sgr_npc_travelers_hyperdrive_reward",
+                    "sgr_npc_travelers_hyperdrive_reward"
+                ]
+            },
+            {
+                "weight": 0.65,
+                "bid_duration": 90,
+                "rewards": [
+                    "sgr85_relief_travelers_0",
+                    "sgr85_relief_travelers_1",
+                    "sgr85_relief_travelers_2",
+                    "sgr85_relief_travelers_3"
+                ]
+            }
+        ],
+        "metal_market": {
+            "market_weight": 10,
+            "sell_price": 1.5,
+            "buy_price": 3
+        },
+        "crystal_market": {
+            "market_weight": 10,
+            "sell_price": 1.5,
+            "buy_price": 3
+        },
+        "exotic_market": {
+            "market_weight": 10,
+            "exotic_types": [
+                {
+                    "exotic_name": "defense",
+                    "exotic_definition": {
+                        "sell_credits_amount": 750
+                    }
+                },
+                {
+                    "exotic_name": "economic",
+                    "exotic_definition": {
+                        "sell_credits_amount": 750
+                    }
+                },
+                {
+                    "exotic_name": "offense",
+                    "exotic_definition": {
+                        "sell_credits_amount": 750
+                    }
+                },
+                {
+                    "exotic_name": "ultimate",
+                    "exotic_definition": {
+                        "sell_credits_amount": 1500
+                    }
+                },
+                {
+                    "exotic_name": "utility",
+                    "exotic_definition": {
+                        "sell_credits_amount": 750
+                    }
+                }
+            ]
+        }
+    },
+    "culture": {
+        "base_allegiance_growth_rate_from_neutral": 0.25,
+        "base_allegiance_growth_rate_from_other_players": 0.05,
+        "base_max_allegiance_factor": 0.1,
+        "base_per_population_bonus_per_allied_population_percentage_scalar": 1,
+        "base_per_population_penalty_per_other_population_percentage_scalar": 0.5,
+        "decay_rates": [
+            {
+                "decay_rate": 0.02
+            }
+        ],
+        "propagation_rates": [
+            {
+                "propagation_rate_scalar": -1
+            }
+        ],
+        "planet_track_level_culture_providers": [
+            {
+                "track_type": "defense",
+                "minimum_level": 1,
+                "rate": 0.0025
+            }
+        ]
+    },
+    "planet_elevators": {
+        "elevator_meshes": [
+            "space_elevator"
+        ],
+        "starting_elevator_count": 3,
+        "per_level_elevator_count": 0.4,
+        "explosion_effect": "trader_planet_elevator_explosion",
+        "explosion_sound": "explosion_frigateshipdeath",
+        "car_count_per_elevator_connection": 35,
+        "car_max_travel_time": 80,
+        "car_max_travel_time_offset": 20,
+        "car_tangent_offset_distance": 2,
+        "car_path_count": 250,
+        "car_path_min_t_delta": 0.4,
+        "cars_texture_animation": "planet_elevator_cars_trader",
+        "car_width": 40,
+        "car_height": 64,
+        "car_basic_constants": {
+            "emissive_factor": 0.1
+        }
+    }
+}

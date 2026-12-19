@@ -1,0 +1,38 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 1,
+    "field": "military_engineering",
+    "field_coord": [
+        3,
+        2
+    ],
+    "research_time": 245,
+    "price": {
+        "credits": 860,
+        "metal": 210,
+        "crystal": 160
+    },
+    "prerequisites": [
+        [
+            "tauri_research_sgc_yards_0"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "hull_point_restore_scalar_after_damage_taken",
+            "value_behavior": "additive",
+            "value": 0.12
+        },
+        {
+            "modifier_type": "armor_point_restore_rate",
+            "value_behavior": "scalar",
+            "value": 0.25
+        }
+    ],
+    "name": "tauri_research_damage_control_name",
+    "name_uppercase": "tauri_research_damage_control_name_uppercase",
+    "description": "tauri_research_damage_control_description",
+    "hud_icon": "trader_unstoppable_phase_jump_research_subject_hud_icon",
+    "tooltip_picture": "trader_unstoppable_phase_jump_research_subject_tooltip_picture"
+}

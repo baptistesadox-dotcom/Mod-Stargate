@@ -1,0 +1,43 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "npc_traveler_frigate_hud_icon",
+    "tooltip_picture": "npc_traveler_frigate_tooltip_picture",
+    "name": "sgr_item_traveler_plasma_array_name",
+    "description": "sgr_item_traveler_plasma_array_description",
+    "always_show_in_shop": true,
+    "is_finite": true,
+    "max_count_on_unit": 1,
+    "build_group_id": "offense",
+    "item_ai_valuation": 600,
+    "required_unit_tags": [
+        "capital_ship",
+        "super_capital_ship",
+        "titan"
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_linear_speed",
+            "value_behavior": "scalar",
+            "values": [
+                0.15
+            ]
+        }
+    ],
+    "weapon_modifiers": [
+        {
+            "modifier_type": "damage",
+            "value_behavior": "scalar",
+            "values": [
+                0.22
+            ]
+        },
+        {
+            "modifier_type": "cooldown_duration",
+            "value_behavior": "scalar",
+            "values": [
+                -0.15
+            ]
+        }
+    ]
+}

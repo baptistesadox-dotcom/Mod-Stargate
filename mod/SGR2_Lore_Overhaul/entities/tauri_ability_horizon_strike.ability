@@ -1,0 +1,125 @@
+{
+    "version": 0,
+    "action_data_source": "tauri_ability_horizon_strike",
+    "is_ultimate_ability": true,
+    "level_source": "internal_level",
+    "min_required_unit_levels": [
+        5,
+        9
+    ],
+    "active_actions": {
+        "cooldown_time": "hz_cd",
+        "antimatter_cost": "hz_am",
+        "targeting_type": "unit_targeted",
+        "target_filters": [
+            "horizon_enemy_filter"
+        ],
+        "range": "hz_range",
+        "actions": {
+            "actions": [
+                {
+                    "action_type": "use_unit_operators_on_single_unit",
+                    "destination_unit": {
+                        "unit_type": "target"
+                    },
+                    "operators": [
+                        {
+                            "operator_type": "play_point_effect",
+                            "effect_definition": {
+                                "binding": "action_data_source",
+                                "mesh_point": "center",
+                                "effect": "hz_blast_vfx"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+                    "radius_origin_unit": {
+                        "unit_type": "target"
+                    },
+                    "radius_value": "hz_radius",
+                    "operators": [
+                        {
+                            "constraint": {
+                                "constraint_type": "unit_passes_target_filter",
+                                "unit": {
+                                    "unit_type": "operand_destination"
+                                },
+                                "target_filter_id": "horizon_enemy_filter"
+                            },
+                            "operator_type": "apply_damage",
+                            "damage_source": "ability",
+                            "damage_affect_type": "hull_and_armor_and_shields",
+                            "damage_value": "hz_dmg",
+                            "penetration_value": "hz_pen"
+                        }
+                    ]
+                }
+            ]
+        },
+        "auto_cast": {
+            "enabled_by_default_behavior": "always",
+            "target_definitions": [
+                {
+                    "target_filter": "horizon_enemy_filter"
+                }
+            ]
+        }
+    },
+    "gui": {
+        "hud_icon": "tauri_bc305_titan_hud_icon",
+        "tooltip_picture": "tauri_bc305_titan_tooltip_picture",
+        "name": "tauri_ability_horizon_strike_name",
+        "description": "tauri_ability_horizon_strike_description",
+        "targeting": {
+            "targeting_type": "range",
+            "values": {
+                "range": "hz_range"
+            }
+        },
+        "tooltip_line_groups": [
+            {
+                "lines": [
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.damage",
+                        "value_id": "hz_dmg",
+                        "value_color": "negative"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.armor_penetration",
+                        "value_id": "hz_pen",
+                        "value_color": "negative"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.radius",
+                        "value_id": "hz_radius"
+                    }
+                ]
+            },
+            {
+                "lines": [
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.range",
+                        "value_id": "hz_range"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.antimatter_cost",
+                        "value_id": "hz_am"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.cooldown",
+                        "value_id": "hz_cd",
+                        "value_suffix": "seconds"
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,1711 @@
+{
+    "version": 0,
+    "spatial": {
+        "radius": 358.77829,
+        "box": {
+            "center": [
+                0,
+                124.724426,
+                -0.000008
+            ],
+            "extents": [
+                250.005096,
+                234.053864,
+                250.005096
+            ]
+        },
+        "collision_rank": 2
+    },
+    "physics": {
+        "can_move_linear": true,
+        "max_linear_speed": 700,
+        "time_to_max_linear_speed": 5,
+        "arrival_tolerance_spatial_radius_scalar": 0.25,
+        "death_linear_speed_range": [
+            0.75,
+            1.25
+        ],
+        "can_move_angular": true,
+        "max_angular_speed": 19.5,
+        "time_to_max_angular_speed": 13,
+        "max_bank_angle": 15,
+        "death_angular_speed_range": [
+            2,
+            4
+        ],
+        "linear_acceleration_angle": 75,
+        "can_strafe_linear": true,
+        "strafe_max_linear_speed": 262.5,
+        "time_to_strafe_max_linear_speed": 15,
+        "strafe_max_linear_distance_spatial_radius_scalar": 5,
+        "strafe_start_angle": 0,
+        "strafe_stop_angle": 180,
+        "strafe_speed_start_angle": 10,
+        "strafe_max_start_turning_angle": 170
+    },
+    "hyperspace": {
+        "speed": 168000,
+        "speed_between_stars": 560000,
+        "charge_time": 9.5,
+        "charge_time_variance": 1,
+        "min_charge_angle": 10,
+        "max_charge_angle": 45
+    },
+    "move": {
+        "follow_distance": 2281.230713
+    },
+    "attack": {
+        "attack_pattern": {
+            "type": "stop_and_fire"
+        }
+    },
+    "ai": {
+        "attack_target_type_groups": [
+            "light_flak"
+        ],
+        "attack_target_type_groups_to_ignore": [
+            "torpedo_strikecraft_corvette"
+        ],
+        "attack_target_type_groups_matching_weapon": "goauld_capital_ra_plasma_medium",
+        "auto_follow_target_priority": 5,
+        "pursuit": {
+            "min_target_speed": 100,
+            "min_distance_to_target": 5000
+        },
+        "attack_target_type_range_scalar": 1.5
+    },
+    "ai_attack_target": {
+        "attack_priority": 50,
+        "is_always_a_threat": true,
+        "attack_target_type": "capital"
+    },
+    "player_ai": {
+        "max_count_to_fleet_supply_ratio": 250
+    },
+    "user_interface": {
+        "pip_type": "capital_ship",
+        "can_ever_be_selected": true,
+        "selection_priority": 400,
+        "selection_group_unit_type": "combat_ship",
+        "can_move": true,
+        "can_rotate": true,
+        "can_attack": true,
+        "can_show_max_weapon_range_in_tactical_view": true,
+        "can_show_distance_to_plane_line": true,
+        "bar_size": "large"
+    },
+    "weapons": {
+        "weapons": [
+            {
+                "weapon": "goauld_capital_ra_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_00",
+                "weapon_position": [
+                    -60,
+                    -46,
+                    229.921997
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_capital_ra_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_01",
+                "weapon_position": [
+                    60,
+                    -46,
+                    229.921997
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_capital_ra_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_02",
+                "weapon_position": [
+                    -229.921997,
+                    -46,
+                    -60
+                ],
+                "forward": [
+                    -1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_capital_ra_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_03",
+                "weapon_position": [
+                    -229.921997,
+                    -46,
+                    60
+                ],
+                "forward": [
+                    -1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_capital_ra_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_04",
+                "weapon_position": [
+                    60,
+                    -46,
+                    -229.921997
+                ],
+                "forward": [
+                    0,
+                    0,
+                    -1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_capital_ra_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_05",
+                "weapon_position": [
+                    -60,
+                    -46,
+                    -229.922012
+                ],
+                "forward": [
+                    0,
+                    0,
+                    -1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_capital_ra_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_06",
+                "weapon_position": [
+                    229.921997,
+                    -46,
+                    60
+                ],
+                "forward": [
+                    1,
+                    0,
+                    0.000001
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_capital_ra_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_07",
+                "weapon_position": [
+                    229.922028,
+                    -46.928902,
+                    -60
+                ],
+                "forward": [
+                    1,
+                    0,
+                    0.000001
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_capital_ra_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_00",
+                "weapon_position": [
+                    -146,
+                    -47.654282,
+                    237
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -75,
+                    "max_angle": 75
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "goauld_capital_ra_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_01",
+                "weapon_position": [
+                    146,
+                    -47.654282,
+                    237
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -75,
+                    "max_angle": 75
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "goauld_capital_ra_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_02",
+                "weapon_position": [
+                    -225,
+                    -52.188198,
+                    225
+                ],
+                "forward": [
+                    -0.707107,
+                    0,
+                    0.707107
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -120,
+                    "max_angle": 120
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "goauld_capital_ra_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_03",
+                "weapon_position": [
+                    -237,
+                    -47.654278,
+                    -146
+                ],
+                "forward": [
+                    -1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -75,
+                    "max_angle": 75
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "goauld_capital_ra_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_04",
+                "weapon_position": [
+                    -237,
+                    -47.654278,
+                    145.999985
+                ],
+                "forward": [
+                    -1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -75,
+                    "max_angle": 75
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "goauld_capital_ra_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_05",
+                "weapon_position": [
+                    -224.999985,
+                    -52.188194,
+                    -225
+                ],
+                "forward": [
+                    -0.707107,
+                    0,
+                    -0.707107
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -120,
+                    "max_angle": 120
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "goauld_capital_ra_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_06",
+                "weapon_position": [
+                    146,
+                    -47.654274,
+                    -237
+                ],
+                "forward": [
+                    0,
+                    0,
+                    -1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -75,
+                    "max_angle": 75
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "goauld_capital_ra_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_07",
+                "weapon_position": [
+                    -145.999969,
+                    -47.654274,
+                    -237.000015
+                ],
+                "forward": [
+                    0,
+                    0,
+                    -1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -75,
+                    "max_angle": 75
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "goauld_capital_ra_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_08",
+                "weapon_position": [
+                    225.000015,
+                    -52.18819,
+                    -224.999969
+                ],
+                "forward": [
+                    0.707107,
+                    0,
+                    -0.707106
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -120,
+                    "max_angle": 120
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "goauld_capital_ra_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_09",
+                "weapon_position": [
+                    237,
+                    -47.654301,
+                    146
+                ],
+                "forward": [
+                    1,
+                    0,
+                    0.000001
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -75,
+                    "max_angle": 75
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "goauld_capital_ra_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_10",
+                "weapon_position": [
+                    237.000031,
+                    -47.65427,
+                    -145.999954
+                ],
+                "forward": [
+                    1,
+                    0,
+                    0.000001
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -75,
+                    "max_angle": 75
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "goauld_capital_ra_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_11",
+                "weapon_position": [
+                    225,
+                    -52.188202,
+                    225
+                ],
+                "forward": [
+                    0.707106,
+                    0,
+                    0.707107
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -120,
+                    "max_angle": 120
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "goauld_capital_ra_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_00",
+                "weapon_position": [
+                    -63.772797,
+                    253.323624,
+                    63.772667
+                ],
+                "forward": [
+                    -0.707107,
+                    0,
+                    0.707107
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -120,
+                    "max_angle": 120
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "goauld_capital_ra_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_01",
+                "weapon_position": [
+                    -116.5,
+                    -104.577133,
+                    223
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -15,
+                    "max_angle": 85
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "goauld_capital_ra_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_02",
+                "weapon_position": [
+                    116.5,
+                    -104.577133,
+                    223
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -85,
+                    "max_angle": 15
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "goauld_capital_ra_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_03",
+                "weapon_position": [
+                    -63.772667,
+                    253.323608,
+                    -63.772804
+                ],
+                "forward": [
+                    -0.707107,
+                    0,
+                    -0.707107
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -120,
+                    "max_angle": 120
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "goauld_capital_ra_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_04",
+                "weapon_position": [
+                    -223,
+                    -104.577126,
+                    -116.5
+                ],
+                "forward": [
+                    -1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -15,
+                    "max_angle": 85
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "goauld_capital_ra_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_05",
+                "weapon_position": [
+                    -223,
+                    -104.577126,
+                    116.499992
+                ],
+                "forward": [
+                    -1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -85,
+                    "max_angle": 15
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "goauld_capital_ra_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_06",
+                "weapon_position": [
+                    63.772804,
+                    253.323593,
+                    -63.772667
+                ],
+                "forward": [
+                    0.707107,
+                    0,
+                    -0.707107
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -120,
+                    "max_angle": 120
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "goauld_capital_ra_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_07",
+                "weapon_position": [
+                    116.5,
+                    -104.577118,
+                    -223
+                ],
+                "forward": [
+                    0,
+                    0,
+                    -1
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -15,
+                    "max_angle": 85
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "goauld_capital_ra_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_08",
+                "weapon_position": [
+                    -116.499985,
+                    -104.577118,
+                    -223
+                ],
+                "forward": [
+                    0,
+                    0,
+                    -1
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -85,
+                    "max_angle": 15
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "goauld_capital_ra_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_09",
+                "weapon_position": [
+                    63.77269,
+                    253.324005,
+                    63.772789
+                ],
+                "forward": [
+                    0.707107,
+                    0,
+                    0.707107
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -120,
+                    "max_angle": 120
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "goauld_capital_ra_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_10",
+                "weapon_position": [
+                    223,
+                    -104.577003,
+                    116.5
+                ],
+                "forward": [
+                    1,
+                    0,
+                    0.000001
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -15,
+                    "max_angle": 85
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "goauld_capital_ra_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_11",
+                "weapon_position": [
+                    223.000015,
+                    -104.57711,
+                    -116.499977
+                ],
+                "forward": [
+                    1,
+                    0,
+                    0.000001
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -85,
+                    "max_angle": 15
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "goauld_capital_ra_planet_bombing",
+                "mesh_point": "bomb",
+                "weapon_position": [
+                    0.000003,
+                    -65.714592,
+                    238.751877
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        0.000003,
+                        -65.714592,
+                        238.751877
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -10,
+                    "max_angle": 10
+                },
+                "pitch_arc": {
+                    "min_angle": -10,
+                    "max_angle": 10
+                }
+            }
+        ],
+        "max_range_weapon_index": 0
+    },
+    "formation": {
+        "leader_priority": 2,
+        "offsets_per_formation_type": {
+            "ships_and_structures": {
+                "rank": 3,
+                "group": 2
+            }
+        }
+    },
+    "spawn_debris": {
+        "spawn_debris_time": 5.5,
+        "generic_group_name": "trader",
+        "generic_counts": {
+            "small_debris": [
+                16,
+                28
+            ],
+            "large_debris": [
+                4,
+                7
+            ]
+        },
+        "spawn_loot": {
+            "loot_unit": "ship_loot_trader",
+            "loot_name": "goauld_capital_ra_loot",
+            "experience_given": 200,
+            "exotics": [
+                {
+                    "bundles": [
+                        {
+                            "types": [
+                                "utility"
+                            ],
+                            "counts": [
+                                1,
+                                1
+                            ]
+                        }
+                    ],
+                    "weight": 1
+                },
+                {
+                    "bundles": [
+                        {
+                            "types": [
+                                "economic"
+                            ],
+                            "counts": [
+                                1,
+                                2
+                            ]
+                        }
+                    ],
+                    "weight": 1
+                }
+            ],
+            "assets": {
+                "credits": [
+                    250,
+                    750
+                ],
+                "metal": [
+                    85,
+                    225
+                ],
+                "crystal": [
+                    60,
+                    180
+                ]
+            }
+        }
+    },
+    "health": {
+        "release_time_after_death": 60,
+        "can_collide_duration_after_death": 6,
+        "durability": 500,
+        "can_ever_be_resurrected": true,
+        "levels": [
+            {
+                "max_hull_points": 4000,
+                "hull_point_restore_rate": 3,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.55,
+                "max_armor_points": 1800,
+                "armor_point_restore_rate": 4,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 60,
+                "max_shield_points": 3000,
+                "shield_point_restore_rate": 5,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 50,
+                    "restore_percentage": 0.3
+                },
+                "experience_given_on_death": 100
+            },
+            {
+                "max_hull_points": 4320,
+                "hull_point_restore_rate": 3.3,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.6,
+                "max_armor_points": 1944,
+                "armor_point_restore_rate": 4.6,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 65,
+                "max_shield_points": 3300,
+                "shield_point_restore_rate": 6.25,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 48,
+                    "restore_percentage": 0.32
+                },
+                "experience_given_on_death": 120
+            },
+            {
+                "max_hull_points": 4640,
+                "hull_point_restore_rate": 3.6,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.65,
+                "max_armor_points": 2088,
+                "armor_point_restore_rate": 5.2,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 70,
+                "max_shield_points": 3600,
+                "shield_point_restore_rate": 7.5,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 46,
+                    "restore_percentage": 0.34
+                },
+                "experience_given_on_death": 150
+            },
+            {
+                "max_hull_points": 4960,
+                "hull_point_restore_rate": 3.9,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.7,
+                "max_armor_points": 2132,
+                "armor_point_restore_rate": 5.8,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 75,
+                "max_shield_points": 3900,
+                "shield_point_restore_rate": 8.75,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 44,
+                    "restore_percentage": 0.36
+                },
+                "experience_given_on_death": 190
+            },
+            {
+                "max_hull_points": 5280,
+                "hull_point_restore_rate": 4.2,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.75,
+                "max_armor_points": 2376,
+                "armor_point_restore_rate": 6.4,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 80,
+                "max_shield_points": 4200,
+                "shield_point_restore_rate": 10,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 42,
+                    "restore_percentage": 0.38
+                },
+                "experience_given_on_death": 240
+            },
+            {
+                "max_hull_points": 5600,
+                "hull_point_restore_rate": 4.5,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.8,
+                "max_armor_points": 2520,
+                "armor_point_restore_rate": 7,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 85,
+                "max_shield_points": 4500,
+                "shield_point_restore_rate": 11.25,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 40,
+                    "restore_percentage": 0.4
+                },
+                "experience_given_on_death": 300
+            },
+            {
+                "max_hull_points": 5920,
+                "hull_point_restore_rate": 4.8,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.85,
+                "max_armor_points": 2664,
+                "armor_point_restore_rate": 7.6,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 90,
+                "max_shield_points": 4800,
+                "shield_point_restore_rate": 12.5,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 38,
+                    "restore_percentage": 0.42
+                },
+                "experience_given_on_death": 370
+            },
+            {
+                "max_hull_points": 6240,
+                "hull_point_restore_rate": 5.1,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.9,
+                "max_armor_points": 2808,
+                "armor_point_restore_rate": 8.2,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 95,
+                "max_shield_points": 5100,
+                "shield_point_restore_rate": 13.75,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 36,
+                    "restore_percentage": 0.44
+                },
+                "experience_given_on_death": 450
+            },
+            {
+                "max_hull_points": 6560,
+                "hull_point_restore_rate": 5.4,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.95,
+                "max_armor_points": 2952,
+                "armor_point_restore_rate": 8.8,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 100,
+                "max_shield_points": 5400,
+                "shield_point_restore_rate": 15,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 33,
+                    "restore_percentage": 0.47
+                },
+                "experience_given_on_death": 540
+            },
+            {
+                "max_hull_points": 6880,
+                "hull_point_restore_rate": 5.7,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 1,
+                "max_armor_points": 3096,
+                "armor_point_restore_rate": 9.4,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 105,
+                "max_shield_points": 5700,
+                "shield_point_restore_rate": 16.25,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 30,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 640
+            }
+        ]
+    },
+    "corruption": {
+        "max_corruption": 3000,
+        "corruption_decay_rate": 25,
+        "corruption_decay_delay_duration_after_gain": 60
+    },
+    "antimatter": {
+        "max_antimatter": 0,
+        "antimatter_restore_rate": 0
+    },
+    "levels": {
+        "type": "experience",
+        "levels": [
+            {
+                "experience_to_next_level": 200,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 250,
+                        "antimatter_restore_rate": 0.75,
+                        "max_squadron_capacity": 2
+                    },
+                    "scalar_values": {}
+                }
+            },
+            {
+                "experience_to_next_level": 500,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 275,
+                        "antimatter_restore_rate": 0.85,
+                        "max_squadron_capacity": 2
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.05,
+                        "cooldown_duration": -0.01
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 900,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 300,
+                        "antimatter_restore_rate": 0.95,
+                        "max_squadron_capacity": 2
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.1,
+                        "cooldown_duration": -0.02
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 1500,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 325,
+                        "antimatter_restore_rate": 1.05,
+                        "max_squadron_capacity": 3
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.15,
+                        "cooldown_duration": -0.03
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 2300,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 350,
+                        "antimatter_restore_rate": 1.15,
+                        "max_squadron_capacity": 3
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.2,
+                        "cooldown_duration": -0.04
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 3300,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 375,
+                        "antimatter_restore_rate": 1.25,
+                        "max_squadron_capacity": 3
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.25,
+                        "cooldown_duration": -0.05
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 4500,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 400,
+                        "antimatter_restore_rate": 1.35,
+                        "max_squadron_capacity": 4
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.3,
+                        "cooldown_duration": -0.06
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 6000,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 425,
+                        "antimatter_restore_rate": 1.45,
+                        "max_squadron_capacity": 4
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.35,
+                        "cooldown_duration": -0.07
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 7800,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 450,
+                        "antimatter_restore_rate": 1.55,
+                        "max_squadron_capacity": 4
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.4,
+                        "cooldown_duration": -0.08
+                    }
+                }
+            },
+            {
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 475,
+                        "antimatter_restore_rate": 1.65,
+                        "max_squadron_capacity": 5
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.45,
+                        "cooldown_duration": -0.09
+                    }
+                }
+            }
+        ]
+    },
+    "build": {
+        "build_time": 75,
+        "price": {
+            "credits": 2500,
+            "metal": 850,
+            "crystal": 600
+        },
+        "exotic_price": [
+            {
+                "exotic_type": "defense",
+                "count": 1
+            },
+            {
+                "exotic_type": "utility",
+                "count": 1
+            },
+            {
+                "exotic_type": "economic",
+                "count": 1
+            }
+        ],
+        "build_kind": "capital_ship",
+        "supply_cost": 50,
+        "build_group_id": "capital_ship",
+        "prerequisites": [
+            [
+                "goauld_research_hero_ra"
+            ]
+        ]
+    },
+    "carrier": {
+        "base_max_squadron_capacity": 0,
+        "strikecraft_kinds": [
+            "interceptor"
+        ],
+        "launch_destination_formation": "capital_ship_strikecraft",
+        "launch_destination_formation_offset": {
+            "rank": 2,
+            "group": 2
+        },
+        "hangar_data": [
+            {
+                "launch_basis": {
+                    "position": [
+                        0.000012,
+                        -80,
+                        230.084793
+                    ],
+                    "rotation": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                "land_basis": {
+                    "position": [
+                        0.000012,
+                        -80,
+                        230.084793
+                    ],
+                    "rotation": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            },
+            {
+                "launch_basis": {
+                    "position": [
+                        -230.084793,
+                        -79.999992,
+                        0
+                    ],
+                    "rotation": [
+                        0,
+                        0,
+                        1,
+                        0,
+                        1,
+                        0,
+                        -1,
+                        0,
+                        0
+                    ]
+                },
+                "land_basis": {
+                    "position": [
+                        -230.084793,
+                        -79.999992,
+                        0
+                    ],
+                    "rotation": [
+                        0,
+                        0,
+                        1,
+                        0,
+                        1,
+                        0,
+                        -1,
+                        0,
+                        0
+                    ]
+                }
+            },
+            {
+                "launch_basis": {
+                    "position": [
+                        0.000015,
+                        -79.999985,
+                        -230.084793
+                    ],
+                    "rotation": [
+                        -1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        -1
+                    ]
+                },
+                "land_basis": {
+                    "position": [
+                        0.000015,
+                        -79.999985,
+                        -230.084793
+                    ],
+                    "rotation": [
+                        -1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        -1
+                    ]
+                }
+            },
+            {
+                "launch_basis": {
+                    "position": [
+                        230.084793,
+                        -79.999977,
+                        0.000031
+                    ],
+                    "rotation": [
+                        0.000001,
+                        0,
+                        -1,
+                        0,
+                        1,
+                        0,
+                        1,
+                        0,
+                        0.000001
+                    ]
+                },
+                "land_basis": {
+                    "position": [
+                        230.084793,
+                        -79.999977,
+                        0.000031
+                    ],
+                    "rotation": [
+                        0.000001,
+                        0,
+                        -1,
+                        0,
+                        1,
+                        0,
+                        1,
+                        0,
+                        0.000001
+                    ]
+                }
+            }
+        ]
+    },
+    "items": {
+        "levels": [
+            {
+                "max_ship_component_count": 4
+            }
+        ]
+    },
+    "item_builds": [
+        {
+            "weight": 10,
+            "build_group": [
+                "goauld_item_control_crystal_shield",
+                "goauld_item_control_crystal_weapon"
+            ]
+        },
+        {
+            "weight": 8,
+            "build_group": [
+                "goauld_item_control_crystal_generator",
+                "goauld_item_control_crystal_operations",
+                "goauld_item_emergency_shield_storage",
+                "goauld_item_additional_armor"
+            ]
+        },
+        {
+            "weight": 5,
+            "build_group": [
+                "goauld_item_control_crystal_engine",
+                "goauld_item_hangar_expansion_capital"
+            ]
+        },
+        {
+            "weight": 2,
+            "build_group": [
+                "goauld_item_control_crystal_hyperdrive",
+                "goauld_item_throne_room"
+            ]
+        }
+    ],
+    "target_filter_unit_type": "capital_ship",
+    "tags": [
+        "capital_ship",
+        "mem_hero3"
+    ],
+    "is_loot_collector": true,
+    "abilities": [
+        {
+            "abilities": [
+                "goauld_capital_ra_colonize",
+                "goauld_capital_ra_sanctity",
+                "goauld_capital_ra_disruptive_strikes",
+                "goauld_capital_ra_battle_coordination"
+            ]
+        }
+    ],
+    "ship_roles": [
+        "attack_ship",
+        "bomb_planet"
+    ],
+    "colonize_ability": "goauld_capital_ra_colonize",
+    "skin_groups": [
+        {
+            "skins": [
+                "goauld_capital_ra"
+            ]
+        }
+    ],
+    "action_effect_size": "medium_unit",
+    "can_join_fleet": true,
+    "capture_points": 5
+}

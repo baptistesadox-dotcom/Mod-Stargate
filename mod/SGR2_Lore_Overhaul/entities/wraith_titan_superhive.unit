@@ -1,0 +1,3821 @@
+{
+    "version": 0,
+    "spatial": {
+        "radius": 2753.88208,
+        "box": {
+            "center": [
+                0,
+                0.000244,
+                0
+            ],
+            "extents": [
+                2466.990967,
+                545.500732,
+                3750.121094
+            ]
+        },
+        "collision_rank": 3
+    },
+    "physics": {
+        "can_move_linear": true,
+        "max_linear_speed": 500,
+        "time_to_max_linear_speed": 9.5,
+        "arrival_tolerance_spatial_radius_scalar": 0.25,
+        "death_linear_speed_range": [
+            0.75,
+            1.25
+        ],
+        "can_move_angular": true,
+        "max_angular_speed": 12,
+        "time_to_max_angular_speed": 24,
+        "max_bank_angle": 15,
+        "death_angular_speed_range": [
+            2,
+            4
+        ],
+        "linear_acceleration_angle": 75,
+        "can_strafe_linear": true,
+        "strafe_max_linear_speed": 150,
+        "time_to_strafe_max_linear_speed": 24,
+        "strafe_max_linear_distance_spatial_radius_scalar": 5,
+        "strafe_start_angle": 0,
+        "strafe_stop_angle": 180,
+        "strafe_speed_start_angle": 10,
+        "strafe_max_start_turning_angle": 170
+    },
+    "hyperspace": {
+        "speed": 135000,
+        "speed_between_stars": 420000,
+        "charge_time": 13,
+        "charge_time_variance": 2,
+        "min_charge_angle": 10,
+        "max_charge_angle": 45
+    },
+    "move": {
+        "follow_distance": 15339.233398
+    },
+    "attack": {
+        "attack_pattern": {
+            "type": "stop_and_fire"
+        }
+    },
+    "ai": {
+        "attack_target_type_groups": [
+            "heavy_capital",
+            "defense"
+        ],
+        "attack_target_type_groups_to_ignore": [
+            "torpedo_strikecraft_corvette"
+        ],
+        "attack_target_type_groups_matching_weapon": "wraith_titan_superhive_plasma_heavy",
+        "auto_follow_target_priority": 5,
+        "pursuit": {
+            "min_distance_to_target": 9000
+        }
+    },
+    "ai_attack_target": {
+        "attack_priority": 50,
+        "is_always_a_threat": true,
+        "attack_target_type": "titan"
+    },
+    "user_interface": {
+        "pip_type": "titan",
+        "can_ever_be_selected": true,
+        "selection_priority": 500,
+        "selection_group_unit_type": "combat_ship",
+        "can_move": true,
+        "can_rotate": true,
+        "can_attack": true,
+        "can_show_max_weapon_range_in_tactical_view": true,
+        "can_show_distance_to_plane_line": true
+    },
+    "weapons": {
+        "weapons": [
+            {
+                "weapon": "wraith_titan_superhive_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_0",
+                "weapon_position": [
+                    -141.745743,
+                    -350.270721,
+                    2441.773926
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -141.745743,
+                        -350.270721,
+                        2441.773926
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -15,
+                    "max_angle": 8
+                },
+                "pitch_arc": {
+                    "min_angle": -8,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_1",
+                "weapon_position": [
+                    141.745987,
+                    -350.270721,
+                    2441.773926
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        141.745987,
+                        -350.270721,
+                        2441.773926
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -8,
+                    "max_angle": 15
+                },
+                "pitch_arc": {
+                    "min_angle": -8,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_2",
+                "weapon_position": [
+                    -253.99144,
+                    -197.993698,
+                    2427.835938
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -253.99144,
+                        -197.993698,
+                        2427.835938
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -15,
+                    "max_angle": 8
+                },
+                "pitch_arc": {
+                    "min_angle": -15,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_3",
+                "weapon_position": [
+                    253.991196,
+                    -197.993698,
+                    2427.835938
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        253.991196,
+                        -197.993698,
+                        2427.835938
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -8,
+                    "max_angle": 15
+                },
+                "pitch_arc": {
+                    "min_angle": -15,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_4",
+                "weapon_position": [
+                    -418.674744,
+                    -129.387985,
+                    2226.18457
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -418.674744,
+                        -129.387985,
+                        2226.18457
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -15,
+                    "max_angle": 8
+                },
+                "pitch_arc": {
+                    "min_angle": -15,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_5",
+                "weapon_position": [
+                    418.674744,
+                    -129.387985,
+                    2226.18457
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        418.674744,
+                        -129.387985,
+                        2226.18457
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -8,
+                    "max_angle": 15
+                },
+                "pitch_arc": {
+                    "min_angle": -15,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_light",
+                "mesh_point": "weapon.plasma_light_00",
+                "weapon_position": [
+                    -248.484741,
+                    -245.632843,
+                    2436.931641
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -248.484741,
+                        -245.632843,
+                        2436.931641
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -20,
+                    "max_angle": 8
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_light",
+                "mesh_point": "weapon.plasma_light_01",
+                "weapon_position": [
+                    248.484482,
+                    -245.632843,
+                    2436.931641
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        248.484482,
+                        -245.632843,
+                        2436.931641
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -8,
+                    "max_angle": 20
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_light",
+                "mesh_point": "weapon.plasma_light_02",
+                "weapon_position": [
+                    -268.612579,
+                    -261.918213,
+                    2429.275146
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -268.612579,
+                        -261.918213,
+                        2429.275146
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -20,
+                    "max_angle": 8
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_light",
+                "mesh_point": "weapon.plasma_light_03",
+                "weapon_position": [
+                    268.61264,
+                    -261.918213,
+                    2429.275146
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        268.61264,
+                        -261.918213,
+                        2429.275146
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -8,
+                    "max_angle": 20
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_light",
+                "mesh_point": "weapon.plasma_light_04",
+                "weapon_position": [
+                    -279.957672,
+                    -205.349243,
+                    2421.817139
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -279.957672,
+                        -205.349243,
+                        2421.817139
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -20,
+                    "max_angle": 8
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_light",
+                "mesh_point": "weapon.plasma_light_05",
+                "weapon_position": [
+                    279.957794,
+                    -205.349243,
+                    2421.817139
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        279.957794,
+                        -205.349243,
+                        2421.817139
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -8,
+                    "max_angle": 20
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_light",
+                "mesh_point": "weapon.plasma_light_06",
+                "weapon_position": [
+                    -459.59259,
+                    -144.81459,
+                    2153.927734
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -459.59259,
+                        -144.81459,
+                        2153.927734
+                    ]
+                ],
+                "forward": [
+                    -0.906308,
+                    0,
+                    0.422618
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -45,
+                    "max_angle": 45
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_light",
+                "mesh_point": "weapon.plasma_light_07",
+                "weapon_position": [
+                    459.59259,
+                    -144.81459,
+                    2153.927734
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        459.59259,
+                        -144.81459,
+                        2153.927734
+                    ]
+                ],
+                "forward": [
+                    0.906308,
+                    0,
+                    0.422618
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -45,
+                    "max_angle": 45
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_light",
+                "mesh_point": "weapon.plasma_light_08",
+                "weapon_position": [
+                    -560.930847,
+                    -47.061558,
+                    2000.397095
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -560.930847,
+                        -47.061558,
+                        2000.397095
+                    ]
+                ],
+                "forward": [
+                    -0.866025,
+                    0,
+                    0.5
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -45,
+                    "max_angle": 45
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_light",
+                "mesh_point": "weapon.plasma_light_09",
+                "weapon_position": [
+                    560.930542,
+                    -47.061558,
+                    2000.397095
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        560.930542,
+                        -47.061558,
+                        2000.397095
+                    ]
+                ],
+                "forward": [
+                    0.866025,
+                    0,
+                    0.5
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -45,
+                    "max_angle": 45
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_light",
+                "mesh_point": "weapon.plasma_light_10",
+                "weapon_position": [
+                    -864.931641,
+                    -33.78669,
+                    1006.466125
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -864.931641,
+                        -33.78669,
+                        1006.466125
+                    ]
+                ],
+                "forward": [
+                    -0.965926,
+                    0,
+                    0.258819
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -45,
+                    "max_angle": 26
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_light",
+                "mesh_point": "weapon.plasma_light_11",
+                "weapon_position": [
+                    864.92926,
+                    -33.78669,
+                    1006.466125
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        864.92926,
+                        -33.78669,
+                        1006.466125
+                    ]
+                ],
+                "forward": [
+                    0.965926,
+                    0,
+                    0.258819
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -26,
+                    "max_angle": 45
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_light",
+                "mesh_point": "weapon.plasma_light_12",
+                "weapon_position": [
+                    -873.395325,
+                    -74.688362,
+                    968.349243
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -873.395325,
+                        -74.688362,
+                        968.349243
+                    ]
+                ],
+                "forward": [
+                    -0.965926,
+                    0,
+                    0.258819
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 45
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 18
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_light",
+                "mesh_point": "weapon.plasma_light_13",
+                "weapon_position": [
+                    873.397034,
+                    -74.688362,
+                    968.349243
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        873.397034,
+                        -74.688362,
+                        968.349243
+                    ]
+                ],
+                "forward": [
+                    0.965926,
+                    0,
+                    0.258819
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 18
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_light",
+                "mesh_point": "weapon.plasma_light_14",
+                "weapon_position": [
+                    -900.692261,
+                    -32.628601,
+                    814.556702
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -900.692261,
+                        -32.628601,
+                        814.556702
+                    ]
+                ],
+                "forward": [
+                    -0.965926,
+                    0,
+                    0.258819
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -45,
+                    "max_angle": 45
+                },
+                "pitch_arc": {
+                    "min_angle": -16,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_light",
+                "mesh_point": "weapon.plasma_light_15",
+                "weapon_position": [
+                    900.693176,
+                    -32.628601,
+                    814.556702
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        900.693176,
+                        -32.628601,
+                        814.556702
+                    ]
+                ],
+                "forward": [
+                    0.965926,
+                    0,
+                    0.258819
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -45,
+                    "max_angle": 45
+                },
+                "pitch_arc": {
+                    "min_angle": -16,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_light",
+                "mesh_point": "weapon.plasma_light_16",
+                "weapon_position": [
+                    -901.555298,
+                    -74.079811,
+                    810.509827
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -901.555298,
+                        -74.079811,
+                        810.509827
+                    ]
+                ],
+                "forward": [
+                    -0.965926,
+                    0,
+                    0.258819
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -45,
+                    "max_angle": 45
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 16
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_light",
+                "mesh_point": "weapon.plasma_light_17",
+                "weapon_position": [
+                    901.557129,
+                    -74.079811,
+                    810.509827
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        901.557129,
+                        -74.079811,
+                        810.509827
+                    ]
+                ],
+                "forward": [
+                    0.965926,
+                    0,
+                    0.258819
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -45,
+                    "max_angle": 45
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 16
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_light",
+                "mesh_point": "weapon.plasma_light_18",
+                "weapon_position": [
+                    -1031.900757,
+                    -45.37611,
+                    191.369186
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1031.900757,
+                        -45.37611,
+                        191.369186
+                    ]
+                ],
+                "forward": [
+                    -0.965926,
+                    0,
+                    0.258819
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -25,
+                    "max_angle": 45
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_light",
+                "mesh_point": "weapon.plasma_light_19",
+                "weapon_position": [
+                    1031.897949,
+                    -45.37611,
+                    191.369186
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        1031.897949,
+                        -45.37611,
+                        191.369186
+                    ]
+                ],
+                "forward": [
+                    0.965926,
+                    0,
+                    0.258819
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -45,
+                    "max_angle": 25
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_light",
+                "mesh_point": "weapon.plasma_light_20",
+                "weapon_position": [
+                    -1121.119019,
+                    -65.54277,
+                    -239.328094
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1121.119019,
+                        -65.54277,
+                        -239.328094
+                    ]
+                ],
+                "forward": [
+                    -0.965926,
+                    0,
+                    0.258819
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -40,
+                    "max_angle": 45
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_light",
+                "mesh_point": "weapon.plasma_light_21",
+                "weapon_position": [
+                    1121.119751,
+                    -65.54277,
+                    -239.328094
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        1121.119751,
+                        -65.54277,
+                        -239.328094
+                    ]
+                ],
+                "forward": [
+                    0.965926,
+                    0,
+                    0.258819
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -45,
+                    "max_angle": 40
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_light",
+                "mesh_point": "weapon.plasma_light_22",
+                "weapon_position": [
+                    -397.002563,
+                    -25.845121,
+                    -2886.27417
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -397.002563,
+                        -25.845121,
+                        -2886.27417
+                    ]
+                ],
+                "forward": [
+                    -0.5,
+                    0,
+                    -0.866025
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -35,
+                    "max_angle": 35
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_light",
+                "mesh_point": "weapon.plasma_light_23",
+                "weapon_position": [
+                    397.002716,
+                    -25.845121,
+                    -2886.27417
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        397.002716,
+                        -25.845121,
+                        -2886.27417
+                    ]
+                ],
+                "forward": [
+                    0.5,
+                    0,
+                    -0.866025
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -35,
+                    "max_angle": 35
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_light",
+                "mesh_point": "weapon.plasma_light_24",
+                "weapon_position": [
+                    -395.139374,
+                    -68.875366,
+                    -2888.895996
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -395.139374,
+                        -68.875366,
+                        -2888.895996
+                    ]
+                ],
+                "forward": [
+                    -0.5,
+                    0,
+                    -0.866025
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -35,
+                    "max_angle": 35
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_light",
+                "mesh_point": "weapon.plasma_light_25",
+                "weapon_position": [
+                    395.139709,
+                    -68.875366,
+                    -2888.895996
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        395.139709,
+                        -68.875366,
+                        -2888.895996
+                    ]
+                ],
+                "forward": [
+                    0.5,
+                    0,
+                    -0.866025
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -35,
+                    "max_angle": 35
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_light",
+                "mesh_point": "weapon.plasma_light_26",
+                "weapon_position": [
+                    -131.909744,
+                    -69.717247,
+                    -3288.273438
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -131.909744,
+                        -69.717247,
+                        -3288.273438
+                    ]
+                ],
+                "forward": [
+                    -0.5,
+                    0,
+                    -0.866025
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -45,
+                    "max_angle": 45
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_light",
+                "mesh_point": "weapon.plasma_light_27",
+                "weapon_position": [
+                    131.909744,
+                    -69.717247,
+                    -3288.273438
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        131.909744,
+                        -69.717247,
+                        -3288.273438
+                    ]
+                ],
+                "forward": [
+                    0.5,
+                    0,
+                    -0.866025
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -45,
+                    "max_angle": 45
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_light",
+                "mesh_point": "weapon.plasma_light_28",
+                "weapon_position": [
+                    -42.688587,
+                    -44.305126,
+                    -3349.184814
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -42.688587,
+                        -44.305126,
+                        -3349.184814
+                    ]
+                ],
+                "forward": [
+                    -0.087156,
+                    0,
+                    -0.996195
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -45,
+                    "max_angle": 45
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_light",
+                "mesh_point": "weapon.plasma_light_29",
+                "weapon_position": [
+                    42.688602,
+                    -44.305126,
+                    -3349.184814
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        42.688602,
+                        -44.305126,
+                        -3349.184814
+                    ]
+                ],
+                "forward": [
+                    0.087156,
+                    0,
+                    -0.996195
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -45,
+                    "max_angle": 45
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_00",
+                "weapon_position": [
+                    -181.272964,
+                    -333.978973,
+                    2436.893066
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -181.272964,
+                        -333.978973,
+                        2436.893066
+                    ]
+                ],
+                "forward": [
+                    -0.34202,
+                    0,
+                    0.939693
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 25
+                },
+                "pitch_arc": {
+                    "min_angle": -30,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_01",
+                "weapon_position": [
+                    181.272949,
+                    -333.978973,
+                    2436.893066
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        181.272949,
+                        -333.978973,
+                        2436.893066
+                    ]
+                ],
+                "forward": [
+                    0.34202,
+                    0,
+                    0.939693
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -25,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -30,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_02",
+                "weapon_position": [
+                    -278.927002,
+                    -189.194229,
+                    2417.268555
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -278.927002,
+                        -189.194229,
+                        2417.268555
+                    ]
+                ],
+                "forward": [
+                    -0.34202,
+                    0,
+                    0.939693
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 25
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_03",
+                "weapon_position": [
+                    278.927032,
+                    -189.194229,
+                    2417.268555
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        278.927032,
+                        -189.194229,
+                        2417.268555
+                    ]
+                ],
+                "forward": [
+                    0.34202,
+                    0,
+                    0.939693
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -25,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_04",
+                "weapon_position": [
+                    -422.957367,
+                    -156.341553,
+                    2220.960449
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -422.957367,
+                        -156.341553,
+                        2220.960449
+                    ]
+                ],
+                "forward": [
+                    -0.34202,
+                    0,
+                    0.939693
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_05",
+                "weapon_position": [
+                    422.957458,
+                    -156.341553,
+                    2220.960449
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        422.957458,
+                        -156.341553,
+                        2220.960449
+                    ]
+                ],
+                "forward": [
+                    0.34202,
+                    0,
+                    0.939693
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_06",
+                "weapon_position": [
+                    -429.703156,
+                    -96.690079,
+                    2204.184326
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -429.703156,
+                        -96.690079,
+                        2204.184326
+                    ]
+                ],
+                "forward": [
+                    -0.150384,
+                    0.5,
+                    0.852868
+                ],
+                "up": [
+                    0.086824,
+                    0.866025,
+                    -0.492404
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 25
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_07",
+                "weapon_position": [
+                    429.703339,
+                    -96.690079,
+                    2204.184326
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        429.703339,
+                        -96.690079,
+                        2204.184326
+                    ]
+                ],
+                "forward": [
+                    0.150384,
+                    0.5,
+                    0.852868
+                ],
+                "up": [
+                    -0.086824,
+                    0.866025,
+                    -0.492404
+                ],
+                "yaw_arc": {
+                    "min_angle": -25,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_08",
+                "weapon_position": [
+                    -459.555359,
+                    -145.124344,
+                    2153.87915
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -459.555359,
+                        -145.124344,
+                        2153.87915
+                    ]
+                ],
+                "forward": [
+                    -0.813798,
+                    -0.34202,
+                    0.469846
+                ],
+                "up": [
+                    -0.296198,
+                    0.939693,
+                    0.17101
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_09",
+                "weapon_position": [
+                    459.555634,
+                    -145.124344,
+                    2153.87915
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        459.555634,
+                        -145.124344,
+                        2153.87915
+                    ]
+                ],
+                "forward": [
+                    0.813798,
+                    -0.34202,
+                    0.469846
+                ],
+                "up": [
+                    0.296198,
+                    0.939693,
+                    0.17101
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_10",
+                "weapon_position": [
+                    -934.938293,
+                    34.480179,
+                    1169.283081
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -934.938293,
+                        34.480179,
+                        1169.283081
+                    ]
+                ],
+                "forward": [
+                    -0.933013,
+                    0.258819,
+                    0.25
+                ],
+                "up": [
+                    0.25,
+                    0.965926,
+                    -0.066987
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_11",
+                "weapon_position": [
+                    934.940308,
+                    34.480179,
+                    1169.283081
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        934.940308,
+                        34.480179,
+                        1169.283081
+                    ]
+                ],
+                "forward": [
+                    0.933013,
+                    0.258819,
+                    0.25
+                ],
+                "up": [
+                    -0.25,
+                    0.965926,
+                    -0.066987
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_12",
+                "weapon_position": [
+                    -978.878174,
+                    43.368122,
+                    999.502991
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -978.878174,
+                        43.368122,
+                        999.502991
+                    ]
+                ],
+                "forward": [
+                    -0.933013,
+                    0.258819,
+                    0.25
+                ],
+                "up": [
+                    0.25,
+                    0.965926,
+                    -0.066987
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_13",
+                "weapon_position": [
+                    978.875244,
+                    43.368122,
+                    999.502991
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        978.875244,
+                        43.368122,
+                        999.502991
+                    ]
+                ],
+                "forward": [
+                    0.933013,
+                    0.258819,
+                    0.25
+                ],
+                "up": [
+                    -0.25,
+                    0.965926,
+                    -0.066987
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_14",
+                "weapon_position": [
+                    -1047.489014,
+                    54.686188,
+                    640.263062
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1047.489014,
+                        54.686188,
+                        640.263062
+                    ]
+                ],
+                "forward": [
+                    -0.933013,
+                    0.258819,
+                    0.25
+                ],
+                "up": [
+                    0.25,
+                    0.965926,
+                    -0.066987
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_15",
+                "weapon_position": [
+                    1047.488159,
+                    54.686188,
+                    640.263062
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        1047.488159,
+                        54.686188,
+                        640.263062
+                    ]
+                ],
+                "forward": [
+                    0.933013,
+                    0.258819,
+                    0.25
+                ],
+                "up": [
+                    -0.25,
+                    0.965926,
+                    -0.066987
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_16",
+                "weapon_position": [
+                    -1071.800781,
+                    62.298027,
+                    519.123474
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1071.800781,
+                        62.298027,
+                        519.123474
+                    ]
+                ],
+                "forward": [
+                    -0.933013,
+                    0.258819,
+                    0.25
+                ],
+                "up": [
+                    0.25,
+                    0.965926,
+                    -0.066987
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_17",
+                "weapon_position": [
+                    1071.803345,
+                    62.298027,
+                    519.123718
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        1071.803345,
+                        62.298027,
+                        519.123718
+                    ]
+                ],
+                "forward": [
+                    0.933013,
+                    0.258819,
+                    0.25
+                ],
+                "up": [
+                    -0.25,
+                    0.965926,
+                    -0.066987
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_18",
+                "weapon_position": [
+                    -950.983643,
+                    -134.808914,
+                    1118.445312
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -950.983643,
+                        -134.808914,
+                        1118.445312
+                    ]
+                ],
+                "forward": [
+                    -0.933013,
+                    -0.258819,
+                    0.25
+                ],
+                "up": [
+                    -0.25,
+                    0.965926,
+                    0.066987
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_19",
+                "weapon_position": [
+                    950.985596,
+                    -134.808914,
+                    1118.445312
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        950.985596,
+                        -134.808914,
+                        1118.445312
+                    ]
+                ],
+                "forward": [
+                    0.933013,
+                    -0.258819,
+                    0.25
+                ],
+                "up": [
+                    0.25,
+                    0.965926,
+                    0.066987
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_20",
+                "weapon_position": [
+                    -1015.41864,
+                    -150.405701,
+                    841.022461
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1015.41864,
+                        -150.405701,
+                        841.022461
+                    ]
+                ],
+                "forward": [
+                    -0.933013,
+                    -0.258819,
+                    0.25
+                ],
+                "up": [
+                    -0.25,
+                    0.965926,
+                    0.066987
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_21",
+                "weapon_position": [
+                    1015.417358,
+                    -150.405701,
+                    841.022461
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        1015.417358,
+                        -150.405701,
+                        841.022461
+                    ]
+                ],
+                "forward": [
+                    0.933013,
+                    -0.258819,
+                    0.25
+                ],
+                "up": [
+                    0.25,
+                    0.965926,
+                    0.066987
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_22",
+                "weapon_position": [
+                    -1054.903076,
+                    -154.879135,
+                    604.135925
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1054.903076,
+                        -154.879135,
+                        604.135925
+                    ]
+                ],
+                "forward": [
+                    -0.933013,
+                    -0.258819,
+                    0.25
+                ],
+                "up": [
+                    -0.25,
+                    0.965926,
+                    0.066987
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_23",
+                "weapon_position": [
+                    1054.900757,
+                    -154.879135,
+                    604.135925
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        1054.900757,
+                        -154.879135,
+                        604.135925
+                    ]
+                ],
+                "forward": [
+                    0.933013,
+                    -0.258819,
+                    0.25
+                ],
+                "up": [
+                    0.25,
+                    0.965926,
+                    0.066987
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_24",
+                "weapon_position": [
+                    -1095.295166,
+                    -174.079803,
+                    439.79715
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1095.295166,
+                        -174.079803,
+                        439.79715
+                    ]
+                ],
+                "forward": [
+                    -0.933013,
+                    -0.258819,
+                    0.25
+                ],
+                "up": [
+                    -0.25,
+                    0.965926,
+                    0.066987
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_25",
+                "weapon_position": [
+                    1095.294312,
+                    -174.079803,
+                    439.79715
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        1095.294312,
+                        -174.079803,
+                        439.79715
+                    ]
+                ],
+                "forward": [
+                    0.933013,
+                    -0.258819,
+                    0.25
+                ],
+                "up": [
+                    0.25,
+                    0.965926,
+                    0.066987
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_26",
+                "weapon_position": [
+                    -331.199677,
+                    -87.120392,
+                    -3004.998779
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -331.199677,
+                        -87.120392,
+                        -3004.998779
+                    ]
+                ],
+                "forward": [
+                    -0.683013,
+                    -0.258819,
+                    -0.683013
+                ],
+                "up": [
+                    -0.183013,
+                    0.965926,
+                    -0.183013
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 25
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_27",
+                "weapon_position": [
+                    331.19986,
+                    -87.120392,
+                    -3004.998779
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        331.19986,
+                        -87.120392,
+                        -3004.998779
+                    ]
+                ],
+                "forward": [
+                    0.683013,
+                    -0.258819,
+                    -0.683013
+                ],
+                "up": [
+                    0.183013,
+                    0.965926,
+                    -0.183013
+                ],
+                "yaw_arc": {
+                    "min_angle": -25,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_28",
+                "weapon_position": [
+                    -148.374557,
+                    67.745758,
+                    -3195.961182
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -148.374557,
+                        67.745758,
+                        -3195.961182
+                    ]
+                ],
+                "forward": [
+                    -0.469846,
+                    0.34202,
+                    -0.813798
+                ],
+                "up": [
+                    0.17101,
+                    0.939693,
+                    0.296198
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 50
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_29",
+                "weapon_position": [
+                    148.374481,
+                    67.745758,
+                    -3195.961182
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        148.374481,
+                        67.745758,
+                        -3195.961182
+                    ]
+                ],
+                "forward": [
+                    0.469846,
+                    0.34202,
+                    -0.813798
+                ],
+                "up": [
+                    -0.17101,
+                    0.939693,
+                    0.296198
+                ],
+                "yaw_arc": {
+                    "min_angle": -50,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_30",
+                "weapon_position": [
+                    -96.028931,
+                    -43.748817,
+                    -3331.610596
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -96.028931,
+                        -43.748817,
+                        -3331.610596
+                    ]
+                ],
+                "forward": [
+                    -0.492404,
+                    0.173648,
+                    -0.852869
+                ],
+                "up": [
+                    0.086824,
+                    0.984808,
+                    0.150384
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 55
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_31",
+                "weapon_position": [
+                    96.029091,
+                    -43.748817,
+                    -3331.610596
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        96.029091,
+                        -43.748817,
+                        -3331.610596
+                    ]
+                ],
+                "forward": [
+                    0.492404,
+                    0.173648,
+                    -0.852869
+                ],
+                "up": [
+                    -0.086824,
+                    0.984808,
+                    0.150384
+                ],
+                "yaw_arc": {
+                    "min_angle": -55,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_32",
+                "weapon_position": [
+                    -66.268661,
+                    51.105991,
+                    -3304.593994
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -66.268661,
+                        51.105991,
+                        -3304.593994
+                    ]
+                ],
+                "forward": [
+                    -0.469846,
+                    0.34202,
+                    -0.813798
+                ],
+                "up": [
+                    0.17101,
+                    0.939693,
+                    0.296198
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 55
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_33",
+                "weapon_position": [
+                    66.268463,
+                    51.105991,
+                    -3304.593994
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        66.268463,
+                        51.105991,
+                        -3304.593994
+                    ]
+                ],
+                "forward": [
+                    0.469846,
+                    0.34202,
+                    -0.813798
+                ],
+                "up": [
+                    -0.17101,
+                    0.939693,
+                    0.296198
+                ],
+                "yaw_arc": {
+                    "min_angle": -55,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_medium_front",
+                "required_unit_item": "wraith_titan_superhive_unlock_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_00",
+                "weapon_position": [
+                    -251.433594,
+                    -284.856689,
+                    2407.01123
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -251.433594,
+                        -284.856689,
+                        2407.01123
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -15,
+                    "max_angle": 8
+                },
+                "pitch_arc": {
+                    "min_angle": -8,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_medium_front",
+                "required_unit_item": "wraith_titan_superhive_unlock_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_01",
+                "weapon_position": [
+                    251.433685,
+                    -284.856689,
+                    2407.01123
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        251.433685,
+                        -284.856689,
+                        2407.01123
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -8,
+                    "max_angle": 15
+                },
+                "pitch_arc": {
+                    "min_angle": -8,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_medium_front",
+                "required_unit_item": "wraith_titan_superhive_unlock_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_02",
+                "weapon_position": [
+                    -385.095062,
+                    -168.365829,
+                    2256.992676
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -385.095062,
+                        -168.365829,
+                        2256.992676
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -15,
+                    "max_angle": 8
+                },
+                "pitch_arc": {
+                    "min_angle": -15,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_medium_front",
+                "required_unit_item": "wraith_titan_superhive_unlock_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_03",
+                "weapon_position": [
+                    385.095062,
+                    -168.365829,
+                    2256.992676
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        385.095062,
+                        -168.365829,
+                        2256.992676
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -8,
+                    "max_angle": 15
+                },
+                "pitch_arc": {
+                    "min_angle": -15,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_medium_front",
+                "required_unit_item": "wraith_titan_superhive_unlock_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_04",
+                "weapon_position": [
+                    -421.058289,
+                    -55.984039,
+                    2149.893555
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -421.058289,
+                        -55.984039,
+                        2149.893555
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -15,
+                    "max_angle": 8
+                },
+                "pitch_arc": {
+                    "min_angle": -15,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_medium_front",
+                "required_unit_item": "wraith_titan_superhive_unlock_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_05",
+                "weapon_position": [
+                    421.058136,
+                    -55.984039,
+                    2149.893555
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        421.058136,
+                        -55.984039,
+                        2149.893555
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -8,
+                    "max_angle": 15
+                },
+                "pitch_arc": {
+                    "min_angle": -15,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_medium",
+                "required_unit_item": "wraith_titan_superhive_unlock_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_06",
+                "weapon_position": [
+                    -653.164429,
+                    -37.909676,
+                    1839.128052
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -653.164429,
+                        -37.909676,
+                        1839.128052
+                    ]
+                ],
+                "forward": [
+                    -0.906308,
+                    0,
+                    0.422618
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -15,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_medium",
+                "required_unit_item": "wraith_titan_superhive_unlock_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_07",
+                "weapon_position": [
+                    653.164307,
+                    -37.909676,
+                    1839.128052
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        653.164307,
+                        -37.909676,
+                        1839.128052
+                    ]
+                ],
+                "forward": [
+                    0.906308,
+                    0,
+                    0.422618
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -15,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_medium",
+                "required_unit_item": "wraith_titan_superhive_unlock_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_08",
+                "weapon_position": [
+                    -701.743774,
+                    -71.276535,
+                    1754.790283
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -701.743774,
+                        -71.276535,
+                        1754.790283
+                    ]
+                ],
+                "forward": [
+                    -0.906308,
+                    0,
+                    0.422618
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -15,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_medium",
+                "required_unit_item": "wraith_titan_superhive_unlock_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_09",
+                "weapon_position": [
+                    701.745972,
+                    -71.276535,
+                    1754.790283
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        701.745972,
+                        -71.276535,
+                        1754.790283
+                    ]
+                ],
+                "forward": [
+                    0.906308,
+                    0,
+                    0.422618
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -15,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_medium",
+                "required_unit_item": "wraith_titan_superhive_unlock_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_10",
+                "weapon_position": [
+                    -867.499939,
+                    -52.50631,
+                    982.894714
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -867.499939,
+                        -52.50631,
+                        982.894714
+                    ]
+                ],
+                "forward": [
+                    -0.965926,
+                    0,
+                    0.258819
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -15,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_medium",
+                "required_unit_item": "wraith_titan_superhive_unlock_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_11",
+                "weapon_position": [
+                    867.501282,
+                    -52.50631,
+                    982.894714
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        867.501282,
+                        -52.50631,
+                        982.894714
+                    ]
+                ],
+                "forward": [
+                    0.965926,
+                    0,
+                    0.258819
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -15,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_medium",
+                "required_unit_item": "wraith_titan_superhive_unlock_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_12",
+                "weapon_position": [
+                    -903.139343,
+                    -50.668705,
+                    794.448853
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -903.139343,
+                        -50.668705,
+                        794.448853
+                    ]
+                ],
+                "forward": [
+                    -0.965926,
+                    0,
+                    0.258819
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -15,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_medium",
+                "required_unit_item": "wraith_titan_superhive_unlock_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_13",
+                "weapon_position": [
+                    903.139832,
+                    -50.668705,
+                    794.448853
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        903.139832,
+                        -50.668705,
+                        794.448853
+                    ]
+                ],
+                "forward": [
+                    0.965926,
+                    0,
+                    0.258819
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -15,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_medium",
+                "required_unit_item": "wraith_titan_superhive_unlock_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_14",
+                "weapon_position": [
+                    -1026.428101,
+                    -60.606499,
+                    213.802628
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1026.428101,
+                        -60.606499,
+                        213.802628
+                    ]
+                ],
+                "forward": [
+                    -0.965926,
+                    0,
+                    0.258819
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -15,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_medium",
+                "required_unit_item": "wraith_titan_superhive_unlock_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_15",
+                "weapon_position": [
+                    1026.430786,
+                    -60.606499,
+                    213.802628
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        1026.430786,
+                        -60.606499,
+                        213.802628
+                    ]
+                ],
+                "forward": [
+                    0.965926,
+                    0,
+                    0.258819
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -15,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_medium",
+                "required_unit_item": "wraith_titan_superhive_unlock_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_16",
+                "weapon_position": [
+                    -1315.766113,
+                    -41.986038,
+                    -1837.426392
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1315.766113,
+                        -41.986038,
+                        -1837.426392
+                    ]
+                ],
+                "forward": [
+                    -0.996195,
+                    0,
+                    -0.087156
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -15,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_medium",
+                "required_unit_item": "wraith_titan_superhive_unlock_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_17",
+                "weapon_position": [
+                    1315.76709,
+                    -41.986038,
+                    -1837.426392
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        1315.76709,
+                        -41.986038,
+                        -1837.426392
+                    ]
+                ],
+                "forward": [
+                    0.996195,
+                    0,
+                    -0.087156
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -15,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_medium",
+                "required_unit_item": "wraith_titan_superhive_unlock_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_18",
+                "weapon_position": [
+                    -329.643707,
+                    -12.492281,
+                    -3005.379639
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -329.643707,
+                        -12.492281,
+                        -3005.379639
+                    ]
+                ],
+                "forward": [
+                    -0.5,
+                    0,
+                    -0.866025
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 35
+                },
+                "pitch_arc": {
+                    "min_angle": -15,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_plasma_medium",
+                "required_unit_item": "wraith_titan_superhive_unlock_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_19",
+                "weapon_position": [
+                    329.643463,
+                    -12.492281,
+                    -3005.379639
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        329.643463,
+                        -12.492281,
+                        -3005.379639
+                    ]
+                ],
+                "forward": [
+                    0.5,
+                    0,
+                    -0.866025
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -35,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -15,
+                    "max_angle": 15
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_planet_bombing",
+                "mesh_point": "bomb.0",
+                "weapon_position": [
+                    -253.99144,
+                    -197.993698,
+                    2427.835938
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -253.99144,
+                        -197.993698,
+                        2427.835938
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -10,
+                    "max_angle": 10
+                },
+                "pitch_arc": {
+                    "min_angle": -10,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "wraith_titan_superhive_planet_bombing",
+                "mesh_point": "bomb.1",
+                "weapon_position": [
+                    253.991196,
+                    -197.993698,
+                    2427.835938
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        253.991196,
+                        -197.993698,
+                        2427.835938
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -10,
+                    "max_angle": 10
+                },
+                "pitch_arc": {
+                    "min_angle": -10,
+                    "max_angle": 10
+                }
+            }
+        ],
+        "max_range_weapon_index": 0
+    },
+    "formation": {
+        "leader_priority": 4,
+        "offsets_per_formation_type": {
+            "ships_and_structures": {
+                "rank": 0,
+                "group": 3
+            }
+        }
+    },
+    "spawn_debris": {
+        "spawn_debris_time": 5.8,
+        "generic_group_name": "vasari",
+        "generic_counts": {
+            "small_debris": [
+                50,
+                60
+            ],
+            "large_debris": [
+                50,
+                60
+            ]
+        },
+        "spawn_loot": {
+            "loot_unit": "ship_loot_vasari",
+            "loot_name": "wraith_titan_superhive_loot_name",
+            "loot_level": 1,
+            "experience_given": 2000,
+            "exotics": [
+                {
+                    "bundles": [
+                        {
+                            "types": [
+                                "offense"
+                            ],
+                            "counts": [
+                                1,
+                                3
+                            ]
+                        },
+                        {
+                            "types": [
+                                "defense"
+                            ],
+                            "counts": [
+                                1,
+                                2
+                            ]
+                        },
+                        {
+                            "types": [
+                                "ultimate"
+                            ],
+                            "counts": [
+                                1,
+                                1
+                            ]
+                        }
+                    ],
+                    "weight": 1
+                }
+            ],
+            "assets": {
+                "metal": [
+                    1800,
+                    3600
+                ],
+                "crystal": [
+                    1500,
+                    3000
+                ]
+            }
+        }
+    },
+    "health": {
+        "release_time_after_death": 60,
+        "can_collide_duration_after_death": 6.5,
+        "durability": 1200,
+        "levels": [
+            {
+                "max_hull_points": 12500,
+                "hull_point_restore_rate": 12,
+                "hull_point_restore_scalar_after_damage_taken": 1,
+                "hull_crippled_percentage": 0.55,
+                "max_armor_points": 6250,
+                "armor_point_restore_rate": 8,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 30,
+                "armor_point_restore_scalar_after_damage_taken": 0.5,
+                "armor_strength": 180,
+                "experience_given_on_death": 1680
+            },
+            {
+                "max_hull_points": 13750,
+                "hull_point_restore_rate": 14,
+                "hull_point_restore_scalar_after_damage_taken": 1,
+                "hull_crippled_percentage": 0.6,
+                "max_armor_points": 6565,
+                "armor_point_restore_rate": 9,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 30,
+                "armor_point_restore_scalar_after_damage_taken": 0.5,
+                "armor_strength": 186,
+                "experience_given_on_death": 1991.119995
+            },
+            {
+                "max_hull_points": 15000,
+                "hull_point_restore_rate": 16,
+                "hull_point_restore_scalar_after_damage_taken": 1,
+                "hull_crippled_percentage": 0.65,
+                "max_armor_points": 6875,
+                "armor_point_restore_rate": 10,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 30,
+                "armor_point_restore_scalar_after_damage_taken": 0.5,
+                "armor_strength": 192,
+                "experience_given_on_death": 2302.219971
+            },
+            {
+                "max_hull_points": 16250,
+                "hull_point_restore_rate": 18,
+                "hull_point_restore_scalar_after_damage_taken": 1,
+                "hull_crippled_percentage": 0.7,
+                "max_armor_points": 7190,
+                "armor_point_restore_rate": 11,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 30,
+                "armor_point_restore_scalar_after_damage_taken": 0.5,
+                "armor_strength": 198,
+                "experience_given_on_death": 2613.340088
+            },
+            {
+                "max_hull_points": 17500,
+                "hull_point_restore_rate": 20,
+                "hull_point_restore_scalar_after_damage_taken": 1,
+                "hull_crippled_percentage": 0.75,
+                "max_armor_points": 7500,
+                "armor_point_restore_rate": 12,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 30,
+                "armor_point_restore_scalar_after_damage_taken": 0.5,
+                "armor_strength": 204,
+                "experience_given_on_death": 2924.439941
+            },
+            {
+                "max_hull_points": 18750,
+                "hull_point_restore_rate": 22,
+                "hull_point_restore_scalar_after_damage_taken": 1,
+                "hull_crippled_percentage": 0.8,
+                "max_armor_points": 7815,
+                "armor_point_restore_rate": 13,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 30,
+                "armor_point_restore_scalar_after_damage_taken": 0.5,
+                "armor_strength": 210,
+                "experience_given_on_death": 3235.560059
+            },
+            {
+                "max_hull_points": 20000,
+                "hull_point_restore_rate": 24,
+                "hull_point_restore_scalar_after_damage_taken": 1,
+                "hull_crippled_percentage": 0.85,
+                "max_armor_points": 8125,
+                "armor_point_restore_rate": 14,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 30,
+                "armor_point_restore_scalar_after_damage_taken": 0.5,
+                "armor_strength": 216,
+                "experience_given_on_death": 3546.659912
+            },
+            {
+                "max_hull_points": 21250,
+                "hull_point_restore_rate": 26,
+                "hull_point_restore_scalar_after_damage_taken": 1,
+                "hull_crippled_percentage": 0.9,
+                "max_armor_points": 8440,
+                "armor_point_restore_rate": 15,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 30,
+                "armor_point_restore_scalar_after_damage_taken": 0.5,
+                "armor_strength": 222,
+                "experience_given_on_death": 3857.780029
+            },
+            {
+                "max_hull_points": 22500,
+                "hull_point_restore_rate": 28,
+                "hull_point_restore_scalar_after_damage_taken": 1,
+                "hull_crippled_percentage": 0.95,
+                "max_armor_points": 8750,
+                "armor_point_restore_rate": 16,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 30,
+                "armor_point_restore_scalar_after_damage_taken": 0.5,
+                "armor_strength": 228,
+                "experience_given_on_death": 3780
+            },
+            {
+                "max_hull_points": 23750,
+                "hull_point_restore_rate": 30,
+                "hull_point_restore_scalar_after_damage_taken": 1,
+                "hull_crippled_percentage": 1,
+                "max_armor_points": 9065,
+                "armor_point_restore_rate": 17,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 30,
+                "armor_point_restore_scalar_after_damage_taken": 0.5,
+                "armor_strength": 234,
+                "experience_given_on_death": 4480
+            }
+        ]
+    },
+    "corruption": {
+        "max_corruption": 18000,
+        "corruption_decay_rate": 50,
+        "corruption_decay_delay_duration_after_gain": 60
+    },
+    "antimatter": {
+        "max_antimatter": 0,
+        "antimatter_restore_rate": 0
+    },
+    "levels": {
+        "type": "experience",
+        "levels": [
+            {
+                "experience_to_next_level": 1000,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 400,
+                        "antimatter_restore_rate": 1,
+                        "max_squadron_capacity": 6
+                    },
+                    "scalar_values": {}
+                }
+            },
+            {
+                "experience_to_next_level": 2250,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 415,
+                        "antimatter_restore_rate": 1.05,
+                        "max_squadron_capacity": 8
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.0625,
+                        "cooldown_duration": -0.01
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 4500,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 430,
+                        "antimatter_restore_rate": 1.1,
+                        "max_squadron_capacity": 10
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.125,
+                        "cooldown_duration": -0.02
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 7500,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 445,
+                        "antimatter_restore_rate": 1.15,
+                        "max_squadron_capacity": 12
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.1875,
+                        "cooldown_duration": -0.03
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 11500,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 460,
+                        "antimatter_restore_rate": 1.2,
+                        "max_squadron_capacity": 14
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.25,
+                        "cooldown_duration": -0.04
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 16500,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 475,
+                        "antimatter_restore_rate": 1.25,
+                        "max_squadron_capacity": 16
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.3125,
+                        "cooldown_duration": -0.05
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 22500,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 490,
+                        "antimatter_restore_rate": 1.3,
+                        "max_squadron_capacity": 18
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.375,
+                        "cooldown_duration": -0.06
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 30000,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 505,
+                        "antimatter_restore_rate": 1.35,
+                        "max_squadron_capacity": 20
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.4375,
+                        "cooldown_duration": -0.07
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 39000,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 530,
+                        "antimatter_restore_rate": 1.4,
+                        "max_squadron_capacity": 22
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.5,
+                        "cooldown_duration": -0.08
+                    }
+                }
+            },
+            {
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 545,
+                        "antimatter_restore_rate": 1.45,
+                        "max_squadron_capacity": 24
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.5625,
+                        "cooldown_duration": -0.09
+                    }
+                }
+            }
+        ]
+    },
+    "exotic_factory": {
+        "required_mutation": "mobile_exotic_factory_enabled"
+    },
+    "build": {
+        "build_time": 480,
+        "price": {
+            "credits": 19200,
+            "metal": 5800,
+            "crystal": 3800
+        },
+        "exotic_price": [
+            {
+                "exotic_type": "offense",
+                "count": 4
+            },
+            {
+                "exotic_type": "utility",
+                "count": 2
+            },
+            {
+                "exotic_type": "defense",
+                "count": 3
+            },
+            {
+                "exotic_type": "ultimate",
+                "count": 6
+            }
+        ],
+        "prerequisites": [
+            [
+                "wraith_research_unlock_ship_titan_superhive"
+            ]
+        ],
+        "build_kind": "titan",
+        "supply_cost": 280,
+        "build_group_id": "titan"
+    },
+    "carrier": {
+        "base_max_squadron_capacity": 0,
+        "strikecraft_kinds": [
+            "interceptor",
+            "bomber"
+        ],
+        "launch_destination_formation": "capital_ship_strikecraft",
+        "launch_destination_formation_offset": {
+            "rank": 3,
+            "group": 2
+        },
+        "hangar_data": [
+            {
+                "hangar_basis": {
+                    "position": [
+                        -1254.670044,
+                        -54.952171,
+                        -765.905762
+                    ],
+                    "rotation": [
+                        0.707107,
+                        0,
+                        0.707107,
+                        0,
+                        1,
+                        0,
+                        -0.707107,
+                        0,
+                        0.707107
+                    ]
+                }
+            },
+            {
+                "hangar_basis": {
+                    "position": [
+                        1254.672363,
+                        -54.952171,
+                        -765.905762
+                    ],
+                    "rotation": [
+                        0.707107,
+                        0,
+                        -0.707107,
+                        0,
+                        1,
+                        0,
+                        0.707107,
+                        0,
+                        0.707107
+                    ]
+                }
+            }
+        ]
+    },
+    "items": {
+        "levels": [
+            {
+                "max_ship_component_count": 8
+            }
+        ]
+    },
+    "passive_income": {},
+    "culture_provider": {},
+    "item_builds": [
+        {
+            "build_group": [
+                "wraith_titan_superhive_hull_plating_0",
+                "wraith_titan_superhive_unlock_plasma_medium"
+            ],
+            "weight": 9
+        },
+        {
+            "build_group": [
+                "wraith_titan_superhive_hull_plating_1",
+                "wraith_titan_superhive_hangar_0",
+                "wraith_item_queen"
+            ],
+            "weight": 8
+        },
+        {
+            "build_group": [
+                "wraith_item_chitinous_mutator",
+                "wraith_item_growth_stimulator",
+                "wraith_item_plasma_booster"
+            ],
+            "weight": 6
+        },
+        {
+            "build_group": [
+                "wraith_item_psychic_adept_warren",
+                "wraith_titan_superhive_hangar_1"
+            ],
+            "weight": 5
+        },
+        {
+            "build_group": [
+                "wraith_item_queen",
+                "wraith_item_hull_ablation"
+            ],
+            "weight": 4
+        },
+        {
+            "build_group": [
+                "wraith_item_mobile_lab_civilian",
+                "wraith_item_mobile_lab_military",
+                "wraith_item_mobile_exotic_factory",
+                "wraith_item_colony_expansion_superhive"
+            ],
+            "weight": 3
+        }
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "detection_quality",
+            "value_behavior": "additive",
+            "value": 3
+        },
+        {
+            "modifier_type": "detection_range",
+            "value_behavior": "additive",
+            "value": 12000
+        }
+    ],
+    "target_filter_unit_type": "titan",
+    "tags": [
+        "titan"
+    ],
+    "is_loot_collector": true,
+    "capture_points": 30,
+    "abilities": [
+        {
+            "abilities": [
+                "wraith_titan_superhive_plasma_barrage",
+                "wraith_titan_superhive_savagery",
+                "wraith_titan_superhive_psychic_assault",
+                "wraith_titan_superhive_supercharge",
+                "wraith_ability_predatory_instinct"
+            ]
+        }
+    ],
+    "ship_roles": [
+        "attack_ship",
+        "bomb_planet"
+    ],
+    "skin_groups": [
+        {
+            "skins": [
+                "wraith_titan_superhive"
+            ]
+        }
+    ],
+    "action_effect_size": "large_unit",
+    "can_join_fleet": true
+}

@@ -1,0 +1,43 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "advent_starbase_shield_booster_unit_item_hud_icon",
+    "tooltip_icon": "advent_starbase_shield_booster_unit_item_hud_icon",
+    "tooltip_picture": "ori_mothership_tooltip_picture",
+    "name": "ori_item_consecrated_shield_emitter_name",
+    "description": "ori_item_consecrated_shield_emitter_description",
+    "build_time": 36,
+    "price": {
+        "credits": 900,
+        "metal": 180,
+        "crystal": 320
+    },
+    "max_count_on_unit": 1,
+    "build_group_id": "defense",
+    "required_unit_tags": [
+        "capital_ship",
+        "mem_supercapital",
+        "titan"
+    ],
+    "build_prerequisites": [
+        [
+            "ori_research_shields_1"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_shield_points",
+            "value_behavior": "scalar",
+            "values": [
+                0.25
+            ]
+        },
+        {
+            "modifier_type": "shield_point_restore_rate",
+            "value_behavior": "scalar",
+            "values": [
+                0.3
+            ]
+        }
+    ]
+}

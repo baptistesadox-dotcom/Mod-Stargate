@@ -1,0 +1,155 @@
+{
+  "version": 0,
+  "action_data_source": "ori_ability_prior_sermon",
+  "active_actions": {
+    "cooldown_time": "sermon_cd",
+    "antimatter_cost": "sermon_am",
+    "targeting_type": "unit_targeted",
+    "target_filters": [
+      "sermon_enemy_filter"
+    ],
+    "range": "sermon_range",
+    "actions": {
+      "actions": [
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "target"
+          },
+          "operators": [
+            {
+              "operator_type": "play_point_effect",
+              "effect_definition": {
+                "binding": "action_data_source",
+                "mesh_point": "center",
+                "effect": "sermon_aura_vfx"
+              }
+            }
+          ]
+        },
+        {
+          "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+          "radius_origin_unit": {
+            "unit_type": "target"
+          },
+          "radius_value": "sermon_radius",
+          "operators": [
+            {
+              "constraint": {
+                "constraint_type": "unit_passes_target_filter",
+                "unit": {
+                  "unit_type": "operand_destination"
+                },
+                "target_filter_id": "sermon_enemy_filter"
+              },
+              "operator_type": "apply_buff",
+              "buff": "ori_buff_prior_sermon"
+            },
+            {
+              "constraint": {
+                "constraint_type": "unit_passes_target_filter",
+                "unit": {
+                  "unit_type": "operand_destination"
+                },
+                "target_filter_id": "sermon_ally_filter"
+              },
+              "operator_type": "repair_damage",
+              "affect_type": "shields_only",
+              "repair_value": "sermon_ally_sh"
+            }
+          ]
+        }
+      ]
+    },
+    "auto_cast": {
+      "enabled_by_default_behavior": "always",
+      "target_definitions": [
+        {
+          "target_filter": "sgr85_sermon_auto",
+          "target_constraint": {
+            "constraint_type": "has_valid_targets_in_radius",
+            "radius_origin_unit": {
+              "unit_type": "target"
+            },
+            "radius_value": "sermon_radius",
+            "target_filter_id": "sgr85_sermon_auto",
+            "target_count_value": "sgr86_sermon_min"
+          }
+        }
+      ],
+      "caster_constraint": {
+        "constraint_type": "value_comparison",
+        "value_a": "sgr86_current_am",
+        "comparison_type": "greater_than_equal_to",
+        "value_b": "sgr86_required_am"
+      }
+    }
+  },
+  "gui": {
+    "hud_icon": "ori_prior_ship_hud_icon",
+    "tooltip_picture": "ori_prior_ship_tooltip_picture",
+    "name": "ori_ability_prior_sermon_name",
+    "description": "ori_ability_prior_sermon_description",
+    "targeting": {
+      "targeting_type": "range",
+      "values": {
+        "range": "sermon_range"
+      }
+    },
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "sermon_u_spd"
+          },
+          {
+            "rendering_type": "buff_weapon_modifier",
+            "weapon_modifier_id": "sermon_w_cd"
+          },
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "sermon_u_shreg"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.shield_restore",
+            "value_id": "sermon_ally_sh",
+            "value_color": "positive"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.duration",
+            "value_id": "sermon_dur",
+            "value_suffix": "seconds"
+          }
+        ]
+      },
+      {
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.range",
+            "value_id": "sermon_range"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.radius",
+            "value_id": "sermon_radius"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.antimatter_cost",
+            "value_id": "sermon_am"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.cooldown",
+            "value_id": "sermon_cd",
+            "value_suffix": "seconds"
+          }
+        ]
+      }
+    ]
+  }
+}

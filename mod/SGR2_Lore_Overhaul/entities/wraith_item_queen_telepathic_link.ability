@@ -1,0 +1,43 @@
+{
+    "version": 0,
+    "action_data_source": "wraith_item_queen_telepathic_link",
+    "level_source": "unit_item",
+    "passive_actions": {
+        "persistant_buff": "wraith_item_queen_telepathic_link_on_self"
+    },
+    "gui": {
+        "hud_icon": "wraith_item_queen_hud_icon",
+        "tooltip_picture": "wraith_item_queen_tooltip_picture",
+        "name": "wraith_item_queen_telepathic_link_name",
+        "description": "wraith_item_queen_telepathic_link_description",
+        "targeting": {
+            "targeting_type": "radius",
+            "values": {
+                "radius": "queen_link_radius"
+            }
+        },
+        "tooltip_line_groups": [
+            {
+                "lines": [
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.radius",
+                        "value_id": "queen_link_radius"
+                    },
+                    {
+                        "rendering_type": "buff_weapon_modifier",
+                        "weapon_modifier_id": "queen_link_wpn_cd_mod"
+                    },
+                    {
+                        "rendering_type": "buff_unit_modifier",
+                        "unit_modifier_id": "queen_link_speed_mod"
+                    },
+                    {
+                        "rendering_type": "buff_unit_modifier",
+                        "unit_modifier_id": "queen_link_hull_regen_mod"
+                    }
+                ]
+            }
+        ]
+    }
+}

@@ -1,0 +1,118 @@
+{
+    "version": 0,
+    "action_data_source": "tauri_ability_scorpion_aegis_dome",
+    "is_ultimate_ability": true,
+    "level_source": "internal_level",
+    "min_required_unit_levels": [
+        5,
+        9
+    ],
+    "active_actions": {
+        "cooldown_time": "cd",
+        "antimatter_cost": "am",
+        "actions": {
+            "actions": [
+                {
+                    "action_type": "use_unit_operators_on_single_unit",
+                    "destination_unit": {
+                        "unit_type": "current_spawner"
+                    },
+                    "operators": [
+                        {
+                            "operator_type": "play_point_effect",
+                            "effect_definition": {
+                                "binding": "action_data_source",
+                                "mesh_point": "center",
+                                "effect": "cast_vfx"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+                    "radius_origin_unit": {
+                        "unit_type": "current_spawner"
+                    },
+                    "radius_value": "rad",
+                    "operators": [
+                        {
+                            "constraint": {
+                                "constraint_type": "unit_passes_target_filter",
+                                "unit": {
+                                    "unit_type": "operand_destination"
+                                },
+                                "target_filter_id": "ally_filter"
+                            },
+                            "operator_type": "apply_buff",
+                            "buff": "tauri_buff_scorpion_aegis_dome"
+                        }
+                    ]
+                }
+            ]
+        },
+        "auto_cast": {
+            "enabled_by_default_behavior": "always",
+            "caster_constraint": {
+                "constraint_type": "unit_passes_unit_constraint",
+                "unit": {
+                    "unit_type": "current_spawner"
+                },
+                "unit_constraint": {
+                    "constraint_type": "weapon_has_target"
+                }
+            }
+        }
+    },
+    "gui": {
+        "hud_icon": "tauri_capital_scorpion_hud_icon",
+        "tooltip_picture": "tauri_capital_scorpion_tooltip_picture",
+        "name": "tauri_ability_scorpion_aegis_dome_name",
+        "description": "tauri_ability_scorpion_aegis_dome_description",
+        "tooltip_line_groups": [
+            {
+                "lines": [
+                    {
+                        "rendering_type": "buff_unit_modifier",
+                        "unit_modifier_id": "sco_sh"
+                    },
+                    {
+                        "rendering_type": "buff_unit_modifier",
+                        "unit_modifier_id": "sco_ar"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.radius",
+                        "value_id": "rad"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.duration",
+                        "value_id": "dur",
+                        "value_suffix": "seconds"
+                    }
+                ]
+            },
+            {
+                "lines": [
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.antimatter_cost",
+                        "value_id": "am"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.cooldown",
+                        "value_id": "cd",
+                        "value_suffix": "seconds"
+                    }
+                ]
+            }
+        ],
+        "targeting": {
+            "targeting_type": "radius",
+            "values": {
+                "radius": "rad"
+            }
+        }
+    }
+}

@@ -1,0 +1,44 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 3,
+    "field": "military_energy",
+    "field_coord": [
+        6,
+        1
+    ],
+    "research_time": 525,
+    "price": {
+        "credits": 2050,
+        "metal": 400,
+        "crystal": 620
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "defense",
+            "count": 2
+        }
+    ],
+    "prerequisites": [
+        [
+            "tauri_research_asgard_beaming"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_shield_points",
+            "value_behavior": "scalar",
+            "value": 0.08
+        },
+        {
+            "modifier_type": "shield_point_restore_scalar_after_damage_taken",
+            "value_behavior": "additive",
+            "value": 0.16
+        }
+    ],
+    "name": "tauri_research_shields_2_name",
+    "name_uppercase": "tauri_research_shields_2_name_uppercase",
+    "description": "tauri_research_shields_2_description",
+    "hud_icon": "trader_shields_0_research_subject_hud_icon",
+    "tooltip_picture": "trader_shields_0_research_subject_tooltip_picture"
+}
