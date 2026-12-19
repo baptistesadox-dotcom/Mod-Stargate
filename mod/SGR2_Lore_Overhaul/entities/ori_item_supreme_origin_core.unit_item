@@ -1,0 +1,72 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "ori_adria_titan_hud_icon",
+    "tooltip_icon": "ori_adria_titan_hud_icon",
+    "tooltip_picture": "ori_adria_titan_tooltip_picture",
+    "name": "ori_item_supreme_origin_core_name",
+    "description": "ori_item_supreme_origin_core_description",
+    "build_time": 55,
+    "price": {
+        "credits": 2600,
+        "metal": 420,
+        "crystal": 820
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "ultimate",
+            "count": 1
+        },
+        {
+            "exotic_type": "offense",
+            "count": 1
+        }
+    ],
+    "max_count_on_unit": 1,
+    "build_group_id": "utility",
+    "required_unit_tags": [
+        "mem_supercapital",
+        "titan"
+    ],
+    "build_prerequisites": [
+        [
+            "ori_research_ascended_fire"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_shield_points",
+            "value_behavior": "scalar",
+            "values": [
+                0.3
+            ]
+        },
+        {
+            "modifier_type": "shield_point_restore_rate",
+            "value_behavior": "scalar",
+            "values": [
+                0.45
+            ]
+        },
+        {
+            "modifier_type": "spell_power",
+            "value_behavior": "additive",
+            "values": [
+                35
+            ]
+        }
+    ],
+    "weapon_modifiers": [
+        {
+            "modifier_type": "damage",
+            "value_behavior": "scalar",
+            "values": [
+                0.2
+            ],
+            "tags": [
+                "beam",
+                "plasma"
+            ]
+        }
+    ]
+}

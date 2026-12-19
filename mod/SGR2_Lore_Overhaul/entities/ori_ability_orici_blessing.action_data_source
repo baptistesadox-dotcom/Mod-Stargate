@@ -1,0 +1,67 @@
+{
+    "version": 0,
+    "target_filters": [
+        {
+            "target_filter_id": "orici_ally_filter",
+            "target_filter": {
+                "unit_types": [
+                    "corvette",
+                    "frigate",
+                    "cruiser",
+                    "capital_ship",
+                    "super_capital_ship",
+                    "titan",
+                    "starbase"
+                ],
+                "ownerships": [
+                    "friendly"
+                ]
+            }
+        }
+    ],
+    "action_values": [
+        {
+            "action_value_id": "orici_am",
+            "action_value": {
+                "values": [
+                    80
+                ]
+            }
+        },
+        {
+            "action_value_id": "orici_cd",
+            "action_value": {
+                "values": [
+                    55
+                ]
+            }
+        },
+        {
+            "action_value_id": "orici_radius",
+            "action_value": {
+                "values": [
+                    5800
+                ]
+            }
+        },
+        {
+            "action_value_id": "orici_restore",
+            "action_value": {
+                "values": [
+                    1100
+                ]
+            }
+        }
+    ],
+    "effect_alias_bindings": [
+        {
+            "alias_name": "orici_aura_vfx",
+            "alias_binding": {
+                "particle_effect": "vfx_ori_holy_aura",
+                "sounds": [
+                    "weapon_impact_generic_heavy_hitshields"
+                ]
+            }
+        }
+    ]
+}

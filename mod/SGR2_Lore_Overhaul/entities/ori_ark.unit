@@ -1,0 +1,1432 @@
+{
+    "version": 0,
+    "spatial": {
+        "radius": 864.95,
+        "box": {
+            "center": [
+                187.57,
+                49.05,
+                283.96
+            ],
+            "extents": [
+                187.57,
+                67.85,
+                426.6
+            ]
+        },
+        "collision_rank": 2
+    },
+    "physics": {
+        "can_move_linear": true,
+        "max_linear_speed": 800,
+        "time_to_max_linear_speed": 6,
+        "arrival_tolerance_spatial_radius_scalar": 0.25,
+        "death_linear_speed_range": [
+            0.75,
+            1.25
+        ],
+        "can_move_angular": true,
+        "max_angular_speed": 19.5,
+        "time_to_max_angular_speed": 15,
+        "max_bank_angle": 15,
+        "death_angular_speed_range": [
+            2,
+            4
+        ],
+        "linear_acceleration_angle": 75,
+        "can_strafe_linear": true,
+        "strafe_max_linear_speed": 262.5,
+        "time_to_strafe_max_linear_speed": 15,
+        "strafe_max_linear_distance_spatial_radius_scalar": 5,
+        "strafe_start_angle": 0,
+        "strafe_stop_angle": 180,
+        "strafe_speed_start_angle": 10,
+        "strafe_max_start_turning_angle": 170
+    },
+    "hyperspace": {
+        "speed": 232000,
+        "speed_between_stars": 950000,
+        "charge_time": 7.8,
+        "charge_time_variance": 1,
+        "min_charge_angle": 10,
+        "max_charge_angle": 45
+    },
+    "move": {
+        "follow_distance": 2281.230713
+    },
+    "attack": {
+        "attack_pattern": {
+            "type": "stop_and_fire",
+            "rotate_only_on_plane": true
+        }
+    },
+    "ai": {
+        "attack_target_type_groups": [
+            "capital_supercapital_heavy",
+            "defense",
+            "lrm_flak"
+        ],
+        "attack_target_type_groups_to_ignore": [
+            "torpedo_strikecraft_corvette"
+        ],
+        "attack_target_type_groups_matching_weapon": "ori_beam_main",
+        "auto_follow_target_priority": 5,
+        "pursuit": {
+            "min_distance_to_target": 5500
+        }
+    },
+    "ai_attack_target": {
+        "attack_priority": 50,
+        "is_always_a_threat": true,
+        "attack_target_type": "capital"
+    },
+    "player_ai": {
+        "max_count_to_fleet_supply_ratio": 500,
+        "attack_ship_weight_scalar": 2.8
+    },
+    "user_interface": {
+        "pip_type": "capital_ship",
+        "can_ever_be_selected": true,
+        "selection_priority": 400,
+        "selection_group_unit_type": "combat_ship",
+        "can_move": true,
+        "can_rotate": true,
+        "can_attack": true,
+        "can_show_max_weapon_range_in_tactical_view": true,
+        "can_show_distance_to_plane_line": true,
+        "bar_size": "large"
+    },
+    "weapons": {
+        "weapons": [
+            {
+                "weapon": "ori_beam_main",
+                "mesh_point": "weapon.0.front",
+                "weapon_position": [
+                    0,
+                    -54.33,
+                    355.11
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -320.87,
+                        -54.33,
+                        355.11
+                    ],
+                    [
+                        320.87,
+                        -54.33,
+                        355.11
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -24,
+                    "max_angle": 24
+                },
+                "pitch_arc": {
+                    "min_angle": -35,
+                    "max_angle": 35
+                }
+            },
+            {
+                "weapon": "ori_pulse_heavy",
+                "mesh_point": "weapon.1.front",
+                "weapon_position": [
+                    0,
+                    -42.11,
+                    416.45
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -251.2,
+                        -46.29,
+                        366.02
+                    ],
+                    [
+                        -201.75,
+                        -40.87,
+                        416.32
+                    ],
+                    [
+                        -160.03,
+                        -39.02,
+                        467.02
+                    ],
+                    [
+                        251.2,
+                        -46.29,
+                        366.02
+                    ],
+                    [
+                        201.75,
+                        -40.87,
+                        416.32
+                    ],
+                    [
+                        160.03,
+                        -39.32,
+                        467.02
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -55,
+                    "max_angle": 65
+                }
+            },
+            {
+                "weapon": "ori_pulse_heavy",
+                "mesh_point": "weapon.1.left",
+                "weapon_position": [
+                    -290.11,
+                    -48.02,
+                    204.71
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -251.2,
+                        -46.29,
+                        366.02
+                    ],
+                    [
+                        -160.03,
+                        -39.02,
+                        467.02
+                    ],
+                    [
+                        -372.06,
+                        -56.34,
+                        196.37
+                    ],
+                    [
+                        -349.12,
+                        -51.6,
+                        61.81
+                    ],
+                    [
+                        -318.16,
+                        -46.86,
+                        -67.68
+                    ]
+                ],
+                "forward": [
+                    -1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -95,
+                    "max_angle": 95
+                },
+                "pitch_arc": {
+                    "min_angle": -55,
+                    "max_angle": 70
+                }
+            },
+            {
+                "weapon": "ori_pulse_heavy",
+                "mesh_point": "weapon.1.left",
+                "weapon_position": [
+                    -317.86,
+                    -50.62,
+                    207.35
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -201.75,
+                        -40.87,
+                        416.32
+                    ],
+                    [
+                        -373.43,
+                        -58.41,
+                        288.18
+                    ],
+                    [
+                        -362.83,
+                        -54.2,
+                        132.19
+                    ],
+                    [
+                        -333.41,
+                        -49.01,
+                        -7.3
+                    ]
+                ],
+                "forward": [
+                    -1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -95,
+                    "max_angle": 95
+                },
+                "pitch_arc": {
+                    "min_angle": -55,
+                    "max_angle": 70
+                }
+            },
+            {
+                "weapon": "ori_pulse_heavy",
+                "mesh_point": "weapon.1.right",
+                "weapon_position": [
+                    143.37,
+                    -47.97,
+                    277.07
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -251.2,
+                        -46.29,
+                        366.02
+                    ],
+                    [
+                        -160.03,
+                        -39.02,
+                        467.02
+                    ],
+                    [
+                        201.75,
+                        -40.87,
+                        416.32
+                    ],
+                    [
+                        373.43,
+                        -58.41,
+                        288.18
+                    ],
+                    [
+                        362.83,
+                        -54.2,
+                        132.19
+                    ],
+                    [
+                        333.41,
+                        -49.01,
+                        -7.3
+                    ]
+                ],
+                "forward": [
+                    1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -95,
+                    "max_angle": 95
+                },
+                "pitch_arc": {
+                    "min_angle": -55,
+                    "max_angle": 70
+                }
+            },
+            {
+                "weapon": "ori_pulse_heavy",
+                "mesh_point": "weapon.1.right",
+                "weapon_position": [
+                    208.14,
+                    -46.88,
+                    239.98
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -201.75,
+                        -40.87,
+                        416.32
+                    ],
+                    [
+                        251.2,
+                        -46.29,
+                        366.02
+                    ],
+                    [
+                        160.03,
+                        -39.32,
+                        467.02
+                    ],
+                    [
+                        372.06,
+                        -56.34,
+                        196.37
+                    ],
+                    [
+                        349.12,
+                        -51.6,
+                        61.81
+                    ],
+                    [
+                        318.16,
+                        -46.86,
+                        -67.68
+                    ]
+                ],
+                "forward": [
+                    1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -95,
+                    "max_angle": 95
+                },
+                "pitch_arc": {
+                    "min_angle": -55,
+                    "max_angle": 70
+                }
+            },
+            {
+                "weapon": "ori_pulse_heavy",
+                "mesh_point": "weapon.1.back",
+                "weapon_position": [
+                    -227.25,
+                    -52.39,
+                    85.29
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -372.06,
+                        -56.34,
+                        196.37
+                    ],
+                    [
+                        -362.83,
+                        -54.2,
+                        132.19
+                    ],
+                    [
+                        -349.12,
+                        -51.6,
+                        61.81
+                    ],
+                    [
+                        -333.41,
+                        -49.01,
+                        -7.3
+                    ],
+                    [
+                        -318.16,
+                        -46.86,
+                        -67.68
+                    ],
+                    [
+                        372.06,
+                        -56.34,
+                        196.37
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    -1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -82,
+                    "max_angle": 82
+                },
+                "pitch_arc": {
+                    "min_angle": -55,
+                    "max_angle": 65
+                }
+            },
+            {
+                "weapon": "ori_pulse_pd",
+                "mesh_point": "weapon.2.front",
+                "weapon_position": [
+                    -172.52,
+                    37.71,
+                    337.45
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -297.74,
+                        33.63,
+                        324.83
+                    ],
+                    [
+                        -282.91,
+                        35.55,
+                        327.81
+                    ],
+                    [
+                        -266.26,
+                        38.02,
+                        334.62
+                    ],
+                    [
+                        -249.92,
+                        41.01,
+                        347.05
+                    ],
+                    [
+                        -236.01,
+                        44.39,
+                        365.59
+                    ],
+                    [
+                        297.74,
+                        33.63,
+                        324.83
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -55,
+                    "max_angle": 65
+                }
+            },
+            {
+                "weapon": "ori_pulse_pd",
+                "mesh_point": "weapon.2.left",
+                "weapon_position": [
+                    -172.52,
+                    37.71,
+                    337.45
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -297.74,
+                        33.63,
+                        324.83
+                    ],
+                    [
+                        -282.91,
+                        35.55,
+                        327.81
+                    ],
+                    [
+                        -266.26,
+                        38.02,
+                        334.62
+                    ],
+                    [
+                        -249.92,
+                        41.01,
+                        347.05
+                    ],
+                    [
+                        -236.01,
+                        44.39,
+                        365.59
+                    ],
+                    [
+                        297.74,
+                        33.63,
+                        324.83
+                    ]
+                ],
+                "forward": [
+                    -1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -95,
+                    "max_angle": 95
+                },
+                "pitch_arc": {
+                    "min_angle": -55,
+                    "max_angle": 70
+                }
+            },
+            {
+                "weapon": "ori_pulse_pd",
+                "mesh_point": "weapon.2.right",
+                "weapon_position": [
+                    -172.52,
+                    37.71,
+                    337.45
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -297.74,
+                        33.63,
+                        324.83
+                    ],
+                    [
+                        -282.91,
+                        35.55,
+                        327.81
+                    ],
+                    [
+                        -266.26,
+                        38.02,
+                        334.62
+                    ],
+                    [
+                        -249.92,
+                        41.01,
+                        347.05
+                    ],
+                    [
+                        -236.01,
+                        44.39,
+                        365.59
+                    ],
+                    [
+                        297.74,
+                        33.63,
+                        324.83
+                    ]
+                ],
+                "forward": [
+                    -1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -95,
+                    "max_angle": 95
+                },
+                "pitch_arc": {
+                    "min_angle": -55,
+                    "max_angle": 70
+                }
+            },
+            {
+                "weapon": "ori_pulse_pd",
+                "mesh_point": "weapon.2.back",
+                "weapon_position": [
+                    -306.57,
+                    38.06,
+                    133.2
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -323.93,
+                        32.99,
+                        263.91
+                    ],
+                    [
+                        -321.2,
+                        34.45,
+                        226.55
+                    ],
+                    [
+                        -315.45,
+                        36.39,
+                        176.78
+                    ],
+                    [
+                        -306.04,
+                        38.82,
+                        114.21
+                    ],
+                    [
+                        -293.61,
+                        41.51,
+                        44.2
+                    ],
+                    [
+                        -279.17,
+                        44.21,
+                        -26.44
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    -1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -82,
+                    "max_angle": 82
+                },
+                "pitch_arc": {
+                    "min_angle": -55,
+                    "max_angle": 65
+                }
+            },
+            {
+                "weapon": "ori_planet_bombing",
+                "mesh_point": "bomb",
+                "weapon_position": [
+                    0,
+                    -14.89,
+                    555.73
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        0,
+                        -14.89,
+                        555.73
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -85,
+                    "max_angle": 85
+                }
+            },
+            {
+                "weapon": "ori_planet_bombing",
+                "mesh_point": "bomb",
+                "weapon_position": [
+                    0,
+                    -14.89,
+                    555.73
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        0,
+                        -14.89,
+                        555.73
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -85,
+                    "max_angle": 85
+                }
+            }
+        ],
+        "max_range_weapon_index": 0
+    },
+    "formation": {
+        "leader_priority": 0,
+        "offsets_per_formation_type": {}
+    },
+    "spawn_debris": {
+        "spawn_debris_time": 5.98,
+        "generic_group_name": "trader",
+        "generic_counts": {
+            "small_debris": [
+                16,
+                28
+            ],
+            "large_debris": [
+                4,
+                7
+            ]
+        },
+        "custom_debris": [
+            {
+                "unit": "trader_large_debris",
+                "basis": {
+                    "position": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            }
+        ],
+        "spawn_loot": {
+            "loot_unit": "ship_loot_trader",
+            "loot_name": "ancients_capital_battleship_ship_loot_name",
+            "experience_given": 960,
+            "exotics": [
+                {
+                    "bundles": [
+                        {
+                            "types": [
+                                "offense"
+                            ],
+                            "counts": [
+                                4,
+                                5
+                            ]
+                        }
+                    ],
+                    "weight": 1
+                },
+                {
+                    "bundles": [
+                        {
+                            "types": [
+                                "ultimate"
+                            ],
+                            "counts": [
+                                1,
+                                1
+                            ]
+                        }
+                    ],
+                    "weight": 1
+                }
+            ],
+            "assets": {
+                "credits": [
+                    2000,
+                    3500
+                ],
+                "metal": [
+                    1500,
+                    2500
+                ],
+                "crystal": [
+                    1200,
+                    2000
+                ]
+            }
+        }
+    },
+    "health": {
+        "release_time_after_death": 60,
+        "can_collide_duration_after_death": 6,
+        "durability": 950,
+        "can_ever_be_resurrected": true,
+        "levels": [
+            {
+                "max_hull_points": 7740,
+                "hull_point_restore_rate": 6,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.55,
+                "max_armor_points": 3870,
+                "armor_point_restore_rate": 5,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 180,
+                "max_shield_points": 13965,
+                "shield_point_restore_rate": 13.5,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 0,
+                "shield_burst_restore": {
+                    "cooldown_duration": 50,
+                    "restore_percentage": 0.3
+                },
+                "experience_given_on_death": 480,
+                "hull_point_restore_scalar_after_damage_taken": 0,
+                "armor_point_restore_scalar_after_damage_taken": 0,
+                "shield_point_restore_scalar_after_damage_taken": 1
+            },
+            {
+                "max_hull_points": 8360,
+                "hull_point_restore_rate": 6.75,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.6,
+                "max_armor_points": 4250,
+                "armor_point_restore_rate": 5.925,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 187.2,
+                "max_shield_points": 15405,
+                "shield_point_restore_rate": 15.2,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 0,
+                "shield_burst_restore": {
+                    "cooldown_duration": 48,
+                    "restore_percentage": 0.32
+                },
+                "experience_given_on_death": 576,
+                "hull_point_restore_scalar_after_damage_taken": 0,
+                "armor_point_restore_scalar_after_damage_taken": 0,
+                "shield_point_restore_scalar_after_damage_taken": 1
+            },
+            {
+                "max_hull_points": 8975,
+                "hull_point_restore_rate": 7.5,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.65,
+                "max_armor_points": 4645,
+                "armor_point_restore_rate": 6.85,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 194.4,
+                "max_shield_points": 16825,
+                "shield_point_restore_rate": 16.9,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 0,
+                "shield_burst_restore": {
+                    "cooldown_duration": 46,
+                    "restore_percentage": 0.34
+                },
+                "experience_given_on_death": 720,
+                "hull_point_restore_scalar_after_damage_taken": 0,
+                "armor_point_restore_scalar_after_damage_taken": 0,
+                "shield_point_restore_scalar_after_damage_taken": 1
+            },
+            {
+                "max_hull_points": 9590,
+                "hull_point_restore_rate": 8.25,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.7,
+                "max_armor_points": 5025,
+                "armor_point_restore_rate": 7.775,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 201.6,
+                "max_shield_points": 18265,
+                "shield_point_restore_rate": 18.6,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 0,
+                "shield_burst_restore": {
+                    "cooldown_duration": 44,
+                    "restore_percentage": 0.36
+                },
+                "experience_given_on_death": 912,
+                "hull_point_restore_scalar_after_damage_taken": 0,
+                "armor_point_restore_scalar_after_damage_taken": 0,
+                "shield_point_restore_scalar_after_damage_taken": 1
+            },
+            {
+                "max_hull_points": 10205,
+                "hull_point_restore_rate": 9,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.75,
+                "max_armor_points": 5420,
+                "armor_point_restore_rate": 8.7,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 208.8,
+                "max_shield_points": 19705,
+                "shield_point_restore_rate": 20.3,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 0,
+                "shield_burst_restore": {
+                    "cooldown_duration": 42,
+                    "restore_percentage": 0.38
+                },
+                "experience_given_on_death": 1152,
+                "hull_point_restore_scalar_after_damage_taken": 0,
+                "armor_point_restore_scalar_after_damage_taken": 0,
+                "shield_point_restore_scalar_after_damage_taken": 1
+            },
+            {
+                "max_hull_points": 10825,
+                "hull_point_restore_rate": 9.75,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.8,
+                "max_armor_points": 5800,
+                "armor_point_restore_rate": 9.625,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 216,
+                "max_shield_points": 21125,
+                "shield_point_restore_rate": 21.9,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 0,
+                "shield_burst_restore": {
+                    "cooldown_duration": 40,
+                    "restore_percentage": 0.4
+                },
+                "experience_given_on_death": 1440,
+                "hull_point_restore_scalar_after_damage_taken": 0,
+                "armor_point_restore_scalar_after_damage_taken": 0,
+                "shield_point_restore_scalar_after_damage_taken": 1
+            },
+            {
+                "max_hull_points": 11455,
+                "hull_point_restore_rate": 10.5,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.85,
+                "max_armor_points": 6195,
+                "armor_point_restore_rate": 10.55,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 223.2,
+                "max_shield_points": 22560,
+                "shield_point_restore_rate": 23.6,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 0,
+                "shield_burst_restore": {
+                    "cooldown_duration": 38,
+                    "restore_percentage": 0.42
+                },
+                "experience_given_on_death": 1776,
+                "hull_point_restore_scalar_after_damage_taken": 0,
+                "armor_point_restore_scalar_after_damage_taken": 0,
+                "shield_point_restore_scalar_after_damage_taken": 1
+            },
+            {
+                "max_hull_points": 12070,
+                "hull_point_restore_rate": 11.25,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.9,
+                "max_armor_points": 6575,
+                "armor_point_restore_rate": 11.475,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 230.4,
+                "max_shield_points": 24000,
+                "shield_point_restore_rate": 25.3,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 0,
+                "shield_burst_restore": {
+                    "cooldown_duration": 36,
+                    "restore_percentage": 0.44
+                },
+                "experience_given_on_death": 2160,
+                "hull_point_restore_scalar_after_damage_taken": 0,
+                "armor_point_restore_scalar_after_damage_taken": 0,
+                "shield_point_restore_scalar_after_damage_taken": 1
+            },
+            {
+                "max_hull_points": 12685,
+                "hull_point_restore_rate": 12,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.95,
+                "max_armor_points": 6970,
+                "armor_point_restore_rate": 12.4,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 237.6,
+                "max_shield_points": 25420,
+                "shield_point_restore_rate": 27,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 0,
+                "shield_burst_restore": {
+                    "cooldown_duration": 33,
+                    "restore_percentage": 0.47
+                },
+                "experience_given_on_death": 2592,
+                "hull_point_restore_scalar_after_damage_taken": 0,
+                "armor_point_restore_scalar_after_damage_taken": 0,
+                "shield_point_restore_scalar_after_damage_taken": 1
+            },
+            {
+                "max_hull_points": 13305,
+                "hull_point_restore_rate": 12.75,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 1,
+                "max_armor_points": 7345,
+                "armor_point_restore_rate": 13.325,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 244.8,
+                "max_shield_points": 26860,
+                "shield_point_restore_rate": 28.7,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 0,
+                "shield_burst_restore": {
+                    "cooldown_duration": 30,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 3072,
+                "hull_point_restore_scalar_after_damage_taken": 0,
+                "armor_point_restore_scalar_after_damage_taken": 0,
+                "shield_point_restore_scalar_after_damage_taken": 1
+            }
+        ]
+    },
+    "corruption": {
+        "max_corruption": 14000,
+        "corruption_decay_rate": 50,
+        "corruption_decay_delay_duration_after_gain": 60
+    },
+    "antimatter": {
+        "max_antimatter": 0,
+        "antimatter_restore_rate": 0
+    },
+    "levels": {
+        "type": "experience",
+        "levels": [
+            {
+                "experience_to_next_level": 960,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 750,
+                        "antimatter_restore_rate": 1.75,
+                        "max_squadron_capacity": 2
+                    },
+                    "scalar_values": {}
+                }
+            },
+            {
+                "experience_to_next_level": 2400,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 800,
+                        "antimatter_restore_rate": 2.0125,
+                        "max_squadron_capacity": 2
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.03,
+                        "cooldown_duration": -0.02
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 4320,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 850,
+                        "antimatter_restore_rate": 2.275,
+                        "max_squadron_capacity": 2
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.06,
+                        "cooldown_duration": -0.04
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 7200,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 900,
+                        "antimatter_restore_rate": 2.5375,
+                        "max_squadron_capacity": 2
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.09,
+                        "cooldown_duration": -0.06
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 11040,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 950,
+                        "antimatter_restore_rate": 2.8,
+                        "max_squadron_capacity": 3
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.12,
+                        "cooldown_duration": -0.08
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 15840,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 1000,
+                        "antimatter_restore_rate": 3.0625,
+                        "max_squadron_capacity": 3
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.15,
+                        "cooldown_duration": -0.1
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 21600,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 1050,
+                        "antimatter_restore_rate": 3.325,
+                        "max_squadron_capacity": 3
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.18,
+                        "cooldown_duration": -0.12
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 28800,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 1100,
+                        "antimatter_restore_rate": 3.5875,
+                        "max_squadron_capacity": 3
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.21,
+                        "cooldown_duration": -0.14
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 37440,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 1150,
+                        "antimatter_restore_rate": 3.85,
+                        "max_squadron_capacity": 4
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.24,
+                        "cooldown_duration": -0.16
+                    }
+                }
+            },
+            {
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 1200,
+                        "antimatter_restore_rate": 4.1125,
+                        "max_squadron_capacity": 4
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.27,
+                        "cooldown_duration": -0.18
+                    }
+                }
+            }
+        ]
+    },
+    "build": {
+        "build_time": 167,
+        "price": {
+            "credits": 8080,
+            "metal": 1375,
+            "crystal": 1950
+        },
+        "exotic_price": [
+            {
+                "exotic_type": "offense",
+                "count": 2
+            },
+            {
+                "exotic_type": "defense",
+                "count": 2
+            },
+            {
+                "exotic_type": "utility",
+                "count": 1
+            }
+        ],
+        "prerequisites": [
+            [
+                "ori_research_unlock_ark"
+            ]
+        ],
+        "build_kind": "capital_ship",
+        "supply_cost": 164,
+        "build_group_id": "capital_ship"
+    },
+    "carrier": {
+        "base_max_squadron_capacity": 4,
+        "strikecraft_kinds": [
+            "interceptor",
+            "bomber"
+        ],
+        "launch_destination_formation": "capital_ship_strikecraft",
+        "launch_destination_formation_offset": {
+            "rank": 3,
+            "group": 2
+        },
+        "hangar_data": [
+            {
+                "hangar_basis": {
+                    "position": [
+                        0.000168,
+                        -147.684601,
+                        800.870911
+                    ],
+                    "rotation": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            },
+            {
+                "hangar_basis": {
+                    "position": [
+                        -394.275482,
+                        -92.12249,
+                        -55.976585
+                    ],
+                    "rotation": [
+                        -1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        -1
+                    ]
+                }
+            },
+            {
+                "hangar_basis": {
+                    "position": [
+                        394.274994,
+                        -92.12249,
+                        -55.976585
+                    ],
+                    "rotation": [
+                        -1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        -1
+                    ]
+                }
+            }
+        ]
+    },
+    "items": {
+        "levels": [
+            {
+                "max_ship_component_count": 6
+            }
+        ]
+    },
+    "item_builds": [
+        {
+            "weight": 10,
+            "build_group": [
+                "ori_item_supreme_origin_core",
+                "ori_item_orici_choir",
+                "ori_item_prayer_chamber",
+                "ori_item_sacred_beam_lens"
+            ]
+        }
+    ],
+    "target_filter_unit_type": "capital_ship",
+    "tags": [
+        "capital_ship",
+        "mem_supercapital"
+    ],
+    "is_loot_collector": true,
+    "capture_points": 24,
+    "abilities": [
+        {
+            "abilities": [
+                "ori_ability_origin_aura",
+                "ori_ability_prior_sermon",
+                "ori_ability_powersurge",
+                "ori_ability_sacred_shield"
+            ]
+        }
+    ],
+    "ship_roles": [
+        "attack_ship",
+        "bomb_planet"
+    ],
+    "skin_groups": [
+        {
+            "skins": [
+                "ori_ark"
+            ]
+        }
+    ],
+    "action_effect_size": "large_unit",
+    "can_join_fleet": true
+}

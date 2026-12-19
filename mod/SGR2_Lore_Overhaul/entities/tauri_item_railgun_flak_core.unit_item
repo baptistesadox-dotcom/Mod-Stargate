@@ -1,0 +1,52 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "tauri_orbital_defense_railgun_hud_icon",
+    "tooltip_icon": "tauri_orbital_defense_railgun_hud_icon",
+    "tooltip_picture": "tauri_corvette_railgun_tooltip_picture",
+    "name": "tauri_item_railgun_flak_core_name",
+    "description": "tauri_item_railgun_flak_core_description",
+    "build_time": 30,
+    "price": {
+        "credits": 720,
+        "metal": 210,
+        "crystal": 140
+    },
+    "max_count_on_unit": 1,
+    "build_group_id": "offense",
+    "required_unit_tags": [
+        "capital_ship",
+        "mem_supercapital",
+        "titan"
+    ],
+    "build_prerequisites": [
+        [
+            "tauri_research_railgun_1"
+        ]
+    ],
+    "weapon_modifiers": [
+        {
+            "modifier_type": "damage",
+            "value_behavior": "scalar",
+            "values": [
+                0.24
+            ],
+            "tags": [
+                "gauss",
+                "autocannon",
+                "point_defense"
+            ]
+        },
+        {
+            "modifier_type": "cooldown_duration",
+            "value_behavior": "scalar",
+            "values": [
+                -0.14
+            ],
+            "tags": [
+                "gauss",
+                "point_defense"
+            ]
+        }
+    ]
+}

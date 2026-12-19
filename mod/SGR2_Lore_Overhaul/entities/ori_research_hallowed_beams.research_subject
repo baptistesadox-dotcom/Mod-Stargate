@@ -1,0 +1,50 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 3,
+    "field": "military_armament",
+    "field_coord": [
+        6,
+        0
+    ],
+    "research_time": 460,
+    "price": {
+        "credits": 2150,
+        "metal": 380,
+        "crystal": 680
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "offense",
+            "count": 2
+        }
+    ],
+    "prerequisites": [
+        [
+            "ori_research_beam_range"
+        ]
+    ],
+    "weapon_modifiers": [
+        {
+            "modifier_type": "damage",
+            "value_behavior": "scalar",
+            "value": 0.07,
+            "tags": [
+                "beam"
+            ]
+        },
+        {
+            "modifier_type": "cooldown_duration",
+            "value_behavior": "scalar",
+            "value": -0.04,
+            "tags": [
+                "beam"
+            ]
+        }
+    ],
+    "name": "ori_research_hallowed_beams_name",
+    "name_uppercase": "ori_research_hallowed_beams_name_uppercase",
+    "description": "ori_research_hallowed_beams_description",
+    "hud_icon": "sgr_sgf_ori_research_hallowed_beams_hud_icon",
+    "tooltip_picture": "sgr_sgf_ori_research_hallowed_beams_tooltip_picture"
+}

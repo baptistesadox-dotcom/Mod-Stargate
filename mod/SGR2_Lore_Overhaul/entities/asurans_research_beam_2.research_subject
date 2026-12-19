@@ -1,0 +1,50 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 2,
+    "field": "military_armament",
+    "field_coord": [
+        4,
+        0
+    ],
+    "research_time": 280,
+    "price": {
+        "credits": 1480,
+        "metal": 340,
+        "crystal": 480
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "offense",
+            "count": 1
+        }
+    ],
+    "prerequisites": [
+        [
+            "asurans_research_beam_1"
+        ]
+    ],
+    "weapon_modifiers": [
+        {
+            "modifier_type": "damage",
+            "value_behavior": "scalar",
+            "value": 0.06,
+            "tags": [
+                "beam"
+            ]
+        },
+        {
+            "modifier_type": "cooldown_duration",
+            "value_behavior": "scalar",
+            "value": -0.04,
+            "tags": [
+                "beam"
+            ]
+        }
+    ],
+    "name": "asurans_research_beam_2_name",
+    "name_uppercase": "asurans_research_beam_2_name_uppercase",
+    "description": "asurans_research_beam_2_description",
+    "hud_icon": "vasari_upgrade_beam_weapons_2_research_subject_hud_icon",
+    "tooltip_picture": "vasari_upgrade_beam_weapons_2_research_subject_tooltip_picture"
+}

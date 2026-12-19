@@ -1,0 +1,37 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 4,
+    "field": "civilian_colonization",
+    "field_coord": [
+        9,
+        1
+    ],
+    "research_time": 695,
+    "price": {
+        "credits": 2650,
+        "metal": 560,
+        "crystal": 740
+    },
+    "planet_modifiers": [
+        {
+            "modifier_type": "max_population_points",
+            "value_behavior": "scalar",
+            "value": 0.08,
+            "planet_types": [
+                "oceanic",
+                "terran"
+            ]
+        }
+    ],
+    "prerequisites": [
+        [
+            "tauri_research_cis_grants"
+        ]
+    ],
+    "name": "tauri_research_cis_habitat_name",
+    "name_uppercase": "tauri_research_cis_habitat_name_uppercase",
+    "description": "tauri_research_cis_habitat_description",
+    "hud_icon": "sgr_sgf_tauri_research_icarus_base_hud_icon",
+    "tooltip_picture": "sgr_sgf_tauri_research_icarus_base_tooltip_picture"
+}

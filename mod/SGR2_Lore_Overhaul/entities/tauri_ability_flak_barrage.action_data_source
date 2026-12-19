@@ -1,0 +1,84 @@
+{
+    "version": 0,
+    "action_values": [
+        {
+            "action_value_id": "flak_am",
+            "action_value": {
+                "values": [
+                    35
+                ]
+            }
+        },
+        {
+            "action_value_id": "flak_cd",
+            "action_value": {
+                "values": [
+                    32
+                ]
+            }
+        },
+        {
+            "action_value_id": "flak_dur",
+            "action_value": {
+                "values": [
+                    12
+                ]
+            }
+        },
+        {
+            "action_value_id": "flak_rofb",
+            "action_value": {
+                "values": [
+                    -0.35
+                ]
+            }
+        },
+        {
+            "action_value_id": "flak_dmgb",
+            "action_value": {
+                "values": [
+                    0.25
+                ]
+            }
+        }
+    ],
+    "buff_weapon_modifiers": [
+        {
+            "buff_weapon_modifier_id": "flak_w_cd",
+            "buff_weapon_modifier": {
+                "modifier_type": "cooldown_duration",
+                "value_behavior": "scalar",
+                "value_id": "flak_rofb",
+                "tags": [
+                    "autocannon",
+                    "point_defense",
+                    "gauss"
+                ]
+            }
+        },
+        {
+            "buff_weapon_modifier_id": "flak_w_dmg",
+            "buff_weapon_modifier": {
+                "modifier_type": "damage",
+                "value_behavior": "scalar",
+                "value_id": "flak_dmgb",
+                "tags": [
+                    "autocannon",
+                    "point_defense",
+                    "gauss"
+                ]
+            }
+        }
+    ],
+    "effect_alias_bindings": [
+        {
+            "alias_name": "flak_cast_vfx",
+            "alias_binding": {
+                "particle_effect": "tauri_railgun_muzzle",
+                "sounds": [
+                    "weapon_muzzle_tech_gausscannon"
+                ]
+            }
+        }
+    ]
+}

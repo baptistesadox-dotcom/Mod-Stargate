@@ -1,0 +1,48 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 4,
+    "field": "military_energy",
+    "field_coord": [
+        8,
+        1
+    ],
+    "research_time": 690,
+    "price": {
+        "credits": 2600,
+        "metal": 490,
+        "crystal": 790
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "ultimate",
+            "count": 1
+        },
+        {
+            "exotic_type": "defense",
+            "count": 2
+        }
+    ],
+    "prerequisites": [
+        [
+            "tauri_research_shields_2"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_shield_points",
+            "value_behavior": "scalar",
+            "value": 0.09
+        },
+        {
+            "modifier_type": "shield_point_restore_rate",
+            "value_behavior": "scalar",
+            "value": 0.25
+        }
+    ],
+    "name": "tauri_research_shields_3_name",
+    "name_uppercase": "tauri_research_shields_3_name_uppercase",
+    "description": "tauri_research_shields_3_description",
+    "hud_icon": "trader_shields_0_research_subject_hud_icon",
+    "tooltip_picture": "trader_shields_0_research_subject_tooltip_picture"
+}

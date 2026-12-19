@@ -1,0 +1,97 @@
+{
+    "version": 0,
+    "target_filters": [
+        {
+            "target_filter_id": "attero_enemy_filter",
+            "target_filter": {
+                "unit_types": [
+                    "corvette",
+                    "frigate",
+                    "cruiser",
+                    "capital_ship",
+                    "super_capital_ship",
+                    "titan"
+                ],
+                "ownerships": [
+                    "enemy"
+                ]
+            }
+        }
+    ],
+    "action_values": [
+        {
+            "action_value_id": "attero_radius",
+            "action_value": {
+                "values": [
+                    22000
+                ]
+            }
+        },
+        {
+            "action_value_id": "attero_interval",
+            "action_value": {
+                "values": [
+                    4
+                ]
+            }
+        },
+        {
+            "action_value_id": "attero_debuff_duration",
+            "action_value": {
+                "values": [
+                    5
+                ]
+            }
+        },
+        {
+            "action_value_id": "attero_hs_charge_penalty",
+            "action_value": {
+                "values": [
+                    0.35
+                ]
+            }
+        },
+        {
+            "action_value_id": "attero_hs_speed_penalty",
+            "action_value": {
+                "values": [
+                    -0.25
+                ]
+            }
+        },
+        {
+            "action_value_id": "attero_pulse_damage",
+            "action_value": {
+                "values": [
+                    45
+                ]
+            }
+        },
+        {
+            "action_value_id": "attero_penetration",
+            "action_value": {
+                "values": [
+                    600
+                ]
+            }
+        }
+    ],
+    "buff_unit_modifiers": [
+        {
+            "buff_unit_modifier_id": "attero_hs_charge_mod",
+            "buff_unit_modifier": {
+                "modifier_type": "hyperspace_charge_time",
+                "value_behavior": "scalar",
+                "value_id": "attero_hs_charge_penalty"
+            }
+        },
+        {
+            "buff_unit_modifier_id": "attero_hs_speed_mod",
+            "buff_unit_modifier": {
+                "modifier_type": "hyperspace_speed",
+                "value_behavior": "scalar",
+                "value_id": "attero_hs_speed_penalty"
+            }
+        }
+    ]
+}

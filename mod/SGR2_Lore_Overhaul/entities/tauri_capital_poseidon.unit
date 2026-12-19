@@ -1,0 +1,1525 @@
+{
+    "version": 0,
+    "spatial": {
+        "radius": 333.9,
+        "box": {
+            "center": [
+                50.03,
+                24.66,
+                166.75
+            ],
+            "extents": [
+                50.03,
+                18.96,
+                148.16
+            ]
+        },
+        "collision_rank": 2
+    },
+    "physics": {
+        "can_move_linear": true,
+        "max_linear_speed": 1250,
+        "time_to_max_linear_speed": 6,
+        "arrival_tolerance_spatial_radius_scalar": 0.225,
+        "death_linear_speed_range": [
+            0.875,
+            1.625
+        ],
+        "can_move_angular": true,
+        "max_angular_speed": 80,
+        "time_to_max_angular_speed": 8.25,
+        "max_bank_angle": 60,
+        "death_angular_speed_range": [
+            3.5,
+            7
+        ],
+        "linear_acceleration_angle": 127.5,
+        "can_strafe_linear": true,
+        "strafe_max_linear_speed": 415,
+        "time_to_strafe_max_linear_speed": 18.299999,
+        "strafe_max_linear_distance_spatial_radius_scalar": 7.5,
+        "strafe_start_angle": 0,
+        "strafe_stop_angle": 180,
+        "strafe_speed_start_angle": 10,
+        "strafe_max_start_turning_angle": 170
+    },
+    "hyperspace": {
+        "speed": 290000,
+        "speed_between_stars": 1260000,
+        "charge_time": 5.8,
+        "charge_time_variance": 1,
+        "min_charge_angle": 10,
+        "max_charge_angle": 45
+    },
+    "move": {
+        "follow_distance": 3131.397461
+    },
+    "attack": {
+        "attack_pattern": {
+            "type": "stop_and_fire",
+            "rotate_only_on_plane": true
+        }
+    },
+    "ai": {
+        "attack_target_type_groups": [
+            "light_flak",
+            "corvette",
+            "heavy",
+            "capital"
+        ],
+        "attack_target_type_groups_to_ignore": [
+            "torpedo_strikecraft_corvette"
+        ],
+        "attack_target_type_groups_matching_weapon": "tauri_railgun_heavy",
+        "auto_follow_target_priority": 5,
+        "pursuit": {
+            "min_distance_to_target": 5000
+        }
+    },
+    "ai_attack_target": {
+        "attack_priority": 50,
+        "is_always_a_threat": true,
+        "attack_target_type": "capital"
+    },
+    "player_ai": {
+        "max_count_to_fleet_supply_ratio": 600,
+        "attack_ship_weight_scalar": 1.5
+    },
+    "user_interface": {
+        "pip_type": "capital_ship",
+        "can_ever_be_selected": true,
+        "selection_priority": 400,
+        "selection_group_unit_type": "combat_ship",
+        "can_move": true,
+        "can_rotate": true,
+        "can_attack": true,
+        "can_show_max_weapon_range_in_tactical_view": true,
+        "can_show_distance_to_plane_line": true,
+        "bar_size": "large"
+    },
+    "weapons": {
+        "weapons": [
+            {
+                "weapon": "tauri_railgun_heavy",
+                "mesh_point": "weapon.0.front",
+                "weapon_position": [
+                    -2.18,
+                    12.65,
+                    -103.46
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -39.63,
+                        23.87,
+                        -146.19
+                    ],
+                    [
+                        -53.42,
+                        23.87,
+                        -214.03
+                    ],
+                    [
+                        39.55,
+                        25.18,
+                        113.33
+                    ],
+                    [
+                        39.55,
+                        25.18,
+                        -29.46
+                    ],
+                    [
+                        -100.53,
+                        -11.1,
+                        -179.27
+                    ],
+                    [
+                        101.39,
+                        -11.1,
+                        -165.13
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -55,
+                    "max_angle": 65
+                }
+            },
+            {
+                "weapon": "tauri_railgun_heavy",
+                "mesh_point": "weapon.0.front",
+                "weapon_position": [
+                    2.42,
+                    12.65,
+                    -109.19
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        40.15,
+                        23.87,
+                        -146.19
+                    ],
+                    [
+                        53.99,
+                        23.87,
+                        -214.03
+                    ],
+                    [
+                        -40.24,
+                        25.18,
+                        113.33
+                    ],
+                    [
+                        -40.24,
+                        25.18,
+                        -29.46
+                    ],
+                    [
+                        -100.53,
+                        -11.1,
+                        -199.52
+                    ],
+                    [
+                        101.39,
+                        -11.1,
+                        -179.27
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -55,
+                    "max_angle": 65
+                }
+            },
+            {
+                "weapon": "tauri_railgun_heavy",
+                "mesh_point": "weapon.0.front",
+                "weapon_position": [
+                    -25.63,
+                    4.69,
+                    -81.41
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -40.24,
+                        12.42,
+                        213.2
+                    ],
+                    [
+                        -53.42,
+                        23.87,
+                        -181.51
+                    ],
+                    [
+                        39.55,
+                        25.18,
+                        40.85
+                    ],
+                    [
+                        -100.53,
+                        -11.1,
+                        -146.81
+                    ],
+                    [
+                        -100.53,
+                        -11.1,
+                        -214.66
+                    ],
+                    [
+                        101.39,
+                        -11.1,
+                        -199.52
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -55,
+                    "max_angle": 65
+                }
+            },
+            {
+                "weapon": "tauri_railgun_heavy",
+                "mesh_point": "weapon.0.front",
+                "weapon_position": [
+                    25.92,
+                    4.69,
+                    -75.68
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        39.55,
+                        12.42,
+                        213.2
+                    ],
+                    [
+                        53.99,
+                        23.87,
+                        -181.51
+                    ],
+                    [
+                        -40.24,
+                        25.18,
+                        40.85
+                    ],
+                    [
+                        -100.53,
+                        -11.1,
+                        -165.13
+                    ],
+                    [
+                        101.39,
+                        -11.1,
+                        -146.81
+                    ],
+                    [
+                        101.39,
+                        -11.1,
+                        -214.66
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -55,
+                    "max_angle": 65
+                }
+            },
+            {
+                "weapon": "tauri_missile_mark8",
+                "mesh_point": "weapon.1.front",
+                "weapon_position": [
+                    -3.79,
+                    21.3,
+                    -34.27
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        20.9,
+                        23.87,
+                        -119.56
+                    ],
+                    [
+                        -20.57,
+                        23.87,
+                        -88.18
+                    ],
+                    [
+                        -19.63,
+                        11.04,
+                        222.54
+                    ],
+                    [
+                        -20.57,
+                        23.87,
+                        -105.03
+                    ],
+                    [
+                        20.9,
+                        23.87,
+                        -81.13
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -85,
+                    "max_angle": 85
+                }
+            },
+            {
+                "weapon": "tauri_missile_mark8",
+                "mesh_point": "weapon.1.front",
+                "weapon_position": [
+                    3.98,
+                    21.33,
+                    -34.26
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        20.9,
+                        23.87,
+                        -88.18
+                    ],
+                    [
+                        -20.57,
+                        23.87,
+                        -119.52
+                    ],
+                    [
+                        19.24,
+                        11.16,
+                        222.54
+                    ],
+                    [
+                        20.9,
+                        23.87,
+                        -105.03
+                    ],
+                    [
+                        -20.57,
+                        23.87,
+                        -81.13
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -85,
+                    "max_angle": 85
+                }
+            },
+            {
+                "weapon": "tauri_railgun_pd_2x",
+                "mesh_point": "weapon.2.front",
+                "weapon_position": [
+                    -28.93,
+                    12.65,
+                    -140.92
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -40.24,
+                        25.18,
+                        -29.46
+                    ],
+                    [
+                        53.99,
+                        23.87,
+                        -214.03
+                    ],
+                    [
+                        -100.53,
+                        -11.1,
+                        -179.27
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -85,
+                    "max_angle": 85
+                }
+            },
+            {
+                "weapon": "tauri_railgun_pd_2x",
+                "mesh_point": "weapon.2.front",
+                "weapon_position": [
+                    -38.13,
+                    12.65,
+                    -147.67
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        39.55,
+                        25.18,
+                        -29.46
+                    ],
+                    [
+                        -53.42,
+                        23.87,
+                        -214.03
+                    ],
+                    [
+                        -100.53,
+                        -11.1,
+                        -199.52
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -85,
+                    "max_angle": 85
+                }
+            },
+            {
+                "weapon": "tauri_railgun_pd_2x",
+                "mesh_point": "weapon.2.front",
+                "weapon_position": [
+                    -33.74,
+                    8.83,
+                    13.13
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -40.24,
+                        25.18,
+                        40.85
+                    ],
+                    [
+                        39.55,
+                        12.42,
+                        213.2
+                    ],
+                    [
+                        -100.53,
+                        -11.1,
+                        -214.66
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -85,
+                    "max_angle": 85
+                }
+            },
+            {
+                "weapon": "tauri_railgun_pd_2x",
+                "mesh_point": "weapon.2.front",
+                "weapon_position": [
+                    33.57,
+                    8.83,
+                    35.75
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        39.55,
+                        25.18,
+                        40.85
+                    ],
+                    [
+                        -40.24,
+                        12.42,
+                        213.2
+                    ],
+                    [
+                        101.39,
+                        -11.1,
+                        -146.81
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -85,
+                    "max_angle": 85
+                }
+            }
+        ],
+        "max_range_weapon_index": 0
+    },
+    "formation": {
+        "leader_priority": 2,
+        "offsets_per_formation_type": {
+            "ships_and_structures": {
+                "rank": 1,
+                "group": 2
+            }
+        }
+    },
+    "spawn_debris": {
+        "spawn_debris_time": 4.1,
+        "generic_group_name": "advent",
+        "generic_counts": {
+            "small_debris": [
+                12,
+                16
+            ],
+            "large_debris": [
+                4,
+                5
+            ]
+        },
+        "spawn_loot": {
+            "loot_unit": "ship_loot_advent",
+            "loot_name": "asgard_captial_beliskner_loot_name",
+            "experience_given": 300,
+            "exotics": [
+                {
+                    "bundles": [
+                        {
+                            "types": [
+                                "offense"
+                            ],
+                            "counts": [
+                                1,
+                                1
+                            ]
+                        }
+                    ],
+                    "weight": 1
+                },
+                {
+                    "bundles": [
+                        {
+                            "types": [
+                                "defense"
+                            ],
+                            "counts": [
+                                1,
+                                2
+                            ]
+                        }
+                    ],
+                    "weight": 1
+                }
+            ],
+            "assets": {
+                "credits": [
+                    200,
+                    600
+                ],
+                "metal": [
+                    60,
+                    180
+                ],
+                "crystal": [
+                    75,
+                    225
+                ]
+            }
+        }
+    },
+    "health": {
+        "release_time_after_death": 60,
+        "can_collide_duration_after_death": 6,
+        "durability": 640,
+        "can_ever_be_resurrected": true,
+        "levels": [
+            {
+                "max_hull_points": 3320,
+                "hull_point_restore_rate": 3,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.55,
+                "max_armor_points": 1840,
+                "armor_point_restore_rate": 4,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 140,
+                "max_shield_points": 4680,
+                "shield_point_restore_rate": 11.2,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_point_restore_scalar_after_damage_taken": 0.25,
+                "shield_burst_restore": {
+                    "cooldown_duration": 50,
+                    "restore_percentage": 0.3
+                },
+                "experience_given_on_death": 150
+            },
+            {
+                "max_hull_points": 3650,
+                "hull_point_restore_rate": 3.3,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.6,
+                "max_armor_points": 2020,
+                "armor_point_restore_rate": 4.6,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 145.8,
+                "max_shield_points": 5140,
+                "shield_point_restore_rate": 12.6,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_point_restore_scalar_after_damage_taken": 0.25,
+                "shield_burst_restore": {
+                    "cooldown_duration": 48,
+                    "restore_percentage": 0.32
+                },
+                "experience_given_on_death": 180
+            },
+            {
+                "max_hull_points": 3980,
+                "hull_point_restore_rate": 3.6,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.65,
+                "max_armor_points": 2210,
+                "armor_point_restore_rate": 5.2,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 151.6,
+                "max_shield_points": 5610,
+                "shield_point_restore_rate": 14,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_point_restore_scalar_after_damage_taken": 0.25,
+                "shield_burst_restore": {
+                    "cooldown_duration": 46,
+                    "restore_percentage": 0.34
+                },
+                "experience_given_on_death": 225
+            },
+            {
+                "max_hull_points": 4310,
+                "hull_point_restore_rate": 3.9,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.7,
+                "max_armor_points": 2380,
+                "armor_point_restore_rate": 5.8,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 157.5,
+                "max_shield_points": 6080,
+                "shield_point_restore_rate": 15.4,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_point_restore_scalar_after_damage_taken": 0.25,
+                "shield_burst_restore": {
+                    "cooldown_duration": 44,
+                    "restore_percentage": 0.36
+                },
+                "experience_given_on_death": 285
+            },
+            {
+                "max_hull_points": 4640,
+                "hull_point_restore_rate": 4.2,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.75,
+                "max_armor_points": 2570,
+                "armor_point_restore_rate": 6.4,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 163.3,
+                "max_shield_points": 6550,
+                "shield_point_restore_rate": 16.8,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_point_restore_scalar_after_damage_taken": 0.25,
+                "shield_burst_restore": {
+                    "cooldown_duration": 42,
+                    "restore_percentage": 0.38
+                },
+                "experience_given_on_death": 360
+            },
+            {
+                "max_hull_points": 4970,
+                "hull_point_restore_rate": 4.5,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.8,
+                "max_armor_points": 2750,
+                "armor_point_restore_rate": 7,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 169.1,
+                "max_shield_points": 7020,
+                "shield_point_restore_rate": 18.2,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_point_restore_scalar_after_damage_taken": 0.25,
+                "shield_burst_restore": {
+                    "cooldown_duration": 40,
+                    "restore_percentage": 0.4
+                },
+                "experience_given_on_death": 450
+            },
+            {
+                "max_hull_points": 5310,
+                "hull_point_restore_rate": 4.8,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.85,
+                "max_armor_points": 2940,
+                "armor_point_restore_rate": 7.6,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 175.1,
+                "max_shield_points": 7480,
+                "shield_point_restore_rate": 19.6,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_point_restore_scalar_after_damage_taken": 0.25,
+                "shield_burst_restore": {
+                    "cooldown_duration": 38,
+                    "restore_percentage": 0.42
+                },
+                "experience_given_on_death": 555
+            },
+            {
+                "max_hull_points": 5640,
+                "hull_point_restore_rate": 5.1,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.9,
+                "max_armor_points": 3120,
+                "armor_point_restore_rate": 8.2,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 180.9,
+                "max_shield_points": 7950,
+                "shield_point_restore_rate": 21,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_point_restore_scalar_after_damage_taken": 0.25,
+                "shield_burst_restore": {
+                    "cooldown_duration": 36,
+                    "restore_percentage": 0.44
+                },
+                "experience_given_on_death": 675
+            },
+            {
+                "max_hull_points": 5960,
+                "hull_point_restore_rate": 5.4,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.95,
+                "max_armor_points": 3300,
+                "armor_point_restore_rate": 8.8,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 186.7,
+                "max_shield_points": 8420,
+                "shield_point_restore_rate": 22.4,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_point_restore_scalar_after_damage_taken": 0.25,
+                "shield_burst_restore": {
+                    "cooldown_duration": 33,
+                    "restore_percentage": 0.47
+                },
+                "experience_given_on_death": 810
+            },
+            {
+                "max_hull_points": 6300,
+                "hull_point_restore_rate": 5.7,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 1,
+                "max_armor_points": 3490,
+                "armor_point_restore_rate": 9.4,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 180.9,
+                "max_shield_points": 8890,
+                "shield_point_restore_rate": 23.8,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_point_restore_scalar_after_damage_taken": 0.25,
+                "shield_burst_restore": {
+                    "cooldown_duration": 30,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 960
+            }
+        ]
+    },
+    "corruption": {
+        "max_corruption": 4500,
+        "corruption_decay_rate": 25,
+        "corruption_decay_delay_duration_after_gain": 60
+    },
+    "antimatter": {
+        "max_antimatter": 0,
+        "antimatter_restore_rate": 0
+    },
+    "levels": {
+        "type": "experience",
+        "levels": [
+            {
+                "experience_to_next_level": 300,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 250,
+                        "antimatter_restore_rate": 0.9
+                    },
+                    "scalar_values": {}
+                }
+            },
+            {
+                "experience_to_next_level": 750,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 270,
+                        "antimatter_restore_rate": 1
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.02,
+                        "cooldown_duration": -0.015
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 1350,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 290,
+                        "antimatter_restore_rate": 1.1
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.04,
+                        "cooldown_duration": -0.03
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 2250,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 310,
+                        "antimatter_restore_rate": 1.2
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.06,
+                        "cooldown_duration": -0.045
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 3450,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 330,
+                        "antimatter_restore_rate": 1.3
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.08,
+                        "cooldown_duration": -0.06
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 4950,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 350,
+                        "antimatter_restore_rate": 1.4
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.1,
+                        "cooldown_duration": -0.075
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 6750,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 370,
+                        "antimatter_restore_rate": 1.5
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.12,
+                        "cooldown_duration": -0.09
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 9000,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 390,
+                        "antimatter_restore_rate": 1.6
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.14,
+                        "cooldown_duration": -0.105
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 11700,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 410,
+                        "antimatter_restore_rate": 1.7
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.16,
+                        "cooldown_duration": -0.12
+                    }
+                }
+            },
+            {
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 430,
+                        "antimatter_restore_rate": 1.8
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.18,
+                        "cooldown_duration": -0.135
+                    }
+                }
+            }
+        ]
+    },
+    "build": {
+        "build_time": 100,
+        "price": {
+            "credits": 5650,
+            "metal": 995,
+            "crystal": 800
+        },
+        "exotic_price": [
+            {
+                "exotic_type": "offense",
+                "count": 1
+            },
+            {
+                "exotic_type": "utility",
+                "count": 1
+            }
+        ],
+        "build_kind": "capital_ship",
+        "supply_cost": 82,
+        "build_group_id": "capital_ship",
+        "prerequisites": [
+            [
+                "tauri_research_v7_capital_fleet"
+            ]
+        ]
+    },
+    "items": {
+        "levels": [
+            {
+                "max_ship_component_count": 5
+            }
+        ]
+    },
+    "item_builds": [
+        {
+            "weight": 12,
+            "build_group": [
+                "tauri_item_f302_hangar_bay",
+                "tauri_item_damage_control",
+                "tauri_item_asgard_aux_shield"
+            ]
+        },
+        {
+            "weight": 6,
+            "build_group": [
+                "tauri_item_asgard_plasma_retrofit",
+                "tauri_item_asgard_beam_capacitors",
+                "tauri_item_trinium_armor",
+                "tauri_item_arg_disruptor"
+            ]
+        }
+    ],
+    "target_filter_unit_type": "capital_ship",
+    "tags": [
+        "capital_ship"
+    ],
+    "is_loot_collector": true,
+    "capture_points": 8,
+    "abilities": [
+        {
+            "abilities": [
+                "tauri_ability_flak_barrage",
+                "tauri_ability_sgc_repair_bay",
+                "tauri_ability_prometheus_shields",
+                "tauri_ability_poseidon_scramble_wing"
+            ]
+        }
+    ],
+    "ship_roles": [
+        "attack_ship"
+    ],
+    "skin_groups": [
+        {
+            "skins": [
+                "tauri_capital_poseidon"
+            ]
+        }
+    ],
+    "action_effect_size": "medium_unit",
+    "can_join_fleet": true,
+    "carrier": {
+        "base_max_squadron_capacity": 6,
+        "strikecraft_kinds": [
+            "interceptor",
+            "bomber"
+        ],
+        "launch_destination_formation": "capital_ship_strikecraft",
+        "launch_destination_formation_offset": {
+            "rank": 2,
+            "group": 0
+        },
+        "hangar_data": [
+            {
+                "hangar_basis": {
+                    "position": [
+                        -44.803898,
+                        -5.70941,
+                        -110.913872
+                    ],
+                    "rotation": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            },
+            {
+                "hangar_basis": {
+                    "position": [
+                        44.95388,
+                        -5.70941,
+                        -110.913872
+                    ],
+                    "rotation": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            },
+            {
+                "hangar_basis": {
+                    "position": [
+                        -44.803898,
+                        -5.70941,
+                        -110.913872
+                    ],
+                    "rotation": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            },
+            {
+                "hangar_basis": {
+                    "position": [
+                        44.95388,
+                        -5.70941,
+                        -110.913872
+                    ],
+                    "rotation": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            },
+            {
+                "hangar_basis": {
+                    "position": [
+                        75.776443,
+                        -5.70941,
+                        -115.94783
+                    ],
+                    "rotation": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            },
+            {
+                "hangar_basis": {
+                    "position": [
+                        -74.942955,
+                        -5.70941,
+                        -115.94783
+                    ],
+                    "rotation": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            },
+            {
+                "hangar_basis": {
+                    "position": [
+                        75.776443,
+                        -5.70941,
+                        -115.94783
+                    ],
+                    "rotation": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            },
+            {
+                "hangar_basis": {
+                    "position": [
+                        -74.942955,
+                        -5.70941,
+                        -115.94783
+                    ],
+                    "rotation": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            },
+            {
+                "hangar_basis": {
+                    "position": [
+                        41.105556,
+                        -7.37491,
+                        0
+                    ],
+                    "rotation": [
+                        -0.017856,
+                        0,
+                        -0.999841,
+                        0,
+                        1,
+                        0,
+                        0.999841,
+                        0,
+                        -0.017856
+                    ]
+                }
+            },
+            {
+                "hangar_basis": {
+                    "position": [
+                        -39.911945,
+                        -7.37491,
+                        0
+                    ],
+                    "rotation": [
+                        -0.001098,
+                        0,
+                        0.999999,
+                        0,
+                        1,
+                        0,
+                        -0.999999,
+                        0,
+                        -0.001098
+                    ]
+                }
+            },
+            {
+                "hangar_basis": {
+                    "position": [
+                        41.105556,
+                        -7.37491,
+                        33.815948
+                    ],
+                    "rotation": [
+                        -0.017856,
+                        0,
+                        -0.999841,
+                        0,
+                        1,
+                        0,
+                        0.999841,
+                        0,
+                        -0.017856
+                    ]
+                }
+            },
+            {
+                "hangar_basis": {
+                    "position": [
+                        -39.911945,
+                        -7.37491,
+                        33.815948
+                    ],
+                    "rotation": [
+                        -0.001098,
+                        0,
+                        0.999999,
+                        0,
+                        1,
+                        0,
+                        -0.999999,
+                        0,
+                        -0.001098
+                    ]
+                }
+            },
+            {
+                "hangar_basis": {
+                    "position": [
+                        41.105556,
+                        -7.37491,
+                        67.94545
+                    ],
+                    "rotation": [
+                        -0.017856,
+                        0,
+                        -0.999841,
+                        0,
+                        1,
+                        0,
+                        0.999841,
+                        0,
+                        -0.017856
+                    ]
+                }
+            },
+            {
+                "hangar_basis": {
+                    "position": [
+                        -39.911945,
+                        -7.37491,
+                        67.94545
+                    ],
+                    "rotation": [
+                        -0.001098,
+                        0,
+                        0.999999,
+                        0,
+                        1,
+                        0,
+                        -0.999999,
+                        0,
+                        -0.001098
+                    ]
+                }
+            },
+            {
+                "hangar_basis": {
+                    "position": [
+                        41.105556,
+                        -7.37491,
+                        103.842133
+                    ],
+                    "rotation": [
+                        -0.017856,
+                        0,
+                        -0.999841,
+                        0,
+                        1,
+                        0,
+                        0.999841,
+                        0,
+                        -0.017856
+                    ]
+                }
+            },
+            {
+                "hangar_basis": {
+                    "position": [
+                        -39.911945,
+                        -7.37491,
+                        103.842133
+                    ],
+                    "rotation": [
+                        -0.001098,
+                        0,
+                        0.999999,
+                        0,
+                        1,
+                        0,
+                        -0.999999,
+                        0,
+                        -0.001098
+                    ]
+                }
+            },
+            {
+                "hangar_basis": {
+                    "position": [
+                        41.105556,
+                        -7.37491,
+                        138.192993
+                    ],
+                    "rotation": [
+                        -0.017856,
+                        0,
+                        -0.999841,
+                        0,
+                        1,
+                        0,
+                        0.999841,
+                        0,
+                        -0.017856
+                    ]
+                }
+            },
+            {
+                "hangar_basis": {
+                    "position": [
+                        -39.911945,
+                        -7.37491,
+                        138.192993
+                    ],
+                    "rotation": [
+                        -0.001098,
+                        0,
+                        0.999999,
+                        0,
+                        1,
+                        0,
+                        -0.999999,
+                        0,
+                        -0.001098
+                    ]
+                }
+            }
+        ]
+    }
+}

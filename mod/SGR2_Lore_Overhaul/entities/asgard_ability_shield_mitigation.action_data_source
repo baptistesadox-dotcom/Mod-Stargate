@@ -1,0 +1,65 @@
+{
+    "version": 0,
+    "level_count": 5,
+    "per_buff_memory_declaration": {
+        "float_variable_ids": [
+            "current_shields"
+        ]
+    },
+    "action_values": [
+        {
+            "action_value_id": "damage_event_value",
+            "action_value": {
+                "transform_type": "per_raw_damage_dealt",
+                "values": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            }
+        },
+        {
+            "action_value_id": "shield_mitigation_damage_prevented_value",
+            "action_value": {
+                "transform_type": "per_raw_damage_dealt",
+                "values": [
+                    0.14,
+                    0.2,
+                    0.27,
+                    0.33,
+                    0.38
+                ]
+            }
+        },
+        {
+            "action_value_id": "current_shield_ehp",
+            "action_value": {
+                "transform_type": "current_buff_memory_value",
+                "memory_float_variable_id": "current_shields",
+                "values": [
+                    1.162791,
+                    1.25,
+                    1.369863,
+                    1.492537,
+                    1.612903
+                ]
+            }
+        },
+        {
+            "action_value_id": "shield_mitigation_partial_damage_prevented_value",
+            "action_value": {
+                "transform_type": "current_buff_memory_value",
+                "memory_float_variable_id": "current_shields",
+                "values": [
+                    0.14,
+                    0.2,
+                    0.27,
+                    0.33,
+                    0.38
+                ]
+            }
+        }
+    ]
+}

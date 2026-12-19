@@ -1,0 +1,42 @@
+{
+    "version": 0,
+    "action_data_source": "ancients_ability_energy_absorptive_shield",
+    "level_source": "research_prerequisites_per_level",
+    "level_prerequisites": [
+        [
+            [
+                "ori_research_unlock_mothership"
+            ]
+        ]
+    ],
+    "passive_actions": {
+        "persistant_buff": "ancients_ability_energy_absorptive_shield_on_self"
+    },
+    "gui": {
+        "hud_icon": "advent_battle_capital_ship_energy_absorptive_armor_ability_hud_icon",
+        "tooltip_picture": "advent_battle_capital_ship_energy_absorptive_armor_ability_tooltip_picture",
+        "name": "ori_ability_sacred_shield_name",
+        "description": "ori_ability_sacred_shield_description",
+        "tooltip_line_groups": [
+            {
+                "lines": [
+                    {
+                        "rendering_type": "buff_weapon_modifier",
+                        "weapon_modifier_id": "energy_absorptive_shield_weapon_damage"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.max_stack_count",
+                        "value_id": "energy_absorptive_shield_max_stack_count_value"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.duration",
+                        "value_id": "energy_absorptive_shield_stack_duration_value",
+                        "value_suffix": "seconds"
+                    }
+                ]
+            }
+        ]
+    }
+}

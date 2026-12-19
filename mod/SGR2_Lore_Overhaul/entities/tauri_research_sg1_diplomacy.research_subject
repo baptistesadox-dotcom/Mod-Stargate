@@ -1,0 +1,40 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 1,
+    "field": "civilian_subspace",
+    "field_coord": [
+        2,
+        0
+    ],
+    "research_time": 220,
+    "price": {
+        "credits": 720,
+        "metal": 130,
+        "crystal": 170
+    },
+    "prerequisites": [
+        [
+            "tauri_research_unlock_culture"
+        ]
+    ],
+    "planet_modifiers": [
+        {
+            "modifier_type": "commerce_track_credit_income_rate",
+            "value_behavior": "scalar",
+            "value": 0.22
+        }
+    ],
+    "empire_modifiers": [
+        {
+            "modifier_type": "max_influence_points",
+            "value_behavior": "additive",
+            "value": 2
+        }
+    ],
+    "name": "tauri_research_sg1_diplomacy_name",
+    "name_uppercase": "tauri_research_sg1_diplomacy_name_uppercase",
+    "description": "tauri_research_sg1_diplomacy_description",
+    "hud_icon": "sgr_sgf_tauri_research_sg1_diplomacy_hud_icon",
+    "tooltip_picture": "sgr_sgf_tauri_research_sg1_diplomacy_tooltip_picture"
+}

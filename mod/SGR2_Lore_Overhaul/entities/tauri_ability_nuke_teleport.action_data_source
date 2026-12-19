@@ -1,0 +1,73 @@
+{
+    "version": 0,
+    "target_filters": [
+        {
+            "target_filter_id": "nuke_tp_target_filter",
+            "target_filter": {
+                "unit_types": [
+                    "cruiser",
+                    "capital_ship",
+                    "super_capital_ship",
+                    "titan",
+                    "starbase"
+                ],
+                "ownerships": [
+                    "enemy"
+                ]
+            }
+        }
+    ],
+    "action_values": [
+        {
+            "action_value_id": "nuke_tp_am",
+            "action_value": {
+                "values": [
+                    85
+                ]
+            }
+        },
+        {
+            "action_value_id": "nuke_tp_cd",
+            "action_value": {
+                "values": [
+                    45
+                ]
+            }
+        },
+        {
+            "action_value_id": "nuke_tp_range",
+            "action_value": {
+                "values": [
+                    7200
+                ]
+            }
+        },
+        {
+            "action_value_id": "nuke_tp_dmg",
+            "action_value": {
+                "values": [
+                    780
+                ]
+            }
+        },
+        {
+            "action_value_id": "nuke_tp_pen",
+            "action_value": {
+                "values": [
+                    950
+                ]
+            }
+        }
+    ],
+    "effect_alias_bindings": [
+        {
+            "alias_name": "nuke_tp_vfx",
+            "alias_binding": {
+                "particle_effect": "vfx_tauri_nuke_detonation",
+                "sounds": [
+                    "weapon_impact_tech_planetbomb"
+                ]
+            }
+        }
+    ]
+}

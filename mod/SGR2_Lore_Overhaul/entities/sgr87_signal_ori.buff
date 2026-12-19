@@ -1,0 +1,31 @@
+{
+  "version": 0,
+  "active_duration": "short",
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": false,
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_buff_started",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "play_point_effect",
+                "effect_definition": {
+                  "binding": "action_data_source",
+                  "mesh_point": "center",
+                  "effect": "sgr87_cue"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

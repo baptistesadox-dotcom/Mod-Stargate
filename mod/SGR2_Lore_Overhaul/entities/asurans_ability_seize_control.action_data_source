@@ -1,0 +1,272 @@
+{
+  "version": 0,
+  "target_filters": [
+    {
+      "target_filter_id": "rep_seize_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "is_structure_builder"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "sgr_free_target",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "is_structure_builder"
+            }
+          },
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_buff",
+              "buff": "asurans_buff_seize_control",
+              "include_pending_buffs": true
+            }
+          },
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_buff",
+              "buff": "asurans_buff_seize_control_capital",
+              "include_pending_buffs": true
+            }
+          },
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_buff",
+              "buff": "sgr86_resistance",
+              "include_pending_buffs": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "sgr_damaged_target",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "is_structure_builder"
+            }
+          },
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_buff",
+              "buff": "asurans_buff_seize_control",
+              "include_pending_buffs": true
+            }
+          },
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_buff",
+              "buff": "asurans_buff_seize_control_capital",
+              "include_pending_buffs": true
+            }
+          },
+          {
+            "constraint_type": "has_missing_hull",
+            "percentage_missing_threshold": 0.2
+          },
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_buff",
+              "buff": "sgr86_resistance",
+              "include_pending_buffs": true
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "seize_am",
+      "action_value": {
+        "values": [
+          95
+        ]
+      }
+    },
+    {
+      "action_value_id": "seize_cd",
+      "action_value": {
+        "values": [
+          75
+        ]
+      }
+    },
+    {
+      "action_value_id": "seize_range",
+      "action_value": {
+        "values": [
+          5600
+        ]
+      }
+    },
+    {
+      "action_value_id": "seize_dur",
+      "action_value": {
+        "values": [
+          18
+        ]
+      }
+    },
+    {
+      "action_value_id": "seize_dps",
+      "action_value": {
+        "values": [
+          35
+        ]
+      }
+    },
+    {
+      "action_value_id": "seize_pen",
+      "action_value": {
+        "values": [
+          550
+        ]
+      }
+    },
+    {
+      "action_value_id": "seize_hull_restore",
+      "action_value": {
+        "transform_type": "per_max_hull_points",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          0.35
+        ]
+      }
+    },
+    {
+      "action_value_id": "seize_armor_restore",
+      "action_value": {
+        "transform_type": "per_max_armor_points",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          0.35
+        ]
+      }
+    },
+    {
+      "action_value_id": "seize_shield_restore",
+      "action_value": {
+        "transform_type": "per_max_shield_points",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          0.15
+        ]
+      }
+    },
+    {
+      "action_value_id": "sgr86_recovery_time",
+      "action_value": {
+        "values": [
+          30
+        ]
+      }
+    },
+    {
+      "action_value_id": "sgr86_remaining",
+      "action_value": {
+        "transform_type": "current_buff_memory_value",
+        "memory_float_variable_id": "sgr86_clock",
+        "values": [
+          1
+        ]
+      }
+    },
+    {
+      "action_value_id": "sgr86_required_supply",
+      "action_value": {
+        "transform_type": "per_build_or_virtual_supply",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          1
+        ]
+      }
+    },
+    {
+      "action_value_id": "sgr86_current_am",
+      "action_value": {
+        "transform_type": "per_current_antimatter",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          1
+        ]
+      }
+    },
+    {
+      "action_value_id": "sgr86_required_am",
+      "action_value": {
+        "values": [
+          115
+        ]
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "seize_vfx",
+      "alias_binding": {
+        "particle_effect": "sgr85_capture",
+        "sounds": [
+          "weapon_impact_energy_medium_hithull"
+        ]
+      }
+    }
+  ],
+  "per_buff_memory_declaration": {
+    "float_variable_ids": [
+      "sgr86_clock"
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "ancients_item_zpm_hud_icon",
+    "tooltip_icon": "ancients_item_zpm_hud_icon",
+    "tooltip_picture": "ancients_item_zpm_tooltip_picture",
+    "name": "ancients_item_zpm_name",
+    "description": "ancients_item_zpm_description",
+    "build_time": 60,
+    "price": {
+        "credits": 3400,
+        "metal": 500,
+        "crystal": 950
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "ultimate",
+            "count": 1
+        },
+        {
+            "exotic_type": "utility",
+            "count": 2
+        },
+        {
+            "exotic_type": "defense",
+            "count": 1
+        }
+    ],
+    "required_unit_tags": [
+        "mem_superheavy_cruiser",
+        "mem_supercapital"
+    ],
+    "build_prerequisites": [
+        [
+            "ancients_research_unlock_item_zpm"
+        ]
+    ],
+    "max_count_on_unit": 1,
+    "build_group_id": "utility",
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_shield_points",
+            "value_behavior": "scalar",
+            "values": [
+                0.25
+            ]
+        },
+        {
+            "modifier_type": "shield_point_restore_rate",
+            "value_behavior": "scalar",
+            "values": [
+                1
+            ]
+        },
+        {
+            "modifier_type": "max_antimatter",
+            "value_behavior": "scalar",
+            "values": [
+                0.8
+            ]
+        },
+        {
+            "modifier_type": "antimatter_restore_rate",
+            "value_behavior": "scalar",
+            "values": [
+                0.8
+            ]
+        },
+        {
+            "modifier_type": "ability_cooldown_duration",
+            "value_behavior": "scalar",
+            "values": [
+                -0.15
+            ]
+        }
+    ],
+    "weapon_modifiers": [
+        {
+            "modifier_type": "damage",
+            "value_behavior": "scalar",
+            "values": [
+                0.15
+            ]
+        }
+    ]
+}

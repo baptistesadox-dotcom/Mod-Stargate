@@ -1,0 +1,118 @@
+{
+    "version": 0,
+    "spatial": {
+        "radius": 215.99,
+        "box": {
+            "center": [
+                85.5,
+                -31.81,
+                72.22
+            ],
+            "extents": [
+                67.12,
+                76.53,
+                71.92
+            ]
+        },
+        "can_be_displaced_on_collision": false
+    },
+    "ai_attack_target": {
+        "attack_priority": 25,
+        "is_always_a_threat": false,
+        "attack_target_type": "civilian"
+    },
+    "user_interface": {
+        "pip_type": "frigate",
+        "can_ever_be_selected": true,
+        "selection_priority": 100,
+        "has_sub_selection_grouping": true,
+        "selection_group_unit_type": "civilian_structure"
+    },
+    "structure": {
+        "slot_type": "civilian",
+        "slots_required": 1,
+        "roles": [
+            "extractor"
+        ],
+        "asteroid_asset_type": "metal",
+        "build_group_id": "civilian"
+    },
+    "formation": {
+        "leader_priority": 3,
+        "offsets_per_formation_type": {
+            "ships_and_structures": {
+                "rank": 4,
+                "group": 5
+            }
+        }
+    },
+    "spawn_debris": {
+        "spawn_debris_time": 1,
+        "generic_group_name": "trader",
+        "generic_counts": {
+            "small_debris": [
+                10,
+                12
+            ],
+            "large_debris": [
+                1,
+                2
+            ]
+        }
+    },
+    "health": {
+        "release_time_after_death": 60,
+        "can_collide_duration_after_death": 3.8,
+        "durability": 400,
+        "levels": [
+            {
+                "max_hull_points": 1500,
+                "hull_point_restore_rate": 3,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_point_restore_scalar_after_damage_taken": 0,
+                "max_armor_points": 750,
+                "armor_point_restore_rate": 4,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_point_restore_scalar_after_damage_taken": 0,
+                "armor_strength": 25,
+                "experience_given_on_death": 25
+            }
+        ]
+    },
+    "corruption": {
+        "max_corruption": 1000,
+        "corruption_decay_rate": 12.5,
+        "corruption_decay_delay_duration_after_gain": 60,
+        "corruption_thresholds": [
+            0.1,
+            0.5,
+            0.9
+        ]
+    },
+    "build": {
+        "build_time": 40,
+        "price": {
+            "credits": 400
+        },
+        "prerequisites": [
+            [
+                "tauri_research_orbital_extraction"
+            ]
+        ],
+        "build_kind": "structure",
+        "build_radius": 227
+    },
+    "target_filter_unit_type": "structure",
+    "tags": [
+        "structure"
+    ],
+    "virtual_supply_cost": 5,
+    "skin_groups": [
+        {
+            "skins": [
+                "tauri_orbital_extractor_metal"
+            ]
+        }
+    ],
+    "action_effect_size": "medium_unit"
+}

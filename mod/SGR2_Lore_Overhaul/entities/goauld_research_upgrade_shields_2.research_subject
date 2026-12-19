@@ -1,0 +1,49 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 3,
+    "field": "military_development",
+    "field_coord": [
+        6,
+        3
+    ],
+    "research_time": 280,
+    "price": {
+        "credits": 1700,
+        "metal": 300,
+        "crystal": 500
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "defense",
+            "count": 2
+        }
+    ],
+    "prerequisites": [
+        [
+            "goauld_research_upgrade_shields_1"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_shield_points",
+            "value_behavior": "scalar",
+            "value": 0.2
+        },
+        {
+            "modifier_type": "shield_point_restore_rate",
+            "value_behavior": "scalar",
+            "value": 0.2
+        },
+        {
+            "modifier_type": "shield_point_restore_scalar_after_damage_taken",
+            "value_behavior": "additive",
+            "value": 0.5
+        }
+    ],
+    "name": "goauld_research_upgrade_shields_2_name",
+    "name_uppercase": "goauld_research_upgrade_shields_2_uppercase",
+    "description": "goauld_research_upgrade_shields_2_description",
+    "hud_icon": "sgr_sgf_goauld_research_upgrade_shields_2_hud_icon",
+    "tooltip_picture": "sgr_sgf_goauld_research_upgrade_shields_2_tooltip_picture"
+}

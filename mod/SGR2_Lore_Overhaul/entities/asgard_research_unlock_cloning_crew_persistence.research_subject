@@ -1,0 +1,67 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 2,
+    "field": "military_logistics",
+    "field_coord": [
+        5,
+        2
+    ],
+    "research_time": 185,
+    "price": {
+        "credits": 1250,
+        "metal": 225,
+        "crystal": 350
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "offense",
+            "count": 1
+        },
+        {
+            "exotic_type": "defense",
+            "count": 1
+        },
+        {
+            "exotic_type": "utility",
+            "count": 1
+        }
+    ],
+    "prerequisites": [
+        [
+            "asgard_research_unlock_cloning",
+            "asgard_research_capital_ship_starting_level_1"
+        ]
+    ],
+    "buff_providers": [
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "capital_ship"
+                ],
+                "ownerships": [
+                    "self"
+                ]
+            },
+            "extra_level_prerequisites": [
+                [
+                    [
+                        "asgard_research_upgrade_cloning_crew_persistence"
+                    ]
+                ]
+            ],
+            "action_data_source": "asgard_ability_cloning_crew_persistence",
+            "buff": "asgard_ability_cloning_crew_persistence"
+        }
+    ],
+    "name": "asgard_research_unlock_cloning_crew_persistence_name",
+    "name_uppercase": "asgard_research_unlock_cloning_crew_persistence_name_uppercase",
+    "description": "asgard_research_unlock_cloning_crew_persistence_description",
+    "hud_icon": "sgr_sgf_asgard_research_unlock_cloning_crew_persistence_hud_icon",
+    "tooltip_picture": "sgr_sgf_asgard_research_unlock_cloning_crew_persistence_tooltip_picture",
+    "extra_text_filter_strings": [
+        "research_text_filter_capital_ship",
+        "research_text_filter_experience"
+    ]
+}

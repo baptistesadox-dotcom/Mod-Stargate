@@ -1,0 +1,67 @@
+{
+    "version": 0,
+    "active_duration": "damage_reduction_duration",
+    "stacking_limit": {
+        "stacking_limit": "fixed_one",
+        "stacking_limit_met_behavior": "restart_existing_buff"
+    },
+    "stacking_ownership_type": "for_all_players",
+    "restart_other_stacked_buffs_when_started": true,
+    "trigger_event_actions": [
+        {
+            "trigger_event_type": "on_try_prevent_damage",
+            "action_group": {
+                "constraint": {
+                    "constraint_type": "value_comparison",
+                    "value_a": "uniforms_current_spawner_current_shields",
+                    "comparison_type": "greater_than_equal_to",
+                    "value_b": "fixed_one"
+                },
+                "actions": [
+                    {
+                        "action_type": "prevent_damage",
+                        "damage_prevented_value": "damage_reduction_amount"
+                    }
+                ]
+            }
+        },
+        {
+            "trigger_event_type": "on_buff_started",
+            "action_group": {
+                "actions": [
+                    {
+                        "action_type": "start_buff_effect",
+                        "effect_definition": {
+                            "binding": "unit_skin",
+                            "mesh_point": "center",
+                            "effect_by_size": {
+                                "small_unit": "advent_colony_capital_ship_shield_regeneration_buff_on_target_small",
+                                "medium_unit": "advent_colony_capital_ship_shield_regeneration_buff_on_target_medium",
+                                "large_unit": "advent_colony_capital_ship_shield_regeneration_buff_on_target_large"
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    ],
+    "gui": {
+        "hud_icon": "advent_carrier_capital_ship_shield_blessing_ability_hud_icon",
+        "name": "ancients_cruiser_mirus_bolster_shields_name",
+        "is_visible_within_unit_tooltip": true,
+        "visibility_scope": "positive",
+        "tooltip_line_groups": [
+            {
+                "lines": [
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "ancients_cruiser_mirus_bolster_shields_damage_reduction_label",
+                        "value_id": "damage_reduction_amount",
+                        "value_float_format": "percentage",
+                        "value_color": "positive"
+                    }
+                ]
+            }
+        ]
+    }
+}

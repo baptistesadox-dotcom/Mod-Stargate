@@ -1,0 +1,56 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "ori_orbital_culture_hud_icon",
+    "tooltip_icon": "ori_orbital_culture_hud_icon",
+    "tooltip_picture": "ori_ark_tooltip_picture",
+    "name": "ori_item_prayer_chamber_name",
+    "description": "ori_item_prayer_chamber_description",
+    "build_time": 38,
+    "price": {
+        "credits": 980,
+        "metal": 180,
+        "crystal": 340
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "defense",
+            "count": 1
+        }
+    ],
+    "max_count_on_unit": 1,
+    "build_group_id": "defense",
+    "required_unit_tags": [
+        "capital_ship",
+        "mem_supercapital",
+        "titan"
+    ],
+    "build_prerequisites": [
+        [
+            "ori_research_shields_2"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "shield_point_restore_scalar_after_damage_taken",
+            "value_behavior": "additive",
+            "values": [
+                0.25
+            ]
+        },
+        {
+            "modifier_type": "shield_point_restore_rate",
+            "value_behavior": "scalar",
+            "values": [
+                0.35
+            ]
+        },
+        {
+            "modifier_type": "ability_cooldown_duration",
+            "value_behavior": "scalar",
+            "values": [
+                -0.12
+            ]
+        }
+    ]
+}

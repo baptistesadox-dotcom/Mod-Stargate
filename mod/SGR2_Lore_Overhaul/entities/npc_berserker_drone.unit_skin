@@ -1,0 +1,298 @@
+{
+  "version": 0,
+  "skin_stages": [
+    {
+      "is_main_view_icon_visible_camera_distance": 28000,
+      "min_camera_distance": 27,
+      "gui": {
+        "hud_icon": "npc_berserker_drone_hud_icon",
+        "hud_monochrome_icon": "npc_berserker_drone_main_view_icon",
+        "tooltip_picture": "npc_berserker_drone_tooltip_picture",
+        "hud_picture": "npc_berserker_drone_hud_picture",
+        "name": "npc_berserker_drone_name",
+        "description": "npc_berserker_drone_description"
+      },
+      "unit_mesh": {
+        "mesh": "npc_berserker_drone",
+        "shader": "ship",
+        "is_shadow_blocker": true
+      },
+      "main_view_icon": {
+        "group": "ship",
+        "icon": "npc_berserker_drone_main_view_icon",
+        "selected_icon": "npc_berserker_drone_main_view_icon_selected",
+        "sub_selected_icon": "npc_berserker_drone_main_view_icon_sub_selected"
+      },
+      "effects": {
+        "exhaust_effects": {
+          "particle_effects": [
+            {
+              "particle_effect": "exhaustsmall"
+            }
+          ],
+          "trail_effects": [
+            {
+              "trail_effect": "fighterpsicombat"
+            }
+          ]
+        },
+        "effect_alias_bindings": [
+          {
+            "alias_name": "wraith_strikecraft_dart_plasma_muzzle",
+            "alias_binding": {
+              "particle_effect": "advent_laser_bolt_pd_muzzle",
+              "sounds": [
+                "sgr893_weapon_wraith_plasma_light_muzzle",
+                "sgr893_weapon_wraith_plasma_light_muzzle_alt1"
+              ]
+            }
+          },
+          {
+            "alias_name": "wraith_strikecraft_dart_plasma_travel",
+            "alias_binding": {
+              "particle_effect": "wraith_plasma_bolt_pd"
+            }
+          },
+          {
+            "alias_name": "wraith_strikecraft_dart_plasma_hit_hull",
+            "alias_binding": {
+              "particle_effect": "advent_laser_bolt_impact_pd",
+              "sounds": [
+                "weapon_impact_energy_pointdefense_hithull",
+                "weapon_impact_energy_pointdefense_hithull_01",
+                "weapon_impact_energy_pointdefense_hithull_02"
+              ]
+            }
+          },
+          {
+            "alias_name": "wraith_strikecraft_dart_plasma_hit_shield",
+            "alias_binding": {
+              "particle_effect": "advent_laser_bolt_impact_pd",
+              "sounds": [
+                "weapon_impact_generic_pointdefense_hitshields",
+                "weapon_impact_generic_pointdefense_hitshields_01",
+                "weapon_impact_generic_pointdefense_hitshields_02",
+                "weapon_impact_generic_pointdefense_hitshields_03"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_medium_muzzle",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_medium_muzzle",
+              "sounds": [
+                "Weapon_Goauld_Plasma_Heavy_Muzzle",
+                "Weapon_Goauld_Plasma_Heavy_Muzzle_alt1",
+                "Weapon_Goauld_Plasma_Heavy_Muzzle_alt2"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_medium_travel",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_medium"
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_medium_hit_hull",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_medium_impact",
+              "sounds": [
+                "weapon_impact_energy_medium_hithull",
+                "weapon_impact_energy_medium_hithull_01",
+                "weapon_impact_energy_medium_hithull_02"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_medium_hit_shield",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_medium_impact",
+              "sounds": [
+                "weapon_impact_generic_medium_hitshields",
+                "weapon_impact_generic_medium_hitshields_01",
+                "weapon_impact_generic_medium_hitshields_02",
+                "weapon_impact_generic_medium_hitshields_03"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_planet_bombing_muzzle",
+            "alias_binding": {
+              "particle_effect": "goauld_planet_bombing_muzzle",
+              "sounds": [
+                "Weapon_Goauld_Plasma_HeavyBomb_Muzzle"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_planet_bombing_travel",
+            "alias_binding": {
+              "particle_effect": "goauld_planet_bombing"
+            }
+          },
+          {
+            "alias_name": "goauld_planet_bombing_hit_hull",
+            "alias_binding": {
+              "particle_effect": "nuke",
+              "sounds": [
+                "weapon_impact_tech_planetbomb"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_planet_bombing_hit_shield",
+            "alias_binding": {
+              "particle_effect": "nuke",
+              "sounds": [
+                "weapon_impact_tech_planetbomb"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_heavy_muzzle",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_heavy_muzzle",
+              "sounds": [
+                "Weapon_Goauld_Plasma_Heavy_Muzzle",
+                "Weapon_Goauld_Plasma_Heavy_Muzzle_alt1",
+                "Weapon_Goauld_Plasma_Heavy_Muzzle_alt2"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_heavy_travel",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_heavy"
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_heavy_hit_hull",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_heavy_impact",
+              "sounds": [
+                "weapon_impact_energy_medium_hithull",
+                "weapon_impact_energy_medium_hithull_01",
+                "weapon_impact_energy_medium_hithull_02"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_heavy_hit_shield",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_heavy_impact",
+              "sounds": [
+                "weapon_impact_generic_medium_hitshields",
+                "weapon_impact_generic_medium_hitshields_01",
+                "weapon_impact_generic_medium_hitshields_02",
+                "weapon_impact_generic_medium_hitshields_03"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_pd_muzzle",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_pd_muzzle",
+              "sounds": [
+                "Weapon_Goauld_Plasma_Staff_Muzzle",
+                "Weapon_Goauld_Plasma_Staff_Muzzle_alt1",
+                "Weapon_Goauld_Plasma_Staff_Muzzle_alt2"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_pd_travel",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_pd"
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_pd_hit_hull",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_pd_impact",
+              "sounds": [
+                "weapon_impact_energy_medium_hithull",
+                "weapon_impact_energy_medium_hithull_01",
+                "weapon_impact_energy_medium_hithull_02"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_pd_hit_shield",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_pd_impact",
+              "sounds": [
+                "weapon_impact_generic_medium_hitshields",
+                "weapon_impact_generic_medium_hitshields_01",
+                "weapon_impact_generic_medium_hitshields_02",
+                "weapon_impact_generic_medium_hitshields_03"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_capital_carrier_blockade_on_planet",
+            "alias_binding": {
+              "particle_effect": "pirate_pillage_military_status_effects"
+            }
+          },
+          {
+            "alias_name": "goauld_capital_carrier_pharoahs_shield_active",
+            "alias_binding": {
+              "particle_effect": "advent_greater_temple_of_pur_on_large"
+            }
+          },
+          {
+            "alias_name": "goauld_capital_carrier_wings_of_doom_on_target_small",
+            "alias_binding": {
+              "particle_effect": "battle_meditation_on_small"
+            }
+          },
+          {
+            "alias_name": "goauld_capital_carrier_wings_of_doom_on_target_medium",
+            "alias_binding": {
+              "particle_effect": "battle_meditation_on_medium"
+            }
+          },
+          {
+            "alias_name": "goauld_capital_carrier_wings_of_doom_on_target_large",
+            "alias_binding": {
+              "particle_effect": "battle_meditation_on_large"
+            }
+          }
+        ]
+      },
+      "sounds": {
+        "move_sounds": {
+          "engine": "engine_phasestrikecraft"
+        },
+        "dialogue": {
+          "selected": {
+            "neutral": [
+              "vasari_interceptor_strikecraft_selected_neutral_0",
+              "vasari_interceptor_strikecraft_selected_neutral_1",
+              "vasari_interceptor_strikecraft_selected_neutral_2"
+            ],
+            "scared": [
+              "vasari_interceptor_strikecraft_selected_scared_0",
+              "vasari_interceptor_strikecraft_selected_scared_1",
+              "vasari_interceptor_strikecraft_selected_scared_2"
+            ]
+          },
+          "order_issued": {
+            "neutral": [
+              "vasari_interceptor_strikecraft_order_issued_neutral_0",
+              "vasari_interceptor_strikecraft_order_issued_neutral_1",
+              "vasari_interceptor_strikecraft_order_issued_neutral_2"
+            ],
+            "scared": [
+              "vasari_interceptor_strikecraft_order_issued_scared_0",
+              "vasari_interceptor_strikecraft_order_issued_scared_1",
+              "vasari_interceptor_strikecraft_order_issued_scared_2"
+            ]
+          }
+        }
+      },
+      "death_sequence_group": "vasari_strikecraft0"
+    }
+  ]
+}

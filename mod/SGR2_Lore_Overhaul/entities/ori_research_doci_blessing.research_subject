@@ -1,0 +1,51 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 4,
+    "field": "civilian_policy",
+    "field_coord": [
+        8,
+        0
+    ],
+    "research_time": 570,
+    "price": {
+        "credits": 2650,
+        "metal": 420,
+        "crystal": 820
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "ultimate",
+            "count": 1
+        }
+    ],
+    "prerequisites": [
+        [
+            "ori_research_inquisition_tithes"
+        ]
+    ],
+    "planet_modifiers": [
+        {
+            "modifier_type": "culture_rate",
+            "value_behavior": "scalar",
+            "value": 0.85
+        },
+        {
+            "modifier_type": "enemy_population_assimilation_rate",
+            "value_behavior": "scalar",
+            "value": 0.6
+        }
+    ],
+    "empire_modifiers": [
+        {
+            "modifier_type": "max_influence_points",
+            "value_behavior": "additive",
+            "value": 2
+        }
+    ],
+    "name": "ori_research_doci_blessing_name",
+    "name_uppercase": "ori_research_doci_blessing_name_uppercase",
+    "description": "ori_research_doci_blessing_description",
+    "hud_icon": "sgr_sgf_ori_research_doci_blessing_hud_icon",
+    "tooltip_picture": "sgr_sgf_ori_research_doci_blessing_tooltip_picture"
+}

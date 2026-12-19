@@ -1,0 +1,32 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "preserve_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": false,
+  "active_duration": "sgr86_recovery_time",
+  "gui": {
+    "hud_icon": "asurans_replicator_spider_hud_icon",
+    "name": "sgr86_protected",
+    "visibility_scope": "positive",
+    "is_visible_within_unit_tooltip": true,
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "single_line",
+            "label_text": "sgr86_safe"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.duration",
+            "value_id": "sgr86_recovery_time",
+            "value_suffix": "seconds"
+          }
+        ]
+      }
+    ]
+  }
+}

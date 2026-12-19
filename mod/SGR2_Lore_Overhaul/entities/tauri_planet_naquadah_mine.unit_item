@@ -1,0 +1,46 @@
+{
+    "version": 0,
+    "item_type": "planet_component",
+    "hud_icon": "tauri_orbital_extractor_hud_icon",
+    "tooltip_icon": "tauri_orbital_extractor_hud_icon",
+    "tooltip_picture": "tauri_orbital_extractor_tooltip_picture",
+    "name": "tauri_planet_naquadah_mine_name",
+    "description": "tauri_planet_naquadah_mine_description",
+    "build_time": 44,
+    "price": {
+        "credits": 560,
+        "metal": 160,
+        "crystal": 110
+    },
+    "max_count_on_unit": 1,
+    "build_group_id": "economy",
+    "planet_type_groups": [
+        {
+            "planet_types": [
+                "terran",
+                "city",
+                "ferrous",
+                "volcanic",
+                "volcanic_moon",
+                "barren",
+                "asteroid",
+                "desert",
+                "irradiated"
+            ],
+            "build_prerequisites": [
+                [
+                    "tauri_research_orbital_extraction"
+                ]
+            ]
+        }
+    ],
+    "planet_modifiers": [
+        {
+            "modifier_type": "mining_track_metal_income_rate",
+            "value_behavior": "scalar",
+            "values": [
+                0.35
+            ]
+        }
+    ]
+}

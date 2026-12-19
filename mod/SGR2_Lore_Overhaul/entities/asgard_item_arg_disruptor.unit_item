@@ -1,0 +1,38 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "trader_support_capital_ship_emp_charge_ability_hud_icon",
+    "tooltip_icon": "trader_support_capital_ship_emp_charge_ability_hud_icon",
+    "tooltip_picture": "asgard_capital_oneill_tooltip_picture",
+    "name": "asgard_item_arg_disruptor_name",
+    "description": "asgard_item_arg_disruptor_description",
+    "build_time": 42,
+    "price": {
+        "credits": 1450,
+        "metal": 260,
+        "crystal": 480
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "utility",
+            "count": 1
+        },
+        {
+            "exotic_type": "offense",
+            "count": 1
+        }
+    ],
+    "required_unit_tags": [
+        "capital_ship",
+        "mem_supercapital",
+        "titan"
+    ],
+    "build_prerequisites": [
+        [
+            "asgard_research_arg_disruptor"
+        ]
+    ],
+    "max_count_on_unit": 1,
+    "build_group_id": "offense",
+    "ability": "sgr_ability_arg_disruptor"
+}

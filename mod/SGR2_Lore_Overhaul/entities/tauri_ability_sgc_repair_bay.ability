@@ -1,0 +1,51 @@
+{
+    "version": 0,
+    "action_data_source": "asgard_capital_odin_repair_field",
+    "level_source": "internal_level",
+    "min_required_unit_levels": [
+        0,
+        2,
+        4,
+        6,
+        8
+    ],
+    "passive_actions": {
+        "persistant_buff": "asgard_capital_odin_repair_field_on_self"
+    },
+    "gui": {
+        "hud_icon": "vasari_carrier_capital_ship_repair_cloud_ability_hud_icon",
+        "tooltip_picture": "vasari_carrier_capital_ship_repair_cloud_ability_tooltip_picture",
+        "name": "tauri_ability_sgc_repair_bay_name",
+        "description": "tauri_ability_sgc_repair_bay_description",
+        "targeting": {
+            "targeting_type": "radius",
+            "values": {
+                "radius": "repair_field_range"
+            }
+        },
+        "tooltip_line_groups": [
+            {
+                "header_text": "tooltip.aura_tooltip_lines_sub_header_label",
+                "lines": [
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.radius",
+                        "value_id": "repair_field_range"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.hull_and_armor_restore_rate",
+                        "value_id": "repair_field_rate",
+                        "value_float_format": "one_decimal_place",
+                        "value_color": "positive",
+                        "value_suffix": "per_second"
+                    },
+                    {
+                        "rendering_type": "buff_unit_modifier",
+                        "unit_modifier_id": "antimatter_restore_rate_modifier"
+                    }
+                ]
+            }
+        ]
+    }
+}

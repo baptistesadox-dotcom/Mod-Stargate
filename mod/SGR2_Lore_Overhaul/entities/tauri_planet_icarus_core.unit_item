@@ -1,0 +1,89 @@
+{
+    "version": 0,
+    "item_type": "planet_component",
+    "hud_icon": "tauri_orbital_factory_exotic_hud_icon",
+    "tooltip_icon": "tauri_orbital_factory_exotic_hud_icon",
+    "tooltip_picture": "tauri_orbital_factory_exotic_tooltip_picture",
+    "name": "tauri_planet_icarus_core_name",
+    "description": "tauri_planet_icarus_core_description",
+    "build_time": 85,
+    "price": {
+        "credits": 2150,
+        "metal": 480,
+        "crystal": 660
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "ultimate",
+            "count": 1
+        },
+        {
+            "exotic_type": "economic",
+            "count": 1
+        }
+    ],
+    "max_count_on_unit": 1,
+    "build_group_id": "economy",
+    "planet_type_groups": [
+        {
+            "planet_types": [
+                "asteroid",
+                "ice_asteroid",
+                "hive_asteroid",
+                "barren",
+                "city",
+                "crystalline",
+                "desert",
+                "ferrous",
+                "gas_giant",
+                "ice",
+                "irradiated",
+                "magnetic",
+                "moon",
+                "ice_moon",
+                "volcanic_moon",
+                "oceanic",
+                "swamp",
+                "terran",
+                "volcanic"
+            ],
+            "build_prerequisites": [
+                [
+                    "tauri_research_icarus_base"
+                ]
+            ]
+        }
+    ],
+    "planet_modifiers": [
+        {
+            "modifier_type": "commerce_track_credit_income_rate",
+            "value_behavior": "scalar",
+            "values": [
+                0.3
+            ]
+        },
+        {
+            "modifier_type": "mining_track_metal_income_rate",
+            "value_behavior": "scalar",
+            "values": [
+                0.3
+            ]
+        },
+        {
+            "modifier_type": "mining_track_crystal_income_rate",
+            "value_behavior": "scalar",
+            "values": [
+                0.3
+            ]
+        }
+    ],
+    "player_modifiers": {
+        "empire_modifiers": [
+            {
+                "modifier_type": "max_supply",
+                "value_behavior": "additive",
+                "value": 75
+            }
+        ]
+    }
+}

@@ -1,0 +1,33 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "wraith_item_queen_hud_icon",
+    "tooltip_icon": "wraith_item_queen_hud_icon",
+    "tooltip_picture": "wraith_item_queen_tooltip_picture",
+    "name": "wraith_item_queen_telepathic_link_name",
+    "description": "wraith_item_queen_telepathic_link_description",
+    "build_time": 50,
+    "price": {
+        "credits": 1850,
+        "metal": 300,
+        "crystal": 480
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "utility",
+            "count": 2
+        }
+    ],
+    "required_unit_tags": [
+        "capital_ship",
+        "titan"
+    ],
+    "build_prerequisites": [
+        [
+            "wraith_research_queen_telepathic_network"
+        ]
+    ],
+    "max_count_on_unit": 1,
+    "build_group_id": "utility",
+    "ability": "wraith_item_queen_telepathic_link"
+}

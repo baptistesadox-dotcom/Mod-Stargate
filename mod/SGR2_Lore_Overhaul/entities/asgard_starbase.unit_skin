@@ -1,0 +1,367 @@
+{
+    "version": 0,
+    "name": {
+        "group": "starbase"
+    },
+    "skin_stages": [
+        {
+            "is_main_view_icon_visible_camera_distance": 400000,
+            "min_camera_distance": 5000,
+            "gui": {
+                "hud_icon": "asgard_starbase_hud_icon",
+                "hud_monochrome_icon": "asgard_starbase_main_view_icon",
+                "hud_picture": "asgard_starbase_hud_picture",
+                "tooltip_picture": "asgard_starbase_tooltip_picture",
+                "name": "asgard_starbase_name",
+                "description": "asgard_starbase_description"
+            },
+            "unit_mesh": {
+                "mesh": "asgard_starbase",
+                "shader": "ship",
+                "is_shadow_blocker": true
+            },
+            "child_mesh_alias_bindings": {
+                "map": [
+                    {
+                        "mesh_alias_name": "asgard_turret_starbase_laser_mount",
+                        "mesh_definition": {
+                            "mesh": "asgard_turret_starbase_laser_mount",
+                            "shader": "ship",
+                            "is_shadow_blocker": true
+                        }
+                    },
+                    {
+                        "mesh_alias_name": "asgard_turret_starbase_laser_barrel",
+                        "mesh_definition": {
+                            "mesh": "asgard_turret_starbase_laser_barrel",
+                            "shader": "ship",
+                            "is_shadow_blocker": true
+                        }
+                    },
+                    {
+                        "mesh_alias_name": "asgard_turret_starbase_ion_barrel",
+                        "mesh_definition": {
+                            "mesh": "asgard_turret_starbase_ion_barrel",
+                            "shader": "ship",
+                            "is_shadow_blocker": true
+                        }
+                    },
+                    {
+                        "mesh_alias_name": "asgard_starbase_ion",
+                        "mesh_definition": {
+                            "mesh": "asgard_starbase_ion",
+                            "shader": "ship",
+                            "is_shadow_blocker": true
+                        }
+                    }
+                ]
+            },
+            "main_view_icon": {
+                "group": "starbase",
+                "icon": "asgard_starbase_main_view_icon",
+                "selected_icon": "asgard_starbase_main_view_icon_selected",
+                "sub_selected_icon": "asgard_starbase_main_view_icon_sub_selected"
+            },
+            "effects": {
+                "damage_effects": {
+                    "max_damage_effect_count": 30,
+                    "damage_effects": [
+                        {
+                            "max_count": 5,
+                            "weight": 2,
+                            "hull_percentage_threshold": 0.5,
+                            "particle_effect": "advent_vapor_pushed_out_damage"
+                        },
+                        {
+                            "max_count": 5,
+                            "weight": 2,
+                            "hull_percentage_threshold": 0.5,
+                            "particle_effect": "advent_damage_plasma_sparks"
+                        },
+                        {
+                            "max_count": 2,
+                            "weight": 2,
+                            "hull_percentage_threshold": 0.45,
+                            "particle_effect": "advent_damage_smoke_1"
+                        },
+                        {
+                            "max_count": 2,
+                            "weight": 3,
+                            "hull_percentage_threshold": 0.45,
+                            "particle_effect": "advent_damage_smoke_2"
+                        },
+                        {
+                            "max_count": 2,
+                            "weight": 3,
+                            "hull_percentage_threshold": 0.45,
+                            "particle_effect": "advent_damage_smoke_3"
+                        },
+                        {
+                            "max_count": 3,
+                            "weight": 3,
+                            "hull_percentage_threshold": 0.42,
+                            "particle_effect": "advent_vapor_damage"
+                        },
+                        {
+                            "max_count": 2,
+                            "weight": 4,
+                            "hull_percentage_threshold": 0.4,
+                            "particle_effect": "damage_electricity",
+                            "sound": "ambient_loop_electrical_damage"
+                        },
+                        {
+                            "max_count": 2,
+                            "weight": 4,
+                            "hull_percentage_threshold": 0.4,
+                            "particle_effect": "damage_electricity_2",
+                            "sound": "ambient_loop_electrical_damage_01"
+                        },
+                        {
+                            "max_count": 7,
+                            "weight": 4,
+                            "hull_percentage_threshold": 0.38,
+                            "particle_effect": "advent_embers"
+                        },
+                        {
+                            "max_count": 7,
+                            "weight": 6,
+                            "hull_percentage_threshold": 0.35,
+                            "particle_effect": "advent_damage_fire",
+                            "sound": "ambient_loop_firedamage"
+                        },
+                        {
+                            "max_count": 2,
+                            "weight": 2,
+                            "hull_percentage_threshold": 0.3,
+                            "particle_effect": "advent_damage_fire_pillar",
+                            "sound": "ambient_loop_firepillar_damage"
+                        }
+                    ]
+                },
+                "shield_effect": "asgard_starbase_shield",
+                "effect_alias_bindings": [
+                    {
+                        "alias_name": "asgard_ion_heavy_muzzle",
+                        "alias_binding": {
+                            "particle_effect": "advent_plasma_bolt_muzzle",
+                            "sounds": [
+                                "weapon_psicapitallaserheavy_muzzle",
+                                "weapon_psicapitallaserheavy_muzzle_alt1"
+                            ]
+                        }
+                    },
+                    {
+                        "alias_name": "asgard_ion_heavy_travel",
+                        "alias_binding": {
+                            "particle_effect": "asgard_ionbolt_large"
+                        }
+                    },
+                    {
+                        "alias_name": "asgard_ion_heavy_hit_hull",
+                        "alias_binding": {
+                            "particle_effect": "asgard_ionbolt_large_impact",
+                            "sounds": [
+                                "weapon_impact_energy_medium_hithull",
+                                "weapon_impact_energy_medium_hithull_01",
+                                "weapon_impact_energy_medium_hithull_02"
+                            ]
+                        }
+                    },
+                    {
+                        "alias_name": "asgard_ion_heavy_hit_shield",
+                        "alias_binding": {
+                            "particle_effect": "asgard_ionbolt_large_impact",
+                            "sounds": [
+                                "weapon_impact_generic_medium_hitshields",
+                                "weapon_impact_generic_medium_hitshields_01",
+                                "weapon_impact_generic_medium_hitshields_02",
+                                "weapon_impact_generic_medium_hitshields_03"
+                            ]
+                        }
+                    },
+                    {
+                        "alias_name": "asgard_laser_heavy_muzzle",
+                        "alias_binding": {
+                            "particle_effect": "asgard_laser_large_muzzle",
+                            "sounds": [
+                                "weapon_muzzle_psi_energy_pd",
+                                "weapon_muzzle_psi_energy_pd_01",
+                                "weapon_muzzle_psi_energy_pd_02",
+                                "weapon_muzzle_psi_energy_pd_03"
+                            ]
+                        }
+                    },
+                    {
+                        "alias_name": "asgard_laser_heavy_travel",
+                        "alias_binding": {
+                            "particle_effect": "asgard_laser_large"
+                        }
+                    },
+                    {
+                        "alias_name": "asgard_laser_heavy_hit_hull",
+                        "alias_binding": {
+                            "particle_effect": "asgard_laser_large_impact",
+                            "sounds": [
+                                "weapon_impact_energy_medium_hithull",
+                                "weapon_impact_energy_medium_hithull_01",
+                                "weapon_impact_energy_medium_hithull_02"
+                            ]
+                        }
+                    },
+                    {
+                        "alias_name": "asgard_laser_heavy_hit_shield",
+                        "alias_binding": {
+                            "particle_effect": "asgard_laser_large_impact",
+                            "sounds": [
+                                "weapon_impact_generic_medium_hitshields",
+                                "weapon_impact_generic_medium_hitshields_01",
+                                "weapon_impact_generic_medium_hitshields_02",
+                                "weapon_impact_generic_medium_hitshields_03"
+                            ]
+                        }
+                    },
+                    {
+                        "alias_name": "asgard_pulse_pd_muzzle",
+                        "alias_binding": {
+                            "particle_effect": "asgard_pulse_pd_muzzle",
+                            "sounds": [
+                                "weapon_muzzle_phase_light_wavecannon",
+                                "weapon_muzzle_phase_light_wavecannon_01"
+                            ]
+                        }
+                    },
+                    {
+                        "alias_name": "asgard_pulse_pd_travel",
+                        "alias_binding": {
+                            "particle_effect": "asgard_pulse_pd"
+                        }
+                    },
+                    {
+                        "alias_name": "asgard_pulse_pd_hit_hull",
+                        "alias_binding": {
+                            "particle_effect": "asgard_pulse_pd_impact",
+                            "sounds": [
+                                "weapon_impact_physical_light_hithull",
+                                "weapon_impact_physical_light_hithull_01",
+                                "weapon_impact_physical_light_hithull_02",
+                                "weapon_impact_physical_light_hithull_03",
+                                "weapon_impact_physical_light_hithull_04"
+                            ]
+                        }
+                    },
+                    {
+                        "alias_name": "asgard_pulse_pd_hit_shield",
+                        "alias_binding": {
+                            "particle_effect": "asgard_pulse_pd_impact",
+                            "sounds": [
+                                "weapon_impact_generic_light_hitshields",
+                                "weapon_impact_generic_light_hitshields_01",
+                                "weapon_impact_generic_light_hitshields_02",
+                                "weapon_impact_generic_light_hitshields_03"
+                            ]
+                        }
+                    },
+                    {
+                        "alias_name": "asgard_strikecraft_beam",
+                        "alias_binding": {
+                            "beam": "asgard_deconstruction_beam_small",
+                            "sounds": [
+                                "sgr893_weapon_asgard_beam_heavy_travel"
+                            ]
+                        }
+                    }
+                ]
+            },
+            "sounds": {
+                "dialogue": {
+                    "spawned": {
+                        "neutral": [
+                            "asgard_aegir_starbase_spawn1"
+                        ]
+                    },
+                    "selected": {
+                        "neutral": [
+                            "sgr893_asgard_aegir_starbaseselect1"
+                        ],
+                        "scared": [
+                            "sgr893_asgard_aegir_starbaseselect1"
+                        ]
+                    },
+                    "order_issued": {
+                        "neutral": [
+                            "sgr893_asgard_aegir_order1"
+                        ],
+                        "scared": [
+                            "sgr893_asgard_aegir_order1"
+                        ]
+                    },
+                    "attack_order_issued": {
+                        "neutral": [
+                            "sgr893_asgard_aegir_attack1"
+                        ],
+                        "scared": [
+                            "sgr893_asgard_aegir_attack1"
+                        ],
+                        "smug": [
+                            "sgr893_asgard_aegir_attack1"
+                        ]
+                    },
+                    "shields_down": {
+                        "neutral": [
+                            "asgard_aegir_starbase_shieldsdown"
+                        ],
+                        "scared": [
+                            "asgard_aegir_starbase_shieldsdown"
+                        ]
+                    },
+                    "armor_down": {
+                        "scared": [
+                            "asgard_aegir_starbase_hullbreached"
+                        ]
+                    },
+                    "became_crippled": {
+                        "neutral": [
+                            "asgard_aegir_starbase_crippled"
+                        ],
+                        "scared": [
+                            "asgard_aegir_starbase_crippled"
+                        ]
+                    },
+                    "destroyed": {
+                        "neutral": [
+                            "asgard_aegir_starbase_destroyed"
+                        ],
+                        "scared": [
+                            "asgard_aegir_starbase_destroyed"
+                        ]
+                    },
+                    "ship_component_finished_building": {
+                        "neutral": [
+                            "asgard_aegir_starbase_upgradescompleted"
+                        ],
+                        "scared": [
+                            "asgard_aegir_starbase_upgradescompleted"
+                        ]
+                    },
+                    "ability_cooldown_is_not_completed": {
+                        "neutral": [
+                            "asgard_aegir_starbase_notpossible"
+                        ],
+                        "scared": [
+                            "asgard_aegir_starbase_notpossible"
+                        ]
+                    },
+                    "insufficient_antimatter": {
+                        "neutral": [
+                            "asgard_aegir_starbase_notpossible"
+                        ],
+                        "scared": [
+                            "asgard_aegir_starbase_notpossible"
+                        ]
+                    }
+                }
+            },
+            "death_sequence_group": "advent_starbase1"
+        }
+    ]
+}

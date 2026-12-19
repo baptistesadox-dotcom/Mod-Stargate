@@ -1,0 +1,64 @@
+{
+    "version": 0,
+    "item_type": "planet_component",
+    "hud_icon": "asurans_orbital_lab_military_hud_icon",
+    "tooltip_icon": "asurans_orbital_lab_military_hud_icon",
+    "tooltip_picture": "asurans_orbital_lab_civilian_tooltip_picture",
+    "name": "asurans_planet_quantum_cluster_name",
+    "description": "asurans_planet_quantum_cluster_description",
+    "build_time": 65,
+    "price": {
+        "credits": 1100,
+        "metal": 240,
+        "crystal": 380
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "utility",
+            "count": 1
+        }
+    ],
+    "max_count_on_unit": 1,
+    "build_group_id": "utility",
+    "planet_type_groups": [
+        {
+            "planet_types": [
+                "irradiated",
+                "magnetic",
+                "crystalline",
+                "terran",
+                "city"
+            ],
+            "build_prerequisites": [
+                [
+                    "asurans_research_quantum_research_1"
+                ]
+            ]
+        }
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "military_research_points",
+            "value_behavior": "additive",
+            "values": [
+                2
+            ]
+        },
+        {
+            "modifier_type": "civilian_research_points",
+            "value_behavior": "additive",
+            "values": [
+                2
+            ]
+        }
+    ],
+    "player_modifiers": {
+        "empire_modifiers": [
+            {
+                "modifier_type": "civilian_research_rate",
+                "value_behavior": "scalar",
+                "value": 0.08
+            }
+        ]
+    }
+}

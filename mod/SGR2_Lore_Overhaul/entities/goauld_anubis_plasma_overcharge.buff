@@ -1,0 +1,73 @@
+{
+    "version": 0,
+    "stacking_limit": {
+        "stacking_limit": "fixed_one",
+        "stacking_limit_met_behavior": "preserve_existing_buff"
+    },
+    "stacking_ownership_type": "for_all_players",
+    "restart_other_stacked_buffs_when_started": true,
+    "trigger_event_actions": [
+        {
+            "trigger_event_type": "on_unit_damaged_by_current_spawner",
+            "action_group": {
+                "constraint": {
+                    "constraint_type": "composite_and",
+                    "constraints": [
+                        {
+                            "constraint_type": "damage_has_damage_source",
+                            "damage_source": "weapon"
+                        },
+                        {
+                            "constraint_type": "damage_has_weapon_tag",
+                            "weapon_tag": "plasma"
+                        },
+                        {
+                            "constraint_type": "unit_passes_unit_constraint",
+                            "unit": {
+                                "unit_type": "trigger_event_destination"
+                            },
+                            "unit_constraint": {
+                                "constraint_type": "has_shields"
+                            }
+                        }
+                    ]
+                },
+                "actions": [
+                    {
+                        "action_type": "use_unit_operators_on_single_unit",
+                        "destination_unit": {
+                            "unit_type": "trigger_event_destination"
+                        },
+                        "operators": [
+                            {
+                                "operator_type": "apply_damage",
+                                "damage_source": "weapon",
+                                "damage_affect_type": "shields_only",
+                                "damage_value": "anubis_plasma_shield_shred_value",
+                                "penetration_value": "uniforms_damage_event_penetration_value"
+                            }
+                        ]
+                    }
+                ]
+            }
+        }
+    ],
+    "gui": {
+        "hud_icon": "goauld_research_upgrade_plasma_damage_2_hud_icon",
+        "name": "goauld_anubis_plasma_overcharge_buff_name",
+        "is_visible_within_unit_tooltip": true,
+        "visibility_scope": "positive",
+        "tooltip_line_groups": [
+            {
+                "lines": [
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "sgr.tooltip.ability.additional_damage_to_shields",
+                        "value_id": "anubis_plasma_shield_shred_value",
+                        "value_float_format": "percentage_one_decimal_place"
+                    }
+                ]
+            }
+        ]
+    }
+}

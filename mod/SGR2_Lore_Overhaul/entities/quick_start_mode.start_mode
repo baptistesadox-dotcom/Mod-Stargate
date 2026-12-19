@@ -1,0 +1,824 @@
+{
+    "version": 0,
+    "name": "quick",
+    "display_name": "start_mode.quick.name",
+    "description": "start_mode.quick.description",
+    "faction_configurations": [
+        {
+            "player_definition_id": "sgr_ancients",
+            "starting_assets": {
+                "credits": 10000,
+                "metal": 2250,
+                "crystal": 1600
+            },
+            "starting_exotics": [
+                {
+                    "exotic_type": "offense",
+                    "count": 1
+                },
+                {
+                    "exotic_type": "defense",
+                    "count": 1
+                },
+                {
+                    "exotic_type": "utility",
+                    "count": 1
+                },
+                {
+                    "exotic_type": "economic",
+                    "count": 1
+                }
+            ],
+            "free_starting_capital_ship": false,
+            "home_planet": {
+                "starting_units_in_gravity_well": {},
+                "starting_units_in_hyperspace": {
+                    "required_units": [
+                        {
+                            "unit": "ancients_capital_colony",
+                            "options": {
+                                "is_temporary_ruler_ship": true,
+                                "forced_leveled_up_ability": "ancients_capital_colonize",
+                                "items": [
+                                    "ancients_item_repair_robot"
+                                ]
+                            }
+                        },
+                        {
+                            "unit": "ancients_frigate_light",
+                            "count": [
+                                4,
+                                4
+                            ]
+                        },
+                        {
+                            "unit": "ancients_frigate_constructor",
+                            "count": [
+                                1,
+                                1
+                            ]
+                        },
+                        {
+                            "unit": "ancients_frigate_scout",
+                            "count": [
+                                3,
+                                3
+                            ]
+                        }
+                    ]
+                },
+                "starting_units_in_hyperspace_duration": 6,
+                "home_planet_starting_population": [
+                    240,
+                    240
+                ]
+            },
+            "starting_research": {
+                "starting_civilian_tier": 1,
+                "starting_military_tier": 1,
+                "starting_research_subjects": [
+                    "ancients_research_max_supply_0",
+                    "ancients_research_planet_unlock_swamp",
+                    "ancients_research_planet_unlock_ice",
+                    "ancients_research_planet_unlock_volcanic"
+                ]
+            },
+            "starting_player_inventory_items": [],
+            "additional_starting_planets": {
+                "count": 0,
+                "allowed_planet_types": [],
+                "max_jumps": 0,
+                "include_star_phase_lanes": false,
+                "include_wormhole_phase_lanes": false
+            }
+        },
+        {
+            "player_definition_id": "sgr_asgard",
+            "starting_assets": {
+                "credits": 10000,
+                "metal": 2250,
+                "crystal": 1600
+            },
+            "starting_exotics": [
+                {
+                    "exotic_type": "offense",
+                    "count": 2
+                },
+                {
+                    "exotic_type": "defense",
+                    "count": 2
+                },
+                {
+                    "exotic_type": "utility",
+                    "count": 2
+                },
+                {
+                    "exotic_type": "economic",
+                    "count": 2
+                }
+            ],
+            "free_starting_capital_ship": false,
+            "home_planet": {
+                "starting_units_in_gravity_well": {
+                    "required_units": [
+                        {
+                            "unit": "asgard_orbital_lab_civilian",
+                            "count": [
+                                1,
+                                1
+                            ]
+                        },
+                        {
+                            "unit": "asgard_orbital_lab_military",
+                            "count": [
+                                1,
+                                1
+                            ]
+                        }
+                    ]
+                },
+                "starting_units_in_formations": [
+                    {
+                        "required_units": [
+                            {
+                                "unit": "asgard_orbital_factory_capital",
+                                "count": [
+                                    1,
+                                    1
+                                ]
+                            },
+                            {
+                                "unit": "asgard_orbital_factory_frigate",
+                                "count": [
+                                    1,
+                                    1
+                                ]
+                            },
+                            {
+                                "unit": "asgard_capital_odin",
+                                "count": [
+                                    1,
+                                    1
+                                ]
+                            },
+                            {
+                                "unit": "asgard_frigate_light",
+                                "count": [
+                                    6,
+                                    6
+                                ]
+                            },
+                            {
+                                "unit": "asgard_corvette_scout",
+                                "count": [
+                                    3,
+                                    3
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "home_planet_track_levels": {
+                    "logistics": 2,
+                    "defense": 1,
+                    "commerce": 3,
+                    "mining": 2,
+                    "research": 1,
+                    "focus": 0,
+                    "corruption": 0,
+                    "industry": 0,
+                    "influence": 0,
+                    "culture": 0,
+                    "population": 0,
+                    "surveying": 0
+                },
+                "starting_units_in_hyperspace": {},
+                "home_planet_starting_population": [
+                    350,
+                    350
+                ]
+            },
+            "starting_research": {
+                "starting_civilian_tier": 1,
+                "starting_military_tier": 1,
+                "starting_research_subjects": [
+                    "asgard_research_max_supply_0",
+                    "asgard_research_unlock_planet_desert",
+                    "asgard_research_unlock_planet_ice",
+                    "asgard_research_upgrade_planet_surveying_track"
+                ]
+            },
+            "starting_player_inventory_items": [],
+            "additional_starting_planets": {
+                "count": 0,
+                "allowed_planet_types": [],
+                "max_jumps": 0,
+                "include_star_phase_lanes": false,
+                "include_wormhole_phase_lanes": false
+            }
+        },
+        {
+            "player_definition_id": "sgr_goauld",
+            "starting_assets": {
+                "credits": 10000,
+                "metal": 2250,
+                "crystal": 1600
+            },
+            "starting_exotics": [
+                {
+                    "exotic_type": "offense",
+                    "count": 1
+                },
+                {
+                    "exotic_type": "defense",
+                    "count": 1
+                },
+                {
+                    "exotic_type": "utility",
+                    "count": 1
+                },
+                {
+                    "exotic_type": "economic",
+                    "count": 1
+                }
+            ],
+            "home_planet": {
+                "starting_units_in_gravity_well": {
+                    "required_units": [
+                        {
+                            "unit": "goauld_orbital_lab_civilian",
+                            "count": [
+                                1,
+                                1
+                            ]
+                        },
+                        {
+                            "unit": "goauld_orbital_lab_military",
+                            "count": [
+                                1,
+                                1
+                            ]
+                        }
+                    ]
+                },
+                "starting_units_in_formations": [
+                    {
+                        "required_units": [
+                            {
+                                "unit": "goauld_orbital_factory_frigate",
+                                "count": [
+                                    1,
+                                    1
+                                ]
+                            },
+                            {
+                                "unit": "goauld_orbital_factory_capital",
+                                "count": [
+                                    1,
+                                    1
+                                ]
+                            },
+                            {
+                                "unit": "goauld_orbital_repair_station",
+                                "count": [
+                                    1,
+                                    1
+                                ]
+                            },
+                            {
+                                "unit": "goauld_corvette_teltak",
+                                "count": [
+                                    6,
+                                    6
+                                ]
+                            },
+                            {
+                                "unit": "goauld_cruiser_colony",
+                                "count": [
+                                    1,
+                                    1
+                                ]
+                            },
+                            {
+                                "unit": "goauld_corvette_scout",
+                                "count": [
+                                    3,
+                                    3
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "home_planet_track_levels": {
+                    "logistics": 3,
+                    "defense": 3,
+                    "commerce": 4,
+                    "mining": 2,
+                    "research": 1,
+                    "focus": 0,
+                    "corruption": 0,
+                    "industry": 0,
+                    "influence": 0,
+                    "culture": 0,
+                    "population": 0,
+                    "surveying": 0
+                },
+                "starting_units_in_hyperspace": {},
+                "home_planet_starting_population": [
+                    500,
+                    500
+                ]
+            },
+            "starting_research": {
+                "starting_civilian_tier": 1,
+                "starting_military_tier": 1,
+                "starting_research_subjects": [
+                    "goauld_research_max_supply_0",
+                    "goauld_research_planet_unlock_ice",
+                    "goauld_research_planet_unlock_swamp",
+                    "goauld_research_planet_unlock_desert"
+                ]
+            },
+            "starting_player_inventory_items": [],
+            "additional_starting_planets": {
+                "count": 0,
+                "allowed_planet_types": [],
+                "max_jumps": 0,
+                "include_star_phase_lanes": false,
+                "include_wormhole_phase_lanes": false
+            }
+        },
+        {
+            "player_definition_id": "sgr_wraith",
+            "starting_assets": {
+                "credits": 10000,
+                "metal": 2250,
+                "crystal": 1600
+            },
+            "starting_exotics": [
+                {
+                    "exotic_type": "offense",
+                    "count": 1
+                },
+                {
+                    "exotic_type": "defense",
+                    "count": 1
+                },
+                {
+                    "exotic_type": "utility",
+                    "count": 1
+                },
+                {
+                    "exotic_type": "economic",
+                    "count": 1
+                }
+            ],
+            "free_starting_capital_ship": false,
+            "home_planet": {
+                "starting_units_in_gravity_well": {},
+                "starting_units_in_formations": [
+                    {
+                        "required_units": [
+                            {
+                                "unit": "wraith_orbital_factory_capital",
+                                "count": [
+                                    1,
+                                    1
+                                ]
+                            },
+                            {
+                                "unit": "wraith_orbital_factory_frigate",
+                                "count": [
+                                    1,
+                                    1
+                                ]
+                            },
+                            {
+                                "unit": "wraith_orbital_repair",
+                                "count": [
+                                    1,
+                                    1
+                                ]
+                            },
+                            {
+                                "unit": "wraith_capital_hiveship",
+                                "count": [
+                                    1,
+                                    1
+                                ],
+                                "options": {
+                                    "forced_leveled_up_ability": "wraith_capital_hiveship_colonize",
+                                    "items": [
+                                        "wraith_item_mobile_lab_civilian",
+                                        "wraith_item_mobile_lab_military"
+                                    ]
+                                }
+                            },
+                            {
+                                "unit": "wraith_frigate_light",
+                                "count": [
+                                    5,
+                                    5
+                                ]
+                            },
+                            {
+                                "unit": "wraith_corvette_scout",
+                                "count": [
+                                    2,
+                                    2
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "home_planet_track_levels": {
+                    "logistics": 0,
+                    "defense": 1,
+                    "commerce": 0,
+                    "mining": 2,
+                    "research": 1,
+                    "focus": 0,
+                    "corruption": 0,
+                    "industry": 0,
+                    "influence": 0,
+                    "culture": 0,
+                    "population": 0,
+                    "surveying": 0
+                },
+                "starting_units_in_hyperspace": {},
+                "home_planet_starting_population": [
+                    150,
+                    150
+                ]
+            },
+            "starting_research": {
+                "starting_civilian_tier": 1,
+                "starting_military_tier": 1,
+                "starting_research_subjects": [
+                    "wraith_research_starting_space_faring_race",
+                    "wraith_research_max_supply_0",
+                    "wraith_research_unlock_planet_ice",
+                    "wraith_research_unlock_planet_volcanic"
+                ]
+            },
+            "starting_player_inventory_items": [],
+            "additional_starting_planets": {
+                "count": 0,
+                "allowed_planet_types": [],
+                "max_jumps": 0,
+                "include_star_phase_lanes": false,
+                "include_wormhole_phase_lanes": false
+            }
+        },
+        {
+            "player_definition_id": "sgr_goauld_baal",
+            "starting_assets": {
+                "credits": 10000,
+                "metal": 2250,
+                "crystal": 1600
+            },
+            "starting_exotics": [
+                {
+                    "exotic_type": "offense",
+                    "count": 1
+                },
+                {
+                    "exotic_type": "defense",
+                    "count": 1
+                },
+                {
+                    "exotic_type": "utility",
+                    "count": 1
+                },
+                {
+                    "exotic_type": "economic",
+                    "count": 1
+                }
+            ],
+            "home_planet": {
+                "starting_units_in_gravity_well": {
+                    "required_units": [
+                        {
+                            "unit": "goauld_orbital_lab_civilian",
+                            "count": [
+                                1,
+                                1
+                            ]
+                        },
+                        {
+                            "unit": "goauld_orbital_lab_military",
+                            "count": [
+                                1,
+                                1
+                            ]
+                        }
+                    ]
+                },
+                "starting_units_in_formations": [
+                    {
+                        "required_units": [
+                            {
+                                "unit": "goauld_orbital_factory_frigate",
+                                "count": [
+                                    1,
+                                    1
+                                ]
+                            },
+                            {
+                                "unit": "goauld_orbital_factory_capital",
+                                "count": [
+                                    1,
+                                    1
+                                ]
+                            },
+                            {
+                                "unit": "goauld_orbital_repair_station",
+                                "count": [
+                                    1,
+                                    1
+                                ]
+                            },
+                            {
+                                "unit": "goauld_corvette_teltak",
+                                "count": [
+                                    6,
+                                    6
+                                ]
+                            },
+                            {
+                                "unit": "goauld_cruiser_colony",
+                                "count": [
+                                    1,
+                                    1
+                                ]
+                            },
+                            {
+                                "unit": "goauld_corvette_scout",
+                                "count": [
+                                    3,
+                                    3
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "home_planet_track_levels": {
+                    "logistics": 3,
+                    "defense": 3,
+                    "commerce": 4,
+                    "mining": 2,
+                    "research": 1,
+                    "focus": 0,
+                    "corruption": 0,
+                    "industry": 0,
+                    "influence": 0,
+                    "culture": 0,
+                    "population": 0,
+                    "surveying": 0
+                },
+                "starting_units_in_hyperspace": {},
+                "home_planet_starting_population": [
+                    500,
+                    500
+                ]
+            },
+            "starting_research": {
+                "starting_civilian_tier": 1,
+                "starting_military_tier": 1,
+                "starting_research_subjects": [
+                    "goauld_research_max_supply_0",
+                    "goauld_research_planet_unlock_ice",
+                    "goauld_research_planet_unlock_swamp",
+                    "goauld_research_planet_unlock_desert"
+                ]
+            },
+            "starting_player_inventory_items": [],
+            "additional_starting_planets": {
+                "count": 0,
+                "allowed_planet_types": [],
+                "max_jumps": 0,
+                "include_star_phase_lanes": false,
+                "include_wormhole_phase_lanes": false
+            }
+        },
+        {
+            "player_definition_id": "sgr_tauri",
+            "starting_assets": {
+                "credits": 10000,
+                "metal": 2250,
+                "crystal": 1600
+            },
+            "starting_exotics": [
+                {
+                    "exotic_type": "offense",
+                    "count": 1
+                },
+                {
+                    "exotic_type": "defense",
+                    "count": 1
+                },
+                {
+                    "exotic_type": "utility",
+                    "count": 1
+                },
+                {
+                    "exotic_type": "economic",
+                    "count": 1
+                }
+            ],
+            "free_starting_capital_ship": false,
+            "home_planet": {
+                "starting_units_in_gravity_well": {},
+                "starting_units_in_formations": [
+                    {
+                        "required_units": [
+                            {
+                                "unit": "tauri_orbital_factory_capital",
+                                "count": [
+                                    1,
+                                    1
+                                ]
+                            },
+                            {
+                                "unit": "tauri_orbital_factory_frigate",
+                                "count": [
+                                    1,
+                                    1
+                                ]
+                            },
+                            {
+                                "unit": "tauri_x303_prometheus",
+                                "count": [
+                                    1,
+                                    1
+                                ]
+                            },
+                            {
+                                "unit": "tauri_scout",
+                                "count": [
+                                    2,
+                                    2
+                                ]
+                            }
+                        ]
+                    }
+                ],
+                "starting_units_in_hyperspace": {},
+                "home_planet_starting_population": [
+                    240,
+                    240
+                ]
+            },
+            "starting_research": {
+                "starting_civilian_tier": 1,
+                "starting_military_tier": 1,
+                "starting_research_subjects": [
+                    "asgard_research_max_supply_0",
+                    "asgard_research_unlock_planet_desert",
+                    "asgard_research_unlock_planet_ice",
+                    "asgard_research_upgrade_planet_surveying_track"
+                ]
+            },
+            "starting_player_inventory_items": [],
+            "additional_starting_planets": {
+                "count": 0,
+                "allowed_planet_types": [],
+                "max_jumps": 0,
+                "include_star_phase_lanes": false,
+                "include_wormhole_phase_lanes": false
+            }
+        },
+        {
+            "player_definition_id": "sgr_asurans",
+            "starting_assets": {
+                "credits": 10000,
+                "metal": 2250,
+                "crystal": 1600
+            },
+            "starting_exotics": [
+                {
+                    "exotic_type": "offense",
+                    "count": 1
+                },
+                {
+                    "exotic_type": "defense",
+                    "count": 1
+                },
+                {
+                    "exotic_type": "utility",
+                    "count": 1
+                },
+                {
+                    "exotic_type": "economic",
+                    "count": 1
+                }
+            ],
+            "free_starting_capital_ship": false,
+            "home_planet": {
+                "starting_units_in_gravity_well": {},
+                "starting_units_in_hyperspace": {
+                    "required_units": [
+                        {
+                            "unit": "asurans_capital_colony",
+                            "options": {
+                                "is_temporary_ruler_ship": true,
+                                "forced_leveled_up_ability": "ancients_capital_colonize"
+                            }
+                        }
+                    ]
+                },
+                "starting_units_in_hyperspace_duration": 6,
+                "home_planet_starting_population": [
+                    240,
+                    240
+                ]
+            },
+            "starting_research": {
+                "starting_civilian_tier": 1,
+                "starting_military_tier": 1,
+                "starting_research_subjects": [
+                    "ancients_research_max_supply_0",
+                    "ancients_research_planet_unlock_swamp",
+                    "ancients_research_planet_unlock_ice",
+                    "ancients_research_planet_unlock_volcanic"
+                ]
+            },
+            "starting_player_inventory_items": [],
+            "additional_starting_planets": {
+                "count": 0,
+                "allowed_planet_types": [],
+                "max_jumps": 0,
+                "include_star_phase_lanes": false,
+                "include_wormhole_phase_lanes": false
+            }
+        },
+        {
+            "player_definition_id": "sgr_ori",
+            "starting_assets": {
+                "credits": 10000,
+                "metal": 2250,
+                "crystal": 1600
+            },
+            "starting_exotics": [
+                {
+                    "exotic_type": "offense",
+                    "count": 1
+                },
+                {
+                    "exotic_type": "defense",
+                    "count": 1
+                },
+                {
+                    "exotic_type": "utility",
+                    "count": 1
+                },
+                {
+                    "exotic_type": "economic",
+                    "count": 1
+                }
+            ],
+            "free_starting_capital_ship": false,
+            "home_planet": {
+                "starting_units_in_gravity_well": {},
+                "starting_units_in_hyperspace": {
+                    "required_units": [
+                        {
+                            "unit": "ori_prior_ship",
+                            "options": {
+                                "is_temporary_ruler_ship": true,
+                                "forced_leveled_up_ability": "ancients_capital_colonize"
+                            }
+                        },
+                        {
+                            "unit": "ori_scout",
+                            "options": {}
+                        }
+                    ]
+                },
+                "starting_units_in_hyperspace_duration": 6,
+                "home_planet_starting_population": [
+                    240,
+                    240
+                ]
+            },
+            "starting_research": {
+                "starting_civilian_tier": 1,
+                "starting_military_tier": 1,
+                "starting_research_subjects": [
+                    "ancients_research_max_supply_0",
+                    "ancients_research_planet_unlock_swamp",
+                    "ancients_research_planet_unlock_ice",
+                    "ancients_research_planet_unlock_volcanic"
+                ]
+            },
+            "starting_player_inventory_items": [],
+            "additional_starting_planets": {
+                "count": 0,
+                "allowed_planet_types": [],
+                "max_jumps": 0,
+                "include_star_phase_lanes": false,
+                "include_wormhole_phase_lanes": false
+            }
+        }
+    ]
+}

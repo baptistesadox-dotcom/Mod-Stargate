@@ -1,0 +1,811 @@
+{
+    "version": 0,
+    "spatial": {
+        "radius": 304.928619,
+        "box": {
+            "center": [
+                0,
+                -9.553751,
+                3.49675
+            ],
+            "extents": [
+                194.223785,
+                39.257912,
+                299.490356
+            ]
+        },
+        "collision_rank": 1
+    },
+    "physics": {
+        "can_move_linear": true,
+        "max_linear_speed": 800,
+        "time_to_max_linear_speed": 6,
+        "arrival_tolerance_spatial_radius_scalar": 0.25,
+        "death_linear_speed_range": [
+            0.75,
+            1.25
+        ],
+        "can_move_angular": true,
+        "max_angular_speed": 19.5,
+        "time_to_max_angular_speed": 15,
+        "max_bank_angle": 15,
+        "death_angular_speed_range": [
+            2,
+            4
+        ],
+        "linear_acceleration_angle": 75,
+        "can_strafe_linear": true,
+        "strafe_max_linear_speed": 262.5,
+        "time_to_strafe_max_linear_speed": 15,
+        "strafe_max_linear_distance_spatial_radius_scalar": 5,
+        "strafe_start_angle": 0,
+        "strafe_stop_angle": 180,
+        "strafe_speed_start_angle": 10,
+        "strafe_max_start_turning_angle": 170
+    },
+    "hyperspace": {
+        "speed": 265000,
+        "speed_between_stars": 1150000,
+        "charge_time": 6.5,
+        "charge_time_variance": 1,
+        "min_charge_angle": 10,
+        "max_charge_angle": 45
+    },
+    "move": {
+        "follow_distance": 1250.57019
+    },
+    "attack": {
+        "attack_pattern": {
+            "type": "stop_and_fire"
+        }
+    },
+    "ai": {
+        "attack_target_type_groups": [
+            "light_flak",
+            "lrm_flak"
+        ],
+        "attack_target_type_groups_to_ignore": [
+            "torpedo_strikecraft_corvette"
+        ],
+        "attack_target_type_groups_matching_weapon": "ancients_destiny_pulse_large",
+        "auto_follow_target_priority": 5,
+        "pursuit": {
+            "min_distance_to_target": 5000
+        }
+    },
+    "ai_attack_target": {
+        "attack_priority": 50,
+        "is_always_a_threat": true,
+        "attack_target_type": "flak"
+    },
+    "player_ai": {
+        "attack_ship_weight_scalar": 0.25,
+        "max_empire_owned_count_percentage": 0.1,
+        "max_count_to_fleet_supply_ratio": 650
+    },
+    "user_interface": {
+        "pip_type": "cruiser",
+        "can_ever_be_selected": true,
+        "selection_priority": 300,
+        "has_sub_selection_grouping": true,
+        "selection_group_unit_type": "combat_ship",
+        "can_move": true,
+        "can_rotate": true,
+        "can_attack": true,
+        "can_show_distance_to_plane_line": true
+    },
+    "weapons": {
+        "weapons": [
+            {
+                "weapon": "ancients_destiny_pulse_large",
+                "mesh_point": "child.ancients_turret_destiny_pulse_large_mount_0",
+                "weapon_position": [
+                    -103.556908,
+                    -0.370633,
+                    -251.655518
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0.129542,
+                    -0.991574,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -15,
+                    "max_angle": 215
+                },
+                "pitch_arc": {
+                    "min_angle": -22,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "ancients_destiny_pulse_large",
+                "mesh_point": "child.ancients_turret_destiny_pulse_large_mount_1",
+                "weapon_position": [
+                    103.556999,
+                    -0.370633,
+                    -251.655518
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    -0.12954,
+                    -0.991574,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -215,
+                    "max_angle": 15
+                },
+                "pitch_arc": {
+                    "min_angle": -22,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "ancients_destiny_pulse_small",
+                "mesh_point": "child.ancients_turret_destiny_pulse_small_mount_0",
+                "weapon_position": [
+                    -8.304037,
+                    9.318569,
+                    -37.939293
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -135,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -32,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "ancients_destiny_pulse_small",
+                "mesh_point": "child.ancients_turret_destiny_pulse_small_mount_1",
+                "weapon_position": [
+                    8.30404,
+                    9.318569,
+                    -37.939301
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 135
+                },
+                "pitch_arc": {
+                    "min_angle": -32,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "ancients_destiny_pulse_small",
+                "mesh_point": "child.ancients_turret_destiny_pulse_small_mount_2",
+                "weapon_position": [
+                    -14.950377,
+                    13.257933,
+                    -166.562378
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -110,
+                    "max_angle": 5
+                },
+                "pitch_arc": {
+                    "min_angle": -32,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "ancients_destiny_pulse_small",
+                "mesh_point": "child.ancients_turret_destiny_pulse_small_mount_3",
+                "weapon_position": [
+                    14.9504,
+                    13.257933,
+                    -166.562378
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -5,
+                    "max_angle": 110
+                },
+                "pitch_arc": {
+                    "min_angle": -32,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "ancients_destiny_pulse_small",
+                "mesh_point": "child.ancients_turret_destiny_pulse_small_mount_4",
+                "weapon_position": [
+                    -54.504822,
+                    17.90218,
+                    -209.431183
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -130,
+                    "max_angle": 50
+                },
+                "pitch_arc": {
+                    "min_angle": -32,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "ancients_destiny_pulse_small",
+                "mesh_point": "child.ancients_turret_destiny_pulse_small_mount_5",
+                "weapon_position": [
+                    54.504799,
+                    17.90218,
+                    -209.431
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -50,
+                    "max_angle": 130
+                },
+                "pitch_arc": {
+                    "min_angle": -32,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "ancients_destiny_pulse_small",
+                "mesh_point": "child.ancients_turret_destiny_pulse_small_mount_6",
+                "weapon_position": [
+                    -106.95417,
+                    16.33205,
+                    -264.021423
+                ],
+                "forward": [
+                    0,
+                    0,
+                    -1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -65,
+                    "max_angle": 225
+                },
+                "pitch_arc": {
+                    "min_angle": -32,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "ancients_destiny_pulse_small",
+                "mesh_point": "child.ancients_turret_destiny_pulse_small_mount_7",
+                "weapon_position": [
+                    106.954002,
+                    16.33205,
+                    -264.021423
+                ],
+                "forward": [
+                    0,
+                    0,
+                    -1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -225,
+                    "max_angle": 65
+                },
+                "pitch_arc": {
+                    "min_angle": -32,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "ancients_destiny_pulse_small",
+                "mesh_point": "child.ancients_turret_destiny_pulse_small_mount_8",
+                "weapon_position": [
+                    -147.880615,
+                    5.713359,
+                    -233.691422
+                ],
+                "forward": [
+                    0,
+                    0,
+                    -1
+                ],
+                "up": [
+                    -0.241447,
+                    0.970414,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -35,
+                    "max_angle": 250
+                },
+                "pitch_arc": {
+                    "min_angle": -32,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "ancients_destiny_pulse_small",
+                "mesh_point": "child.ancients_turret_destiny_pulse_small_mount_9",
+                "weapon_position": [
+                    147.880997,
+                    5.713359,
+                    -233.691422
+                ],
+                "forward": [
+                    0,
+                    0,
+                    -1
+                ],
+                "up": [
+                    0.241448,
+                    0.970414,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -250,
+                    "max_angle": 35
+                },
+                "pitch_arc": {
+                    "min_angle": -32,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "ancients_destiny_pulse_small",
+                "mesh_point": "child.ancients_turret_destiny_pulse_small_mount_10",
+                "weapon_position": [
+                    -30.086107,
+                    3.771417,
+                    -77.177658
+                ],
+                "forward": [
+                    0.118541,
+                    -0.05003,
+                    0.991688
+                ],
+                "up": [
+                    -0.913648,
+                    0.385606,
+                    0.128666
+                ],
+                "yaw_arc": {
+                    "min_angle": -170,
+                    "max_angle": 170
+                },
+                "pitch_arc": {
+                    "min_angle": -32,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "ancients_destiny_pulse_small",
+                "mesh_point": "child.ancients_turret_destiny_pulse_small_mount_11",
+                "weapon_position": [
+                    30.0861,
+                    3.771417,
+                    -77.177658
+                ],
+                "forward": [
+                    -0.118541,
+                    -0.05003,
+                    0.991688
+                ],
+                "up": [
+                    0.913648,
+                    0.385606,
+                    0.128666
+                ],
+                "yaw_arc": {
+                    "min_angle": -170,
+                    "max_angle": 170
+                },
+                "pitch_arc": {
+                    "min_angle": -32,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "ancients_destiny_pulse_small",
+                "mesh_point": "child.ancients_turret_destiny_pulse_small_mount_12",
+                "weapon_position": [
+                    -47.228279,
+                    3.96746,
+                    -173.600861
+                ],
+                "forward": [
+                    0.202135,
+                    -0.070551,
+                    0.976813
+                ],
+                "up": [
+                    -0.922252,
+                    0.321892,
+                    0.214094
+                ],
+                "yaw_arc": {
+                    "min_angle": -160,
+                    "max_angle": 145
+                },
+                "pitch_arc": {
+                    "min_angle": -32,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "ancients_destiny_pulse_small",
+                "mesh_point": "child.ancients_turret_destiny_pulse_small_mount_13",
+                "weapon_position": [
+                    47.228298,
+                    3.96746,
+                    -173.600861
+                ],
+                "forward": [
+                    -0.202135,
+                    -0.070551,
+                    0.976813
+                ],
+                "up": [
+                    0.922252,
+                    0.321892,
+                    0.214094
+                ],
+                "yaw_arc": {
+                    "min_angle": -145,
+                    "max_angle": 160
+                },
+                "pitch_arc": {
+                    "min_angle": -32,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "ancients_destiny_pulse_small",
+                "mesh_point": "child.ancients_turret_destiny_pulse_small_mount_14",
+                "weapon_position": [
+                    -15.812781,
+                    -27.478523,
+                    -95.103607
+                ],
+                "forward": [
+                    -0.010966,
+                    -0.018744,
+                    0.999764
+                ],
+                "up": [
+                    -0.504833,
+                    -0.862944,
+                    -0.021716
+                ],
+                "yaw_arc": {
+                    "min_angle": -160,
+                    "max_angle": 135
+                },
+                "pitch_arc": {
+                    "min_angle": -32,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "ancients_destiny_pulse_small",
+                "mesh_point": "child.ancients_turret_destiny_pulse_small_mount_15",
+                "weapon_position": [
+                    15.8128,
+                    -27.478523,
+                    -95.103607
+                ],
+                "forward": [
+                    0.010965,
+                    -0.018744,
+                    0.999764
+                ],
+                "up": [
+                    0.50483,
+                    -0.862945,
+                    -0.021716
+                ],
+                "yaw_arc": {
+                    "min_angle": -135,
+                    "max_angle": 160
+                },
+                "pitch_arc": {
+                    "min_angle": -32,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "ancients_destiny_pulse_small",
+                "mesh_point": "child.ancients_turret_destiny_pulse_small_mount_16",
+                "weapon_position": [
+                    -24.772757,
+                    -25.306217,
+                    -266.646851
+                ],
+                "forward": [
+                    -0.000407,
+                    -0.002232,
+                    -0.999997
+                ],
+                "up": [
+                    -0.179508,
+                    -0.983754,
+                    0.002268
+                ],
+                "yaw_arc": {
+                    "min_angle": -160,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -32,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "ancients_destiny_pulse_small",
+                "mesh_point": "child.ancients_turret_destiny_pulse_small_mount_17",
+                "weapon_position": [
+                    24.7728,
+                    -25.306217,
+                    -266.646851
+                ],
+                "forward": [
+                    0.000408,
+                    -0.002232,
+                    -0.999997
+                ],
+                "up": [
+                    0.179506,
+                    -0.983754,
+                    0.002269
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 160
+                },
+                "pitch_arc": {
+                    "min_angle": -32,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "ancients_destiny_pulse_small",
+                "mesh_point": "child.ancients_turret_destiny_pulse_small_mount_18",
+                "weapon_position": [
+                    -27.027691,
+                    25.411976,
+                    -237.4711
+                ],
+                "forward": [
+                    0.561505,
+                    -0.013793,
+                    0.827358
+                ],
+                "up": [
+                    -0.414222,
+                    0.860881,
+                    0.295473
+                ],
+                "yaw_arc": {
+                    "min_angle": 0,
+                    "max_angle": 160
+                },
+                "pitch_arc": {
+                    "min_angle": -32,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "ancients_destiny_pulse_small",
+                "mesh_point": "child.ancients_turret_destiny_pulse_small_mount_19",
+                "weapon_position": [
+                    27.0277,
+                    25.411976,
+                    -237.4711
+                ],
+                "forward": [
+                    -0.561505,
+                    -0.013794,
+                    0.827358
+                ],
+                "up": [
+                    0.414222,
+                    0.860881,
+                    0.295473
+                ],
+                "yaw_arc": {
+                    "min_angle": -160,
+                    "max_angle": 0
+                },
+                "pitch_arc": {
+                    "min_angle": -32,
+                    "max_angle": 2
+                }
+            }
+        ],
+        "max_range_weapon_index": 1
+    },
+    "formation": {
+        "leader_priority": 1,
+        "offsets_per_formation_type": {
+            "ships_and_structures": {
+                "rank": 2,
+                "group": 0
+            }
+        }
+    },
+    "spawn_debris": {
+        "spawn_debris_time": 3,
+        "generic_group_name": "trader",
+        "generic_counts": {
+            "small_debris": [
+                7,
+                8
+            ],
+            "large_debris": [
+                1,
+                2
+            ]
+        }
+    },
+    "health": {
+        "release_time_after_death": 60,
+        "can_collide_duration_after_death": 3.95,
+        "durability": 500,
+        "can_ever_be_resurrected": true,
+        "levels": [
+            {
+                "max_hull_points": 3270,
+                "hull_point_restore_rate": 3,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 0,
+                "hull_crippled_percentage": 1,
+                "max_armor_points": 1635,
+                "armor_point_restore_rate": 3,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 0,
+                "armor_strength": 80,
+                "max_shield_points": 3815,
+                "shield_point_restore_rate": 6,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 0,
+                "shield_burst_restore": {
+                    "cooldown_duration": 45,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 200,
+                "hull_point_restore_scalar_after_damage_taken": 1,
+                "armor_point_restore_scalar_after_damage_taken": 1,
+                "shield_point_restore_scalar_after_damage_taken": 1
+            }
+        ]
+    },
+    "corruption": {
+        "max_corruption": 1800,
+        "corruption_decay_rate": 15,
+        "corruption_decay_delay_duration_after_gain": 60,
+        "corruption_thresholds": [
+            0.1,
+            0.5,
+            0.9
+        ],
+        "positive_corruption_buffs": [
+            "ancients_corruption_ship_penalty_mild",
+            "ancients_corruption_ship_penalty_moderate",
+            "ancients_corruption_ship_penalty_extreme"
+        ]
+    },
+    "build": {
+        "build_time": 58,
+        "price": {
+            "credits": 1185,
+            "metal": 315,
+            "crystal": 275
+        },
+        "prerequisites": [
+            [
+                "ancients_research_unlock_ship_seedship"
+            ]
+        ],
+        "build_kind": "mem_utility",
+        "supply_cost": 28,
+        "build_group_id": "mem_utility"
+    },
+    "ship_component_shop": {},
+    "items": {
+        "levels": [
+            {
+                "max_ship_component_count": 2
+            }
+        ]
+    },
+    "target_filter_unit_type": "cruiser",
+    "tags": [
+        "cruiser",
+        "mem_utility"
+    ],
+    "abilities": [
+        {
+            "abilities": [
+                "ancients_orbital_factory_frigate_retrofit"
+            ]
+        }
+    ],
+    "ship_roles": [
+        "attack_ship"
+    ],
+    "skin_groups": [
+        {
+            "skins": [
+                "ancients_seedship"
+            ]
+        }
+    ],
+    "action_effect_size": "medium_unit",
+    "can_join_fleet": true
+}

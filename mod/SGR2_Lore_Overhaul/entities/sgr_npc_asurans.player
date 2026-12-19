@@ -1,0 +1,758 @@
+{
+  "version": 0,
+  "race": "sgr_ancients",
+  "fleet": "trader_fleet",
+  "fleet_name_group": "fleet",
+  "default_starting_assets": {
+    "credits": 9000,
+    "metal": 2250,
+    "crystal": 1500
+  },
+  "home_planet": {
+    "random_fixture_filling": "random_terran_home_planet",
+    "levels": [
+      {
+        "income_rates": {
+          "credits": 90,
+          "metal": 25,
+          "crystal": 20
+        },
+        "modifier_values": {
+          "max_civilian_structure_slots": {
+            "additive": 10
+          },
+          "max_military_structure_slots": {
+            "additive": 20
+          },
+          "max_health_points": {
+            "additive": 6000
+          }
+        }
+      }
+    ],
+    "starting_planet_components": [
+      "sgr_npc_asuran_empire_ai_cleanse_area",
+      "sgr_npc_asuran_planet_shield_from_titan"
+    ]
+  },
+  "starting_units_in_gravity_well": {
+    "required_units": [
+      {
+        "unit": "ancients_orbital_repair_platform",
+        "count": [
+          2,
+          3
+        ]
+      },
+      {
+        "unit": "ancients_orbital_drone_defense",
+        "count": [
+          3,
+          5
+        ]
+      },
+      {
+        "unit": "ancients_orbital_hangar_defense",
+        "count": [
+          1,
+          3
+        ]
+      },
+      {
+        "unit": "sgr_asuran_orbital_factory_frigate",
+        "count": [
+          2,
+          2
+        ]
+      },
+      {
+        "unit": "ancients_orbital_factory_titan",
+        "count": [
+          1,
+          1
+        ]
+      },
+      {
+        "unit": "ancients_orbital_factory_exotic",
+        "count": [
+          1,
+          2
+        ]
+      },
+      {
+        "unit": "ancients_orbital_spacegate",
+        "count": [
+          1,
+          1
+        ]
+      },
+      {
+        "unit": "asurans_replicator_station",
+        "count": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "starting_units_in_formations": [
+    {
+      "required_units": [
+        {
+          "unit": "ancients_frigate_light",
+          "count": [
+            2,
+            4
+          ]
+        },
+        {
+          "unit": "sgr_npc_asuran_aurora",
+          "count": [
+            10,
+            12
+          ]
+        },
+        {
+          "unit": "sgr_npc_asuran_battlecruiser",
+          "count": [
+            6,
+            8
+          ]
+        },
+        {
+          "unit": "sgr_npc_asuran_titan_atlantis",
+          "count": [
+            1,
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "buildable_strikecraft": [
+    "ancients_puddlejumper"
+  ],
+  "unit_limits": {
+    "global": [
+      {
+        "tag": "titan",
+        "unit_limit": 1
+      },
+      {
+        "tag": "mem_limited1",
+        "unit_limit": 4
+      }
+    ],
+    "star": [
+      {
+        "tag": "starbase",
+        "unit_limit": 4
+      }
+    ],
+    "planet": [
+      {
+        "tag": "starbase",
+        "unit_limit": 1
+      },
+      {
+        "tag": "mem_structure_limited",
+        "unit_limit": 1
+      }
+    ]
+  },
+  "buildable_units": [
+    "sgr_npc_asuran_aurora",
+    "sgr_npc_asuran_battlecruiser",
+    "sgr_npc_asuran_adamas",
+    "ancients_frigate_scout",
+    "sgr_npc_asuran_titan_atlantis",
+    "asurans_replicator_swarm",
+    "asurans_replicator_corvette",
+    "asurans_replicator_hatak",
+    "asurans_replicator_beliskner",
+    "asurans_replicator_battleship"
+  ],
+  "structure_builder": {
+    "ship": "ancients_frigate_constructor",
+    "special_operation_unit_kind": "structure_builder"
+  },
+  "structures": [
+    "sgr_asuran_orbital_factory_frigate",
+    "ancients_orbital_factory_titan",
+    "ancients_orbital_repair_platform",
+    "ancients_orbital_drone_defense",
+    "ancients_orbital_hangar_defense",
+    "ancients_orbital_spacegate",
+    "asurans_replicator_station"
+  ],
+  "buildable_exotics": [
+    {
+      "exotic_name": "defense",
+      "exotic_definition": {
+        "factory_build_time": 120,
+        "factory_build_price": {
+          "credits": 400,
+          "metal": 125,
+          "crystal": 125
+        }
+      }
+    },
+    {
+      "exotic_name": "economic",
+      "exotic_definition": {
+        "factory_build_time": 120,
+        "factory_build_price": {
+          "credits": 400,
+          "metal": 125,
+          "crystal": 125
+        }
+      }
+    },
+    {
+      "exotic_name": "offense",
+      "exotic_definition": {
+        "factory_build_time": 120,
+        "factory_build_price": {
+          "credits": 400,
+          "metal": 125,
+          "crystal": 125
+        }
+      }
+    },
+    {
+      "exotic_name": "utility",
+      "exotic_definition": {
+        "factory_build_time": 120,
+        "factory_build_price": {
+          "credits": 400,
+          "metal": 125,
+          "crystal": 125
+        }
+      }
+    },
+    {
+      "exotic_name": "ultimate",
+      "exotic_definition": {
+        "factory_build_time": 240,
+        "factory_build_price": {
+          "credits": 800,
+          "metal": 250,
+          "crystal": 250
+        }
+      }
+    }
+  ],
+  "planet_component_build_groups": [
+    {
+      "id": "economy",
+      "name": "planet_component_build_group_name_economy",
+      "column_count": 5
+    },
+    {
+      "id": "defense",
+      "name": "planet_component_build_group_name_defense",
+      "column_count": 4
+    },
+    {
+      "id": "utility",
+      "name": "planet_component_build_group_name_utility",
+      "column_count": 4
+    }
+  ],
+  "corruption_thresholds": [
+    0.5,
+    0.75,
+    0.9
+  ],
+  "negative_corruption_buffs": [
+    "ancients_corruption_ship_penalty_mild",
+    "ancients_corruption_ship_penalty_moderate",
+    "ancients_corruption_ship_penalty_extreme"
+  ],
+  "npc": {
+    "can_survey_planets": false,
+    "visuals": [
+      {
+        "name": "npc_player.sgr_npc_asurans.name",
+        "description": "npc_player.sgr_npc_asurans.description",
+        "portrait": "sgr_npc_asuran_0",
+        "icon": "sgr_npc_asurans",
+        "color_group": "sgr_npc_asurans",
+        "reputation_panel": "sgr_npc_panel_asuran"
+      }
+    ],
+    "sounds": {
+      "sounds": {
+        "use_ability_generic": "jiskun_npc_use_ability_generic_0",
+        "use_ability_raid_0": "jiskun_npc_use_ability_raid_0_0",
+        "use_ability_raid_1": "jiskun_npc_use_ability_raid_1_0",
+        "use_ability_purchase_item": "jiskun_npc_use_ability_purchase_item_0",
+        "reputation_level_increased": "jiskun_npc_reputation_level_increased_0",
+        "insufficient_influence_points": "jiskun_npc_insufficient_influence_points_0",
+        "auction_started": "jiskun_npc_auction_started_0",
+        "auction_won": "jiskun_npc_auction_won_0",
+        "auction_lost": "jiskun_npc_auction_lost_0",
+        "auction_ignored": "jiskun_npc_auction_ignored_0",
+        "attacking": "jiskun_npc_attacking_0"
+      }
+    },
+    "raid_arrival_taunt_chance": 0,
+    "raid_arrival_messages": [],
+    "max_concurrent_raids": 1,
+    "raid_types": [
+      {
+        "raid_type": "destroy_planet",
+        "awakening_cooldown": [
+          60,
+          120
+        ],
+        "standard_cooldown": [
+          300,
+          600
+        ],
+        "initial_delay_from_game_start": [
+          300,
+          600
+        ],
+        "max_jump_distance": 1,
+        "dormant_target_search_interval": 10,
+        "arrival_delay_duration": 30,
+        "composition_brackets": [
+          {
+            "value_threshold": [
+              0,
+              50
+            ],
+            "units": {
+              "required_units": [
+                {
+                  "unit": "sgr_npc_asuran_battlecruiser",
+                  "count": [
+                    1,
+                    1
+                  ]
+                }
+              ],
+              "random_units": [
+                {
+                  "unit": "sgr_npc_asuran_battlecruiser",
+                  "weight": 6
+                },
+                {
+                  "unit": "sgr87_aux_ancients_frigate_light",
+                  "weight": 4
+                },
+                {
+                  "unit": "sgr_npc_asuran_aurora",
+                  "weight": 3
+                },
+                {
+                  "unit": "sgr87_aux_ancients_frigate_destroyer",
+                  "weight": 1
+                },
+                {
+                  "unit": "sgr87_aux_asurans_replicator_corvette",
+                  "weight": 4
+                },
+                {
+                  "unit": "sgr87_aux_asurans_replicator_hatak",
+                  "weight": 3
+                },
+                {
+                  "unit": "sgr87_aux_asurans_replicator_beliskner",
+                  "weight": 2
+                }
+              ]
+            },
+            "supply_cap": 250,
+            "threat_level": "low"
+          },
+          {
+            "value_threshold": [
+              50,
+              100
+            ],
+            "units": {
+              "required_units": [
+                {
+                  "unit": "sgr_npc_asuran_aurora",
+                  "count": [
+                    1,
+                    1
+                  ]
+                },
+                {
+                  "unit": "sgr_npc_asuran_battlecruiser",
+                  "count": [
+                    1,
+                    1
+                  ]
+                }
+              ],
+              "random_units": [
+                {
+                  "unit": "sgr_npc_asuran_battlecruiser",
+                  "weight": 5
+                },
+                {
+                  "unit": "sgr87_aux_ancients_frigate_light",
+                  "weight": 3
+                },
+                {
+                  "unit": "sgr_npc_asuran_aurora",
+                  "weight": 6
+                },
+                {
+                  "unit": "sgr87_aux_ancients_frigate_destroyer",
+                  "weight": 1
+                },
+                {
+                  "unit": "sgr87_aux_asurans_replicator_corvette",
+                  "weight": 4
+                },
+                {
+                  "unit": "sgr87_aux_asurans_replicator_hatak",
+                  "weight": 3
+                },
+                {
+                  "unit": "sgr87_aux_asurans_replicator_beliskner",
+                  "weight": 2
+                }
+              ]
+            },
+            "supply_cap": 400,
+            "threat_level": "moderate"
+          },
+          {
+            "value_threshold": [
+              100,
+              200
+            ],
+            "units": {
+              "required_units": [
+                {
+                  "unit": "sgr_npc_asuran_aurora",
+                  "count": [
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "unit": "sgr_npc_asuran_battlecruiser",
+                  "count": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "random_units": [
+                {
+                  "unit": "sgr_npc_asuran_battlecruiser",
+                  "weight": 5
+                },
+                {
+                  "unit": "sgr87_aux_ancients_frigate_light",
+                  "weight": 3
+                },
+                {
+                  "unit": "sgr_npc_asuran_aurora",
+                  "weight": 6
+                },
+                {
+                  "unit": "sgr87_aux_ancients_frigate_destroyer",
+                  "weight": 1
+                },
+                {
+                  "unit": "sgr87_aux_asurans_replicator_corvette",
+                  "weight": 4
+                },
+                {
+                  "unit": "sgr87_aux_asurans_replicator_hatak",
+                  "weight": 3
+                },
+                {
+                  "unit": "sgr87_aux_asurans_replicator_beliskner",
+                  "weight": 2
+                }
+              ]
+            },
+            "supply_cap": 600,
+            "threat_level": "medium"
+          },
+          {
+            "value_threshold": [
+              200,
+              500
+            ],
+            "units": {
+              "required_units": [
+                {
+                  "unit": "sgr_npc_asuran_aurora",
+                  "count": [
+                    2,
+                    4
+                  ]
+                },
+                {
+                  "unit": "sgr_npc_asuran_battlecruiser",
+                  "count": [
+                    1,
+                    3
+                  ]
+                }
+              ],
+              "random_units": [
+                {
+                  "unit": "sgr_npc_asuran_battlecruiser",
+                  "weight": 5
+                },
+                {
+                  "unit": "sgr87_aux_ancients_frigate_light",
+                  "weight": 3
+                },
+                {
+                  "unit": "sgr_npc_asuran_aurora",
+                  "weight": 8
+                },
+                {
+                  "unit": "sgr87_aux_ancients_frigate_destroyer",
+                  "weight": 1
+                },
+                {
+                  "unit": "sgr_npc_asuran_adamas",
+                  "weight": 1
+                },
+                {
+                  "unit": "sgr87_aux_asurans_replicator_corvette",
+                  "weight": 4
+                },
+                {
+                  "unit": "sgr87_aux_asurans_replicator_hatak",
+                  "weight": 3
+                },
+                {
+                  "unit": "sgr87_aux_asurans_replicator_beliskner",
+                  "weight": 2
+                }
+              ]
+            },
+            "supply_cap": 1000,
+            "threat_level": "high"
+          },
+          {
+            "value_threshold": [
+              500,
+              10000
+            ],
+            "units": {
+              "required_units": [
+                {
+                  "unit": "sgr_npc_asuran_aurora",
+                  "count": [
+                    3,
+                    5
+                  ]
+                },
+                {
+                  "unit": "sgr_npc_asuran_battlecruiser",
+                  "count": [
+                    2,
+                    4
+                  ]
+                }
+              ],
+              "random_units": [
+                {
+                  "unit": "sgr_npc_asuran_battlecruiser",
+                  "weight": 5
+                },
+                {
+                  "unit": "sgr87_aux_ancients_frigate_light",
+                  "weight": 1
+                },
+                {
+                  "unit": "sgr_npc_asuran_aurora",
+                  "weight": 8
+                },
+                {
+                  "unit": "sgr87_aux_ancients_frigate_destroyer",
+                  "weight": 1
+                },
+                {
+                  "unit": "sgr_npc_asuran_adamas",
+                  "weight": 3
+                },
+                {
+                  "unit": "sgr87_aux_asurans_replicator_corvette",
+                  "weight": 4
+                },
+                {
+                  "unit": "sgr87_aux_asurans_replicator_hatak",
+                  "weight": 3
+                },
+                {
+                  "unit": "sgr87_aux_asurans_replicator_beliskner",
+                  "weight": 2
+                }
+              ]
+            },
+            "supply_cap": 1500,
+            "threat_level": "extreme"
+          }
+        ]
+      }
+    ],
+    "ai_params": {
+      "will_fleet_colonize": false,
+      "max_jumps_from_home_planet_for_fleets": 1,
+      "will_fleet_retreat": false,
+      "fleet_will_probably_defeat_ratio_range": [
+        0.9,
+        1.1
+      ],
+      "pick_another_buildable_attack_ship_type_interval_in_minutes": [
+        5,
+        15
+      ],
+      "desired_explore_ship_count": {
+        "type": "constant",
+        "value": 12
+      }
+    },
+    "max_fleet_supply": {
+      "roam": [
+        260,
+        480,
+        800,
+        1250
+      ],
+      "defend": [
+        2200,
+        2900,
+        3800,
+        4600
+      ]
+    },
+    "start_allied_to_playable_players": false,
+    "start_allied_to_other_npc_players": false,
+    "start_allied_to_militia_npc_players": false,
+    "simple_can_ever_be_colonized_planet_types": [
+      "asteroid",
+      "barren",
+      "city",
+      "crystalline",
+      "desert",
+      "ferrous",
+      "gas_giant",
+      "hive_asteroid",
+      "ice_asteroid",
+      "ice",
+      "ice_moon",
+      "magnetic",
+      "moon",
+      "oceanic",
+      "pirate_base",
+      "ship_graveyard",
+      "swamp",
+      "terran",
+      "volcanic_moon",
+      "volcanic"
+    ],
+    "simple_planet_level": 10,
+    "simple_planet_tracks": {
+      "defense": {
+        "max_military_structure_slots": 10,
+        "max_health_points": 4000,
+        "health_points_restore_rate": 2
+      },
+      "logistics": {
+        "max_planet_component_slots": 2,
+        "max_civilian_structure_slots": 5,
+        "structure_builder_count": 2
+      },
+      "commerce": {
+        "credits_income_rate": 2.5
+      },
+      "mining": {
+        "metal_income_rate": 1,
+        "crystal_income_rate": 0.5
+      },
+      "research": {},
+      "corruption": {},
+      "industry": {},
+      "influence": {},
+      "culture": {},
+      "population": {},
+      "surveying": {},
+      "focus": {}
+    },
+    "reputation": {
+      "reward_between_gravity_well_range": 30,
+      "rewards": [
+        {
+          "reward": "sgr_npc_asuran_share_intelligence",
+          "required_reputation_level": 0,
+          "influence_point_cost": 3,
+          "cooldown_duration": 1200
+        },
+        {
+          "reward": "sgr_npc_asuran_gate_satellite",
+          "required_reputation_level": 1,
+          "influence_point_cost": 5,
+          "cooldown_duration": 1500
+        },
+        {
+          "reward": "sgr_npc_asuran_base_code_command",
+          "required_reputation_level": 2,
+          "influence_point_cost": 10,
+          "cooldown_duration": 3000
+        },
+        {
+          "reward": "sgr_npc_asuran_cease_fire",
+          "required_reputation_level": 3,
+          "influence_point_cost": 9,
+          "cooldown_duration": 2700
+        }
+      ],
+      "levels": [
+        {
+          "influence_point_cost": 4,
+          "npc_modifiers": {}
+        },
+        {
+          "influence_point_cost": 6,
+          "npc_modifiers": {}
+        },
+        {
+          "influence_point_cost": 10,
+          "npc_modifiers": {}
+        },
+        {
+          "influence_point_cost": 15,
+          "npc_modifiers": {}
+        }
+      ]
+    }
+  },
+  "planet_elevators": {
+    "elevator_meshes": [
+      "space_elevator"
+    ],
+    "starting_elevator_count": 3,
+    "per_level_elevator_count": 0.4,
+    "explosion_effect": "trader_planet_elevator_explosion",
+    "explosion_sound": "explosion_frigateshipdeath",
+    "car_count_per_elevator_connection": 35,
+    "car_max_travel_time": 80,
+    "car_max_travel_time_offset": 20,
+    "car_tangent_offset_distance": 2,
+    "car_path_count": 250,
+    "car_path_min_t_delta": 0.4,
+    "cars_texture_animation": "planet_elevator_cars_trader",
+    "car_width": 40,
+    "car_height": 64,
+    "car_basic_constants": {
+      "emissive_factor": 0.1
+    }
+  }
+}

@@ -1,0 +1,550 @@
+{
+  "version": 0,
+  "skin_stages": [
+    {
+      "is_main_view_icon_visible_camera_distance": 50000,
+      "min_camera_distance": 328,
+      "gui": {
+        "hud_icon": "tauri_orbital_jump_inhibitor_hud_icon",
+        "hud_monochrome_icon": "tauri_orbital_jump_inhibitor_main_view_icon",
+        "hud_picture": "tauri_orbital_jump_inhibitor_hud_picture",
+        "tooltip_picture": "sgr_tauri_ars_sat_eaw_tooltip_picture",
+        "name": "tauri_orbital_jump_inhibitor_name",
+        "description": "tauri_orbital_jump_inhibitor_description"
+      },
+      "unit_mesh": {
+        "mesh": "sgr_tauri_ars_sat_eaw",
+        "shader": "ship",
+        "is_shadow_blocker": true
+      },
+      "main_view_icon": {
+        "group": "structure",
+        "icon": "tauri_orbital_jump_inhibitor_main_view_icon",
+        "selected_icon": "tauri_orbital_jump_inhibitor_main_view_icon_selected",
+        "sub_selected_icon": "tauri_orbital_jump_inhibitor_main_view_icon_sub_selected",
+        "has_rotation": false
+      },
+      "effects": {
+        "damage_effects": {
+          "max_damage_effect_count": 3,
+          "damage_effects": [
+            {
+              "max_count": 5,
+              "weight": 2,
+              "hull_percentage_threshold": 0.9,
+              "particle_effect": "jump_inhibitor_damage"
+            }
+          ]
+        },
+        "shield_effect": "sgr86_tauri_sgr_tauri_ars_sat_eaw_shield",
+        "effect_alias_bindings": [
+          {
+            "alias_name": "tauri_plasma_beam_muzzle",
+            "alias_binding": {
+              "particle_effect": "tauri_plasma_beam_muzzle"
+            }
+          },
+          {
+            "alias_name": "tauri_plasma_beam",
+            "alias_binding": {
+              "beam": "tauri_plasma_beam",
+              "sounds": [
+                "sgr_asgard_beam_travel_attenue"
+              ]
+            }
+          },
+          {
+            "alias_name": "tauri_plasma_beam_hit_hull",
+            "alias_binding": {
+              "particle_effect": "tauri_plasma_beam_impact",
+              "sounds": [
+                "weapon_impact_energy_heavy_hithull",
+                "weapon_impact_energy_heavy_hithull_01"
+              ]
+            }
+          },
+          {
+            "alias_name": "tauri_plasma_beam_hit_shield",
+            "alias_binding": {
+              "particle_effect": "tauri_plasma_beam_impact",
+              "sounds": [
+                "weapon_impact_generic_heavy_hitshields",
+                "weapon_impact_generic_heavy_hitshields_01"
+              ]
+            }
+          },
+          {
+            "alias_name": "tauri_railgun_muzzle",
+            "alias_binding": {
+              "particle_effect": "tauri_railgun_muzzle",
+              "sounds": [
+                "sgr_tauri_railgun_heavy_fire",
+                "sgr_tauri_railgun_heavy_fire_alt1",
+                "sgr_tauri_railgun_heavy_fire_alt2",
+                "sgr_tauri_railgun_heavy_fire_alt3",
+                "sgr_tauri_railgun_heavy_fire_alt4",
+                "sgr_tauri_railgun_heavy_fire_alt5"
+              ]
+            }
+          },
+          {
+            "alias_name": "tauri_railgun_travel",
+            "alias_binding": {
+              "particle_effect": "tauri_railgun_tracer"
+            }
+          },
+          {
+            "alias_name": "tauri_railgun_hit_hull",
+            "alias_binding": {
+              "particle_effect": "tauri_railgun_impact",
+              "sounds": [
+                "weapon_impact_physical_medium_hithull",
+                "weapon_impact_physical_medium_hithull_01"
+              ]
+            }
+          },
+          {
+            "alias_name": "tauri_railgun_hit_shield",
+            "alias_binding": {
+              "particle_effect": "tauri_railgun_impact",
+              "sounds": [
+                "weapon_impact_generic_medium_hitshields",
+                "weapon_impact_generic_medium_hitshields_01"
+              ]
+            }
+          },
+          {
+            "alias_name": "tauri_railgun_pd_muzzle",
+            "alias_binding": {
+              "particle_effect": "tauri_railgun_muzzle",
+              "sounds": [
+                "sgr_tauri_railgun_pd_fire",
+                "sgr_tauri_railgun_pd_fire_alt1",
+                "sgr_tauri_railgun_pd_fire_alt2",
+                "sgr_tauri_railgun_pd_fire_alt3"
+              ]
+            }
+          },
+          {
+            "alias_name": "tauri_railgun_pd_travel",
+            "alias_binding": {
+              "particle_effect": "tauri_railgun_pd_tracer"
+            }
+          },
+          {
+            "alias_name": "tauri_railgun_pd_hit_hull",
+            "alias_binding": {
+              "particle_effect": "tauri_railgun_impact",
+              "sounds": [
+                "weapon_impact_physical_light_hithull",
+                "weapon_impact_physical_light_hithull_01"
+              ]
+            }
+          },
+          {
+            "alias_name": "tauri_railgun_pd_hit_shield",
+            "alias_binding": {
+              "particle_effect": "tauri_railgun_impact",
+              "sounds": [
+                "weapon_impact_generic_light_hitshields",
+                "weapon_impact_generic_light_hitshields_01"
+              ]
+            }
+          },
+          {
+            "alias_name": "tauri_nuke_muzzle",
+            "alias_binding": {
+              "particle_effect": "tauri_nuke_muzzle",
+              "sounds": [
+                "weapon_muzzle_phase_medium_missile",
+                "weapon_muzzle_phase_medium_missile_01"
+              ]
+            }
+          },
+          {
+            "alias_name": "tauri_nuke_hit_hull",
+            "alias_binding": {
+              "particle_effect": "tauri_nuke_impact",
+              "sounds": [
+                "weapon_impact_tech_planetbomb"
+              ]
+            }
+          },
+          {
+            "alias_name": "tauri_nuke_hit_shield",
+            "alias_binding": {
+              "particle_effect": "tauri_nuke_impact",
+              "sounds": [
+                "weapon_impact_generic_heavy_hitshields",
+                "weapon_impact_generic_heavy_hitshields_01"
+              ]
+            }
+          },
+          {
+            "alias_name": "trader_battle_capital_ship_heavy_gauss_weapon_muzzle",
+            "alias_binding": {
+              "particle_effect": "tech_capital_gauss_cannon_muzzleflash",
+              "sounds": [
+                "weapon_muzzle_tech_gausscannon",
+                "weapon_muzzle_tech_gausscannon_01",
+                "weapon_muzzle_tech_gausscannon_02"
+              ]
+            }
+          },
+          {
+            "alias_name": "trader_battle_capital_ship_heavy_gauss_weapon_projectile_travel",
+            "alias_binding": {
+              "particle_effect": "tech_capital_gauss_cannon_travel"
+            }
+          },
+          {
+            "alias_name": "trader_battle_capital_ship_heavy_gauss_weapon_hit_hull",
+            "alias_binding": {
+              "particle_effect": "tech_capital_gauss_cannon_impact",
+              "sounds": [
+                "weapon_impact_physical_heavy_hithull",
+                "weapon_impact_physical_heavy_hithull_01"
+              ]
+            }
+          },
+          {
+            "alias_name": "trader_battle_capital_ship_heavy_gauss_weapon_hit_shield",
+            "alias_binding": {
+              "particle_effect": "tech_capital_gauss_cannon_impact",
+              "sounds": [
+                "weapon_impact_generic_heavy_hitshields",
+                "weapon_impact_generic_heavy_hitshields_01"
+              ]
+            }
+          },
+          {
+            "alias_name": "trader_antifighter_frigate_point_defense_autocannon_weapon_muzzle",
+            "alias_binding": {
+              "particle_effect": "trader_point_defense_autocannon_weapon_muzzle",
+              "sounds": [
+                "weapon_muzzle_tech_pointdefense_autocannon",
+                "weapon_muzzle_tech_pointdefense_autocannon_01"
+              ]
+            }
+          },
+          {
+            "alias_name": "trader_antifighter_frigate_point_defense_autocannon_weapon_projectile_travel",
+            "alias_binding": {
+              "particle_effect": "trader_point_defense_autocannon_weapon_projectile_travel"
+            }
+          },
+          {
+            "alias_name": "trader_antifighter_frigate_point_defense_autocannon_weapon_hit_hull",
+            "alias_binding": {
+              "particle_effect": "pd_autocannon_impact",
+              "sounds": [
+                "weapon_impact_physical_pointdefense_hithull",
+                "weapon_impact_physical_pointdefense_hithull_01"
+              ]
+            }
+          },
+          {
+            "alias_name": "trader_antifighter_frigate_point_defense_autocannon_weapon_hit_shield",
+            "alias_binding": {
+              "particle_effect": "pd_autocannon_impact",
+              "sounds": [
+                "weapon_impact_generic_pointdefense_hitshields",
+                "weapon_impact_generic_pointdefense_hitshields_01"
+              ]
+            }
+          },
+          {
+            "alias_name": "trader_bomber_strikecraft_heavy_missile_weapon_muzzle",
+            "alias_binding": {
+              "particle_effect": "bomber_torpedo_muzzle",
+              "sounds": [
+                "weapon_techsupportmissilelight_muzzle",
+                "weapon_techsupportmissilelight_muzzle_alt1"
+              ]
+            }
+          },
+          {
+            "alias_name": "asgard_beam_muzzle",
+            "alias_binding": {
+              "particle_effect": "asgard_beam_muzzle"
+            }
+          },
+          {
+            "alias_name": "asgard_beam",
+            "alias_binding": {
+              "beam": "asgard_beam",
+              "sounds": [
+                "sgr_asgard_beam_travel_attenue"
+              ]
+            }
+          },
+          {
+            "alias_name": "asgard_beam_hit_hull",
+            "alias_binding": {
+              "particle_effect": "asgard_beam_impact",
+              "sounds": [
+                "weapon_impact_energy_heavy_hithull",
+                "weapon_impact_energy_heavy_hithull_01",
+                "weapon_impact_energy_heavy_hithull_02"
+              ]
+            }
+          },
+          {
+            "alias_name": "asgard_beam_hit_shield",
+            "alias_binding": {
+              "particle_effect": "asgard_beam_impact",
+              "sounds": [
+                "weapon_impact_generic_heavy_hitshields",
+                "weapon_impact_generic_heavy_hitshields_01",
+                "weapon_impact_generic_heavy_hitshields_02",
+                "weapon_impact_generic_heavy_hitshields_03"
+              ]
+            }
+          },
+          {
+            "alias_name": "asgard_ion_medium_muzzle",
+            "alias_binding": {
+              "particle_effect": "advent_plasma_bolt_muzzle",
+              "sounds": [
+                "weapon_psicapitallaserheavy_muzzle",
+                "weapon_psicapitallaserheavy_muzzle_alt1"
+              ]
+            }
+          },
+          {
+            "alias_name": "asgard_ion_medium_travel",
+            "alias_binding": {
+              "particle_effect": "asgard_ionbolt_medium"
+            }
+          },
+          {
+            "alias_name": "asgard_ion_medium_hit_hull",
+            "alias_binding": {
+              "particle_effect": "asgard_ionbolt_medium_impact",
+              "sounds": [
+                "weapon_impact_energy_medium_hithull",
+                "weapon_impact_energy_medium_hithull_01",
+                "weapon_impact_energy_medium_hithull_02"
+              ]
+            }
+          },
+          {
+            "alias_name": "asgard_ion_medium_hit_shield",
+            "alias_binding": {
+              "particle_effect": "asgard_ionbolt_medium_impact",
+              "sounds": [
+                "weapon_impact_generic_medium_hitshields",
+                "weapon_impact_generic_medium_hitshields_01",
+                "weapon_impact_generic_medium_hitshields_02",
+                "weapon_impact_generic_medium_hitshields_03"
+              ]
+            }
+          },
+          {
+            "alias_name": "asgard_laser_medium_muzzle",
+            "alias_binding": {
+              "particle_effect": "asgard_laser_medium_muzzle",
+              "sounds": [
+                "weapon_muzzle_psi_energy_pd",
+                "weapon_muzzle_psi_energy_pd_01",
+                "weapon_muzzle_psi_energy_pd_02",
+                "weapon_muzzle_psi_energy_pd_03"
+              ]
+            }
+          },
+          {
+            "alias_name": "asgard_laser_medium_travel",
+            "alias_binding": {
+              "particle_effect": "asgard_laser_medium"
+            }
+          },
+          {
+            "alias_name": "asgard_laser_medium_hit_hull",
+            "alias_binding": {
+              "particle_effect": "asgard_laser_medium_impact",
+              "sounds": [
+                "weapon_impact_energy_medium_hithull",
+                "weapon_impact_energy_medium_hithull_01",
+                "weapon_impact_energy_medium_hithull_02"
+              ]
+            }
+          },
+          {
+            "alias_name": "asgard_laser_medium_hit_shield",
+            "alias_binding": {
+              "particle_effect": "asgard_laser_medium_impact",
+              "sounds": [
+                "weapon_impact_generic_medium_hitshields",
+                "weapon_impact_generic_medium_hitshields_01",
+                "weapon_impact_generic_medium_hitshields_02",
+                "weapon_impact_generic_medium_hitshields_03"
+              ]
+            }
+          },
+          {
+            "alias_name": "asgard_pulse_pd_muzzle",
+            "alias_binding": {
+              "particle_effect": "asgard_pulse_pd_muzzle",
+              "sounds": [
+                "weapon_muzzle_phase_light_wavecannon",
+                "weapon_muzzle_phase_light_wavecannon_01"
+              ]
+            }
+          },
+          {
+            "alias_name": "asgard_pulse_pd_travel",
+            "alias_binding": {
+              "particle_effect": "asgard_pulse_pd"
+            }
+          },
+          {
+            "alias_name": "asgard_pulse_pd_hit_hull",
+            "alias_binding": {
+              "particle_effect": "asgard_pulse_pd_impact",
+              "sounds": [
+                "weapon_impact_physical_light_hithull",
+                "weapon_impact_physical_light_hithull_01",
+                "weapon_impact_physical_light_hithull_02",
+                "weapon_impact_physical_light_hithull_03",
+                "weapon_impact_physical_light_hithull_04"
+              ]
+            }
+          },
+          {
+            "alias_name": "asgard_pulse_pd_hit_shield",
+            "alias_binding": {
+              "particle_effect": "asgard_pulse_pd_impact",
+              "sounds": [
+                "weapon_impact_generic_light_hitshields",
+                "weapon_impact_generic_light_hitshields_01",
+                "weapon_impact_generic_light_hitshields_02",
+                "weapon_impact_generic_light_hitshields_03"
+              ]
+            }
+          },
+          {
+            "alias_name": "asgard_capital_tyr_interference_activate",
+            "alias_binding": {
+              "particle_effect": "plasma_nova_generator_activate"
+            }
+          },
+          {
+            "alias_name": "asgard_capital_tyr_celerity_activate",
+            "alias_binding": {
+              "particle_effect": "capitalability_powersurgeactivate"
+            }
+          },
+          {
+            "alias_name": "asgard_capital_tyr_celerity",
+            "alias_binding": {
+              "particle_effect": "power_surge",
+              "sounds": [
+                "ability_activate_phase_powersurge"
+              ]
+            }
+          },
+          {
+            "alias_name": "advent_battle_capital_ship_detonate_antimatter_buff_on_target_large",
+            "alias_binding": {
+              "particle_effect": "detonate_antimatter_on_target_large"
+            }
+          },
+          {
+            "alias_name": "advent_battle_capital_ship_detonate_antimatter_buff_on_target_medium",
+            "alias_binding": {
+              "particle_effect": "detonate_antimatter_on_target_medium"
+            }
+          },
+          {
+            "alias_name": "advent_battle_capital_ship_detonate_antimatter_buff_on_target_small",
+            "alias_binding": {
+              "particle_effect": "detonate_antimatter_on_target_small"
+            }
+          },
+          {
+            "alias_name": "advent_battle_capital_ship_detonate_antimatter_muzzle",
+            "alias_binding": {
+              "particle_effect": "detonate_antimatter_muzzle",
+              "sounds": [
+                "ability_activate_detonate_am"
+              ]
+            }
+          },
+          {
+            "alias_name": "advent_battle_capital_ship_detonate_antimatter_travel",
+            "alias_binding": {
+              "particle_effect": "detonate_antimatter_travel"
+            }
+          },
+          {
+            "alias_name": "asgard_planet_bombing_muzzle",
+            "alias_binding": {
+              "particle_effect": "asgard_planet_bombing_muzzle",
+              "sounds": [
+                "weapon_loop_phase_energy_planetbomb"
+              ]
+            }
+          },
+          {
+            "alias_name": "ancients_drone_muzzle",
+            "alias_binding": {
+              "particle_effect": "ancients_drone_muzzle",
+              "sounds": [
+                "weapon_muzzle_phase_medium_missile",
+                "weapon_muzzle_phase_medium_missile_01",
+                "weapon_muzzle_phase_medium_missile_02",
+                "weapon_muzzle_phase_medium_missile_03"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_planet_bombing_muzzle",
+            "alias_binding": {
+              "particle_effect": "goauld_planet_bombing_muzzle",
+              "sounds": [
+                "Weapon_Goauld_Plasma_HeavyBomb_Muzzle"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_planet_bombing_travel",
+            "alias_binding": {
+              "particle_effect": "goauld_planet_bombing"
+            }
+          },
+          {
+            "alias_name": "goauld_planet_bombing_hit_hull",
+            "alias_binding": {
+              "particle_effect": "nuke",
+              "sounds": [
+                "weapon_impact_tech_planetbomb"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_planet_bombing_hit_shield",
+            "alias_binding": {
+              "particle_effect": "nuke",
+              "sounds": [
+                "weapon_impact_tech_planetbomb"
+              ]
+            }
+          }
+        ]
+      },
+      "sounds": {
+        "dialogue": {
+          "selected": {
+            "neutral": [
+              "planetmodule_techorbitalfrigatefactory_onselection"
+            ],
+            "scared": [
+              "planetmodule_techorbitalfrigatefactory_onselection"
+            ]
+          }
+        }
+      },
+      "death_sequence_group": "planetmodulesmall"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "advent_battle_psionic_capital_ship_mind_fracture_ability_hud_icon",
+    "tooltip_icon": "advent_battle_psionic_capital_ship_mind_fracture_ability_hud_icon",
+    "tooltip_picture": "ori_ark_tooltip_picture",
+    "name": "ori_item_scourge_reliquary_name",
+    "description": "ori_item_scourge_reliquary_description",
+    "build_time": 34,
+    "price": {
+        "credits": 820,
+        "metal": 180,
+        "crystal": 260
+    },
+    "max_count_on_unit": 1,
+    "build_group_id": "offense",
+    "required_unit_tags": [
+        "capital_ship",
+        "mem_supercapital",
+        "titan"
+    ],
+    "build_prerequisites": [
+        [
+            "ori_research_prior_scourge_0"
+        ]
+    ],
+    "weapon_modifiers": [
+        {
+            "modifier_type": "damage",
+            "value_behavior": "scalar",
+            "values": [
+                0.55
+            ],
+            "weapon_type": "planet_bombing"
+        },
+        {
+            "modifier_type": "cooldown_duration",
+            "value_behavior": "scalar",
+            "values": [
+                -0.2
+            ],
+            "weapon_type": "planet_bombing"
+        }
+    ]
+}

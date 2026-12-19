@@ -1,0 +1,36 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 2,
+    "field": "military_armament",
+    "field_coord": [
+        5,
+        0
+    ],
+    "research_time": 365,
+    "price": {
+        "credits": 1250,
+        "metal": 225,
+        "crystal": 350
+    },
+    "weapon_modifiers": [
+        {
+            "modifier_type": "tracking_speed",
+            "value_behavior": "scalar",
+            "value": 0.12,
+            "tags": [
+                "point_defense"
+            ]
+        }
+    ],
+    "prerequisites": [
+        [
+            "ori_research_unlock_flame_spire"
+        ]
+    ],
+    "name": "ori_research_rand_tracking_name",
+    "name_uppercase": "ori_research_rand_tracking_name_uppercase",
+    "description": "ori_research_rand_tracking_description",
+    "hud_icon": "goauld_turret_plasma_pd_hud_icon",
+    "tooltip_picture": "goauld_turret_plasma_pd_tooltip_picture"
+}

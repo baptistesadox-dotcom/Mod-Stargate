@@ -1,0 +1,56 @@
+{
+    "version": 0,
+    "item_type": "planet_component",
+    "hud_icon": "asurans_orbital_culture_hud_icon",
+    "tooltip_icon": "asurans_orbital_culture_hud_icon",
+    "tooltip_picture": "asurans_orbital_culture_tooltip_picture",
+    "name": "asurans_planet_collective_spire_name",
+    "description": "asurans_planet_collective_spire_description",
+    "build_time": 48,
+    "price": {
+        "credits": 650,
+        "metal": 140,
+        "crystal": 220
+    },
+    "max_count_on_unit": 1,
+    "build_group_id": "utility",
+    "planet_type_groups": [
+        {
+            "planet_types": [
+                "asteroid",
+                "ice_asteroid",
+                "hive_asteroid",
+                "barren",
+                "city",
+                "crystalline",
+                "desert",
+                "ferrous",
+                "gas_giant",
+                "ice",
+                "irradiated",
+                "magnetic",
+                "moon",
+                "ice_moon",
+                "volcanic_moon",
+                "oceanic",
+                "swamp",
+                "terran",
+                "volcanic"
+            ],
+            "build_prerequisites": [
+                [
+                    "asurans_research_unlock_culture"
+                ]
+            ]
+        }
+    ],
+    "planet_modifiers": [
+        {
+            "modifier_type": "culture_rate",
+            "value_behavior": "scalar",
+            "values": [
+                0.55
+            ]
+        }
+    ]
+}

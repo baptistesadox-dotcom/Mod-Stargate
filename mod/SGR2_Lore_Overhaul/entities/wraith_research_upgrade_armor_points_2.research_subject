@@ -1,0 +1,76 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 3,
+    "field": "military_bioengineering",
+    "field_coord": [
+        7,
+        8
+    ],
+    "research_time": 360,
+    "price": {
+        "credits": 1750,
+        "metal": 325,
+        "crystal": 550
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "defense",
+            "count": 1
+        }
+    ],
+    "prerequisites": [
+        [
+            "wraith_research_upgrade_armor_points_1"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_armor_points",
+            "value_behavior": "scalar",
+            "value": 0.2
+        },
+        {
+            "modifier_type": "armor_strength",
+            "value_behavior": "additive",
+            "value": 15,
+            "tags": [
+                "titan",
+                "capital_ship",
+                "mem_superheavy_cruiser",
+                "starbase",
+                "structure"
+            ]
+        },
+        {
+            "modifier_type": "armor_strength",
+            "value_behavior": "additive",
+            "value": 12,
+            "tags": [
+                "cruiser"
+            ]
+        },
+        {
+            "modifier_type": "armor_strength",
+            "value_behavior": "additive",
+            "value": 9,
+            "tags": [
+                "frigate"
+            ]
+        },
+        {
+            "modifier_type": "armor_strength",
+            "value_behavior": "additive",
+            "value": 6,
+            "tags": [
+                "corvette",
+                "strikecraft"
+            ]
+        }
+    ],
+    "name": "wraith_research_upgrade_armor_points_2_name",
+    "name_uppercase": "wraith_research_upgrade_armor_points_2_name_uppercase",
+    "description": "wraith_research_upgrade_armor_points_2_description",
+    "hud_icon": "vasari_upgrade_hull_armor_2_research_subject_hud_icon",
+    "tooltip_picture": "vasari_upgrade_hull_armor_2_research_subject_tooltip_picture"
+}

@@ -1,0 +1,40 @@
+{
+  "version": 0,
+  "action_data_source": "asurans_sb_reclamation",
+  "level_source": "unit_item",
+  "passive_actions": {
+    "persistant_buff": "asurans_sb_reclamation_on_self"
+  },
+  "gui": {
+    "hud_icon": "vasari_fabricator_cruiser_debris_reclamation_ability_hud_icon",
+    "tooltip_picture": "vasari_fabricator_cruiser_debris_reclamation_ability_tooltip_picture",
+    "name": "asurans_sb_reclamation_name",
+    "description": "asurans_sb_reclamation_description",
+    "targeting": {
+      "targeting_type": "radius",
+      "values": {
+        "radius": "aura_radius"
+      }
+    },
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr.tooltip.ability.salvage_metal_rate",
+            "value_id": "metal_income_interval_limit",
+            "value_float_format": "two_decimal_place",
+            "value_suffix": "per_second"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr.tooltip.ability.salvage_crystal_rate",
+            "value_id": "crystal_income_interval_limit",
+            "value_float_format": "two_decimal_place",
+            "value_suffix": "per_second"
+          }
+        ]
+      }
+    ]
+  }
+}

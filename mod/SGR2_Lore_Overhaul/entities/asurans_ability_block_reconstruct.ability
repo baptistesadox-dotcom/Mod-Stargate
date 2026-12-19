@@ -1,0 +1,64 @@
+{
+    "version": 0,
+    "action_data_source": "asurans_ability_block_reconstruct",
+    "active_actions": {
+        "cooldown_time": "rec_cd",
+        "antimatter_cost": "rec_am",
+        "actions": {
+            "actions": [
+                {
+                    "action_type": "use_unit_operators_on_single_unit",
+                    "destination_unit": {
+                        "unit_type": "current_spawner"
+                    },
+                    "operators": [
+                        {
+                            "operator_type": "repair_damage",
+                            "affect_type": "hull_and_armor_only",
+                            "repair_value": "rec_hull"
+                        },
+                        {
+                            "operator_type": "play_point_effect",
+                            "effect_definition": {
+                                "binding": "action_data_source",
+                                "mesh_point": "center",
+                                "effect": "rec_vfx"
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        "auto_cast": {
+            "enabled_by_default_behavior": "always",
+            "caster_constraint": {
+                "constraint_type": "unit_passes_unit_constraint",
+                "unit": {
+                    "unit_type": "current_spawner"
+                },
+                "unit_constraint": {
+                    "constraint_type": "has_missing_hull",
+                    "percentage_missing_threshold": 0.35
+                }
+            }
+        }
+    },
+    "gui": {
+        "hud_icon": "asurans_replicator_cruiser_hud_icon",
+        "tooltip_picture": "asurans_replicator_cruiser_tooltip_picture",
+        "name": "asurans_ability_block_reconstruct_name",
+        "description": "asurans_ability_block_reconstruct_description",
+        "tooltip_line_groups": [
+            {
+                "lines": [
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.hull_restore",
+                        "value_id": "rec_hull",
+                        "value_color": "positive"
+                    }
+                ]
+            }
+        ]
+    }
+}

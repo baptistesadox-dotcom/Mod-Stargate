@@ -1,0 +1,32 @@
+{
+    "version": 0,
+    "make_dead_on_parent_buff_made_dead": true,
+    "make_dead_on_all_finite_time_actions_done": true,
+    "stacking_ownership_type": "for_all_players",
+    "restart_other_stacked_buffs_when_started": true,
+    "time_actions": [
+        {
+            "execution_interval_value": "fixed_one",
+            "execution_interval_count_value": "beam_execution_count_value",
+            "action_group": {
+                "actions": [
+                    {
+                        "action_type": "use_unit_operators_on_single_unit",
+                        "destination_unit": {
+                            "unit_type": "current_spawner"
+                        },
+                        "operators": [
+                            {
+                                "operator_type": "apply_damage",
+                                "damage_source": "ability",
+                                "damage_affect_type": "hull_and_armor_and_shields",
+                                "damage_value": "beam_damage_rate_value",
+                                "penetration_value": "beam_penetration_value"
+                            }
+                        ]
+                    }
+                ]
+            }
+        }
+    ]
+}

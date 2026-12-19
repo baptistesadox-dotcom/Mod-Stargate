@@ -1,0 +1,122 @@
+{
+    "version": 2,
+    "nodes": [
+        {
+            "id": 0,
+            "name": "(new) Ring-1",
+            "x": [
+                0,
+                0
+            ],
+            "y": [
+                0,
+                0
+            ],
+            "z": [
+                -4,
+                -4
+            ],
+            "yaw": [
+                0,
+                0
+            ],
+            "pitch": [
+                0,
+                0
+            ],
+            "roll": [
+                0,
+                0
+            ]
+        }
+    ],
+    "emitters": [
+        {
+            "id": 0,
+            "name": "(new) Ring-1",
+            "type": "ring",
+            "emit_max_particle_count": [
+                1,
+                1
+            ],
+            "emit_rate": {
+                "primary_emit_rate": [
+                    24,
+                    24
+                ]
+            },
+            "particle": {
+                "type": "billboard",
+                "render_layer": 0,
+                "color": "ffffe478",
+                "fade_out_time": [
+                    1,
+                    1
+                ],
+                "billboard": {
+                    "render_with_additive_blending": true,
+                    "facing_type": "face_camera_by_rotating_on_particle_direction",
+                    "width": [
+                        24,
+                        28
+                    ],
+                    "height": [
+                        62,
+                        70
+                    ],
+                    "texture_0": "aclight_clr",
+                    "uber_constants": {
+                        "basic_constants": {
+                            "alpha_ramp_growth_delay": 5
+                        }
+                    }
+                },
+                "mesh": {},
+                "light": {
+                    "type": "point_finite",
+                    "color": "ffffdc70",
+                    "intensity": 1600,
+                    "surface_radius": 0
+                }
+            },
+            "use_edge": false,
+            "radius_x": [
+                0,
+                0
+            ],
+            "radius_y": [
+                0,
+                0
+            ],
+            "normal_offset": [
+                0,
+                0
+            ],
+            "normal_velocity": [
+                0,
+                0
+            ],
+            "radial_velocity": [
+                0,
+                0
+            ],
+            "tangential_velocity": [
+                0,
+                0
+            ],
+            "angle_range": [
+                0,
+                0
+            ],
+            "angle_range_behavior": "random"
+        }
+    ],
+    "modifiers": [],
+    "emitter_to_node_attachments": [
+        {
+            "attacher_id": 0,
+            "attachee_id": 0
+        }
+    ],
+    "modifier_to_emitter_attachments": []
+}

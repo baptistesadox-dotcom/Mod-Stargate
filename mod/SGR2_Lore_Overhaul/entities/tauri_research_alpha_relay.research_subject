@@ -1,0 +1,37 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 3,
+    "field": "civilian_colonization",
+    "field_coord": [
+        6,
+        3
+    ],
+    "research_time": 680,
+    "price": {
+        "credits": 2200,
+        "metal": 400,
+        "crystal": 650
+    },
+    "planet_modifiers": [
+        {
+            "modifier_type": "population_growth_rate",
+            "value_behavior": "scalar",
+            "value": 0.08,
+            "planet_types": [
+                "desert",
+                "ice"
+            ]
+        }
+    ],
+    "prerequisites": [
+        [
+            "tauri_research_sg_garrisons"
+        ]
+    ],
+    "name": "tauri_research_alpha_relay_name",
+    "name_uppercase": "tauri_research_alpha_relay_name_uppercase",
+    "description": "tauri_research_alpha_relay_description",
+    "hud_icon": "wraith_orbital_cloning_hud_icon",
+    "tooltip_picture": "wraith_orbital_cloning_tooltip_picture"
+}

@@ -1,0 +1,65 @@
+{
+    "version": 0,
+    "item_type": "planet_component",
+    "hud_icon": "asurans_titan_epheus_hud_icon",
+    "tooltip_icon": "asurans_titan_epheus_hud_icon",
+    "tooltip_picture": "asurans_titan_epheus_tooltip_picture",
+    "name": "asurans_planet_asuras_core_name",
+    "description": "asurans_planet_asuras_core_description",
+    "build_time": 90,
+    "price": {
+        "credits": 2200,
+        "metal": 580,
+        "crystal": 620
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "ultimate",
+            "count": 1
+        },
+        {
+            "exotic_type": "economic",
+            "count": 1
+        }
+    ],
+    "max_count_on_unit": 1,
+    "build_group_id": "economy",
+    "planet_type_groups": [
+        {
+            "planet_types": [
+                "terran",
+                "city",
+                "ferrous",
+                "oceanic"
+            ],
+            "build_prerequisites": [
+                [
+                    "asurans_research_asuras_megacity"
+                ]
+            ]
+        }
+    ],
+    "planet_modifiers": [
+        {
+            "modifier_type": "max_population_points",
+            "value_behavior": "scalar",
+            "values": [
+                0.35
+            ]
+        },
+        {
+            "modifier_type": "population_growth_rate",
+            "value_behavior": "scalar",
+            "values": [
+                0.4
+            ]
+        },
+        {
+            "modifier_type": "max_civilian_structure_slots",
+            "value_behavior": "additive",
+            "values": [
+                3
+            ]
+        }
+    ]
+}

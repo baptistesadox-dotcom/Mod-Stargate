@@ -1,0 +1,189 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 0,
+    "field": "civilian_adaptation",
+    "field_coord": [
+        0,
+        3
+    ],
+    "research_time": 35,
+    "price": {
+        "credits": 400,
+        "metal": 25,
+        "crystal": 50
+    },
+    "buff_providers": [
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "planet"
+                ],
+                "ownerships": [
+                    "self"
+                ]
+            },
+            "action_data_source": "wraith_colonize",
+            "buff": "wraith_colonize_on_planet"
+        },
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "capital_ship",
+                    "corvette",
+                    "cruiser",
+                    "frigate",
+                    "starbase",
+                    "strikecraft",
+                    "structure",
+                    "titan"
+                ],
+                "ownerships": [
+                    "self"
+                ]
+            },
+            "action_data_source": "sgr_mutation_is_organic",
+            "buff": "sgr_mutation_is_organic"
+        },
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "capital_ship",
+                    "corvette",
+                    "cruiser",
+                    "frigate",
+                    "starbase",
+                    "strikecraft",
+                    "structure",
+                    "titan"
+                ],
+                "ownerships": [
+                    "self"
+                ]
+            },
+            "action_data_source": "sgr_mutation_is_wraith",
+            "buff": "sgr_mutation_is_wraith"
+        },
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "cruiser"
+                ],
+                "ownerships": [
+                    "self"
+                ],
+                "constraints": [
+                    {
+                        "constraint_type": "composite_or",
+                        "constraints": [
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "wraith_cruiser_battlecruiser"
+                            },
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "wraith_cruiser_destroyer"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "action_data_source": "sgr_mutation_cannot_be_captured",
+            "buff": "sgr_mutation_cannot_be_captured"
+        },
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "cruiser"
+                ],
+                "ownerships": [
+                    "self"
+                ],
+                "constraints": [
+                    {
+                        "constraint_type": "composite_or",
+                        "constraints": [
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "wraith_cruiser_battlecruiser"
+                            },
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "wraith_cruiser_destroyer"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "action_data_source": "sgr_mutation_is_superheavy_cruiser",
+            "buff": "sgr_mutation_is_superheavy_cruiser"
+        },
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "capital_ship"
+                ],
+                "ownerships": [
+                    "self"
+                ],
+                "constraints": [
+                    {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "wraith_capital_hiveship"
+                    }
+                ]
+            },
+            "action_data_source": "wraith_on_board_population_hiveship",
+            "buff": "wraith_on_board_population"
+        },
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "starbase"
+                ],
+                "ownerships": [
+                    "self"
+                ],
+                "constraints": [
+                    {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "wraith_starbase"
+                    }
+                ]
+            },
+            "action_data_source": "wraith_on_board_population_starbase",
+            "buff": "wraith_on_board_population"
+        },
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "titan"
+                ],
+                "ownerships": [
+                    "self"
+                ],
+                "constraints": [
+                    {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "wraith_titan_superhive"
+                    }
+                ]
+            },
+            "action_data_source": "wraith_on_board_population_superhive",
+            "buff": "wraith_on_board_population"
+        }
+    ],
+    "name": "wraith_research_starting_space_faring_race_name",
+    "name_uppercase": "wraith_research_starting_space_faring_race_name_uppercase",
+    "description": "wraith_research_starting_space_faring_race_description",
+    "hud_icon": "resurrecting_deliverance_research_subject_hud_icon",
+    "tooltip_picture": "resurrecting_deliverance_research_subject_tooltip_picture"
+}

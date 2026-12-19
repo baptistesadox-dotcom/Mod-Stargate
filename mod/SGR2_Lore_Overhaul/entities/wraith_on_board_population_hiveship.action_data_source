@@ -1,0 +1,239 @@
+{
+    "version": 0,
+    "per_buff_memory_declaration": {
+        "float_variable_ids": [
+            "max_pop",
+            "current_pop",
+            "dynamic_max_pop",
+            "attrition_loss"
+        ]
+    },
+    "action_values": [
+        {
+            "action_value_id": "base_max_population",
+            "action_value": {
+                "values": [
+                    10000
+                ]
+            }
+        },
+        {
+            "action_value_id": "initial_populstion",
+            "action_value": {
+                "values": [
+                    2500
+                ]
+            }
+        },
+        {
+            "action_value_id": "popuation_item_bonus_max",
+            "action_value": {
+                "values": [
+                    4000
+                ]
+            }
+        },
+        {
+            "action_value_id": "population_growth_rate_scalar",
+            "action_value": {
+                "values": [
+                    1.045
+                ]
+            }
+        },
+        {
+            "action_value_id": "population_decline_rate_scalar",
+            "action_value": {
+                "values": [
+                    1.035
+                ]
+            }
+        },
+        {
+            "action_value_id": "update_interval",
+            "action_value": {
+                "values": [
+                    30
+                ]
+            }
+        },
+        {
+            "action_value_id": "current_population",
+            "action_value": {
+                "transform_type": "current_buff_memory_value",
+                "memory_float_variable_id": "current_pop",
+                "values": [
+                    1
+                ]
+            }
+        },
+        {
+            "action_value_id": "max_population",
+            "action_value": {
+                "transform_type": "current_buff_memory_value",
+                "memory_float_variable_id": "max_pop",
+                "values": [
+                    1
+                ]
+            }
+        },
+        {
+            "action_value_id": "dyanmic_max_population",
+            "action_value": {
+                "transform_type": "current_buff_memory_value",
+                "memory_float_variable_id": "dynamic_max_pop",
+                "values": [
+                    1
+                ]
+            }
+        },
+        {
+            "action_value_id": "attrition_loss_population",
+            "action_value": {
+                "transform_type": "current_buff_memory_value",
+                "memory_float_variable_id": "attrition_loss",
+                "values": [
+                    1
+                ]
+            }
+        },
+        {
+            "action_value_id": "max_attrition_amount",
+            "action_value": {
+                "transform_type": "current_buff_memory_value",
+                "memory_float_variable_id": "dynamic_max_pop",
+                "values": [
+                    0.75
+                ]
+            }
+        },
+        {
+            "action_value_id": "attrition_level",
+            "action_value": {
+                "transform_type": "per_percent_missing_hull_points",
+                "transform_unit": {
+                    "unit_type": "current_spawner"
+                },
+                "values": [
+                    1
+                ]
+            }
+        },
+        {
+            "action_value_id": "population_decline_limit_amount",
+            "action_value": {
+                "transform_type": "current_buff_memory_value",
+                "memory_float_variable_id": "max_pop",
+                "values": [
+                    0.25
+                ]
+            }
+        },
+        {
+            "action_value_id": "population_status_low_value",
+            "action_value": {
+                "transform_type": "current_buff_memory_value",
+                "memory_float_variable_id": "max_pop",
+                "values": [
+                    0.25
+                ]
+            }
+        },
+        {
+            "action_value_id": "population_status_moderate_value",
+            "action_value": {
+                "transform_type": "current_buff_memory_value",
+                "memory_float_variable_id": "max_pop",
+                "values": [
+                    0.5
+                ]
+            }
+        },
+        {
+            "action_value_id": "population_status_high_value",
+            "action_value": {
+                "transform_type": "current_buff_memory_value",
+                "memory_float_variable_id": "max_pop",
+                "values": [
+                    0.75
+                ]
+            }
+        },
+        {
+            "action_value_id": "credit_income_from_population",
+            "action_value": {
+                "transform_type": "current_buff_memory_value",
+                "memory_float_variable_id": "current_pop",
+                "values": [
+                    0.00125
+                ]
+            }
+        },
+        {
+            "action_value_id": "research_rate_civilian_from_pop",
+            "action_value": {
+                "transform_type": "current_buff_memory_value",
+                "memory_float_variable_id": "current_pop",
+                "values": [
+                    0.0000075
+                ]
+            }
+        },
+        {
+            "action_value_id": "research_rate_military_from_pop",
+            "action_value": {
+                "transform_type": "current_buff_memory_value",
+                "memory_float_variable_id": "current_pop",
+                "values": [
+                    0.0000075
+                ]
+            }
+        },
+        {
+            "action_value_id": "culture_rate_from_pop",
+            "action_value": {
+                "transform_type": "current_buff_memory_value",
+                "memory_float_variable_id": "current_pop",
+                "values": [
+                    0
+                ]
+            }
+        }
+    ],
+    "buff_empire_modifiers": [
+        {
+            "buff_empire_modifier_id": "credit_income",
+            "buff_empire_modifier": {
+                "modifier_type": "credit_income_rate",
+                "value_behavior": "additive",
+                "value_id": "credit_income_from_population"
+            }
+        },
+        {
+            "buff_empire_modifier_id": "research_civilian_rate",
+            "buff_empire_modifier": {
+                "modifier_type": "civilian_research_rate",
+                "value_behavior": "scalar",
+                "value_id": "research_rate_civilian_from_pop"
+            }
+        },
+        {
+            "buff_empire_modifier_id": "research_military_rate",
+            "buff_empire_modifier": {
+                "modifier_type": "military_research_rate",
+                "value_behavior": "scalar",
+                "value_id": "research_rate_military_from_pop"
+            }
+        }
+    ],
+    "buff_unit_modifiers": [
+        {
+            "buff_unit_modifier_id": "culture_rate",
+            "buff_unit_modifier": {
+                "modifier_type": "culture_rate",
+                "value_behavior": "additive",
+                "value_id": "culture_rate_from_pop"
+            }
+        }
+    ]
+}

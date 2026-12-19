@@ -1,0 +1,75 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 3,
+    "field": "military_development",
+    "field_coord": [
+        6,
+        0
+    ],
+    "research_time": 330,
+    "price": {
+        "credits": 2200,
+        "metal": 400,
+        "crystal": 650
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "defense",
+            "count": 2
+        },
+        {
+            "exotic_type": "utility",
+            "count": 1
+        }
+    ],
+    "prerequisites": [
+        [
+            "goauld_research_unlock_ship_titan_anubis",
+            "goauld_research_upgrade_shields_1"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_shield_points",
+            "value_behavior": "scalar",
+            "value": 0.1
+        },
+        {
+            "modifier_type": "shield_point_restore_rate",
+            "value_behavior": "scalar",
+            "value": 0.25
+        },
+        {
+            "modifier_type": "shield_point_restore_scalar_after_damage_taken",
+            "value_behavior": "additive",
+            "value": 0.25
+        }
+    ],
+    "buff_providers": [
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "corvette",
+                    "frigate",
+                    "cruiser",
+                    "capital_ship",
+                    "titan",
+                    "starbase",
+                    "structure"
+                ],
+                "ownerships": [
+                    "self"
+                ]
+            },
+            "action_data_source": "goauld_anubis_shields_mitigation",
+            "buff": "goauld_anubis_shields_mitigation"
+        }
+    ],
+    "name": "goauld_research_anubis_shields_name",
+    "name_uppercase": "goauld_research_anubis_shields_name_uppercase",
+    "description": "goauld_research_anubis_shields_description",
+    "hud_icon": "sgr_sgf_goauld_research_anubis_shields_hud_icon",
+    "tooltip_picture": "sgr_sgf_goauld_research_anubis_shields_tooltip_picture"
+}

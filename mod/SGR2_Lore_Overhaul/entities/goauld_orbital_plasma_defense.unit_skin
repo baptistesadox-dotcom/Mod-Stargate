@@ -1,0 +1,163 @@
+{
+  "version": 0,
+  "skin_stages": [
+    {
+      "is_main_view_icon_visible_camera_distance": 50000,
+      "min_camera_distance": 300,
+      "gui": {
+        "hud_icon": "goauld_orbital_plasma_defense_hud_icon",
+        "hud_monochrome_icon": "goauld_orbital_plasma_defense_main_view_icon",
+        "hud_picture": "goauld_orbital_plasma_defense_hud_picture",
+        "tooltip_picture": "goauld_orbital_plasma_defense_tooltip_picture",
+        "name": "goauld_orbital_plasma_defense_name",
+        "description": "goauld_orbital_plasma_defense_description"
+      },
+      "unit_mesh": {
+        "mesh": "goauld_orbital_plasma_defense",
+        "shader": "ship",
+        "is_shadow_blocker": true
+      },
+      "main_view_icon": {
+        "group": "structure",
+        "icon": "goauld_orbital_plasma_defense_main_view_icon",
+        "selected_icon": "goauld_orbital_plasma_defense_main_view_icon_selected",
+        "sub_selected_icon": "goauld_orbital_plasma_defense_main_view_icon_sub_selected"
+      },
+      "effects": {
+        "damage_effects": {
+          "max_damage_effect_count": 20,
+          "damage_effects": [
+            {
+              "max_count": 5,
+              "weight": 2,
+              "hull_percentage_threshold": 0.5,
+              "particle_effect": "damage_air_decompression",
+              "sound": "ambient_loop_airdecompression"
+            },
+            {
+              "max_count": 5,
+              "weight": 2,
+              "hull_percentage_threshold": 0.5,
+              "particle_effect": "tec_damage_plasma_sparks"
+            },
+            {
+              "max_count": 2,
+              "weight": 2,
+              "hull_percentage_threshold": 0.45,
+              "particle_effect": "damage_smoke_1"
+            },
+            {
+              "max_count": 2,
+              "weight": 3,
+              "hull_percentage_threshold": 0.45,
+              "particle_effect": "damage_smoke_2"
+            },
+            {
+              "max_count": 2,
+              "weight": 3,
+              "hull_percentage_threshold": 0.45,
+              "particle_effect": "damage_smoke_3"
+            },
+            {
+              "max_count": 3,
+              "weight": 3,
+              "hull_percentage_threshold": 0.42,
+              "particle_effect": "tec_damage_escaping_gas",
+              "sound": "ambient_loop_tech_escaping_gas"
+            },
+            {
+              "max_count": 2,
+              "weight": 4,
+              "hull_percentage_threshold": 0.4,
+              "particle_effect": "damage_electricity",
+              "sound": "ambient_loop_electrical_damage"
+            },
+            {
+              "max_count": 2,
+              "weight": 4,
+              "hull_percentage_threshold": 0.4,
+              "particle_effect": "damage_electricity_2",
+              "sound": "ambient_loop_electrical_damage_01"
+            },
+            {
+              "max_count": 7,
+              "weight": 4,
+              "hull_percentage_threshold": 0.38,
+              "particle_effect": "tec_damage_embers"
+            },
+            {
+              "max_count": 7,
+              "weight": 6,
+              "hull_percentage_threshold": 0.35,
+              "particle_effect": "damage_fire",
+              "sound": "ambient_loop_firedamage"
+            },
+            {
+              "max_count": 2,
+              "weight": 2,
+              "hull_percentage_threshold": 0.3,
+              "particle_effect": "damage_fire_pillar",
+              "sound": "ambient_loop_firepillar_damage"
+            }
+          ]
+        },
+        "shield_effect": "goauld_orbital_plasma_defense_shield",
+        "effect_alias_bindings": [
+          {
+            "alias_name": "goauld_plasma_medium_muzzle",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_medium_muzzle",
+              "sounds": [
+                "sgr893_weapon_goauld_plasma_heavy_muzzle",
+                "sgr893_weapon_goauld_plasma_heavy_muzzle_alt1",
+                "sgr893_weapon_goauld_plasma_heavy_muzzle_alt2"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_medium_travel",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_medium"
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_medium_hit_hull",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_medium_impact",
+              "sounds": [
+                "weapon_impact_energy_medium_hithull",
+                "weapon_impact_energy_medium_hithull_01",
+                "weapon_impact_energy_medium_hithull_02"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_medium_hit_shield",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_medium_impact",
+              "sounds": [
+                "weapon_impact_generic_medium_hitshields",
+                "weapon_impact_generic_medium_hitshields_01",
+                "weapon_impact_generic_medium_hitshields_02",
+                "weapon_impact_generic_medium_hitshields_03"
+              ]
+            }
+          }
+        ]
+      },
+      "sounds": {
+        "dialogue": {
+          "selected": {
+            "neutral": [
+              "ui_onselection_tech_gauss_defense"
+            ],
+            "scared": [
+              "ui_onselection_tech_gauss_defense"
+            ]
+          }
+        }
+      },
+      "death_sequence_group": "planetmodulesmall"
+    }
+  ]
+}

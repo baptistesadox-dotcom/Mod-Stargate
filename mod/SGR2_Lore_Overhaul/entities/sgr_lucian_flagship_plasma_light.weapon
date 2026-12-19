@@ -1,0 +1,54 @@
+{
+    "version": 0,
+    "name": "weapon_name.light_plasma",
+    "pitch_speed": 45,
+    "yaw_speed": 45,
+    "pitch_firing_tolerance": 3,
+    "yaw_firing_tolerance": 3,
+    "range": 8000,
+    "cooldown_duration": 5,
+    "uniforms_target_filter_id": "common_weapon",
+    "attack_target_type_groups": [
+        "light_flak",
+        "corvette"
+    ],
+    "weapon_type": "normal",
+    "damage_affect_type": "hull_and_armor_and_shields",
+    "damage": 60.1,
+    "penetration": 200,
+    "tags": [
+        "plasma",
+        "energy"
+    ],
+    "always_check_is_dead_soon": false,
+    "acquire_target_logic": "order_target_or_best_target_in_range",
+    "target_acquired_duration_required_to_fire": 0.5,
+    "firing": {
+        "firing_type": "projectile",
+        "travel_speed": 8000
+    },
+    "effects": {
+        "muzzle_effect": "goauld_plasma_light_muzzle",
+        "projectile_travel_effect": "goauld_plasma_light_travel",
+        "hit_hull_effect": "goauld_plasma_light_hit_hull",
+        "hit_shield_effect": "goauld_plasma_light_hit_shield",
+        "hit_shield_impact_radius_t": 0.3
+    },
+    "turret": {
+        "type": "biaxial",
+        "biaxial_base_mesh": "goauld_turret_plasma_light_mount",
+        "biaxial_barrel_mesh": "goauld_turret_plasma_light_barrel",
+        "barrel_position": [
+            0,
+            2,
+            0
+        ],
+        "muzzle_positions": [
+            [
+                0,
+                0,
+                -1.59389
+            ]
+        ]
+    }
+}

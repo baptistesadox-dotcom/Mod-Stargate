@@ -1,0 +1,32 @@
+{
+  "version": 0,
+  "active_duration": "duration",
+  "make_dead_on_current_spawner_ownership_changed_from_buff_ownership": true,
+  "stacking_ownership_type": "for_all_players",
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "preserve_existing_buff"
+  },
+  "restart_other_stacked_buffs_when_started": false,
+  "planet_modifiers": [
+    {
+      "buff_planet_modifier_id": "factory_unit_build_time"
+    }
+  ],
+  "gui": {
+    "hud_icon": "trader_starbase_planetary_shield_array_unit_item_hud_icon",
+    "name": "sgr87_rebuild_name",
+    "is_visible_within_unit_tooltip": true,
+    "visibility_scope": "positive",
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "buff_planet_modifier",
+            "planet_modifier_id": "factory_unit_build_time"
+          }
+        ]
+      }
+    ]
+  }
+}

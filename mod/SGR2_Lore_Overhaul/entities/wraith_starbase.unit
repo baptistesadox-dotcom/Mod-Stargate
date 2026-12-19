@@ -1,0 +1,4452 @@
+{
+    "version": 0,
+    "spatial": {
+        "radius": 2155.962891,
+        "box": {
+            "center": [
+                -0.000488,
+                177.174805,
+                -159.081787
+            ],
+            "extents": [
+                2092.746582,
+                1830.086792,
+                1996.167236
+            ]
+        },
+        "can_be_displaced_on_collision": false
+    },
+    "physics": {
+        "can_move_angular": true,
+        "max_angular_speed": 6,
+        "time_to_max_angular_speed": 30,
+        "death_angular_speed_range": [
+            1.5,
+            1.5
+        ]
+    },
+    "attack": {
+        "attack_pattern": {
+            "type": "immobile",
+            "rotate_only_on_plane": true
+        }
+    },
+    "ai": {
+        "attack_target_type_groups": [
+            "capital_supercapital_heavy",
+            "defense"
+        ],
+        "attack_target_type_groups_to_ignore": [
+            "torpedo_strikecraft_corvette"
+        ],
+        "attack_target_type_groups_matching_weapon": "wraith_starbase_plasma_heavy",
+        "auto_follow_target_priority": 2
+    },
+    "ai_attack_target": {
+        "attack_priority": 50,
+        "is_always_a_threat": true,
+        "attack_target_type": "starbase"
+    },
+    "user_interface": {
+        "can_be_controlled_by_selected_planet": true,
+        "pip_type": "starbase",
+        "can_ever_be_selected": true,
+        "selection_priority": 600,
+        "selection_group_unit_type": "combat_ship",
+        "can_rotate": true,
+        "can_attack": true,
+        "can_show_max_weapon_range_in_tactical_view": true,
+        "can_show_distance_to_plane_line": true
+    },
+    "structure": {
+        "virtual_slot_type": "military",
+        "build_group_id": "military"
+    },
+    "weapons": {
+        "weapons": [
+            {
+                "weapon": "wraith_starbase_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_00",
+                "weapon_position": [
+                    -13.502319,
+                    505.750427,
+                    1539.452515
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -13.502319,
+                        505.750427,
+                        1539.452515
+                    ]
+                ],
+                "forward": [
+                    -0.34202,
+                    0,
+                    0.939693
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_01",
+                "weapon_position": [
+                    13.5023,
+                    505.750427,
+                    1539.452515
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        13.5023,
+                        505.750427,
+                        1539.452515
+                    ]
+                ],
+                "forward": [
+                    0.34202,
+                    0,
+                    0.939693
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_02",
+                "weapon_position": [
+                    -14.470146,
+                    -185.404724,
+                    1647.147095
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -14.470146,
+                        -185.404724,
+                        1647.147095
+                    ]
+                ],
+                "forward": [
+                    -0.087156,
+                    0,
+                    0.996195
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -30,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_03",
+                "weapon_position": [
+                    14.4701,
+                    -185.404724,
+                    1647.147095
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        14.4701,
+                        -185.404724,
+                        1647.147095
+                    ]
+                ],
+                "forward": [
+                    0.087156,
+                    0,
+                    0.996195
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -30,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_04",
+                "weapon_position": [
+                    -43.690857,
+                    1267.088379,
+                    459.07312
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -43.690857,
+                        1267.088379,
+                        459.07312
+                    ]
+                ],
+                "forward": [
+                    -0.5,
+                    0,
+                    0.866025
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_05",
+                "weapon_position": [
+                    43.690899,
+                    1267.088379,
+                    459.07312
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        43.690899,
+                        1267.088379,
+                        459.07312
+                    ]
+                ],
+                "forward": [
+                    0.5,
+                    0,
+                    0.866025
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_06",
+                "weapon_position": [
+                    -134.303711,
+                    -885.75708,
+                    237.554016
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -134.303711,
+                        -885.75708,
+                        237.554016
+                    ]
+                ],
+                "forward": [
+                    -0.5,
+                    0,
+                    0.866025
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_07",
+                "weapon_position": [
+                    134.304001,
+                    -885.75708,
+                    237.554016
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        134.304001,
+                        -885.75708,
+                        237.554016
+                    ]
+                ],
+                "forward": [
+                    0.5,
+                    0,
+                    0.866025
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_08",
+                "weapon_position": [
+                    -1479.829834,
+                    153.731461,
+                    811.066101
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1479.829834,
+                        153.731461,
+                        811.066101
+                    ]
+                ],
+                "forward": [
+                    -0.683013,
+                    0.707107,
+                    0.183013
+                ],
+                "up": [
+                    0.683013,
+                    0.707107,
+                    -0.183013
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 55
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_09",
+                "weapon_position": [
+                    -1440.241211,
+                    154.078064,
+                    877.072632
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1440.241211,
+                        154.078064,
+                        877.072632
+                    ]
+                ],
+                "forward": [
+                    -0.353553,
+                    0.707107,
+                    0.612372
+                ],
+                "up": [
+                    0.353553,
+                    0.707107,
+                    -0.612372
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 55
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_10",
+                "weapon_position": [
+                    -1326.453735,
+                    505.750397,
+                    -781.4198
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1326.453735,
+                        505.750397,
+                        -781.4198
+                    ]
+                ],
+                "forward": [
+                    -0.642788,
+                    0,
+                    -0.766044
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_11",
+                "weapon_position": [
+                    -1339.956055,
+                    505.750397,
+                    -758.033081
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1339.956055,
+                        505.750397,
+                        -758.033081
+                    ]
+                ],
+                "forward": [
+                    -0.984808,
+                    0,
+                    -0.173648
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_12",
+                "weapon_position": [
+                    -1419.236084,
+                    -185.404709,
+                    -836.105103
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1419.236084,
+                        -185.404709,
+                        -836.105103
+                    ]
+                ],
+                "forward": [
+                    -0.819152,
+                    0,
+                    -0.573577
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -30,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_13",
+                "weapon_position": [
+                    -1433.706299,
+                    -185.404709,
+                    -811.042114
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1433.706299,
+                        -185.404709,
+                        -811.042114
+                    ]
+                ],
+                "forward": [
+                    -0.906308,
+                    0,
+                    -0.422618
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -30,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_14",
+                "weapon_position": [
+                    -375.723541,
+                    1267.088257,
+                    -267.374023
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -375.723541,
+                        1267.088257,
+                        -267.374023
+                    ]
+                ],
+                "forward": [
+                    -0.5,
+                    0,
+                    -0.866025
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_15",
+                "weapon_position": [
+                    -419.414429,
+                    1267.088257,
+                    -191.699158
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -419.414429,
+                        1267.088257,
+                        -191.699158
+                    ]
+                ],
+                "forward": [
+                    -1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_16",
+                "weapon_position": [
+                    -138.575958,
+                    -885.757019,
+                    -235.087463
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -138.575958,
+                        -885.757019,
+                        -235.087463
+                    ]
+                ],
+                "forward": [
+                    -0.5,
+                    0,
+                    -0.866025
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_17",
+                "weapon_position": [
+                    -272.879822,
+                    -885.757019,
+                    -2.466339
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -272.879822,
+                        -885.757019,
+                        -2.466339
+                    ]
+                ],
+                "forward": [
+                    -1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_18",
+                "weapon_position": [
+                    37.51123,
+                    153.731445,
+                    -1687.103271
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        37.51123,
+                        153.731445,
+                        -1687.103271
+                    ]
+                ],
+                "forward": [
+                    0.183013,
+                    0.707107,
+                    -0.683013
+                ],
+                "up": [
+                    -0.183013,
+                    0.707107,
+                    0.683013
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 55
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_19",
+                "weapon_position": [
+                    -39.446533,
+                    154.078049,
+                    -1685.821899
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -39.446533,
+                        154.078049,
+                        -1685.821899
+                    ]
+                ],
+                "forward": [
+                    -0.353553,
+                    0.707107,
+                    -0.612373
+                ],
+                "up": [
+                    0.353553,
+                    0.707107,
+                    0.612372
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 55
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_20",
+                "weapon_position": [
+                    1339.956177,
+                    505.750336,
+                    -758.032837
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        1339.956177,
+                        505.750336,
+                        -758.032837
+                    ]
+                ],
+                "forward": [
+                    0.984808,
+                    0,
+                    -0.173648
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_21",
+                "weapon_position": [
+                    1326.453857,
+                    505.750336,
+                    -781.419556
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        1326.453857,
+                        505.750336,
+                        -781.419556
+                    ]
+                ],
+                "forward": [
+                    0.642788,
+                    0,
+                    -0.766044
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_22",
+                "weapon_position": [
+                    1433.706299,
+                    -185.404678,
+                    -811.042114
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        1433.706299,
+                        -185.404678,
+                        -811.042114
+                    ]
+                ],
+                "forward": [
+                    0.906308,
+                    0,
+                    -0.422618
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -30,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_23",
+                "weapon_position": [
+                    1419.236328,
+                    -185.404678,
+                    -836.105347
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        1419.236328,
+                        -185.404678,
+                        -836.105347
+                    ]
+                ],
+                "forward": [
+                    0.819152,
+                    0,
+                    -0.573577
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -30,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_24",
+                "weapon_position": [
+                    419.41449,
+                    1267.088013,
+                    -191.699219
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        419.41449,
+                        1267.088013,
+                        -191.699219
+                    ]
+                ],
+                "forward": [
+                    1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_25",
+                "weapon_position": [
+                    375.723511,
+                    1267.088013,
+                    -267.374023
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        375.723511,
+                        1267.088013,
+                        -267.374023
+                    ]
+                ],
+                "forward": [
+                    0.5,
+                    0,
+                    -0.866025
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_26",
+                "weapon_position": [
+                    272.8797,
+                    -885.756897,
+                    -2.466614
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        272.8797,
+                        -885.756897,
+                        -2.466614
+                    ]
+                ],
+                "forward": [
+                    1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_27",
+                "weapon_position": [
+                    138.575806,
+                    -885.756897,
+                    -235.087708
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        138.575806,
+                        -885.756897,
+                        -235.087708
+                    ]
+                ],
+                "forward": [
+                    0.5,
+                    0,
+                    -0.866025
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_28",
+                "weapon_position": [
+                    1442.318848,
+                    153.731415,
+                    876.037048
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        1442.318848,
+                        153.731415,
+                        876.037048
+                    ]
+                ],
+                "forward": [
+                    0.5,
+                    0.707107,
+                    0.5
+                ],
+                "up": [
+                    -0.5,
+                    0.707107,
+                    -0.5
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 55
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_medium",
+                "mesh_point": "weapon.plasma_medium_29",
+                "weapon_position": [
+                    1479.687866,
+                    154.078018,
+                    808.749146
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        1479.687866,
+                        154.078018,
+                        808.749146
+                    ]
+                ],
+                "forward": [
+                    0.707107,
+                    0.707107,
+                    0
+                ],
+                "up": [
+                    -0.707107,
+                    0.707107,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 55
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_00",
+                "weapon_position": [
+                    -46.094185,
+                    495.061035,
+                    1536.49646
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -46.094185,
+                        495.061035,
+                        1536.49646
+                    ]
+                ],
+                "forward": [
+                    -0.34202,
+                    0,
+                    0.939693
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_01",
+                "weapon_position": [
+                    46.0942,
+                    495.061035,
+                    1536.49646
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        46.0942,
+                        495.061035,
+                        1536.49646
+                    ]
+                ],
+                "forward": [
+                    0.34202,
+                    0,
+                    0.939693
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_02",
+                "weapon_position": [
+                    -95.588867,
+                    424.799591,
+                    1543.462769
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -95.588867,
+                        424.799591,
+                        1543.462769
+                    ]
+                ],
+                "forward": [
+                    -0.5,
+                    0,
+                    0.866025
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_03",
+                "weapon_position": [
+                    95.588898,
+                    424.799591,
+                    1543.462769
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        95.588898,
+                        424.799591,
+                        1543.462769
+                    ]
+                ],
+                "forward": [
+                    0.5,
+                    0,
+                    0.866025
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_04",
+                "weapon_position": [
+                    -100.521011,
+                    -103.73111,
+                    1634.583862
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -100.521011,
+                        -103.73111,
+                        1634.583862
+                    ]
+                ],
+                "forward": [
+                    -0.5,
+                    0,
+                    0.866025
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -30,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_05",
+                "weapon_position": [
+                    100.521004,
+                    -103.73111,
+                    1634.583862
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        100.521004,
+                        -103.73111,
+                        1634.583862
+                    ]
+                ],
+                "forward": [
+                    0.5,
+                    0,
+                    0.866025
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -30,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_06",
+                "weapon_position": [
+                    -32.448479,
+                    1316.484131,
+                    452.279053
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -32.448479,
+                        1316.484131,
+                        452.279053
+                    ]
+                ],
+                "forward": [
+                    -0.422618,
+                    0,
+                    0.906308
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -55,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_07",
+                "weapon_position": [
+                    32.448502,
+                    1316.484131,
+                    452.279053
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        32.448502,
+                        1316.484131,
+                        452.279053
+                    ]
+                ],
+                "forward": [
+                    0.422618,
+                    0,
+                    0.906308
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -55,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_08",
+                "weapon_position": [
+                    -17.29282,
+                    1236.636963,
+                    477.142303
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -17.29282,
+                        1236.636963,
+                        477.142303
+                    ]
+                ],
+                "forward": [
+                    -0.173648,
+                    0,
+                    0.984808
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_09",
+                "weapon_position": [
+                    17.292801,
+                    1236.636963,
+                    477.142303
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        17.292801,
+                        1236.636963,
+                        477.142303
+                    ]
+                ],
+                "forward": [
+                    0.173648,
+                    0,
+                    0.984808
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_10",
+                "weapon_position": [
+                    -146.964569,
+                    -951.583496,
+                    196.024231
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -146.964569,
+                        -951.583496,
+                        196.024231
+                    ]
+                ],
+                "forward": [
+                    -0.766044,
+                    0,
+                    0.642788
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_11",
+                "weapon_position": [
+                    146.964996,
+                    -951.583496,
+                    196.024231
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        146.964996,
+                        -951.583496,
+                        196.024231
+                    ]
+                ],
+                "forward": [
+                    0.766044,
+                    0,
+                    0.642788
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_12",
+                "weapon_position": [
+                    -94.233154,
+                    -958.930664,
+                    224.349472
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -94.233154,
+                        -958.930664,
+                        224.349472
+                    ]
+                ],
+                "forward": [
+                    -0.258819,
+                    0,
+                    0.965926
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -25,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_13",
+                "weapon_position": [
+                    94.2332,
+                    -958.930664,
+                    224.349472
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        94.2332,
+                        -958.930664,
+                        224.349472
+                    ]
+                ],
+                "forward": [
+                    0.258819,
+                    0,
+                    0.965926
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -25,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_14",
+                "weapon_position": [
+                    -1508.647217,
+                    119.969971,
+                    774.554321
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1508.647217,
+                        119.969971,
+                        774.554321
+                    ]
+                ],
+                "forward": [
+                    -0.707107,
+                    0.707107,
+                    0
+                ],
+                "up": [
+                    0.707107,
+                    0.707107,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 55
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_15",
+                "weapon_position": [
+                    -1424.931396,
+                    120.760376,
+                    918.707458
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1424.931396,
+                        120.760376,
+                        918.707458
+                    ]
+                ],
+                "forward": [
+                    -0.183013,
+                    0.707107,
+                    0.683013
+                ],
+                "up": [
+                    0.183013,
+                    0.707107,
+                    -0.683013
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 55
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_16",
+                "weapon_position": [
+                    -1430.719482,
+                    195.68924,
+                    780.761047
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1430.719482,
+                        195.68924,
+                        780.761047
+                    ]
+                ],
+                "forward": [
+                    -0.696364,
+                    0.707107,
+                    0.122788
+                ],
+                "up": [
+                    0.696364,
+                    0.707107,
+                    -0.122788
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 55
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_17",
+                "weapon_position": [
+                    -1391.354736,
+                    195.483978,
+                    849.016785
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1391.354736,
+                        195.483978,
+                        849.016785
+                    ]
+                ],
+                "forward": [
+                    -0.298836,
+                    0.707107,
+                    0.640856
+                ],
+                "up": [
+                    0.298836,
+                    0.707107,
+                    -0.640856
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 55
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_18",
+                "weapon_position": [
+                    -1307.597778,
+                    495.061005,
+                    -808.167114
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1307.597778,
+                        495.061005,
+                        -808.167114
+                    ]
+                ],
+                "forward": [
+                    -0.642788,
+                    0,
+                    -0.766044
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_19",
+                "weapon_position": [
+                    -1353.692017,
+                    495.061005,
+                    -728.329712
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1353.692017,
+                        495.061005,
+                        -728.329712
+                    ]
+                ],
+                "forward": [
+                    -0.984808,
+                    0,
+                    -0.173648
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_20",
+                "weapon_position": [
+                    -1288.883545,
+                    424.799561,
+                    -854.513794
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1288.883545,
+                        424.799561,
+                        -854.513794
+                    ]
+                ],
+                "forward": [
+                    -0.5,
+                    0,
+                    -0.866025
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_21",
+                "weapon_position": [
+                    -1384.472412,
+                    424.799561,
+                    -688.949097
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1384.472412,
+                        424.799561,
+                        -688.949097
+                    ]
+                ],
+                "forward": [
+                    -1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_22",
+                "weapon_position": [
+                    -1365.330566,
+                    -103.731102,
+                    -904.345825
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1365.330566,
+                        -103.731102,
+                        -904.345825
+                    ]
+                ],
+                "forward": [
+                    -0.5,
+                    0,
+                    -0.866025
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -30,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_23",
+                "weapon_position": [
+                    -1465.851562,
+                    -103.731102,
+                    -730.238403
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1465.851562,
+                        -103.731102,
+                        -730.238403
+                    ]
+                ],
+                "forward": [
+                    -1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -30,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_24",
+                "weapon_position": [
+                    -375.460907,
+                    1316.484009,
+                    -254.240784
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -375.460907,
+                        1316.484009,
+                        -254.240784
+                    ]
+                ],
+                "forward": [
+                    -0.573576,
+                    0,
+                    -0.819152
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -55,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_25",
+                "weapon_position": [
+                    -407.909424,
+                    1316.484009,
+                    -198.03833
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -407.909424,
+                        1316.484009,
+                        -198.03833
+                    ]
+                ],
+                "forward": [
+                    -0.996195,
+                    0,
+                    -0.087156
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -55,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_26",
+                "weapon_position": [
+                    -404.570923,
+                    1236.636841,
+                    -253.547211
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -404.570923,
+                        1236.636841,
+                        -253.547211
+                    ]
+                ],
+                "forward": [
+                    -0.766044,
+                    0,
+                    -0.642788
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_27",
+                "weapon_position": [
+                    -421.86377,
+                    1236.636841,
+                    -223.595184
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -421.86377,
+                        1236.636841,
+                        -223.595184
+                    ]
+                ],
+                "forward": [
+                    -0.939692,
+                    0,
+                    -0.342021
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_28",
+                "weapon_position": [
+                    -96.279671,
+                    -951.583435,
+                    -225.28717
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -96.279671,
+                        -951.583435,
+                        -225.28717
+                    ]
+                ],
+                "forward": [
+                    -0.173648,
+                    0,
+                    -0.984808
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_29",
+                "weapon_position": [
+                    -243.244476,
+                    -951.583435,
+                    29.26329
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -243.244476,
+                        -951.583435,
+                        29.26329
+                    ]
+                ],
+                "forward": [
+                    -0.939693,
+                    0,
+                    0.34202
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_30",
+                "weapon_position": [
+                    -147.175766,
+                    -958.930603,
+                    -193.783035
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -147.175766,
+                        -958.930603,
+                        -193.783035
+                    ]
+                ],
+                "forward": [
+                    -0.707107,
+                    0,
+                    -0.707107
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -25,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_31",
+                "weapon_position": [
+                    -241.408951,
+                    -958.930603,
+                    -30.566406
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -241.408951,
+                        -958.930603,
+                        -30.566406
+                    ]
+                ],
+                "forward": [
+                    -0.965926,
+                    0,
+                    -0.258819
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -25,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_32",
+                "weapon_position": [
+                    83.540039,
+                    119.969963,
+                    -1693.804077
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        83.540039,
+                        119.969963,
+                        -1693.804077
+                    ]
+                ],
+                "forward": [
+                    0.353554,
+                    0.707107,
+                    -0.612373
+                ],
+                "up": [
+                    -0.353554,
+                    0.707107,
+                    0.612372
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 55
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_33",
+                "weapon_position": [
+                    -83.158203,
+                    120.760368,
+                    -1693.380371
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -83.158203,
+                        120.760368,
+                        -1693.380371
+                    ]
+                ],
+                "forward": [
+                    -0.5,
+                    0.707107,
+                    -0.5
+                ],
+                "up": [
+                    0.5,
+                    0.707107,
+                    0.5
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 55
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_34",
+                "weapon_position": [
+                    39.200928,
+                    195.689224,
+                    -1629.420166
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        39.200928,
+                        195.689224,
+                        -1629.420166
+                    ]
+                ],
+                "forward": [
+                    0.241845,
+                    0.707107,
+                    -0.664463
+                ],
+                "up": [
+                    -0.241845,
+                    0.707107,
+                    0.664463
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 55
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_35",
+                "weapon_position": [
+                    -39.592651,
+                    195.483963,
+                    -1629.456787
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -39.592651,
+                        195.483963,
+                        -1629.456787
+                    ]
+                ],
+                "forward": [
+                    -0.40558,
+                    0.707107,
+                    -0.579228
+                ],
+                "up": [
+                    0.40558,
+                    0.707107,
+                    0.579228
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 55
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_36",
+                "weapon_position": [
+                    1353.692017,
+                    495.061005,
+                    -728.329712
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        1353.692017,
+                        495.061005,
+                        -728.329712
+                    ]
+                ],
+                "forward": [
+                    0.984808,
+                    0,
+                    -0.173648
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_37",
+                "weapon_position": [
+                    1307.597778,
+                    495.061005,
+                    -808.167114
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        1307.597778,
+                        495.061005,
+                        -808.167114
+                    ]
+                ],
+                "forward": [
+                    0.642788,
+                    0,
+                    -0.766044
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_38",
+                "weapon_position": [
+                    1384.472412,
+                    424.799561,
+                    -688.949097
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        1384.472412,
+                        424.799561,
+                        -688.949097
+                    ]
+                ],
+                "forward": [
+                    1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_39",
+                "weapon_position": [
+                    1288.883545,
+                    424.799561,
+                    -854.513794
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        1288.883545,
+                        424.799561,
+                        -854.513794
+                    ]
+                ],
+                "forward": [
+                    0.5,
+                    0,
+                    -0.866025
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_40",
+                "weapon_position": [
+                    1465.851562,
+                    -103.731102,
+                    -730.238403
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        1465.851562,
+                        -103.731102,
+                        -730.238403
+                    ]
+                ],
+                "forward": [
+                    1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -30,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_41",
+                "weapon_position": [
+                    1365.330566,
+                    -103.731102,
+                    -904.345825
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        1365.330566,
+                        -103.731102,
+                        -904.345825
+                    ]
+                ],
+                "forward": [
+                    0.5,
+                    0,
+                    -0.866025
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -30,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_42",
+                "weapon_position": [
+                    407.909393,
+                    1316.484009,
+                    -198.03833
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        407.909393,
+                        1316.484009,
+                        -198.03833
+                    ]
+                ],
+                "forward": [
+                    0.996195,
+                    0,
+                    -0.087156
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -55,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_43",
+                "weapon_position": [
+                    375.460876,
+                    1316.484009,
+                    -254.240784
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        375.460876,
+                        1316.484009,
+                        -254.240784
+                    ]
+                ],
+                "forward": [
+                    0.573576,
+                    0,
+                    -0.819152
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -55,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_44",
+                "weapon_position": [
+                    421.86377,
+                    1236.636841,
+                    -223.595123
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        421.86377,
+                        1236.636841,
+                        -223.595123
+                    ]
+                ],
+                "forward": [
+                    0.939692,
+                    0,
+                    -0.342021
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_45",
+                "weapon_position": [
+                    404.570923,
+                    1236.636841,
+                    -253.54715
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        404.570923,
+                        1236.636841,
+                        -253.54715
+                    ]
+                ],
+                "forward": [
+                    0.766044,
+                    0,
+                    -0.642788
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_46",
+                "weapon_position": [
+                    243.244263,
+                    -951.583435,
+                    29.262909
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        243.244263,
+                        -951.583435,
+                        29.262909
+                    ]
+                ],
+                "forward": [
+                    0.939693,
+                    0,
+                    0.34202
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_47",
+                "weapon_position": [
+                    96.279457,
+                    -951.583435,
+                    -225.287537
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        96.279457,
+                        -951.583435,
+                        -225.287537
+                    ]
+                ],
+                "forward": [
+                    0.173648,
+                    0,
+                    -0.984808
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_48",
+                "weapon_position": [
+                    241.408936,
+                    -958.930603,
+                    -30.566452
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        241.408936,
+                        -958.930603,
+                        -30.566452
+                    ]
+                ],
+                "forward": [
+                    0.965926,
+                    0,
+                    -0.258819
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -25,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_49",
+                "weapon_position": [
+                    147.175735,
+                    -958.930603,
+                    -193.783096
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        147.175735,
+                        -958.930603,
+                        -193.783096
+                    ]
+                ],
+                "forward": [
+                    0.707107,
+                    0,
+                    -0.707107
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -25,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_50",
+                "weapon_position": [
+                    1425.107422,
+                    119.969963,
+                    919.249512
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        1425.107422,
+                        119.969963,
+                        919.249512
+                    ]
+                ],
+                "forward": [
+                    0.353553,
+                    0.707107,
+                    0.612372
+                ],
+                "up": [
+                    -0.353553,
+                    0.707107,
+                    -0.612372
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 55
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_51",
+                "weapon_position": [
+                    1508.0896,
+                    120.760368,
+                    774.672974
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        1508.0896,
+                        120.760368,
+                        774.672974
+                    ]
+                ],
+                "forward": [
+                    0.683013,
+                    0.707107,
+                    -0.183013
+                ],
+                "up": [
+                    -0.683013,
+                    0.707107,
+                    0.183013
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 55
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_52",
+                "weapon_position": [
+                    1391.518799,
+                    195.689224,
+                    848.658813
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        1391.518799,
+                        195.689224,
+                        848.658813
+                    ]
+                ],
+                "forward": [
+                    0.45452,
+                    0.707107,
+                    0.541675
+                ],
+                "up": [
+                    -0.45452,
+                    0.707107,
+                    -0.541675
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 55
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_pd",
+                "mesh_point": "weapon.plasma_pd_53",
+                "weapon_position": [
+                    1430.94751,
+                    195.483963,
+                    780.440063
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        1430.94751,
+                        195.483963,
+                        780.440063
+                    ]
+                ],
+                "forward": [
+                    0.704416,
+                    0.707107,
+                    -0.061628
+                ],
+                "up": [
+                    -0.704416,
+                    0.707107,
+                    0.061628
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 55
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_heavy",
+                "required_unit_item": "wraith_starbase_unlock_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_00",
+                "weapon_position": [
+                    -56.600567,
+                    420.399719,
+                    1562.427979
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -56.600567,
+                        420.399719,
+                        1562.427979
+                    ]
+                ],
+                "forward": [
+                    -0.34202,
+                    0,
+                    0.939693
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_heavy",
+                "required_unit_item": "wraith_starbase_unlock_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_01",
+                "weapon_position": [
+                    56.600601,
+                    420.399719,
+                    1562.427979
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        56.600601,
+                        420.399719,
+                        1562.427979
+                    ]
+                ],
+                "forward": [
+                    0.34202,
+                    0,
+                    0.939693
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -30,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_heavy",
+                "required_unit_item": "wraith_starbase_unlock_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_02",
+                "weapon_position": [
+                    -60.305008,
+                    -94.370056,
+                    1649.660645
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -60.305008,
+                        -94.370056,
+                        1649.660645
+                    ]
+                ],
+                "forward": [
+                    -0.34202,
+                    0,
+                    0.939693
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -30,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_heavy",
+                "required_unit_item": "wraith_starbase_unlock_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_03",
+                "weapon_position": [
+                    60.305,
+                    -94.370056,
+                    1649.660645
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        60.305,
+                        -94.370056,
+                        1649.660645
+                    ]
+                ],
+                "forward": [
+                    0.34202,
+                    0,
+                    0.939693
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -30,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_heavy",
+                "required_unit_item": "wraith_starbase_unlock_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_04",
+                "weapon_position": [
+                    -122.367592,
+                    -924.77179,
+                    228.596436
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -122.367592,
+                        -924.77179,
+                        228.596436
+                    ]
+                ],
+                "forward": [
+                    -0.5,
+                    0,
+                    0.866025
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_heavy",
+                "required_unit_item": "wraith_starbase_unlock_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_05",
+                "weapon_position": [
+                    122.367996,
+                    -924.77179,
+                    228.596436
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        122.367996,
+                        -924.77179,
+                        228.596436
+                    ]
+                ],
+                "forward": [
+                    0.5,
+                    0,
+                    0.866025
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_heavy",
+                "required_unit_item": "wraith_starbase_unlock_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_06",
+                "weapon_position": [
+                    -17.585785,
+                    1384.039795,
+                    436.557587
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -17.585785,
+                        1384.039795,
+                        436.557587
+                    ]
+                ],
+                "forward": [
+                    -0.258819,
+                    0,
+                    0.965926
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_heavy",
+                "required_unit_item": "wraith_starbase_unlock_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_07",
+                "weapon_position": [
+                    17.5858,
+                    1384.039795,
+                    436.557587
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        17.5858,
+                        1384.039795,
+                        436.557587
+                    ]
+                ],
+                "forward": [
+                    0.258819,
+                    0,
+                    0.965926
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_heavy",
+                "required_unit_item": "wraith_starbase_unlock_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_08",
+                "weapon_position": [
+                    -1507.406616,
+                    126.418732,
+                    829.860168
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1507.406616,
+                        126.418732,
+                        829.860168
+                    ]
+                ],
+                "forward": [
+                    -0.683013,
+                    0.707107,
+                    0.183013
+                ],
+                "up": [
+                    0.683013,
+                    0.707107,
+                    -0.183013
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -30,
+                    "max_angle": 55
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_heavy",
+                "required_unit_item": "wraith_starbase_unlock_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_09",
+                "weapon_position": [
+                    -1472.568848,
+                    126.144226,
+                    890.773804
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1472.568848,
+                        126.144226,
+                        890.773804
+                    ]
+                ],
+                "forward": [
+                    -0.5,
+                    0.707107,
+                    0.5
+                ],
+                "up": [
+                    0.5,
+                    0.707107,
+                    -0.5
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -30,
+                    "max_angle": 55
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_heavy",
+                "required_unit_item": "wraith_starbase_unlock_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_10",
+                "weapon_position": [
+                    -1324.802002,
+                    420.399689,
+                    -830.231689
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1324.802002,
+                        420.399689,
+                        -830.231689
+                    ]
+                ],
+                "forward": [
+                    -0.642788,
+                    0,
+                    -0.766044
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_heavy",
+                "required_unit_item": "wraith_starbase_unlock_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_11",
+                "weapon_position": [
+                    -1381.402588,
+                    420.399689,
+                    -732.196533
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1381.402588,
+                        420.399689,
+                        -732.196533
+                    ]
+                ],
+                "forward": [
+                    -0.984808,
+                    0,
+                    -0.173648
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_heavy",
+                "required_unit_item": "wraith_starbase_unlock_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_12",
+                "weapon_position": [
+                    -1398.495483,
+                    -94.370049,
+                    -877.056152
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1398.495483,
+                        -94.370049,
+                        -877.056152
+                    ]
+                ],
+                "forward": [
+                    -0.642788,
+                    0,
+                    -0.766044
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -30,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_heavy",
+                "required_unit_item": "wraith_starbase_unlock_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_13",
+                "weapon_position": [
+                    -1458.800415,
+                    -94.370049,
+                    -772.604736
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -1458.800415,
+                        -94.370049,
+                        -772.604736
+                    ]
+                ],
+                "forward": [
+                    -0.984808,
+                    0,
+                    -0.173648
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -30,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_heavy",
+                "required_unit_item": "wraith_starbase_unlock_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_14",
+                "weapon_position": [
+                    -136.786514,
+                    -924.771729,
+                    -220.271667
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -136.786514,
+                        -924.771729,
+                        -220.271667
+                    ]
+                ],
+                "forward": [
+                    -0.5,
+                    0,
+                    -0.866025
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_heavy",
+                "required_unit_item": "wraith_starbase_unlock_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_15",
+                "weapon_position": [
+                    -259.154358,
+                    -924.771729,
+                    -8.324432
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -259.154358,
+                        -924.771729,
+                        -8.324432
+                    ]
+                ],
+                "forward": [
+                    -1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_heavy",
+                "required_unit_item": "wraith_starbase_unlock_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_16",
+                "weapon_position": [
+                    -369.277039,
+                    1384.039673,
+                    -233.508575
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -369.277039,
+                        1384.039673,
+                        -233.508575
+                    ]
+                ],
+                "forward": [
+                    -0.707107,
+                    0,
+                    -0.707107
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_heavy",
+                "required_unit_item": "wraith_starbase_unlock_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_17",
+                "weapon_position": [
+                    -386.862854,
+                    1384.039673,
+                    -203.049103
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -386.862854,
+                        1384.039673,
+                        -203.049103
+                    ]
+                ],
+                "forward": [
+                    -0.965926,
+                    0,
+                    -0.258819
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_heavy",
+                "required_unit_item": "wraith_starbase_unlock_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_18",
+                "weapon_position": [
+                    35.023315,
+                    126.418724,
+                    -1720.382568
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        35.023315,
+                        126.418724,
+                        -1720.382568
+                    ]
+                ],
+                "forward": [
+                    0.183013,
+                    0.707107,
+                    -0.683013
+                ],
+                "up": [
+                    -0.183013,
+                    0.707107,
+                    0.683013
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -30,
+                    "max_angle": 55
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_heavy",
+                "required_unit_item": "wraith_starbase_unlock_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_19",
+                "weapon_position": [
+                    -35.148193,
+                    126.144218,
+                    -1720.669067
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -35.148193,
+                        126.144218,
+                        -1720.669067
+                    ]
+                ],
+                "forward": [
+                    -0.183013,
+                    0.707107,
+                    -0.683013
+                ],
+                "up": [
+                    0.183013,
+                    0.707107,
+                    0.683013
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -30,
+                    "max_angle": 55
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_heavy",
+                "required_unit_item": "wraith_starbase_unlock_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_20",
+                "weapon_position": [
+                    1381.402588,
+                    420.399628,
+                    -732.196533
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        1381.402588,
+                        420.399628,
+                        -732.196533
+                    ]
+                ],
+                "forward": [
+                    0.984808,
+                    0,
+                    -0.173648
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_heavy",
+                "required_unit_item": "wraith_starbase_unlock_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_21",
+                "weapon_position": [
+                    1324.802002,
+                    420.399628,
+                    -830.231689
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        1324.802002,
+                        420.399628,
+                        -830.231689
+                    ]
+                ],
+                "forward": [
+                    0.642788,
+                    0,
+                    -0.766044
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_heavy",
+                "required_unit_item": "wraith_starbase_unlock_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_22",
+                "weapon_position": [
+                    1458.800537,
+                    -94.370033,
+                    -772.604736
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        1458.800537,
+                        -94.370033,
+                        -772.604736
+                    ]
+                ],
+                "forward": [
+                    0.984808,
+                    0,
+                    -0.173648
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -30,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_heavy",
+                "required_unit_item": "wraith_starbase_unlock_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_23",
+                "weapon_position": [
+                    1398.495483,
+                    -94.370033,
+                    -877.056152
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        1398.495483,
+                        -94.370033,
+                        -877.056152
+                    ]
+                ],
+                "forward": [
+                    0.642788,
+                    0,
+                    -0.766044
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -30,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_heavy",
+                "required_unit_item": "wraith_starbase_unlock_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_24",
+                "weapon_position": [
+                    259.154114,
+                    -924.771606,
+                    -8.324799
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        259.154114,
+                        -924.771606,
+                        -8.324799
+                    ]
+                ],
+                "forward": [
+                    1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_heavy",
+                "required_unit_item": "wraith_starbase_unlock_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_25",
+                "weapon_position": [
+                    136.786316,
+                    -924.771606,
+                    -220.272064
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        136.786316,
+                        -924.771606,
+                        -220.272064
+                    ]
+                ],
+                "forward": [
+                    0.5,
+                    0,
+                    -0.866025
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -20,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_heavy",
+                "required_unit_item": "wraith_starbase_unlock_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_26",
+                "weapon_position": [
+                    386.862854,
+                    1384.039429,
+                    -203.049042
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        386.862854,
+                        1384.039429,
+                        -203.049042
+                    ]
+                ],
+                "forward": [
+                    0.965926,
+                    0,
+                    -0.258819
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_heavy",
+                "required_unit_item": "wraith_starbase_unlock_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_27",
+                "weapon_position": [
+                    369.277039,
+                    1384.039429,
+                    -233.508575
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        369.277039,
+                        1384.039429,
+                        -233.508575
+                    ]
+                ],
+                "forward": [
+                    0.707107,
+                    0,
+                    -0.707107
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_heavy",
+                "required_unit_item": "wraith_starbase_unlock_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_28",
+                "weapon_position": [
+                    1472.383545,
+                    126.418709,
+                    890.522278
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        1472.383545,
+                        126.418709,
+                        890.522278
+                    ]
+                ],
+                "forward": [
+                    0.5,
+                    0.707107,
+                    0.5
+                ],
+                "up": [
+                    -0.5,
+                    0.707107,
+                    -0.5
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -30,
+                    "max_angle": 55
+                }
+            },
+            {
+                "weapon": "wraith_starbase_plasma_heavy",
+                "required_unit_item": "wraith_starbase_unlock_plasma_heavy",
+                "mesh_point": "weapon.plasma_heavy_29",
+                "weapon_position": [
+                    1507.717163,
+                    126.144203,
+                    829.895142
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        1507.717163,
+                        126.144203,
+                        829.895142
+                    ]
+                ],
+                "forward": [
+                    0.683013,
+                    0.707107,
+                    0.183013
+                ],
+                "up": [
+                    -0.683013,
+                    0.707107,
+                    -0.183013
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -30,
+                    "max_angle": 55
+                }
+            }
+        ],
+        "max_range_weapon_index": 0
+    },
+    "formation": {
+        "leader_priority": 3,
+        "offsets_per_formation_type": {
+            "ships_and_structures": {
+                "rank": 5,
+                "group": 5
+            }
+        }
+    },
+    "spawn_debris": {
+        "spawn_debris_time": 6.5,
+        "generic_group_name": "trader",
+        "generic_counts": {
+            "small_debris": [
+                20,
+                24
+            ],
+            "large_debris": [
+                10,
+                12
+            ]
+        },
+        "spawn_loot": {
+            "loot_unit": "ship_loot_trader",
+            "loot_name": "wraith_starbase_loot_name",
+            "loot_level": 1,
+            "experience_given": 500,
+            "exotics": [
+                {
+                    "bundles": [
+                        {
+                            "types": [
+                                "defense"
+                            ],
+                            "counts": [
+                                1,
+                                1
+                            ]
+                        }
+                    ],
+                    "weight": 1
+                }
+            ],
+            "assets": {
+                "metal": [
+                    200,
+                    400
+                ],
+                "crystal": [
+                    200,
+                    400
+                ]
+            }
+        }
+    },
+    "health": {
+        "release_time_after_death": 60,
+        "can_collide_duration_after_death": 6,
+        "durability": 1000,
+        "levels": [
+            {
+                "max_hull_points": 8000,
+                "hull_point_restore_rate": 10,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 0,
+                "hull_crippled_percentage": 1,
+                "max_armor_points": 4000,
+                "armor_point_restore_rate": 8,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 150,
+                "experience_given_on_death": 2500,
+                "hull_point_restore_scalar_after_damage_taken": 1,
+                "armor_point_restore_scalar_after_damage_taken": 0.5,
+                "shield_point_restore_scalar_after_damage_taken": 0
+            }
+        ]
+    },
+    "antimatter": {
+        "max_antimatter": 300,
+        "antimatter_restore_rate": 1
+    },
+    "corruption": {
+        "max_corruption": 10000,
+        "corruption_decay_rate": 50,
+        "corruption_decay_delay_duration_after_gain": 60,
+        "corruption_thresholds": [
+            0.1,
+            0.5,
+            0.9
+        ],
+        "show_main_view_icon_alert_fill": true
+    },
+    "exotic_factory": {
+        "required_mutation": "mobile_exotic_factory_enabled"
+    },
+    "build": {
+        "build_time": 190,
+        "price": {
+            "credits": 2400,
+            "metal": 600,
+            "crystal": 450
+        },
+        "exotic_price": [
+            {
+                "exotic_type": "offense",
+                "count": 1
+            },
+            {
+                "exotic_type": "defense",
+                "count": 1
+            }
+        ],
+        "prerequisites": [
+            [
+                "wraith_research_unlock_starbase"
+            ]
+        ],
+        "build_kind": "starbase",
+        "build_radius": 2892.105225,
+        "self_build_time_gravity_well_scalars": {
+            "enemy": [
+                {
+                    "value": 2.5
+                }
+            ],
+            "neutral": [
+                {
+                    "value": 1
+                }
+            ]
+        },
+        "can_update_build_progress_by_default": true,
+        "build_group_id": "starbase"
+    },
+    "carrier": {
+        "base_max_squadron_capacity": 12,
+        "strikecraft_kinds": [
+            "interceptor"
+        ],
+        "launch_destination_formation": "trader_starbase_strikecraft",
+        "launch_destination_formation_offset": {
+            "rank": 2,
+            "group": 0
+        },
+        "hangar_data": [
+            {
+                "hangar_basis": {
+                    "position": [
+                        -53.355331,
+                        357.848572,
+                        199.641937
+                    ],
+                    "rotation": [
+                        0.965926,
+                        0.066987,
+                        0.25,
+                        0,
+                        0.965926,
+                        -0.258819,
+                        -0.258819,
+                        0.25,
+                        0.933013
+                    ]
+                }
+            },
+            {
+                "hangar_basis": {
+                    "position": [
+                        -146.028046,
+                        357.848572,
+                        146.217316
+                    ],
+                    "rotation": [
+                        0.711516,
+                        0.066987,
+                        0.699469,
+                        0.12941,
+                        0.965926,
+                        -0.224144,
+                        -0.69065,
+                        0.25,
+                        0.678603
+                    ]
+                }
+            },
+            {
+                "hangar_basis": {
+                    "position": [
+                        146.217316,
+                        357.848572,
+                        146.028046
+                    ],
+                    "rotation": [
+                        0.69947,
+                        0.066987,
+                        -0.711515,
+                        -0.224144,
+                        0.965926,
+                        -0.12941,
+                        0.678602,
+                        0.25,
+                        0.690651
+                    ]
+                }
+            },
+            {
+                "hangar_basis": {
+                    "position": [
+                        53.613884,
+                        357.848572,
+                        199.572662
+                    ],
+                    "rotation": [
+                        0.961517,
+                        0.066987,
+                        -0.266455,
+                        -0.129409,
+                        0.965926,
+                        -0.224144,
+                        0.242361,
+                        0.25,
+                        0.937423
+                    ]
+                }
+            },
+            {
+                "hangar_basis": {
+                    "position": [
+                        -199.572662,
+                        357.848572,
+                        53.613884
+                    ],
+                    "rotation": [
+                        0.266456,
+                        0.066987,
+                        0.961516,
+                        0.224144,
+                        0.965926,
+                        -0.12941,
+                        -0.937422,
+                        0.25,
+                        0.242362
+                    ]
+                }
+            },
+            {
+                "hangar_basis": {
+                    "position": [
+                        -199.641937,
+                        357.848572,
+                        -53.355347
+                    ],
+                    "rotation": [
+                        -0.25,
+                        0.066987,
+                        0.965926,
+                        0.258819,
+                        0.965926,
+                        0,
+                        -0.933013,
+                        0.25,
+                        -0.258819
+                    ]
+                }
+            },
+            {
+                "hangar_basis": {
+                    "position": [
+                        -146.217316,
+                        357.848572,
+                        -146.028046
+                    ],
+                    "rotation": [
+                        -0.699469,
+                        0.066987,
+                        0.711516,
+                        0.224144,
+                        0.965926,
+                        0.12941,
+                        -0.678603,
+                        0.25,
+                        -0.69065
+                    ]
+                }
+            },
+            {
+                "hangar_basis": {
+                    "position": [
+                        -53.613884,
+                        357.848572,
+                        -199.572662
+                    ],
+                    "rotation": [
+                        -0.961516,
+                        0.066987,
+                        0.266456,
+                        0.129409,
+                        0.965926,
+                        0.224144,
+                        -0.242362,
+                        0.25,
+                        -0.937422
+                    ]
+                }
+            },
+            {
+                "hangar_basis": {
+                    "position": [
+                        53.355347,
+                        357.848572,
+                        -199.641937
+                    ],
+                    "rotation": [
+                        -0.965926,
+                        0.066987,
+                        -0.25,
+                        0,
+                        0.965926,
+                        0.258819,
+                        0.258819,
+                        0.25,
+                        -0.933013
+                    ]
+                }
+            },
+            {
+                "hangar_basis": {
+                    "position": [
+                        146.028046,
+                        357.848572,
+                        -146.217316
+                    ],
+                    "rotation": [
+                        -0.711516,
+                        0.066987,
+                        -0.69947,
+                        -0.12941,
+                        0.965926,
+                        0.224144,
+                        0.69065,
+                        0.25,
+                        -0.678603
+                    ]
+                }
+            },
+            {
+                "hangar_basis": {
+                    "position": [
+                        199.572662,
+                        357.848572,
+                        -53.613884
+                    ],
+                    "rotation": [
+                        -0.266456,
+                        0.066987,
+                        -0.961516,
+                        -0.224144,
+                        0.965926,
+                        0.129409,
+                        0.937422,
+                        0.25,
+                        -0.242362
+                    ]
+                }
+            },
+            {
+                "hangar_basis": {
+                    "position": [
+                        199.641937,
+                        357.848572,
+                        53.355347
+                    ],
+                    "rotation": [
+                        0.250001,
+                        0.066987,
+                        -0.965926,
+                        -0.258819,
+                        0.965926,
+                        0,
+                        0.933013,
+                        0.25,
+                        0.25882
+                    ]
+                }
+            }
+        ]
+    },
+    "items": {
+        "levels": [
+            {
+                "max_ship_component_count": 8
+            }
+        ],
+        "requires_ship_component_shop_to_purchase_items": false
+    },
+    "item_builds": [
+        {
+            "weight": 1,
+            "build_group": [
+                "wraith_starbase_structural_integrity_0",
+                "wraith_starbase_planetary_shield_array"
+            ]
+        },
+        {
+            "weight": 9,
+            "build_group": [
+                "wraith_starbase_structural_integrity_0",
+                "wraith_starbase_structural_integrity_1"
+            ]
+        },
+        {
+            "weight": 8,
+            "build_group": [
+                "wraith_starbase_unlock_plasma_heavy",
+                "wraith_starbase_hangar_0"
+            ]
+        },
+        {
+            "weight": 6,
+            "build_group": [
+                "wraith_item_chitinous_mutator",
+                "wraith_item_growth_stimulator",
+                "wraith_item_mobile_exotic_factory"
+            ]
+        },
+        {
+            "weight": 5,
+            "build_group": [
+                "wraith_item_plasma_booster",
+                "wraith_starbase_hangar_1"
+            ]
+        },
+        {
+            "weight": 4,
+            "build_group": [
+                "wraith_starbase_structural_integrity_2",
+                "wraith_starbase_hangar_2",
+                "wraith_item_psychic_adept_warren",
+                "wraith_item_hull_ablation",
+                "wraith_item_colony_expansion_starbase"
+            ]
+        },
+        {
+            "weight": 3,
+            "build_group": [
+                "wraith_item_ambassador"
+            ]
+        }
+    ],
+    "passive_income": {},
+    "unit_modifiers": [
+        {
+            "modifier_type": "min_detection_level",
+            "value_behavior": "additive",
+            "value": 1
+        }
+    ],
+    "target_filter_unit_type": "starbase",
+    "tags": [
+        "starbase"
+    ],
+    "virtual_supply_cost": 200,
+    "abilities": [
+        {
+            "abilities": [
+                "sgr_ability_hyperspace_jamming"
+            ]
+        }
+    ],
+    "skin_groups": [
+        {
+            "skins": [
+                "wraith_starbase"
+            ]
+        }
+    ],
+    "action_effect_size": "large_unit"
+}

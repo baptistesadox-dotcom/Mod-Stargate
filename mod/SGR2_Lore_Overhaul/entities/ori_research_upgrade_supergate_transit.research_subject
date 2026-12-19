@@ -1,0 +1,38 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 4,
+    "field": "civilian_annexation",
+    "field_coord": [
+        9,
+        2
+    ],
+    "research_time": 520,
+    "price": {
+        "credits": 2380,
+        "metal": 468,
+        "crystal": 765
+    },
+    "prerequisites": [
+        [
+            "ori_research_unlock_supergate"
+        ]
+    ],
+    "name": "ori_research_upgrade_supergate_transit_name",
+    "name_uppercase": "ori_research_upgrade_supergate_transit_name_uppercase",
+    "description": "ori_research_upgrade_supergate_transit_description",
+    "hud_icon": "ori_orbital_supergate_hud_icon",
+    "tooltip_picture": "ori_orbital_supergate_tooltip_picture",
+    "unit_modifiers": [
+        {
+            "modifier_type": "hyperspace_speed",
+            "value_behavior": "scalar",
+            "value": 0.2
+        },
+        {
+            "modifier_type": "hyperspace_charge_time",
+            "value_behavior": "scalar",
+            "value": -0.15
+        }
+    ]
+}

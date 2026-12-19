@@ -1,0 +1,53 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 4,
+    "field": "civilian_logistics",
+    "field_coord": [
+        8,
+        1
+    ],
+    "research_time": 695,
+    "price": {
+        "credits": 2650,
+        "metal": 560,
+        "crystal": 660
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "ultimate",
+            "count": 1
+        },
+        {
+            "exotic_type": "economic",
+            "count": 2
+        }
+    ],
+    "prerequisites": [
+        [
+            "tauri_research_trinium_mining_2"
+        ]
+    ],
+    "planet_modifiers": [
+        {
+            "modifier_type": "commerce_track_credit_income_rate",
+            "value_behavior": "scalar",
+            "value": 0.3
+        },
+        {
+            "modifier_type": "mining_track_metal_income_rate",
+            "value_behavior": "scalar",
+            "value": 0.24
+        },
+        {
+            "modifier_type": "mining_track_crystal_income_rate",
+            "value_behavior": "scalar",
+            "value": 0.24
+        }
+    ],
+    "name": "tauri_research_earth_golden_age_name",
+    "name_uppercase": "tauri_research_earth_golden_age_name_uppercase",
+    "description": "tauri_research_earth_golden_age_description",
+    "hud_icon": "trader_mining_track_crystal_rate_1_research_subject_hud_icon",
+    "tooltip_picture": "trader_mining_track_crystal_rate_1_research_subject_tooltip_picture"
+}

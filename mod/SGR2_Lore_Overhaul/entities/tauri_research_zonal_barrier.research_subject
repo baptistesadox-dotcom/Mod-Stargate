@@ -1,0 +1,36 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 3,
+    "field": "military_energy",
+    "field_coord": [
+        7,
+        1
+    ],
+    "research_time": 875,
+    "price": {
+        "credits": 1700,
+        "metal": 300,
+        "crystal": 500
+    },
+    "unit_modifiers": [
+        {
+            "modifier_type": "shield_burst_restore_cooldown_duration",
+            "value_behavior": "scalar",
+            "value": -0.12,
+            "tags": [
+                "capital_ship"
+            ]
+        }
+    ],
+    "prerequisites": [
+        [
+            "tauri_research_shields_2"
+        ]
+    ],
+    "name": "tauri_research_zonal_barrier_name",
+    "name_uppercase": "tauri_research_zonal_barrier_name_uppercase",
+    "description": "tauri_research_zonal_barrier_description",
+    "hud_icon": "advent_upgrade_shield_burst_restore_1_research_subject_hud_icon",
+    "tooltip_picture": "advent_upgrade_shield_burst_restore_1_research_subject_tooltip_picture"
+}

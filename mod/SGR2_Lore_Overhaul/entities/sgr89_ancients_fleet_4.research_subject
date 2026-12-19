@@ -1,0 +1,63 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 4,
+    "field": "military_experimental",
+    "field_coord": [
+        9,
+        6
+    ],
+    "research_time": 405,
+    "price": {
+        "credits": 2700,
+        "metal": 480,
+        "crystal": 735
+    },
+    "prerequisites": [
+        [
+            "sgr89_ancients_fleet_3"
+        ]
+    ],
+    "name": "sgr89_ancients_fleet_4_name",
+    "name_uppercase": "sgr89_ancients_fleet_4_uppercase",
+    "description": "sgr89_ancients_fleet_4_description",
+    "hud_icon": "ancients_titan_atlantis_hud_icon",
+    "tooltip_picture": "ancients_titan_atlantis_tooltip_picture",
+    "exotic_price": [
+        {
+            "exotic_type": "utility",
+            "count": 1
+        }
+    ],
+    "buff_providers": [
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "titan",
+                    "capital_ship"
+                ],
+                "ownerships": [
+                    "self"
+                ],
+                "constraints": [
+                    {
+                        "constraint_type": "composite_or",
+                        "constraints": [
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "ancients_titan_atlantis"
+                            },
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "ancients_orion"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "action_data_source": "sgr89_ancients_fleet_4_effect",
+            "buff": "sgr89_ancients_fleet_4_effect"
+        }
+    ]
+}

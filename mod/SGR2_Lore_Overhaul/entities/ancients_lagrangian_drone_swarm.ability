@@ -1,0 +1,183 @@
+{
+    "version": 0,
+    "action_data_source": "ancients_lagrangian_drone_swarm",
+    "active_actions": {
+        "cooldown_time": "ancients_drone_swarm_cooldown_time_value",
+        "antimatter_cost": "ancients_drone_swarm_antimatter_cost_value",
+        "actions": {
+            "actions": [
+                {
+                    "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+                    "radius_origin_unit": {
+                        "unit_type": "current_spawner"
+                    },
+                    "radius_value": "ancients_drone_swarm_radius_value",
+                    "max_target_count_value": "ancients_drone_swarm_max_target_count_value",
+                    "operators": [
+                        {
+                            "constraint": {
+                                "constraint_type": "unit_passes_target_filter",
+                                "unit": {
+                                    "unit_type": "operand_destination"
+                                },
+                                "target_filter_id": "ancients_drone_swarm_target_filter"
+                            },
+                            "operator_type": "apply_buff",
+                            "buff": "ancients_drone_swarm_on_target"
+                        }
+                    ]
+                }
+            ]
+        },
+        "auto_cast": {
+            "enabled_by_default_behavior": "always",
+            "caster_constraint": {
+                "constraint_type": "composite_and",
+                "constraints": [
+                    {
+                        "constraint_type": "unit_passes_unit_constraint",
+                        "unit": {
+                            "unit_type": "current_spawner"
+                        },
+                        "unit_constraint": {
+                            "constraint_type": "weapon_has_target"
+                        }
+                    },
+                    {
+                        "constraint_type": "has_valid_targets_in_radius",
+                        "radius_origin_unit": {
+                            "unit_type": "current_spawner"
+                        },
+                        "target_filter_id": "ancients_drone_swarm_target_filter",
+                        "radius_value": "ancients_drone_swarm_radius_value",
+                        "target_count_value": "ancients_drone_swarm_min_target_count_value"
+                    }
+                ]
+            }
+        }
+    },
+    "gui": {
+        "hud_icon": "trader_siege_capital_ship_missile_barrage_ability_hud_icon",
+        "name": "ancients_droneswarm_ability_name",
+        "description": "ancients_droneswarm_ability_description",
+        "targeting": {
+            "targeting_type": "radius",
+            "values": {
+                "radius": "ancients_drone_swarm_radius_value"
+            }
+        },
+        "tooltip_line_groups": [
+            {
+                "lines": [
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.damage",
+                        "value_id": "ancients_drone_swarm_damage_value"
+                    },
+                    {
+                        "visible_if_value_zero": true,
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.armor_penetration",
+                        "value_id": "ancients_drone_swarm_penetration_value"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.bypass_shields_chance",
+                        "value_id": "ancients_drone_swarm_bypass_shields_chance_value",
+                        "value_float_format": "percentage"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.missile_volleys",
+                        "value_id": "ancients_drone_swarm_execution_count_value"
+                    },
+                    {
+                        "visibility": "upgrade_only",
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.radius",
+                        "value_id": "ancients_drone_swarm_radius_value"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.max_targets",
+                        "value_id": "ancients_drone_swarm_max_target_count_value"
+                    }
+                ]
+            }
+        ]
+    },
+    "ability_positions": [
+        {
+            "position": [
+                -9.029437,
+                7.828978,
+                4.207415
+            ],
+            "rotation": [
+                0.683013,
+                -0.683013,
+                0.258819,
+                0.707107,
+                0.707107,
+                0,
+                -0.183013,
+                0.183013,
+                0.965926
+            ]
+        },
+        {
+            "position": [
+                -9.029436,
+                -7.826051,
+                4.207413
+            ],
+            "rotation": [
+                0.683013,
+                0.683013,
+                0.258819,
+                -0.707107,
+                0.707107,
+                0,
+                -0.183013,
+                -0.183013,
+                0.965926
+            ]
+        },
+        {
+            "position": [
+                9.091658,
+                -7.82605,
+                4.207414
+            ],
+            "rotation": [
+                -0.683013,
+                0.683013,
+                0.258819,
+                -0.707107,
+                -0.707107,
+                0,
+                0.183013,
+                -0.183013,
+                0.965926
+            ]
+        },
+        {
+            "position": [
+                9.091658,
+                7.828979,
+                4.207416
+            ],
+            "rotation": [
+                -0.683013,
+                -0.683013,
+                0.258819,
+                0.707107,
+                -0.707107,
+                0,
+                0.183013,
+                0.183013,
+                0.965926
+            ]
+        }
+    ]
+}

@@ -1,0 +1,50 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "ori_inquisitor_hud_icon",
+    "tooltip_icon": "ori_inquisitor_hud_icon",
+    "tooltip_picture": "ori_inquisitor_tooltip_picture",
+    "name": "ori_item_crusade_drives_name",
+    "description": "ori_item_crusade_drives_description",
+    "build_time": 32,
+    "price": {
+        "credits": 720,
+        "metal": 160,
+        "crystal": 240
+    },
+    "max_count_on_unit": 1,
+    "build_group_id": "utility",
+    "required_unit_tags": [
+        "capital_ship",
+        "mem_supercapital",
+        "titan"
+    ],
+    "build_prerequisites": [
+        [
+            "ori_research_propulsion_1"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_angular_speed",
+            "value_behavior": "scalar",
+            "values": [
+                0.35
+            ]
+        },
+        {
+            "modifier_type": "max_linear_speed",
+            "value_behavior": "scalar",
+            "values": [
+                0.2
+            ]
+        },
+        {
+            "modifier_type": "hyperspace_speed",
+            "value_behavior": "scalar",
+            "values": [
+                0.25
+            ]
+        }
+    ]
+}

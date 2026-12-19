@@ -1,0 +1,53 @@
+{
+    "version": 0,
+    "stacking_limit": {
+        "stacking_limit": "fixed_one",
+        "stacking_limit_met_behavior": "preserve_existing_buff"
+    },
+    "stacking_ownership_type": "for_all_players",
+    "restart_other_stacked_buffs_when_started": false,
+    "time_actions": [
+        {
+            "execution_interval_value": "attero_interval",
+            "action_group": {
+                "actions": [
+                    {
+                        "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+                        "radius_origin_unit": {
+                            "unit_type": "current_spawner"
+                        },
+                        "radius_value": "attero_radius",
+                        "operators": [
+                            {
+                                "constraint": {
+                                    "constraint_type": "unit_passes_target_filter",
+                                    "unit": {
+                                        "unit_type": "operand_destination"
+                                    },
+                                    "target_filter_id": "attero_enemy_filter"
+                                },
+                                "operator_type": "apply_buff",
+                                "buff": "ancients_item_planet_attero_device_on_enemy"
+                            },
+                            {
+                                "constraint": {
+                                    "constraint_type": "unit_passes_target_filter",
+                                    "unit": {
+                                        "unit_type": "operand_destination"
+                                    },
+                                    "target_filter_id": "attero_enemy_filter"
+                                },
+                                "operator_type": "apply_damage",
+                                "damage_source": "ability",
+                                "damage_affect_type": "hull_and_armor_and_shields",
+                                "damage_value": "attero_pulse_damage",
+                                "penetration_value": "attero_penetration"
+                            }
+                        ]
+                    }
+                ]
+            }
+        }
+    ],
+    "make_dead_on_source_ability_released": true
+}

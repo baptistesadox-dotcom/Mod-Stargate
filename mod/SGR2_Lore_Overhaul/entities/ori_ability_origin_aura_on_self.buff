@@ -1,0 +1,49 @@
+{
+    "version": 0,
+    "stacking_limit": {
+        "stacking_limit": "fixed_one",
+        "stacking_limit_met_behavior": "preserve_existing_buff"
+    },
+    "stacking_ownership_type": "for_all_players",
+    "restart_other_stacked_buffs_when_started": false,
+    "time_actions": [
+        {
+            "execution_interval_value": "origin_aura_interval",
+            "action_group": {
+                "actions": [
+                    {
+                        "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+                        "radius_origin_unit": {
+                            "unit_type": "current_spawner"
+                        },
+                        "radius_value": "origin_aura_radius",
+                        "operators": [
+                            {
+                                "constraint": {
+                                    "constraint_type": "unit_passes_target_filter",
+                                    "unit": {
+                                        "unit_type": "operand_destination"
+                                    },
+                                    "target_filter_id": "ori_origin_friendly_filter"
+                                },
+                                "operator_type": "apply_buff",
+                                "buff": "ori_ability_origin_aura_on_ally"
+                            },
+                            {
+                                "constraint": {
+                                    "constraint_type": "unit_passes_target_filter",
+                                    "unit": {
+                                        "unit_type": "operand_destination"
+                                    },
+                                    "target_filter_id": "ori_origin_enemy_filter"
+                                },
+                                "operator_type": "apply_buff",
+                                "buff": "ori_ability_origin_aura_on_enemy"
+                            }
+                        ]
+                    }
+                ]
+            }
+        }
+    ]
+}

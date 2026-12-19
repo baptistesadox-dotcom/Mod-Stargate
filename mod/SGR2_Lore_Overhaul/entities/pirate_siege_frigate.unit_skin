@@ -1,0 +1,263 @@
+{
+  "version": 0,
+  "skin_stages": [
+    {
+      "is_main_view_icon_visible_camera_distance": 28000,
+      "min_camera_distance": 60,
+      "gui": {
+        "hud_icon": "goauld_corvette_alkesh_hud_icon",
+        "hud_monochrome_icon": "goauld_corvette_alkesh_main_view_icon",
+        "hud_picture": "goauld_corvette_alkesh_hud_picture",
+        "tooltip_picture": "goauld_corvette_alkesh_tooltip_picture",
+        "name": "pirate_siege_frigate_name",
+        "description": "pirate_siege_frigate_description"
+      },
+      "unit_mesh": {
+        "mesh": "goauld_corvette_alkesh",
+        "shader": "ship",
+        "is_shadow_blocker": true
+      },
+      "child_mesh_alias_bindings": {
+        "map": [
+          {
+            "mesh_alias_name": "goauld_turret_plasma_alkesh_mount",
+            "mesh_definition": {
+              "mesh": "goauld_turret_plasma_alkesh_mount",
+              "shader": "ship",
+              "is_shadow_blocker": true
+            }
+          },
+          {
+            "mesh_alias_name": "goauld_turret_plasma_alkesh_barrel",
+            "mesh_definition": {
+              "mesh": "goauld_turret_plasma_alkesh_barrel",
+              "shader": "ship",
+              "is_shadow_blocker": true
+            }
+          }
+        ]
+      },
+      "main_view_icon": {
+        "group": "ship",
+        "icon": "goauld_corvette_alkesh_main_view_icon",
+        "selected_icon": "goauld_corvette_alkesh_main_view_icon_selected",
+        "sub_selected_icon": "goauld_corvette_alkesh_main_view_icon_sub_selected"
+      },
+      "effects": {
+        "exhaust_effects": {
+          "particle_effects": [
+            {
+              "particle_effect": "exhaust_tech_small_01"
+            }
+          ]
+        },
+        "hyperspace_effects": {
+          "charge_effect": "hyperspace_tech_frigate_chargeup",
+          "charge_effect_between_stars": "hyperspace_tech_frigate_chargeup_interstellar",
+          "charge_effect_destabilized": "hyperspace_tech_frigate_chargeup_unstable",
+          "travel_effect": "hyperspace_tech_frigate_travel",
+          "travel_effect_between_stars": "hyperspace_tech_frigate_travel_interstellar",
+          "travel_effect_destabilized": "hyperspace_tech_frigate_travel_unstable",
+          "exit_effect": "hyperspace_tech_frigate_exit",
+          "charge_sound": "hyperspace_chargeup",
+          "enter_sound": "hyperspace_entry",
+          "exit_sound": "hyperspace_exit"
+        },
+        "damage_effects": {
+          "max_damage_effect_count": 3,
+          "damage_effects": [
+            {
+              "max_count": 2,
+              "weight": 4,
+              "hull_percentage_threshold": 0.99,
+              "particle_effect": "tec_damage_embers"
+            },
+            {
+              "max_count": 2,
+              "weight": 4,
+              "hull_percentage_threshold": 0.99,
+              "particle_effect": "damage_smoke_1"
+            },
+            {
+              "max_count": 2,
+              "weight": 4,
+              "hull_percentage_threshold": 0.75,
+              "particle_effect": "tec_damage_plasma_sparks"
+            },
+            {
+              "max_count": 1,
+              "hull_percentage_threshold": 0.75,
+              "particle_effect": "damage_electricity_2",
+              "sound": "ambient_loop_electrical_damage_01"
+            }
+          ]
+        },
+        "flair_effects": [],
+        "shield_effect": "goauld_corvette_alkesh_shield",
+        "effect_alias_bindings": [
+          {
+            "alias_name": "goauld_plasma_bomb_small_muzzle",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_bomb_muzzle_small",
+              "sounds": [
+                "weapon_techsupportmissilelight_muzzle",
+                "weapon_techsupportmissilelight_muzzle_alt1"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_bomb_small_travel",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_bomb_small"
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_bomb_small_hit_hull",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_bomb_small_impact",
+              "sounds": [
+                "weapon_impact_energy_medium_hithull",
+                "weapon_impact_energy_medium_hithull_01",
+                "weapon_impact_energy_medium_hithull_02"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_bomb_small_hit_shield",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_bomb_small_impact",
+              "sounds": [
+                "weapon_impact_generic_medium_hitshields",
+                "weapon_impact_generic_medium_hitshields_01",
+                "weapon_impact_generic_medium_hitshields_02",
+                "weapon_impact_generic_medium_hitshields_03"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_light_muzzle",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_light_muzzle",
+              "sounds": [
+                "sgr893_weapon_goauld_plasma_staff_muzzle",
+                "sgr893_weapon_goauld_plasma_staff_muzzle_alt1",
+                "sgr893_weapon_goauld_plasma_staff_muzzle_alt2"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_light_travel",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_light"
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_light_hit_hull",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_light_impact",
+              "sounds": [
+                "weapon_impact_energy_medium_hithull",
+                "weapon_impact_energy_medium_hithull_01",
+                "weapon_impact_energy_medium_hithull_02"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_light_hit_shield",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_light_impact",
+              "sounds": [
+                "weapon_impact_generic_medium_hitshields",
+                "weapon_impact_generic_medium_hitshields_01",
+                "weapon_impact_generic_medium_hitshields_02",
+                "weapon_impact_generic_medium_hitshields_03"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_planet_bombing_muzzle",
+            "alias_binding": {
+              "particle_effect": "goauld_planet_bombing_muzzle",
+              "sounds": [
+                "Weapon_Goauld_Plasma_HeavyBomb_Muzzle"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_planet_bombing_travel",
+            "alias_binding": {
+              "particle_effect": "goauld_planet_bombing"
+            }
+          },
+          {
+            "alias_name": "goauld_planet_bombing_hit_hull",
+            "alias_binding": {
+              "particle_effect": "nuke",
+              "sounds": [
+                "weapon_impact_tech_planetbomb"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_planet_bombing_hit_shield",
+            "alias_binding": {
+              "particle_effect": "nuke",
+              "sounds": [
+                "weapon_impact_tech_planetbomb"
+              ]
+            }
+          }
+        ]
+      },
+      "sounds": {
+        "move_sounds": {
+          "engine": "engine_techcorvetteship",
+          "hyperspace_travel": "hyperspace_travel"
+        },
+        "dialogue": {
+          "spawned": {
+            "neutral": [
+              "sgr893_goauld_jaffa1_spawn1"
+            ]
+          },
+          "selected": {
+            "neutral": [
+              "sgr893_goauld_jaffa5_select1"
+            ],
+            "scared": [
+              "sgr893_goauld_jaffa5_select1"
+            ]
+          },
+          "order_issued": {
+            "neutral": [
+              "sgr893_goauld_jaffa2_order1"
+            ],
+            "scared": [
+              "sgr893_goauld_jaffa2_order1"
+            ]
+          },
+          "attack_order_issued": {
+            "neutral": [
+              "sgr893_goauld_jaffa1_attack1",
+              "sgr893_goauld_jaffa1_attack2"
+            ],
+            "scared": [
+              "sgr893_goauld_jaffa1_attack1",
+              "sgr893_goauld_jaffa1_attack2"
+            ],
+            "smug": [
+              "sgr893_goauld_jaffa1_attack1",
+              "sgr893_goauld_jaffa1_attack2"
+            ]
+          },
+          "hyperspace_charge_started": {
+            "neutral": [
+              "goauld_heruur_statement"
+            ]
+          }
+        }
+      },
+      "death_sequence_group": "corvette0"
+    }
+  ]
+}

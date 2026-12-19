@@ -1,0 +1,25 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "is_artifact": true,
+    "is_finite": true,
+    "hud_icon": "exoforce_matrix_ship_artifact_hud_icon",
+    "tooltip_picture": "exoforce_matrix_ship_artifact_tooltip_picture",
+    "tooltip_icon": "exoforce_matrix_ship_artifact_hud_icon",
+    "name": "sgr_artifact.sangraal.name",
+    "description": "sgr_artifact.sangraal.desc",
+    "required_unit_tags": [
+        "capital_ship",
+        "super_capital_ship",
+        "titan"
+    ],
+    "max_count_on_unit": 1,
+    "build_group_id": "offense",
+    "weapon_modifiers": [
+    {
+        "modifier_type": "damage",
+        "value_behavior": "scalar",
+        "values": [0.4]
+    }],
+    "item_ai_valuation": 6000.0
+}

@@ -1,0 +1,36 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 2,
+    "field": "civilian_subspace",
+    "field_coord": [
+        5,
+        1
+    ],
+    "research_time": 435,
+    "price": {
+        "credits": 1250,
+        "metal": 225,
+        "crystal": 350
+    },
+    "planet_modifiers": [
+        {
+            "modifier_type": "max_civilian_structure_slots",
+            "value_behavior": "additive",
+            "value": 1,
+            "planet_types": [
+                "ice"
+            ]
+        }
+    ],
+    "prerequisites": [
+        [
+            "tauri_research_atlantis_exchange"
+        ]
+    ],
+    "name": "tauri_research_ata_roster_name",
+    "name_uppercase": "tauri_research_ata_roster_name_uppercase",
+    "description": "tauri_research_ata_roster_description",
+    "hud_icon": "trader_planet_civilian_slots_research_subject_hud_icon",
+    "tooltip_picture": "trader_planet_civilian_slots_research_subject_tooltip_picture"
+}

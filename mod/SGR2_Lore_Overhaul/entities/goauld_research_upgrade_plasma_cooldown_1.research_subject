@@ -1,0 +1,51 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 4,
+    "field": "military_armament",
+    "field_coord": [
+        8,
+        2
+    ],
+    "research_time": 410,
+    "price": {
+        "credits": 2200,
+        "metal": 400,
+        "crystal": 700
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "offense",
+            "count": 2
+        }
+    ],
+    "prerequisites": [
+        [
+            "goauld_research_upgrade_plasma_cooldown_0"
+        ]
+    ],
+    "weapon_modifiers": [
+        {
+            "value_behavior": "scalar",
+            "modifier_type": "cooldown_duration",
+            "value": -0.09,
+            "tags": [
+                "plasma"
+            ]
+        },
+        {
+            "weapon_type": "planet_bombing",
+            "value_behavior": "scalar",
+            "modifier_type": "cooldown_duration",
+            "value": -0.09,
+            "tags": [
+                "plasma"
+            ]
+        }
+    ],
+    "name": "goauld_research_upgrade_plasma_cooldown_1_name",
+    "name_uppercase": "goauld_research_upgrade_plasma_cooldown_1_uppercase",
+    "description": "goauld_research_upgrade_plasma_cooldown_1_description",
+    "hud_icon": "goauld_research_upgrade_plasma_cooldown_1_hud_icon",
+    "tooltip_picture": "goauld_research_upgrade_plasma_cooldown_1_tooltip_picture"
+}

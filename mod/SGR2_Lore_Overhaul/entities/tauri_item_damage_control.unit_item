@@ -1,0 +1,37 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "tauri_orbital_repair_platform_hud_icon",
+    "tooltip_icon": "tauri_orbital_repair_platform_hud_icon",
+    "tooltip_picture": "tauri_orbital_repair_platform_tooltip_picture",
+    "name": "tauri_item_damage_control_name",
+    "description": "tauri_item_damage_control_description",
+    "build_time": 30,
+    "price": {
+        "credits": 780,
+        "metal": 240,
+        "crystal": 160
+    },
+    "max_count_on_unit": 1,
+    "build_group_id": "defense",
+    "required_unit_tags": [
+        "capital_ship",
+        "mem_supercapital",
+        "titan"
+    ],
+    "build_prerequisites": [
+        [
+            "tauri_research_damage_control"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "hull_point_restore_rate",
+            "value_behavior": "scalar",
+            "values": [
+                0.3
+            ]
+        }
+    ],
+    "ability": "tauri_ability_emergency_repair"
+}

@@ -1,0 +1,109 @@
+{
+    "version": 0,
+    "action_values": [
+        {
+            "action_value_id": "am",
+            "action_value": {
+                "values": [
+                    95,
+                    110
+                ]
+            }
+        },
+        {
+            "action_value_id": "cd",
+            "action_value": {
+                "values": [
+                    72,
+                    58
+                ]
+            }
+        },
+        {
+            "action_value_id": "dur",
+            "action_value": {
+                "values": [
+                    20,
+                    26
+                ]
+            }
+        },
+        {
+            "action_value_id": "rad",
+            "action_value": {
+                "values": [
+                    7500,
+                    9500
+                ]
+            }
+        },
+        {
+            "action_value_id": "v_sh",
+            "action_value": {
+                "values": [
+                    30,
+                    50
+                ]
+            }
+        },
+        {
+            "action_value_id": "v_ar",
+            "action_value": {
+                "values": [
+                    30,
+                    50
+                ]
+            }
+        }
+    ],
+    "effect_alias_bindings": [
+        {
+            "alias_name": "cast_vfx",
+            "alias_binding": {
+                "particle_effect": "sgr85_aegis",
+                "sounds": [
+                    "ability_activate_phase_powersurge"
+                ]
+            }
+        }
+    ],
+    "target_filters": [
+        {
+            "target_filter_id": "ally_filter",
+            "target_filter": {
+                "unit_types": [
+                    "corvette",
+                    "frigate",
+                    "cruiser",
+                    "capital_ship",
+                    "super_capital_ship",
+                    "titan",
+                    "strikecraft"
+                ],
+                "ownerships": [
+                    "player",
+                    "friendly"
+                ]
+            }
+        }
+    ],
+    "buff_unit_modifiers": [
+        {
+            "buff_unit_modifier_id": "sco_sh",
+            "buff_unit_modifier": {
+                "modifier_type": "shield_point_restore_rate",
+                "value_behavior": "additive",
+                "value_id": "v_sh"
+            }
+        },
+        {
+            "buff_unit_modifier_id": "sco_ar",
+            "buff_unit_modifier": {
+                "modifier_type": "armor_strength",
+                "value_behavior": "additive",
+                "value_id": "v_ar"
+            }
+        }
+    ],
+    "level_count": 2
+}

@@ -1,0 +1,46 @@
+{
+    "version": 0,
+    "active_duration": "ac_dur",
+    "stacking_limit": {
+        "stacking_limit": "fixed_one",
+        "stacking_limit_met_behavior": "replace_existing_buff"
+    },
+    "stacking_ownership_type": "for_all_players",
+    "restart_other_stacked_buffs_when_started": true,
+    "weapon_modifiers": [
+        {
+            "buff_weapon_modifier_id": "ac_w_dmg"
+        },
+        {
+            "buff_weapon_modifier_id": "ac_w_cd"
+        }
+    ],
+    "unit_modifiers": [
+        {
+            "buff_unit_modifier_id": "ac_u_sh"
+        }
+    ],
+    "gui": {
+        "hud_icon": "tauri_bc304_odyssey_hud_icon",
+        "name": "tauri_ability_asgard_core_overdrive_name",
+        "visibility_scope": "positive",
+        "tooltip_line_groups": [
+            {
+                "lines": [
+                    {
+                        "rendering_type": "buff_weapon_modifier",
+                        "weapon_modifier_id": "ac_w_dmg"
+                    },
+                    {
+                        "rendering_type": "buff_weapon_modifier",
+                        "weapon_modifier_id": "ac_w_cd"
+                    },
+                    {
+                        "rendering_type": "buff_unit_modifier",
+                        "unit_modifier_id": "ac_u_sh"
+                    }
+                ]
+            }
+        ]
+    }
+}

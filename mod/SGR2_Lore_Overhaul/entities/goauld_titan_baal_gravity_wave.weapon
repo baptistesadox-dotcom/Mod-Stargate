@@ -1,0 +1,55 @@
+{
+    "version": 0,
+    "name": "weapon_name.sgr_gravity_wave",
+    "pitch_speed": 35,
+    "yaw_speed": 35,
+    "pitch_firing_tolerance": 3,
+    "yaw_firing_tolerance": 3,
+    "range": 8000,
+    "cooldown_duration": 8,
+    "uniforms_target_filter_id": "common_weapon",
+    "attack_target_type_groups": [
+        "capital_supercapital_heavy",
+        "defense"
+    ],
+    "weapon_type": "normal",
+    "damage_affect_type": "hull_and_armor_and_shields",
+    "damage": 35.5,
+    "penetration": 750,
+    "tags": [
+        "mem_weapon_custom",
+        "physical",
+        "mem_unique_buff1"
+    ],
+    "always_check_is_dead_soon": false,
+    "acquire_target_logic": "order_target_or_best_target_in_range",
+    "target_acquired_duration_required_to_fire": 0.5,
+    "firing": {
+        "firing_type": "projectile",
+        "travel_speed": 10000
+    },
+    "effects": {
+        "muzzle_effect": "goauld_turret_gravity_wave_huge_muzzle",
+        "projectile_travel_effect": "goauld_turret_gravity_wave_huge_travel",
+        "hit_hull_effect": "goauld_turret_gravity_wave_huge_hit_hull",
+        "hit_shield_effect": "goauld_turret_gravity_wave_huge_hit_shield",
+        "hit_shield_impact_radius_t": 0.6
+    },
+    "turret": {
+        "type": "biaxial",
+        "biaxial_base_mesh": "goauld_turret_gravity_wave_huge_mount",
+        "biaxial_barrel_mesh": "goauld_turret_gravity_wave_huge_barrel",
+        "barrel_position": [
+            0,
+            11.9149,
+            0
+        ],
+        "muzzle_positions": [
+            [
+                0,
+                3.21383,
+                -6.19853
+            ]
+        ]
+    }
+}

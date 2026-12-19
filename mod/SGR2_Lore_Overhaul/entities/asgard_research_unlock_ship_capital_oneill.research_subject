@@ -1,0 +1,42 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 2,
+    "field": "military_engineering",
+    "field_coord": [
+        5,
+        2
+    ],
+    "research_time": 75,
+    "price": {
+        "credits": 1250,
+        "metal": 225,
+        "crystal": 350
+    },
+    "buff_providers": [
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "capital_ship"
+                ],
+                "ownerships": [
+                    "self"
+                ],
+                "constraints": [
+                    {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "asgard_capital_oneill"
+                    }
+                ]
+            },
+            "action_data_source": "sgr_mutation_is_supercapital",
+            "buff": "sgr_mutation_is_supercapital"
+        }
+    ],
+    "name": "asgard_research_unlock_ship_capital_oneill_name",
+    "name_uppercase": "asgard_research_unlock_ship_capital_oneill_name_uppercase",
+    "description": "asgard_research_unlock_ship_capital_oneill_description",
+    "hud_icon": "asgard_capital_oneill_hud_icon",
+    "tooltip_picture": "asgard_capital_oneill_tooltip_picture"
+}

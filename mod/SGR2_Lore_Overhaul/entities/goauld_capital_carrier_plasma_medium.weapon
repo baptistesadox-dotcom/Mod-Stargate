@@ -1,0 +1,53 @@
+{
+    "version": 0,
+    "name": "weapon_name.medium_plasma",
+    "pitch_speed": 35,
+    "yaw_speed": 35,
+    "pitch_firing_tolerance": 3,
+    "yaw_firing_tolerance": 3,
+    "range": 8000,
+    "cooldown_duration": 8,
+    "uniforms_target_filter_id": "common_weapon",
+    "attack_target_type_groups": [
+        "light_flak"
+    ],
+    "weapon_type": "normal",
+    "damage_affect_type": "hull_and_armor_and_shields",
+    "damage": 24,
+    "penetration": 200,
+    "tags": [
+        "plasma",
+        "energy"
+    ],
+    "always_check_is_dead_soon": false,
+    "acquire_target_logic": "order_target_or_best_target_in_range",
+    "target_acquired_duration_required_to_fire": 0.5,
+    "firing": {
+        "firing_type": "projectile",
+        "travel_speed": 10000
+    },
+    "effects": {
+        "muzzle_effect": "goauld_plasma_medium_muzzle",
+        "projectile_travel_effect": "goauld_plasma_medium_travel",
+        "hit_hull_effect": "goauld_plasma_medium_hit_hull",
+        "hit_shield_effect": "goauld_plasma_medium_hit_shield",
+        "hit_shield_impact_radius_t": 0.6
+    },
+    "turret": {
+        "type": "biaxial",
+        "biaxial_base_mesh": "goauld_turret_plasma_medium_mount",
+        "biaxial_barrel_mesh": "goauld_turret_plasma_medium_barrel",
+        "barrel_position": [
+            0,
+            3.5,
+            0
+        ],
+        "muzzle_positions": [
+            [
+                -0.000002,
+                3.5,
+                -7
+            ]
+        ]
+    }
+}

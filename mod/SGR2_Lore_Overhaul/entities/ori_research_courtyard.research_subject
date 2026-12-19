@@ -1,0 +1,36 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 1,
+    "field": "civilian_annexation",
+    "field_coord": [
+        2,
+        3
+    ],
+    "research_time": 100,
+    "price": {
+        "credits": 750,
+        "metal": 125,
+        "crystal": 150
+    },
+    "planet_modifiers": [
+        {
+            "modifier_type": "max_civilian_structure_slots",
+            "value_behavior": "additive",
+            "value": 1,
+            "planet_types": [
+                "desert"
+            ]
+        }
+    ],
+    "prerequisites": [
+        [
+            "ori_research_planet_unlock_desert"
+        ]
+    ],
+    "name": "ori_research_courtyard_name",
+    "name_uppercase": "ori_research_courtyard_name_uppercase",
+    "description": "ori_research_courtyard_description",
+    "hud_icon": "advent_colony_capital_ship_colonize_ability_hud_icon",
+    "tooltip_picture": "advent_colony_capital_ship_colonize_ability_tooltip_picture"
+}

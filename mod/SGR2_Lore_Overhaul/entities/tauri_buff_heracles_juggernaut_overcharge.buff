@@ -1,0 +1,53 @@
+{
+    "version": 0,
+    "active_duration": "dur",
+    "stacking_limit": {
+        "stacking_limit": "fixed_one",
+        "stacking_limit_met_behavior": "replace_existing_buff"
+    },
+    "stacking_ownership_type": "for_all_players",
+    "restart_other_stacked_buffs_when_started": true,
+    "gui": {
+        "hud_icon": "tauri_capital_heracles_hud_icon",
+        "name": "tauri_ability_heracles_juggernaut_overcharge_name",
+        "visibility_scope": "positive",
+        "tooltip_line_groups": [
+            {
+                "lines": [
+                    {
+                        "rendering_type": "buff_weapon_modifier",
+                        "weapon_modifier_id": "her_dmg"
+                    },
+                    {
+                        "rendering_type": "buff_weapon_modifier",
+                        "weapon_modifier_id": "her_cd"
+                    },
+                    {
+                        "rendering_type": "buff_unit_modifier",
+                        "unit_modifier_id": "her_sh"
+                    },
+                    {
+                        "rendering_type": "buff_unit_modifier",
+                        "unit_modifier_id": "her_ar"
+                    }
+                ]
+            }
+        ]
+    },
+    "weapon_modifiers": [
+        {
+            "buff_weapon_modifier_id": "her_dmg"
+        },
+        {
+            "buff_weapon_modifier_id": "her_cd"
+        }
+    ],
+    "unit_modifiers": [
+        {
+            "buff_unit_modifier_id": "her_sh"
+        },
+        {
+            "buff_unit_modifier_id": "her_ar"
+        }
+    ]
+}

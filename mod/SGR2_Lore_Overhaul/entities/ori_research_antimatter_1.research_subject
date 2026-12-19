@@ -1,0 +1,43 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 2,
+    "field": "military_energy",
+    "field_coord": [
+        4,
+        1
+    ],
+    "research_time": 305,
+    "price": {
+        "credits": 1400,
+        "metal": 240,
+        "crystal": 450
+    },
+    "prerequisites": [
+        [
+            "ori_research_prior_powers_0"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_antimatter",
+            "value_behavior": "scalar",
+            "value": 0.28
+        },
+        {
+            "modifier_type": "antimatter_restore_rate",
+            "value_behavior": "scalar",
+            "value": 0.28
+        },
+        {
+            "modifier_type": "ability_cooldown_duration",
+            "value_behavior": "scalar",
+            "value": -0.1
+        }
+    ],
+    "name": "ori_research_antimatter_1_name",
+    "name_uppercase": "ori_research_antimatter_1_name_uppercase",
+    "description": "ori_research_antimatter_1_description",
+    "hud_icon": "advent_enemy_culture_suppression_1_research_subject_hud_icon",
+    "tooltip_picture": "advent_enemy_culture_suppression_1_research_subject_tooltip_picture"
+}

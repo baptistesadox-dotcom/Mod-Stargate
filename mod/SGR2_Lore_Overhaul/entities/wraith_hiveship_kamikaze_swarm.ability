@@ -1,0 +1,125 @@
+{
+    "version": 0,
+    "action_data_source": "wraith_hiveship_kamikaze_swarm",
+    "level_source": "research_prerequisites_per_level",
+    "level_prerequisites": [
+        [
+            [
+                "wraith_research_kamikaze_swarms"
+            ]
+        ]
+    ],
+    "active_actions": {
+        "cooldown_time": "dart_kamikaze_cooldown_time_value",
+        "stop_use_type": "on_spawned_buff_removed",
+        "antimatter_cost": "dart_kamikaze_antimatter_cost_value",
+        "actions": {
+            "actions": [
+                {
+                    "action_type": "use_unit_operators_on_single_unit",
+                    "destination_unit": {
+                        "unit_type": "target"
+                    },
+                    "operators": [
+                        {
+                            "operator_type": "apply_buff",
+                            "buff": "wraith_hiveship_kamikaze_swarm_on_target"
+                        }
+                    ]
+                }
+            ]
+        },
+        "targeting_type": "unit_targeted",
+        "target_filters": [
+            "dart_kamikaze_target_filter"
+        ],
+        "range": "dart_kamikaze_range_value",
+        "move_alignment": {
+            "type": "yaw",
+            "angle": 0,
+            "allow_opposite_angle": false
+        },
+        "firing_angle": 30,
+        "auto_cast": {
+            "enabled_by_default_behavior": "always",
+            "caster_constraint": {
+                "constraint_type": "unit_passes_unit_constraint",
+                "unit": {
+                    "unit_type": "current_spawner"
+                },
+                "unit_constraint": {
+                    "constraint_type": "weapon_has_target"
+                }
+            },
+            "target_definitions": [
+                {
+                    "target_filter": "dart_kamikaze_high_priority_auto_cast_target_filter"
+                },
+                {
+                    "target_filter": "dart_kamikaze_low_priority_auto_cast_target_filter"
+                }
+            ]
+        },
+        "watched_buff": "wraith_cruiser_battlecruiser_dart_kamikaze_on_target"
+    },
+    "gui": {
+        "hud_icon": "wraith_strikecraft_dart_hud_icon",
+        "name": "wraith_hiveship_kamikaze_swarm_name",
+        "description": "wraith_hiveship_kamikaze_swarm_description",
+        "targeting": {
+            "targeting_type": "range_and_radius",
+            "values": {
+                "range": "dart_kamikaze_range_value",
+                "radius": "dart_kamikaze_radius_value"
+            }
+        },
+        "tooltip_line_groups": [
+            {
+                "lines": [
+                    {
+                        "visible_if_value_zero": true,
+                        "rendering_type": "single_value",
+                        "label_text": "sgr.tooltip.ability.per_level_volley_increase",
+                        "value_id": "dart_number_per_level_increase"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.damage",
+                        "value_id": "dart_kamikaze_damage_value"
+                    },
+                    {
+                        "visible_if_value_zero": true,
+                        "rendering_type": "single_value",
+                        "label_text": "sgr.tooltip.ability.per_level_damage_increase",
+                        "value_id": "direct_damage_per_level_increase"
+                    },
+                    {
+                        "visible_if_value_zero": true,
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.armor_penetration",
+                        "value_id": "dart_kamikaze_penetration_value"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.splash_damage",
+                        "value_id": "dart_kamikaze_splash_damage_value"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "sgr.tooltip.ability.splash_damage_radius",
+                        "value_id": "dart_kamikaze_radius_value"
+                    }
+                ]
+            }
+        ]
+    },
+    "ability_positions": [
+        {
+            "position": [
+                0,
+                20.962452,
+                757.103333
+            ]
+        }
+    ]
+}

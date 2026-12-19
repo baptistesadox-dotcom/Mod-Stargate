@@ -1,0 +1,43 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "ancients_item_zpm_hud_icon",
+    "tooltip_icon": "ancients_item_zpm_hud_icon",
+    "tooltip_picture": "ancients_item_zpm_tooltip_picture",
+    "name": "ancients_item_arcturus_reactor_name",
+    "description": "ancients_item_arcturus_reactor_description",
+    "build_time": 55,
+    "price": {
+        "credits": 2600,
+        "metal": 400,
+        "crystal": 800
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "offense",
+            "count": 1
+        },
+        {
+            "exotic_type": "utility",
+            "count": 2
+        },
+        {
+            "exotic_type": "ultimate",
+            "count": 1
+        }
+    ],
+    "required_unit_tags": [
+        "mem_superheavy_cruiser",
+        "mem_supercapital",
+        "capital_ship",
+        "titan"
+    ],
+    "build_prerequisites": [
+        [
+            "ancients_research_project_arcturus"
+        ]
+    ],
+    "max_count_on_unit": 1,
+    "build_group_id": "offense",
+    "ability": "ancients_item_arcturus_reactor"
+}

@@ -1,0 +1,41 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "tollan_ion_cannon_hud_icon",
+    "tooltip_picture": "tollan_ion_cannon_tooltip_picture",
+    "name": "sgr_item_tollan_phase_matrix_name",
+    "description": "sgr_item_tollan_phase_matrix_description",
+    "always_show_in_shop": true,
+    "is_finite": true,
+    "max_count_on_unit": 1,
+    "build_group_id": "defense",
+    "item_ai_valuation": 550,
+    "required_unit_tags": [
+        "capital_ship",
+        "super_capital_ship",
+        "titan"
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_shield_points",
+            "value_behavior": "additive",
+            "values": [
+                2200
+            ]
+        },
+        {
+            "modifier_type": "shield_point_restore_rate",
+            "value_behavior": "scalar",
+            "values": [
+                0.25
+            ]
+        },
+        {
+            "modifier_type": "shield_burst_restore_cooldown_duration",
+            "value_behavior": "scalar",
+            "values": [
+                -0.2
+            ]
+        }
+    ]
+}

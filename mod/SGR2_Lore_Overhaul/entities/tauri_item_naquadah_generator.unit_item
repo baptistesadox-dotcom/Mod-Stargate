@@ -1,0 +1,43 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "tauri_orbital_lab_military_hud_icon",
+    "tooltip_icon": "tauri_orbital_lab_military_hud_icon",
+    "tooltip_picture": "tauri_orbital_lab_military_tooltip_picture",
+    "name": "tauri_item_naquadah_generator_name",
+    "description": "tauri_item_naquadah_generator_description",
+    "build_time": 26,
+    "price": {
+        "credits": 560,
+        "metal": 140,
+        "crystal": 180
+    },
+    "max_count_on_unit": 1,
+    "build_group_id": "utility",
+    "required_unit_tags": [
+        "capital_ship",
+        "mem_supercapital",
+        "titan"
+    ],
+    "build_prerequisites": [
+        [
+            "tauri_research_antimatter_0"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_antimatter",
+            "value_behavior": "scalar",
+            "values": [
+                0.4
+            ]
+        },
+        {
+            "modifier_type": "antimatter_restore_rate",
+            "value_behavior": "scalar",
+            "values": [
+                0.45
+            ]
+        }
+    ]
+}

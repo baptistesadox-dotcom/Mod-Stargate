@@ -1,0 +1,43 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "tauri_x303_prometheus_hud_icon",
+    "tooltip_icon": "tauri_x303_prometheus_hud_icon",
+    "tooltip_picture": "tauri_bc305_titan_tooltip_picture",
+    "name": "tauri_item_horizon_bomb_rack_name",
+    "description": "tauri_item_horizon_bomb_rack_description",
+    "build_time": 36,
+    "price": {
+        "credits": 960,
+        "metal": 280,
+        "crystal": 260
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "offense",
+            "count": 1
+        }
+    ],
+    "max_count_on_unit": 1,
+    "build_group_id": "offense",
+    "required_unit_tags": [
+        "capital_ship",
+        "mem_supercapital",
+        "titan"
+    ],
+    "build_prerequisites": [
+        [
+            "tauri_research_horizon_bombing"
+        ]
+    ],
+    "weapon_modifiers": [
+        {
+            "modifier_type": "damage",
+            "value_behavior": "scalar",
+            "values": [
+                0.55
+            ],
+            "weapon_type": "planet_bombing"
+        }
+    ]
+}

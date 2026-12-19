@@ -1,0 +1,65 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 4,
+    "field": "civilian_subspace",
+    "field_coord": [
+        8,
+        0
+    ],
+    "research_time": 310,
+    "price": {
+        "credits": 3000,
+        "metal": 500,
+        "crystal": 900
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "ultimate",
+            "count": 1
+        },
+        {
+            "exotic_type": "economic",
+            "count": 2
+        }
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "shield_point_restore_rate",
+            "value_behavior": "scalar",
+            "value": 0.2
+        },
+        {
+            "modifier_type": "ability_cooldown_duration",
+            "value_behavior": "scalar",
+            "value": -0.15
+        }
+    ],
+    "empire_modifiers": [
+        {
+            "modifier_type": "civilian_research_rate",
+            "value_behavior": "scalar",
+            "value": 0.2
+        },
+        {
+            "modifier_type": "military_research_rate",
+            "value_behavior": "scalar",
+            "value": 0.2
+        }
+    ],
+    "weapon_modifiers": [
+        {
+            "modifier_type": "damage",
+            "value_behavior": "scalar",
+            "value": 0.1,
+            "tags": [
+                "beam"
+            ]
+        }
+    ],
+    "name": "asgard_research_asgard_core_name",
+    "name_uppercase": "asgard_research_asgard_core_name_uppercase",
+    "description": "asgard_research_asgard_core_description",
+    "hud_icon": "asgard_item_ancient_repository_hud_icon",
+    "tooltip_picture": "asgard_item_ancient_repository_tooltip_picture"
+}

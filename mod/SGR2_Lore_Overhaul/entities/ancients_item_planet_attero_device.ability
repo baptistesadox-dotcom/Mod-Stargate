@@ -1,0 +1,33 @@
+{
+    "version": 0,
+    "action_data_source": "ancients_item_planet_attero_device",
+    "level_source": "unit_item",
+    "passive_actions": {
+        "persistant_buff": "ancients_item_planet_attero_device_on_self"
+    },
+    "gui": {
+        "hud_icon": "vasari_upgrade_beam_weapons_0_research_subject_hud_icon",
+        "tooltip_picture": "vasari_upgrade_beam_weapons_0_research_subject_tooltip_picture",
+        "name": "ancients_item_planet_attero_device_name",
+        "description": "ancients_item_planet_attero_device_description",
+        "tooltip_line_groups": [
+            {
+                "lines": [
+                    {
+                        "rendering_type": "buff_unit_modifier",
+                        "unit_modifier_id": "attero_hs_charge_mod"
+                    },
+                    {
+                        "rendering_type": "buff_unit_modifier",
+                        "unit_modifier_id": "attero_hs_speed_mod"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.damage",
+                        "value_id": "attero_pulse_damage"
+                    }
+                ]
+            }
+        ]
+    }
+}

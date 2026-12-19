@@ -1,0 +1,881 @@
+{
+    "version": 0,
+    "spatial": {
+        "radius": 1252.618042,
+        "box": {
+            "center": [
+                0,
+                25.721451,
+                174.249878
+            ],
+            "extents": [
+                614.557617,
+                196.865433,
+                1078.064697
+            ]
+        },
+        "collision_rank": 1
+    },
+    "physics": {
+        "can_move_linear": true,
+        "max_linear_speed": 600,
+        "time_to_max_linear_speed": 6.76,
+        "arrival_tolerance_spatial_radius_scalar": 0.25,
+        "death_linear_speed_range": [
+            0.75,
+            1.25
+        ],
+        "can_move_angular": true,
+        "max_angular_speed": 20,
+        "time_to_max_angular_speed": 10,
+        "max_bank_angle": 35,
+        "death_angular_speed_range": [
+            3,
+            6
+        ],
+        "linear_acceleration_angle": 70,
+        "can_strafe_linear": true,
+        "strafe_max_linear_speed": 180,
+        "time_to_strafe_max_linear_speed": 12.5,
+        "strafe_max_linear_distance_spatial_radius_scalar": 8,
+        "strafe_start_angle": 0,
+        "strafe_stop_angle": 180,
+        "strafe_speed_start_angle": 10,
+        "strafe_max_start_turning_angle": 170
+    },
+    "hyperspace": {
+        "speed": 142000,
+        "speed_between_stars": 450000,
+        "charge_time": 12,
+        "charge_time_variance": 2,
+        "min_charge_angle": 10,
+        "max_charge_angle": 45
+    },
+    "move": {
+        "follow_distance": 683.958435
+    },
+    "attack": {
+        "attack_pattern": {
+            "type": "stop_and_fire"
+        }
+    },
+    "ai": {
+        "attack_target_type_groups": [
+            "capital_supercapital_heavy",
+            "defense"
+        ],
+        "attack_target_type_groups_to_ignore": [
+            "torpedo_strikecraft_corvette"
+        ],
+        "attack_target_type_groups_matching_weapon": "wraith_cruiser_destroyer_plasma_very_heavy",
+        "auto_follow_target_priority": 5,
+        "pursuit": {
+            "min_target_speed": 300,
+            "min_distance_to_target": 3000
+        }
+    },
+    "ai_attack_target": {
+        "attack_priority": 50,
+        "is_always_a_threat": true,
+        "attack_target_type": "capital"
+    },
+    "player_ai": {
+        "attack_ship_weight_scalar": 1.8,
+        "max_empire_owned_count_percentage": 0.3,
+        "max_count_to_fleet_supply_ratio": 250
+    },
+    "user_interface": {
+        "pip_type": "cruiser",
+        "can_ever_be_selected": true,
+        "selection_priority": 300,
+        "has_sub_selection_grouping": false,
+        "selection_group_unit_type": "combat_ship",
+        "can_move": true,
+        "can_rotate": true,
+        "can_attack": true,
+        "can_show_distance_to_plane_line": true
+    },
+    "weapons": {
+        "weapons": [
+            {
+                "weapon": "wraith_cruiser_destroyer_plasma_very_heavy__wraith_cruiser_destroyer",
+                "mesh_point": "weapon.plasma_very_heavy_0",
+                "weapon_position": [
+                    -0.000023,
+                    54.170921,
+                    300.887421
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -103.410194,
+                        54.170918,
+                        300.887421
+                    ],
+                    [
+                        103.410149,
+                        54.170921,
+                        300.887421
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -5,
+                    "max_angle": 5
+                },
+                "pitch_arc": {
+                    "min_angle": -5,
+                    "max_angle": 5
+                }
+            },
+            {
+                "weapon": "wraith_cruiser_destroyer_plasma_heavy_front__wraith_cruiser_destroyer",
+                "mesh_point": "weapon.plasma_heavy_0",
+                "weapon_position": [
+                    -0.00001,
+                    -25.962955,
+                    1232.456421
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        0,
+                        -26.806541,
+                        1252.314575
+                    ],
+                    [
+                        -12.217628,
+                        -25.541162,
+                        1222.527344
+                    ],
+                    [
+                        12.2176,
+                        -25.541162,
+                        1222.527344
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -5,
+                    "max_angle": 5
+                },
+                "pitch_arc": {
+                    "min_angle": -5,
+                    "max_angle": 5
+                }
+            },
+            {
+                "weapon": "wraith_cruiser_destroyer_plasma_heavy__wraith_cruiser_destroyer",
+                "mesh_point": "weapon.plasma_heavy_1",
+                "weapon_position": [
+                    -102.944122,
+                    -6.044152,
+                    702.454895
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -102.944122,
+                        -6.044152,
+                        702.454895
+                    ]
+                ],
+                "forward": [
+                    -1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -45,
+                    "max_angle": 45
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_cruiser_destroyer_plasma_heavy__wraith_cruiser_destroyer",
+                "mesh_point": "weapon.plasma_heavy_2",
+                "weapon_position": [
+                    -153.935944,
+                    -4.970603,
+                    483.720459
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -153.935944,
+                        -4.970603,
+                        483.720459
+                    ]
+                ],
+                "forward": [
+                    -1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -45,
+                    "max_angle": 45
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_cruiser_destroyer_plasma_heavy__wraith_cruiser_destroyer",
+                "mesh_point": "weapon.plasma_heavy_3",
+                "weapon_position": [
+                    102.944,
+                    -6.044152,
+                    702.454895
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        102.944,
+                        -6.044152,
+                        702.454895
+                    ]
+                ],
+                "forward": [
+                    1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -45,
+                    "max_angle": 45
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_cruiser_destroyer_plasma_heavy__wraith_cruiser_destroyer",
+                "mesh_point": "weapon.plasma_heavy_4",
+                "weapon_position": [
+                    153.936005,
+                    -4.970603,
+                    483.720459
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        153.936005,
+                        -4.970603,
+                        483.720459
+                    ]
+                ],
+                "forward": [
+                    1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -45,
+                    "max_angle": 45
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_cruiser_destroyer_plasma_light__wraith_cruiser_destroyer",
+                "mesh_point": "weapon.plasma_light_0",
+                "weapon_position": [
+                    -107.013268,
+                    -2.838486,
+                    903.916931
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -107.013268,
+                        -2.838486,
+                        903.916931
+                    ]
+                ],
+                "forward": [
+                    -1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -45,
+                    "max_angle": 45
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_cruiser_destroyer_plasma_light__wraith_cruiser_destroyer",
+                "mesh_point": "weapon.plasma_light_1",
+                "weapon_position": [
+                    -131.312622,
+                    -5.672756,
+                    -620.865662
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -131.312622,
+                        -5.672756,
+                        -620.865662
+                    ]
+                ],
+                "forward": [
+                    -1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -45,
+                    "max_angle": 45
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_cruiser_destroyer_plasma_light__wraith_cruiser_destroyer",
+                "mesh_point": "weapon.plasma_light_2",
+                "weapon_position": [
+                    107.013,
+                    -2.838486,
+                    903.916931
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        107.013,
+                        -2.838486,
+                        903.916931
+                    ]
+                ],
+                "forward": [
+                    1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -45,
+                    "max_angle": 45
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_cruiser_destroyer_plasma_light__wraith_cruiser_destroyer",
+                "mesh_point": "weapon.plasma_light_3",
+                "weapon_position": [
+                    131.313004,
+                    -5.672756,
+                    -620.865662
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        131.313004,
+                        -5.672756,
+                        -620.865662
+                    ]
+                ],
+                "forward": [
+                    1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -45,
+                    "max_angle": 45
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_cruiser_destroyer_plasma_light__wraith_cruiser_destroyer",
+                "mesh_point": "weapon.plasma_light_4",
+                "weapon_position": [
+                    -358.323883,
+                    -57.458862,
+                    -271.958252
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -358.323883,
+                        -57.458862,
+                        -271.958252
+                    ]
+                ],
+                "forward": [
+                    -0.5,
+                    0,
+                    -0.866025
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -45,
+                    "max_angle": 45
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 45
+                }
+            },
+            {
+                "weapon": "wraith_cruiser_destroyer_plasma_light__wraith_cruiser_destroyer",
+                "mesh_point": "weapon.plasma_light_5",
+                "weapon_position": [
+                    358.324005,
+                    -57.458862,
+                    -271.958252
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        358.324005,
+                        -57.458862,
+                        -271.958252
+                    ]
+                ],
+                "forward": [
+                    0.5,
+                    0,
+                    -0.866025
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -45,
+                    "max_angle": 45
+                },
+                "pitch_arc": {
+                    "min_angle": -45,
+                    "max_angle": 45
+                }
+            }
+        ],
+        "max_range_weapon_index": 0
+    },
+    "formation": {
+        "leader_priority": 1,
+        "offsets_per_formation_type": {
+            "ships_and_structures": {
+                "rank": 1,
+                "group": 0
+            }
+        }
+    },
+    "spawn_debris": {
+        "spawn_debris_time": 1,
+        "generic_group_name": "vasari",
+        "generic_counts": {
+            "small_debris": [
+                7,
+                8
+            ],
+            "large_debris": [
+                1,
+                2
+            ]
+        }
+    },
+    "health": {
+        "release_time_after_death": 60,
+        "can_collide_duration_after_death": 3.95,
+        "durability": 500,
+        "can_ever_be_resurrected": true,
+        "levels": [
+            {
+                "max_hull_points": 5500,
+                "hull_point_restore_rate": 5,
+                "hull_crippled_percentage": 1,
+                "max_armor_points": 2750,
+                "armor_point_restore_rate": 5,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 30,
+                "armor_strength": 150,
+                "shield_burst_restore": {
+                    "cooldown_duration": 45,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 400,
+                "hull_point_restore_scalar_after_damage_taken": 1,
+                "armor_point_restore_scalar_after_damage_taken": 0.5,
+                "shield_point_restore_scalar_after_damage_taken": 0
+            },
+            {
+                "max_hull_points": 6325,
+                "hull_point_restore_rate": 5.833334,
+                "hull_crippled_percentage": 1,
+                "max_armor_points": 3025,
+                "armor_point_restore_rate": 5.75,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 30,
+                "armor_strength": 155,
+                "shield_burst_restore": {
+                    "cooldown_duration": 45,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 440,
+                "hull_point_restore_scalar_after_damage_taken": 1,
+                "armor_point_restore_scalar_after_damage_taken": 0.5,
+                "shield_point_restore_scalar_after_damage_taken": 0
+            },
+            {
+                "max_hull_points": 7150,
+                "hull_point_restore_rate": 6.666667,
+                "hull_crippled_percentage": 1,
+                "max_armor_points": 3300,
+                "armor_point_restore_rate": 6.5,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 30,
+                "armor_strength": 160,
+                "shield_burst_restore": {
+                    "cooldown_duration": 45,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 484,
+                "hull_point_restore_scalar_after_damage_taken": 1,
+                "armor_point_restore_scalar_after_damage_taken": 0.5,
+                "shield_point_restore_scalar_after_damage_taken": 0
+            },
+            {
+                "max_hull_points": 7975,
+                "hull_point_restore_rate": 7.5,
+                "hull_crippled_percentage": 1,
+                "max_armor_points": 3575,
+                "armor_point_restore_rate": 7.25,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 30,
+                "armor_strength": 165,
+                "shield_burst_restore": {
+                    "cooldown_duration": 45,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 532,
+                "hull_point_restore_scalar_after_damage_taken": 1,
+                "armor_point_restore_scalar_after_damage_taken": 0.5,
+                "shield_point_restore_scalar_after_damage_taken": 0
+            },
+            {
+                "max_hull_points": 8800,
+                "hull_point_restore_rate": 8.333334,
+                "hull_crippled_percentage": 1,
+                "max_armor_points": 3850,
+                "armor_point_restore_rate": 8,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 30,
+                "armor_strength": 170,
+                "shield_burst_restore": {
+                    "cooldown_duration": 45,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 586,
+                "hull_point_restore_scalar_after_damage_taken": 1,
+                "armor_point_restore_scalar_after_damage_taken": 0.5,
+                "shield_point_restore_scalar_after_damage_taken": 0
+            },
+            {
+                "max_hull_points": 9625,
+                "hull_point_restore_rate": 9.166668,
+                "hull_crippled_percentage": 1,
+                "max_armor_points": 4125,
+                "armor_point_restore_rate": 8.75,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 30,
+                "armor_strength": 175,
+                "shield_burst_restore": {
+                    "cooldown_duration": 45,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 644,
+                "hull_point_restore_scalar_after_damage_taken": 1,
+                "armor_point_restore_scalar_after_damage_taken": 0.5,
+                "shield_point_restore_scalar_after_damage_taken": 0
+            }
+        ]
+    },
+    "corruption": {
+        "max_corruption": 3000,
+        "corruption_decay_rate": 20,
+        "corruption_decay_delay_duration_after_gain": 60,
+        "corruption_thresholds": [
+            0.1,
+            0.5,
+            0.9
+        ],
+        "negative_corruption_buffs": [
+            "wraith_corruption_ship_penalty_mild",
+            "wraith_corruption_ship_penalty_moderate",
+            "wraith_corruption_ship_penalty_extreme"
+        ]
+    },
+    "antimatter": {
+        "max_antimatter": 0,
+        "antimatter_restore_rate": 0
+    },
+    "levels": {
+        "type": "experience",
+        "levels": [
+            {
+                "experience_to_next_level": 200,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 150,
+                        "antimatter_restore_rate": 0.5,
+                        "max_squadron_capacity": 0
+                    },
+                    "scalar_values": {}
+                }
+            },
+            {
+                "experience_to_next_level": 500,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 165,
+                        "antimatter_restore_rate": 0.55,
+                        "max_squadron_capacity": 0
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.06,
+                        "cooldown_duration": -0.02
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 900,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 180,
+                        "antimatter_restore_rate": 0.8,
+                        "max_squadron_capacity": 0
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.16,
+                        "cooldown_duration": -0.04
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 1500,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 195,
+                        "antimatter_restore_rate": 0.65,
+                        "max_squadron_capacity": 0
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.24,
+                        "cooldown_duration": -0.06
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 2300,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 210,
+                        "antimatter_restore_rate": 0.7,
+                        "max_squadron_capacity": 0
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.32,
+                        "cooldown_duration": -0.08
+                    }
+                }
+            },
+            {
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 225,
+                        "antimatter_restore_rate": 0.75,
+                        "max_squadron_capacity": 0
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.4,
+                        "cooldown_duration": -0.1
+                    }
+                }
+            }
+        ]
+    },
+    "build": {
+        "build_time": 78,
+        "price": {
+            "credits": 3000,
+            "metal": 750,
+            "crystal": 500
+        },
+        "exotic_price": [
+            {
+                "exotic_type": "offense",
+                "count": 2
+            },
+            {
+                "exotic_type": "defense",
+                "count": 1
+            }
+        ],
+        "prerequisites": [
+            [
+                "wraith_research_unlock_ship_cruiser_destroyer"
+            ]
+        ],
+        "build_kind": "cruiser",
+        "supply_cost": 50,
+        "build_group_id": "cruiser"
+    },
+    "items": {
+        "levels": [
+            {
+                "max_ship_component_count": 2
+            },
+            {
+                "prerequisites": [
+                    [
+                        "wraith_research_upgrade_hull_points_1"
+                    ]
+                ],
+                "max_ship_component_count": 3
+            },
+            {
+                "prerequisites": [
+                    [
+                        "wraith_research_upgrade_hull_points_3"
+                    ]
+                ],
+                "max_ship_component_count": 4
+            }
+        ]
+    },
+    "item_builds": [
+        {
+            "weight": 9,
+            "build_group": [
+                "wraith_item_chitinous_mutator",
+                "wraith_item_growth_stimulator"
+            ]
+        },
+        {
+            "weight": 7,
+            "build_group": [
+                "wraith_item_plasma_booster"
+            ]
+        },
+        {
+            "weight": 5,
+            "build_group": [
+                "wraith_item_hull_ablation"
+            ]
+        }
+    ],
+    "target_filter_unit_type": "cruiser",
+    "tags": [
+        "mem_superheavy_cruiser"
+    ],
+    "is_loot_collector": true,
+    "capture_points": 5,
+    "abilities": [
+        {
+            "abilities": [
+                "wraith_cruiser_destroyer_battle_frenzy",
+                "wraith_cruiser_destroyer_plasma_burst",
+                "wraith_cruiser_destroyer_hunting_pack"
+            ]
+        }
+    ],
+    "ship_roles": [
+        "attack_ship",
+        "anti_structure"
+    ],
+    "skin_groups": [
+        {
+            "skins": [
+                "wraith_cruiser_destroyer"
+            ]
+        }
+    ],
+    "action_effect_size": "medium_unit",
+    "can_join_fleet": true
+}

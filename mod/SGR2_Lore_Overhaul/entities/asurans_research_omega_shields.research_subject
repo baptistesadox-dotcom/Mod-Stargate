@@ -1,0 +1,48 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 4,
+    "field": "military_energy",
+    "field_coord": [
+        8,
+        0
+    ],
+    "research_time": 515,
+    "price": {
+        "credits": 2700,
+        "metal": 580,
+        "crystal": 860
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "ultimate",
+            "count": 1
+        },
+        {
+            "exotic_type": "defense",
+            "count": 2
+        }
+    ],
+    "prerequisites": [
+        [
+            "asurans_research_shields_3"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_shield_points",
+            "value_behavior": "scalar",
+            "value": 0.09
+        },
+        {
+            "modifier_type": "shield_point_restore_scalar_after_damage_taken",
+            "value_behavior": "additive",
+            "value": 0.2
+        }
+    ],
+    "name": "asurans_research_omega_shields_name",
+    "name_uppercase": "asurans_research_omega_shields_name_uppercase",
+    "description": "asurans_research_omega_shields_description",
+    "hud_icon": "sgr_sgf_asurans_research_omega_shields_hud_icon",
+    "tooltip_picture": "sgr_sgf_asurans_research_omega_shields_tooltip_picture"
+}

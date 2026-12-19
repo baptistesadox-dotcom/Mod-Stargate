@@ -1,0 +1,37 @@
+{
+    "version": 0,
+    "active_duration": "dur",
+    "stacking_limit": {
+        "stacking_limit": "fixed_one",
+        "stacking_limit_met_behavior": "replace_existing_buff"
+    },
+    "stacking_ownership_type": "for_all_players",
+    "restart_other_stacked_buffs_when_started": true,
+    "gui": {
+        "hud_icon": "tauri_capital_scorpion_hud_icon",
+        "name": "tauri_ability_scorpion_aegis_dome_name",
+        "visibility_scope": "positive",
+        "tooltip_line_groups": [
+            {
+                "lines": [
+                    {
+                        "rendering_type": "buff_unit_modifier",
+                        "unit_modifier_id": "sco_sh"
+                    },
+                    {
+                        "rendering_type": "buff_unit_modifier",
+                        "unit_modifier_id": "sco_ar"
+                    }
+                ]
+            }
+        ]
+    },
+    "unit_modifiers": [
+        {
+            "buff_unit_modifier_id": "sco_sh"
+        },
+        {
+            "buff_unit_modifier_id": "sco_ar"
+        }
+    ]
+}

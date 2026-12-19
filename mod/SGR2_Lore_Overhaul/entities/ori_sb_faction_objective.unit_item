@@ -1,0 +1,50 @@
+{
+  "version": 0,
+  "item_type": "ship_component",
+  "hud_icon": "ori_orbital_supergate_hud_icon",
+  "tooltip_picture": "ori_orbital_supergate_tooltip_picture",
+  "name": "ori_sb_faction_objective_name",
+  "description": "ori_sb_faction_objective_description",
+  "build_time": 120,
+  "price": {
+    "credits": 30000,
+    "metal": 25000,
+    "crystal": 45000
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "utility",
+      "count": 10
+    },
+    {
+      "exotic_type": "economic",
+      "count": 10
+    },
+    {
+      "exotic_type": "ultimate",
+      "count": 5
+    }
+  ],
+  "required_unit_tags": [
+    "starbase"
+  ],
+  "max_count_on_unit": 1,
+  "build_prerequisites": [
+    [
+      "ori_research_eternal_flame_sanctity"
+    ]
+  ],
+  "build_group_id": "utility",
+  "ability": "asgard_item_ancient_repository",
+  "is_factional_victory_item": true,
+  "unit_modifiers": [
+    {
+      "modifier_type": "shield_point_restore_rate",
+      "value_behavior": "scalar",
+      "values": [
+        0.1
+      ]
+    }
+  ],
+  "tooltip_icon": "ori_orbital_supergate_hud_icon"
+}

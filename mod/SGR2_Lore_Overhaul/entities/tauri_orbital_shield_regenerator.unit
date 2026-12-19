@@ -1,0 +1,142 @@
+{
+    "version": 0,
+    "spatial": {
+        "radius": 235,
+        "box": {
+            "center": [
+                0,
+                0,
+                0
+            ],
+            "extents": [
+                218.08,
+                109.03,
+                218.08
+            ]
+        },
+        "can_be_displaced_on_collision": false
+    },
+    "physics": {},
+    "ai": {
+        "attack_target_type_groups_to_ignore": [
+            "torpedo_strikecraft"
+        ]
+    },
+    "ai_attack_target": {
+        "attack_priority": 25,
+        "is_always_a_threat": true,
+        "attack_target_type": "defense"
+    },
+    "user_interface": {
+        "pip_type": "frigate",
+        "can_ever_be_selected": true,
+        "selection_priority": 100,
+        "has_sub_selection_grouping": true,
+        "selection_group_unit_type": "military_structure"
+    },
+    "structure": {
+        "slot_type": "military",
+        "slots_required": 2,
+        "roles": [
+            "defense"
+        ],
+        "build_group_id": "military",
+        "abilities_for_range_in_build_rendering": [
+            "tauri_orbital_shield_regenerator_ability"
+        ]
+    },
+    "formation": {
+        "leader_priority": 3,
+        "offsets_per_formation_type": {
+            "ships_and_structures": {
+                "rank": 4,
+                "group": 5
+            }
+        }
+    },
+    "spawn_debris": {
+        "spawn_debris_time": 1,
+        "generic_group_name": "advent",
+        "generic_counts": {
+            "small_debris": [
+                14,
+                18
+            ],
+            "large_debris": [
+                3,
+                5
+            ]
+        }
+    },
+    "health": {
+        "release_time_after_death": 60,
+        "can_collide_duration_after_death": 3.8,
+        "durability": 500,
+        "levels": [
+            {
+                "max_hull_points": 300,
+                "hull_point_restore_rate": 3,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "max_armor_points": 300,
+                "armor_point_restore_rate": 4,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 60,
+                "max_shield_points": 4000,
+                "shield_point_restore_rate": 10,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_point_restore_scalar_after_damage_taken": 0.5,
+                "shield_burst_restore": {
+                    "cooldown_duration": 40,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 25
+            }
+        ]
+    },
+    "corruption": {
+        "max_corruption": 1000,
+        "corruption_decay_rate": 12.5,
+        "corruption_decay_delay_duration_after_gain": 60,
+        "corruption_thresholds": [
+            0.1,
+            0.5,
+            0.9
+        ]
+    },
+    "build": {
+        "build_time": 80,
+        "price": {
+            "credits": 1200,
+            "metal": 125,
+            "crystal": 250
+        },
+        "prerequisites": [
+            [
+                "tauri_research_unlock_orbital_shield"
+            ]
+        ],
+        "build_kind": "structure",
+        "build_radius": 309,
+        "build_group_id": "structure"
+    },
+    "target_filter_unit_type": "structure",
+    "tags": [
+        "structure"
+    ],
+    "virtual_supply_cost": 10,
+    "abilities": [
+        {
+            "abilities": [
+                "tauri_orbital_shield_regenerator_ability"
+            ]
+        }
+    ],
+    "skin_groups": [
+        {
+            "skins": [
+                "tauri_orbital_shield_regenerator"
+            ]
+        }
+    ],
+    "action_effect_size": "medium_unit"
+}

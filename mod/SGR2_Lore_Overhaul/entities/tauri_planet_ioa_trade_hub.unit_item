@@ -1,0 +1,52 @@
+{
+    "version": 0,
+    "item_type": "planet_component",
+    "hud_icon": "tauri_orbital_trade_port_hud_icon",
+    "tooltip_icon": "tauri_orbital_trade_port_hud_icon",
+    "tooltip_picture": "tauri_orbital_trade_port_tooltip_picture",
+    "name": "tauri_planet_ioa_trade_hub_name",
+    "description": "tauri_planet_ioa_trade_hub_description",
+    "build_time": 48,
+    "price": {
+        "credits": 640,
+        "metal": 150,
+        "crystal": 130
+    },
+    "max_count_on_unit": 1,
+    "build_group_id": "economy",
+    "planet_type_groups": [
+        {
+            "planet_types": [
+                "terran",
+                "city",
+                "oceanic",
+                "swamp",
+                "desert",
+                "ice",
+                "moon",
+                "ice_moon"
+            ],
+            "build_prerequisites": [
+                [
+                    "tauri_research_unlock_trade_port"
+                ]
+            ]
+        }
+    ],
+    "planet_modifiers": [
+        {
+            "modifier_type": "commerce_track_credit_income_rate",
+            "value_behavior": "scalar",
+            "values": [
+                0.38
+            ]
+        },
+        {
+            "modifier_type": "population_growth_rate",
+            "value_behavior": "scalar",
+            "values": [
+                0.15
+            ]
+        }
+    ]
+}

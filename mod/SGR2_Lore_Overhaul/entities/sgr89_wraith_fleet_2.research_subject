@@ -1,0 +1,56 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 2,
+    "field": "military_bioengineering",
+    "field_coord": [
+        5,
+        5
+    ],
+    "research_time": 95,
+    "price": {
+        "credits": 950,
+        "metal": 190,
+        "crystal": 260
+    },
+    "prerequisites": [
+        [
+            "wraith_research_upgrade_hull_regen_0"
+        ]
+    ],
+    "name": "sgr89_wraith_fleet_2_name",
+    "name_uppercase": "sgr89_wraith_fleet_2_uppercase",
+    "description": "sgr89_wraith_fleet_2_description",
+    "hud_icon": "sgr_sgf_sgr89_wraith_fleet_2_hud_icon",
+    "tooltip_picture": "sgr_sgf_sgr89_wraith_fleet_2_tooltip_picture",
+    "buff_providers": [
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "cruiser"
+                ],
+                "ownerships": [
+                    "self"
+                ],
+                "constraints": [
+                    {
+                        "constraint_type": "composite_or",
+                        "constraints": [
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "wraith_cruiser_heavy"
+                            },
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "wraith_cruiser_destroyer"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "action_data_source": "sgr89_wraith_fleet_2_effect",
+            "buff": "sgr89_wraith_fleet_2_effect"
+        }
+    ]
+}

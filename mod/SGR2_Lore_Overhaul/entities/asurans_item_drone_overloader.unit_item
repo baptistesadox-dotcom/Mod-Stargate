@@ -1,0 +1,55 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "asurans_aurora_hud_icon",
+    "tooltip_icon": "asurans_aurora_hud_icon",
+    "tooltip_picture": "asurans_aurora_tooltip_picture",
+    "name": "asurans_item_drone_overloader_name",
+    "description": "asurans_item_drone_overloader_description",
+    "build_time": 36,
+    "price": {
+        "credits": 900,
+        "metal": 220,
+        "crystal": 280
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "offense",
+            "count": 1
+        }
+    ],
+    "max_count_on_unit": 1,
+    "build_group_id": "offense",
+    "required_unit_tags": [
+        "capital_ship",
+        "mem_supercapital",
+        "titan"
+    ],
+    "build_prerequisites": [
+        [
+            "asurans_research_drone_1"
+        ]
+    ],
+    "weapon_modifiers": [
+        {
+            "modifier_type": "damage",
+            "value_behavior": "scalar",
+            "values": [
+                0.2
+            ],
+            "tags": [
+                "mem_drone"
+            ]
+        },
+        {
+            "modifier_type": "cooldown_duration",
+            "value_behavior": "scalar",
+            "values": [
+                -0.18
+            ],
+            "tags": [
+                "mem_drone"
+            ]
+        }
+    ]
+}

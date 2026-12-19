@@ -1,0 +1,324 @@
+{
+    "version": 0,
+    "spatial": {
+        "radius": 230.150467,
+        "box": {
+            "center": [
+                0,
+                -7.687712,
+                -67.788574
+            ],
+            "extents": [
+                127.484039,
+                32.401215,
+                162.240829
+            ]
+        },
+        "collision_rank": 1
+    },
+    "physics": {
+        "can_move_linear": true,
+        "max_linear_speed": 600,
+        "time_to_max_linear_speed": 6,
+        "arrival_tolerance_spatial_radius_scalar": 0.25,
+        "death_linear_speed_range": [
+            0.75,
+            1.25
+        ],
+        "can_move_angular": true,
+        "max_angular_speed": 24,
+        "time_to_max_angular_speed": 9,
+        "max_bank_angle": 35,
+        "death_angular_speed_range": [
+            3,
+            6
+        ],
+        "linear_acceleration_angle": 90,
+        "can_strafe_linear": true,
+        "strafe_max_linear_speed": 210,
+        "time_to_strafe_max_linear_speed": 12.5,
+        "strafe_max_linear_distance_spatial_radius_scalar": 8,
+        "strafe_start_angle": 0,
+        "strafe_stop_angle": 180,
+        "strafe_speed_start_angle": 10,
+        "strafe_max_start_turning_angle": 170
+    },
+    "hyperspace": {
+        "speed": 148000,
+        "speed_between_stars": 470000,
+        "charge_time": 11.5,
+        "charge_time_variance": 1,
+        "min_charge_angle": 10,
+        "max_charge_angle": 45
+    },
+    "move": {
+        "follow_distance": 436.283936
+    },
+    "attack": {
+        "attack_pattern": {
+            "type": "stop_and_fire"
+        }
+    },
+    "ai": {
+        "behaviors": [
+            "auto_bomb_planet",
+            "auto_follow_unit_attacking_any"
+        ],
+        "attack_target_type_groups_to_ignore": [
+            "torpedo_strikecraft_corvette"
+        ],
+        "auto_follow_target_priority": 1
+    },
+    "ai_attack_target": {
+        "attack_priority": 50,
+        "is_always_a_threat": true,
+        "attack_target_type": "siege"
+    },
+    "player_ai": {
+        "max_empire_owned_count_percentage": 0.05
+    },
+    "user_interface": {
+        "pip_type": "cruiser",
+        "can_ever_be_selected": true,
+        "selection_priority": 300,
+        "has_sub_selection_grouping": true,
+        "selection_group_unit_type": "combat_ship",
+        "can_move": true,
+        "can_rotate": true,
+        "can_attack": true,
+        "can_show_distance_to_plane_line": true
+    },
+    "weapons": {
+        "weapons": [
+            {
+                "weapon": "wraith_frigate_siege_planet_bombing",
+                "mesh_point": "bomb.0",
+                "weapon_position": [
+                    -30.317671,
+                    -3.893997,
+                    60.986179
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -30.317671,
+                        -3.893997,
+                        60.986179
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -5,
+                    "max_angle": 5
+                },
+                "pitch_arc": {
+                    "min_angle": -5,
+                    "max_angle": 5
+                }
+            },
+            {
+                "weapon": "wraith_frigate_siege_planet_bombing",
+                "mesh_point": "bomb.1",
+                "weapon_position": [
+                    30.317663,
+                    -3.893997,
+                    60.986179
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        30.317663,
+                        -3.893997,
+                        60.986179
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -5,
+                    "max_angle": 5
+                },
+                "pitch_arc": {
+                    "min_angle": -5,
+                    "max_angle": 5
+                }
+            },
+            {
+                "weapon": "wraith_frigate_siege_planet_bombing",
+                "mesh_point": "bomb.2",
+                "weapon_position": [
+                    -15.891024,
+                    3.131923,
+                    60.991558
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -15.891024,
+                        3.131923,
+                        60.991558
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -5,
+                    "max_angle": 5
+                },
+                "pitch_arc": {
+                    "min_angle": -5,
+                    "max_angle": 5
+                }
+            },
+            {
+                "weapon": "wraith_frigate_siege_planet_bombing",
+                "mesh_point": "bomb.3",
+                "weapon_position": [
+                    15.891014,
+                    3.131923,
+                    60.991558
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        15.891014,
+                        3.131923,
+                        60.991558
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -5,
+                    "max_angle": 5
+                },
+                "pitch_arc": {
+                    "min_angle": -5,
+                    "max_angle": 5
+                }
+            }
+        ],
+        "max_range_weapon_index": 0
+    },
+    "formation": {
+        "leader_priority": 0,
+        "offsets_per_formation_type": {
+            "ships_and_structures": {
+                "rank": 3,
+                "group": 1
+            }
+        }
+    },
+    "spawn_debris": {
+        "spawn_debris_time": 1,
+        "generic_group_name": "vasari",
+        "generic_counts": {
+            "small_debris": [
+                7,
+                8
+            ],
+            "large_debris": [
+                1,
+                2
+            ]
+        }
+    },
+    "health": {
+        "release_time_after_death": 60,
+        "can_collide_duration_after_death": 3.95,
+        "durability": 200,
+        "can_ever_be_resurrected": true,
+        "levels": [
+            {
+                "max_hull_points": 1200,
+                "hull_point_restore_rate": 2,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 0,
+                "max_armor_points": 600,
+                "armor_point_restore_rate": 3,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 0,
+                "armor_strength": 80,
+                "experience_given_on_death": 75,
+                "hull_point_restore_scalar_after_damage_taken": 1,
+                "armor_point_restore_scalar_after_damage_taken": 0.5,
+                "shield_point_restore_scalar_after_damage_taken": 0
+            }
+        ]
+    },
+    "corruption": {
+        "max_corruption": 500,
+        "corruption_decay_rate": 10,
+        "corruption_decay_delay_duration_after_gain": 60,
+        "corruption_thresholds": [
+            0.1,
+            0.5,
+            0.9
+        ],
+        "negative_corruption_buffs": [
+            "wraith_corruption_ship_penalty_mild",
+            "wraith_corruption_ship_penalty_moderate",
+            "wraith_corruption_ship_penalty_extreme"
+        ]
+    },
+    "build": {
+        "build_time": 45,
+        "price": {
+            "credits": 625,
+            "metal": 75,
+            "crystal": 100
+        },
+        "prerequisites": [
+            [
+                "wraith_research_unlock_ship_frigate_siege"
+            ]
+        ],
+        "build_kind": "frigate",
+        "supply_cost": 7,
+        "build_group_id": "frigate"
+    },
+    "target_filter_unit_type": "frigate",
+    "tags": [
+        "frigate"
+    ],
+    "ship_roles": [
+        "bomb_planet",
+        "attack_ship"
+    ],
+    "skin_groups": [
+        {
+            "skins": [
+                "wraith_frigate_siege"
+            ]
+        }
+    ],
+    "action_effect_size": "medium_unit",
+    "can_join_fleet": true
+}

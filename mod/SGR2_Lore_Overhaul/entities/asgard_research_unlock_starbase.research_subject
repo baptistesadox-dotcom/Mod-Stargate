@@ -1,0 +1,46 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 2,
+    "field": "military_engineering",
+    "field_coord": [
+        5,
+        5
+    ],
+    "research_time": 225,
+    "price": {
+        "credits": 1250,
+        "metal": 225,
+        "crystal": 350
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "defense",
+            "count": 1
+        },
+        {
+            "exotic_type": "economic",
+            "count": 1
+        }
+    ],
+    "buff_providers": [
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "starbase"
+                ],
+                "ownerships": [
+                    "self"
+                ]
+            },
+            "action_data_source": "asgard_on_board_population_starbase",
+            "buff": "asgard_on_board_population"
+        }
+    ],
+    "name": "asgard_research_unlock_starbase_name",
+    "name_uppercase": "asgard_research_unlock_starbase_name_uppercase",
+    "description": "asgard_research_unlock_starbase_description",
+    "hud_icon": "asgard_starbase_hud_icon",
+    "tooltip_picture": "asgard_starbase_tooltip_picture"
+}

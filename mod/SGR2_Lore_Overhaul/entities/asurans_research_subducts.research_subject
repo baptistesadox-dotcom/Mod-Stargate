@@ -1,0 +1,37 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 1,
+    "field": "military_energy",
+    "field_coord": [
+        3,
+        0
+    ],
+    "research_time": 180,
+    "price": {
+        "credits": 750,
+        "metal": 125,
+        "crystal": 150
+    },
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_antimatter",
+            "value_behavior": "scalar",
+            "value": 0.08,
+            "tags": [
+                "structure"
+            ]
+        }
+    ],
+    "prerequisites": [
+        [
+            "asurans_research_antimatter_0",
+            "asurans_research_unlock_orbital_repair"
+        ]
+    ],
+    "name": "asurans_research_subducts_name",
+    "name_uppercase": "asurans_research_subducts_name_uppercase",
+    "description": "asurans_research_subducts_description",
+    "hud_icon": "sgr_sgf_goauld_research_upgrade_antimatter_0_hud_icon",
+    "tooltip_picture": "sgr_sgf_goauld_research_upgrade_antimatter_0_tooltip_picture"
+}

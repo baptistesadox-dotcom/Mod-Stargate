@@ -1,0 +1,109 @@
+{
+    "version": 0,
+    "target_filters": [
+        {
+            "target_filter_id": "ori_origin_friendly_filter",
+            "target_filter": {
+                "unit_types": [
+                    "corvette",
+                    "frigate",
+                    "cruiser",
+                    "capital_ship",
+                    "super_capital_ship",
+                    "titan",
+                    "strikecraft"
+                ],
+                "ownerships": [
+                    "friendly"
+                ]
+            }
+        },
+        {
+            "target_filter_id": "ori_origin_enemy_filter",
+            "target_filter": {
+                "unit_types": [
+                    "corvette",
+                    "frigate",
+                    "cruiser",
+                    "capital_ship",
+                    "super_capital_ship",
+                    "titan",
+                    "strikecraft"
+                ],
+                "ownerships": [
+                    "enemy"
+                ]
+            }
+        }
+    ],
+    "action_values": [
+        {
+            "action_value_id": "origin_aura_radius",
+            "action_value": {
+                "values": [
+                    6500
+                ]
+            }
+        },
+        {
+            "action_value_id": "origin_aura_interval",
+            "action_value": {
+                "values": [
+                    2
+                ]
+            }
+        },
+        {
+            "action_value_id": "origin_aura_duration",
+            "action_value": {
+                "values": [
+                    3
+                ]
+            }
+        },
+        {
+            "action_value_id": "origin_ally_shield_bonus",
+            "action_value": {
+                "values": [
+                    0.2
+                ]
+            }
+        },
+        {
+            "action_value_id": "origin_enemy_dmg_debuff",
+            "action_value": {
+                "values": [
+                    -0.15
+                ]
+            }
+        }
+    ],
+    "buff_unit_modifiers": [
+        {
+            "buff_unit_modifier_id": "origin_ally_shield_mod",
+            "buff_unit_modifier": {
+                "modifier_type": "max_shield_points",
+                "value_behavior": "scalar",
+                "value_id": "origin_ally_shield_bonus"
+            }
+        },
+        {
+            "buff_unit_modifier_id": "origin_ally_shield_regen_mod",
+            "buff_unit_modifier": {
+                "modifier_type": "shield_point_restore_rate",
+                "value_behavior": "scalar",
+                "value_id": "origin_ally_shield_bonus"
+            }
+        }
+    ],
+    "buff_weapon_modifiers": [
+        {
+            "buff_weapon_modifier_id": "origin_enemy_dmg_mod",
+            "buff_weapon_modifier": {
+                "modifier_type": "damage",
+                "value_behavior": "scalar",
+                "value_id": "origin_enemy_dmg_debuff"
+            }
+        }
+    ]
+}

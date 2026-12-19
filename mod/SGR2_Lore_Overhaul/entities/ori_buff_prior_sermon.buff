@@ -1,0 +1,46 @@
+{
+    "version": 0,
+    "active_duration": "sermon_dur",
+    "stacking_limit": {
+        "stacking_limit": "fixed_one",
+        "stacking_limit_met_behavior": "replace_existing_buff"
+    },
+    "stacking_ownership_type": "for_all_players",
+    "restart_other_stacked_buffs_when_started": true,
+    "unit_modifiers": [
+        {
+            "buff_unit_modifier_id": "sermon_u_spd"
+        },
+        {
+            "buff_unit_modifier_id": "sermon_u_shreg"
+        }
+    ],
+    "weapon_modifiers": [
+        {
+            "buff_weapon_modifier_id": "sermon_w_cd"
+        }
+    ],
+    "gui": {
+        "hud_icon": "ori_prior_ship_hud_icon",
+        "name": "ori_ability_prior_sermon_name",
+        "visibility_scope": "negative",
+        "tooltip_line_groups": [
+            {
+                "lines": [
+                    {
+                        "rendering_type": "buff_unit_modifier",
+                        "unit_modifier_id": "sermon_u_spd"
+                    },
+                    {
+                        "rendering_type": "buff_weapon_modifier",
+                        "weapon_modifier_id": "sermon_w_cd"
+                    },
+                    {
+                        "rendering_type": "buff_unit_modifier",
+                        "unit_modifier_id": "sermon_u_shreg"
+                    }
+                ]
+            }
+        ]
+    }
+}

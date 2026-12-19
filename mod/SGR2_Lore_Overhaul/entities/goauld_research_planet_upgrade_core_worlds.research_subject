@@ -1,0 +1,50 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 1,
+    "field": "civilian_annexation",
+    "field_coord": [
+        3,
+        6
+    ],
+    "research_time": 60,
+    "price": {
+        "credits": 750,
+        "metal": 125,
+        "crystal": 150
+    },
+    "planet_modifiers": [
+        {
+            "modifier_type": "max_population_points",
+            "value_behavior": "additive",
+            "value": 50
+        },
+        {
+            "modifier_type": "max_civilian_structure_slots",
+            "value_behavior": "additive",
+            "value": 4,
+            "planet_types": [
+                "city",
+                "desert",
+                "swamp",
+                "terran"
+            ]
+        },
+        {
+            "modifier_type": "max_planet_component_slots",
+            "value_behavior": "additive",
+            "value": 2,
+            "planet_types": [
+                "city",
+                "desert",
+                "swamp",
+                "terran"
+            ]
+        }
+    ],
+    "name": "goauld_research_planet_upgrade_core_worlds_name",
+    "name_uppercase": "goauld_research_planet_upgrade_core_worlds_uppercase",
+    "description": "goauld_research_planet_upgrade_core_worlds_description",
+    "hud_icon": "advent_colony_capital_ship_colonize_ability_hud_icon",
+    "tooltip_picture": "advent_colony_capital_ship_colonize_ability_tooltip_picture"
+}

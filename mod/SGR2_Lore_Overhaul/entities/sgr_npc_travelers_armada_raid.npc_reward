@@ -1,0 +1,44 @@
+{
+  "version": 0,
+  "gui": {
+    "hud_icon": "npc_traveler_flagship_hud_icon",
+    "name": "npc_reward.sgr_npc_travelers_armada_raid.name",
+    "description": "sgr86_terms_sgr_npc_travelers_armada_raid",
+    "gravity_well_fixture_target_filter_description": "npc_reward.gravity_well_target_filter_description.uniforms_npc_raid_targets"
+  },
+  "gravity_well_fixture_target_filter_id": "uniforms_npc_raid_targets",
+  "uses_range": true,
+  "type": "spawn_units",
+  "spawn_units": {
+    "player_ai_usage": "raid_enemy_planet",
+    "special_operation_unit_kind": "sgr_npc_travelers_fleet",
+    "spawn_units": {
+      "required_units": [
+        {
+          "unit": "npc_traveler_flagship",
+          "count": [
+            1,
+            1
+          ]
+        },
+        {
+          "unit": "npc_traveler_frigate",
+          "count": [
+            2,
+            2
+          ]
+        },
+        {
+          "unit": "npc_traveler_corvette",
+          "count": [
+            2,
+            2
+          ]
+        }
+      ]
+    },
+    "supply": 156,
+    "spawn_units_ownership_type": "npc_player",
+    "arrival_delay_duration": 40
+  }
+}

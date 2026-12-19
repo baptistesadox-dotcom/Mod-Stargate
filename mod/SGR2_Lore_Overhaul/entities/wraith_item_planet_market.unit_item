@@ -1,0 +1,37 @@
+{
+  "version": 0,
+  "item_type": "planet_component",
+  "build_group_id": "economy",
+  "hud_icon": "vasari_bazaar_unit_item_hud_icon",
+  "tooltip_picture": "vasari_bazaar_unit_item_tooltip_picture",
+  "name": "wraith_item_planet_market_name",
+  "description": "wraith_item_planet_market_description",
+  "build_time": 60,
+  "price": {
+    "credits": 800,
+    "metal": 125,
+    "crystal": 50
+  },
+  "max_count_on_unit": 1,
+  "planet_type_groups": [
+    {
+      "planet_types": [
+        "city",
+        "desert",
+        "ferrous",
+        "oceanic",
+        "swamp",
+        "terran"
+      ]
+    }
+  ],
+  "player_modifiers": {
+    "empire_modifiers": [
+      {
+        "modifier_type": "credit_income_rate",
+        "value_behavior": "additive",
+        "value": 10
+      }
+    ]
+  }
+}

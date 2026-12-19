@@ -1,0 +1,718 @@
+{
+    "version": 0,
+    "spatial": {
+        "radius": 344.113617,
+        "box": {
+            "center": [
+                0,
+                37.061245,
+                4.445724
+            ],
+            "extents": [
+                339.824402,
+                160.59285,
+                337.737549
+            ]
+        },
+        "collision_rank": 1
+    },
+    "physics": {
+        "can_move_linear": true,
+        "max_linear_speed": 650,
+        "time_to_max_linear_speed": 8,
+        "arrival_tolerance_spatial_radius_scalar": 0.25,
+        "death_linear_speed_range": [
+            0.75,
+            1.25
+        ],
+        "can_move_angular": true,
+        "max_angular_speed": 24,
+        "time_to_max_angular_speed": 10,
+        "max_bank_angle": 35,
+        "death_angular_speed_range": [
+            3,
+            6
+        ],
+        "linear_acceleration_angle": 90,
+        "can_strafe_linear": true,
+        "strafe_max_linear_speed": 218.75,
+        "time_to_strafe_max_linear_speed": 12.5,
+        "strafe_max_linear_distance_spatial_radius_scalar": 8,
+        "strafe_start_angle": 0,
+        "strafe_stop_angle": 180,
+        "strafe_speed_start_angle": 10,
+        "strafe_max_start_turning_angle": 170
+    },
+    "hyperspace": {
+        "speed": 175000,
+        "speed_between_stars": 560000,
+        "charge_time": 8.8,
+        "charge_time_variance": 1,
+        "min_charge_angle": 10,
+        "max_charge_angle": 45
+    },
+    "move": {
+        "follow_distance": 683.958435
+    },
+    "attack": {
+        "attack_pattern": {
+            "type": "stop_and_fire"
+        }
+    },
+    "ai": {
+        "attack_target_type_groups": [
+            "light_flak"
+        ],
+        "attack_target_type_groups_to_ignore": [
+            "torpedo_strikecraft"
+        ],
+        "attack_target_type_groups_matching_weapon": "goauld_cruiser_hatak_plasma_medium",
+        "auto_follow_target_priority": 5,
+        "pursuit": {
+            "min_target_speed": 300,
+            "min_distance_to_target": 3000
+        },
+        "attack_target_type_range_scalar": 2
+    },
+    "ai_attack_target": {
+        "attack_priority": 50,
+        "is_always_a_threat": true,
+        "attack_target_type": "heavy"
+    },
+    "player_ai": {
+        "attack_ship_weight_scalar": 2
+    },
+    "user_interface": {
+        "pip_type": "cruiser",
+        "can_ever_be_selected": true,
+        "selection_priority": 300,
+        "has_sub_selection_grouping": true,
+        "selection_group_unit_type": "combat_ship",
+        "can_move": true,
+        "can_rotate": true,
+        "can_attack": true,
+        "can_show_distance_to_plane_line": true
+    },
+    "weapons": {
+        "weapons": [
+            {
+                "weapon": "goauld_hatak_anubis_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_medium_00",
+                "weapon_position": [
+                    -40.795654,
+                    58.58897,
+                    240.815491
+                ],
+                "forward": [
+                    -0.00067,
+                    -0.189808,
+                    0.981821
+                ],
+                "up": [
+                    0.006997,
+                    0.981796,
+                    0.189808
+                ],
+                "yaw_arc": {
+                    "min_angle": -140,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "goauld_hatak_anubis_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_medium_01",
+                "weapon_position": [
+                    -40.919258,
+                    -9.182827,
+                    242.296219
+                ],
+                "forward": [
+                    -0.064099,
+                    0.232675,
+                    0.97044
+                ],
+                "up": [
+                    -0.007022,
+                    -0.972521,
+                    0.23271
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 140
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "goauld_hatak_anubis_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_medium_02",
+                "weapon_position": [
+                    40.795631,
+                    58.588978,
+                    240.815475
+                ],
+                "forward": [
+                    -0.00067,
+                    -0.189817,
+                    0.981819
+                ],
+                "up": [
+                    -0.006996,
+                    0.981796,
+                    0.189808
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 140
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "goauld_hatak_anubis_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_medium_03",
+                "weapon_position": [
+                    40.919235,
+                    -9.182819,
+                    242.296219
+                ],
+                "forward": [
+                    0.000787,
+                    0.232722,
+                    0.972543
+                ],
+                "up": [
+                    0.007022,
+                    -0.972521,
+                    0.232711
+                ],
+                "yaw_arc": {
+                    "min_angle": -140,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "goauld_cruiser_hatak_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_04",
+                "weapon_position": [
+                    -188.15448,
+                    58.588966,
+                    -155.737793
+                ],
+                "forward": [
+                    -0.849947,
+                    -0.189808,
+                    -0.491491
+                ],
+                "up": [
+                    -0.167877,
+                    0.981796,
+                    -0.088845
+                ],
+                "yaw_arc": {
+                    "min_angle": -140,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "goauld_cruiser_hatak_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_05",
+                "weapon_position": [
+                    -189.375031,
+                    -9.18282,
+                    -156.585251
+                ],
+                "forward": [
+                    -0.808376,
+                    0.232675,
+                    -0.540732
+                ],
+                "up": [
+                    -0.198022,
+                    -0.972521,
+                    -0.122436
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 140
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "goauld_cruiser_hatak_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_06",
+                "weapon_position": [
+                    -228.950104,
+                    58.588978,
+                    -85.077682
+                ],
+                "forward": [
+                    -0.849945,
+                    -0.189817,
+                    -0.49149
+                ],
+                "up": [
+                    -0.16088,
+                    0.981796,
+                    -0.100963
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 140
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "goauld_cruiser_hatak_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_07",
+                "weapon_position": [
+                    -230.294327,
+                    -9.182823,
+                    -85.711136
+                ],
+                "forward": [
+                    -0.842641,
+                    0.232722,
+                    -0.48559
+                ],
+                "up": [
+                    -0.205044,
+                    -0.972521,
+                    -0.110274
+                ],
+                "yaw_arc": {
+                    "min_angle": -140,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "goauld_cruiser_hatak_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_08",
+                "weapon_position": [
+                    228.950104,
+                    58.588966,
+                    -85.077667
+                ],
+                "forward": [
+                    0.850617,
+                    -0.189808,
+                    -0.49033
+                ],
+                "up": [
+                    0.16088,
+                    0.981796,
+                    -0.100963
+                ],
+                "yaw_arc": {
+                    "min_angle": -140,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "goauld_cruiser_hatak_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_09",
+                "weapon_position": [
+                    230.294312,
+                    -9.182821,
+                    -85.711014
+                ],
+                "forward": [
+                    0.872475,
+                    0.232675,
+                    -0.429709
+                ],
+                "up": [
+                    0.205044,
+                    -0.972521,
+                    -0.110274
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 140
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "goauld_cruiser_hatak_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_10",
+                "weapon_position": [
+                    188.15451,
+                    58.588982,
+                    -155.737778
+                ],
+                "forward": [
+                    0.850615,
+                    -0.189817,
+                    -0.49033
+                ],
+                "up": [
+                    0.167877,
+                    0.981796,
+                    -0.088845
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 140
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "goauld_cruiser_hatak_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_11",
+                "weapon_position": [
+                    189.375061,
+                    -9.182824,
+                    -156.585312
+                ],
+                "forward": [
+                    0.841853,
+                    0.232722,
+                    -0.486953
+                ],
+                "up": [
+                    0.198022,
+                    -0.972521,
+                    -0.122436
+                ],
+                "yaw_arc": {
+                    "min_angle": -140,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "goauld_cruiser_hatak_planet_bombing",
+                "mesh_point": "bomb",
+                "weapon_position": [
+                    -0.000009,
+                    26.75515,
+                    337.504456
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -0.000009,
+                        26.75515,
+                        337.504456
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -10,
+                    "max_angle": 10
+                },
+                "pitch_arc": {
+                    "min_angle": -10,
+                    "max_angle": 10
+                }
+            }
+        ],
+        "max_range_weapon_index": 0
+    },
+    "formation": {
+        "leader_priority": 1,
+        "offsets_per_formation_type": {
+            "ships_and_structures": {
+                "rank": 1,
+                "group": 0
+            }
+        }
+    },
+    "spawn_debris": {
+        "spawn_debris_time": 1,
+        "generic_group_name": "vasari",
+        "generic_counts": {
+            "small_debris": [
+                7,
+                8
+            ],
+            "large_debris": [
+                1,
+                2
+            ]
+        }
+    },
+    "health": {
+        "release_time_after_death": 60,
+        "can_collide_duration_after_death": 3.95,
+        "durability": 560,
+        "can_ever_be_resurrected": true,
+        "levels": [
+            {
+                "max_hull_points": 2760,
+                "hull_point_restore_rate": 2,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.5,
+                "max_armor_points": 1265,
+                "armor_point_restore_rate": 3,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 110,
+                "max_shield_points": 2465,
+                "shield_point_restore_rate": 5.8,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 60,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 120
+            }
+        ]
+    },
+    "corruption": {
+        "max_corruption": 2000,
+        "corruption_decay_rate": 15,
+        "corruption_decay_delay_duration_after_gain": 60,
+        "corruption_thresholds": [
+            0.1,
+            0.5,
+            0.9
+        ],
+        "negative_corruption_buffs": [
+            "goauld_corruption_ship_penalty_mild",
+            "goauld_corruption_ship_penalty_moderate",
+            "goauld_corruption_ship_penalty_extreme"
+        ]
+    },
+    "build": {
+        "build_time": 72,
+        "price": {
+            "credits": 2110,
+            "metal": 445,
+            "crystal": 410
+        },
+        "prerequisites": [
+            [
+                "goauld_research_unlock_ship_hatak_anubis"
+            ]
+        ],
+        "build_kind": "cruiser",
+        "supply_cost": 54,
+        "build_group_id": "cruiser"
+    },
+    "carrier": {
+        "base_max_squadron_capacity": 2,
+        "strikecraft_kinds": [
+            "interceptor"
+        ],
+        "launch_destination_formation": "carrier_frigate_strikecraft",
+        "launch_destination_formation_offset": {
+            "rank": 2,
+            "group": 0
+        },
+        "hangar_data": [
+            {
+                "launch_basis": {
+                    "position": [
+                        -76.338684,
+                        -92.584236,
+                        44.074142
+                    ],
+                    "rotation": [
+                        0.5,
+                        0,
+                        0.866025,
+                        0,
+                        1,
+                        0,
+                        -0.866025,
+                        0,
+                        0.5
+                    ]
+                },
+                "land_basis": {
+                    "position": [
+                        -76.338684,
+                        -92.584236,
+                        44.074142
+                    ],
+                    "rotation": [
+                        0.5,
+                        0,
+                        0.866025,
+                        0,
+                        1,
+                        0,
+                        -0.866025,
+                        0,
+                        0.5
+                    ]
+                }
+            },
+            {
+                "launch_basis": {
+                    "position": [
+                        0.000015,
+                        -92.584229,
+                        -88.1483
+                    ],
+                    "rotation": [
+                        -1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        -1
+                    ]
+                },
+                "land_basis": {
+                    "position": [
+                        0.000015,
+                        -92.584229,
+                        -88.1483
+                    ],
+                    "rotation": [
+                        -1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        -1
+                    ]
+                }
+            },
+            {
+                "launch_basis": {
+                    "position": [
+                        76.338661,
+                        -92.584221,
+                        44.074173
+                    ],
+                    "rotation": [
+                        0.5,
+                        0,
+                        -0.866025,
+                        0,
+                        1,
+                        0,
+                        0.866025,
+                        0,
+                        0.5
+                    ]
+                },
+                "land_basis": {
+                    "position": [
+                        76.338661,
+                        -92.584221,
+                        44.074173
+                    ],
+                    "rotation": [
+                        0.5,
+                        0,
+                        -0.866025,
+                        0,
+                        1,
+                        0,
+                        0.866025,
+                        0,
+                        0.5
+                    ]
+                }
+            }
+        ]
+    },
+    "items": {
+        "levels": [
+            {
+                "max_ship_component_count": 3
+            }
+        ]
+    },
+    "item_builds": [
+        {
+            "weight": 10,
+            "build_group": [
+                "goauld_item_hatak_specialization_assault",
+                "goauld_item_hatak_specialization_carrier"
+            ]
+        },
+        {
+            "weight": 8,
+            "build_group": [
+                "goauld_item_control_crystal_shield_superheavy",
+                "goauld_item_control_crystal_weapon_superheavy"
+            ]
+        },
+        {
+            "weight": 5,
+            "build_group": [
+                "goauld_item_control_crystal_engine_superheavy"
+            ]
+        },
+        {
+            "weight": 2,
+            "build_group": [
+                "goauld_item_control_crystal_hyperdrive_superheavy"
+            ]
+        }
+    ],
+    "target_filter_unit_type": "cruiser",
+    "tags": [
+        "cruiser",
+        "mem_superheavy_cruiser"
+    ],
+    "ship_roles": [
+        "attack_ship"
+    ],
+    "skin_groups": [
+        {
+            "skins": [
+                "goauld_cruiser_hatak_anubis"
+            ]
+        }
+    ],
+    "action_effect_size": "small_unit",
+    "can_join_fleet": true
+}

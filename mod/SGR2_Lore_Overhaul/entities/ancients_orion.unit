@@ -1,0 +1,1780 @@
+{
+    "version": 0,
+    "spatial": {
+        "radius": 1409.5586,
+        "box": {
+            "center": [
+                -14.7949,
+                12.3331,
+                186.1917
+            ],
+            "extents": [
+                406.0148,
+                191.5073,
+                1218.561
+            ]
+        },
+        "collision_rank": 2
+    },
+    "physics": {
+        "can_move_linear": true,
+        "max_linear_speed": 800,
+        "time_to_max_linear_speed": 6.4,
+        "arrival_tolerance_spatial_radius_scalar": 0.25,
+        "death_linear_speed_range": [
+            0.75,
+            1.25
+        ],
+        "can_move_angular": true,
+        "max_angular_speed": 24,
+        "time_to_max_angular_speed": 10,
+        "max_bank_angle": 35,
+        "death_angular_speed_range": [
+            3,
+            6
+        ],
+        "linear_acceleration_angle": 90,
+        "can_strafe_linear": true,
+        "strafe_max_linear_speed": 218.75,
+        "time_to_strafe_max_linear_speed": 12.5,
+        "strafe_max_linear_distance_spatial_radius_scalar": 8,
+        "strafe_start_angle": 0,
+        "strafe_stop_angle": 180,
+        "strafe_speed_start_angle": 10,
+        "strafe_max_start_turning_angle": 170
+    },
+    "hyperspace": {
+        "speed": 255000,
+        "speed_between_stars": 1100000,
+        "charge_time": 7,
+        "charge_time_variance": 1,
+        "min_charge_angle": 10,
+        "max_charge_angle": 45
+    },
+    "move": {
+        "follow_distance": 1280.702
+    },
+    "attack": {
+        "attack_pattern": {
+            "type": "stop_and_fire"
+        }
+    },
+    "ai": {
+        "attack_target_type_groups": [
+            "capital_supercapital_heavy",
+            "defense",
+            "lrm_flak"
+        ],
+        "attack_target_type_groups_to_ignore": [
+            "torpedo_strikecraft_corvette"
+        ],
+        "attack_target_type_groups_matching_weapon": "ancients_aurora_beam",
+        "auto_follow_target_priority": 5,
+        "pursuit": {
+            "min_distance_to_target": 6000
+        }
+    },
+    "ai_attack_target": {
+        "attack_priority": 50,
+        "is_always_a_threat": true,
+        "attack_target_type": "capital"
+    },
+    "player_ai": {
+        "attack_ship_weight_scalar": 2.4
+    },
+    "user_interface": {
+        "pip_type": "capital_ship",
+        "can_ever_be_selected": true,
+        "selection_priority": 400,
+        "has_sub_selection_grouping": true,
+        "selection_group_unit_type": "combat_ship",
+        "can_move": true,
+        "can_rotate": true,
+        "can_attack": true,
+        "can_show_max_weapon_range_in_tactical_view": true,
+        "can_show_distance_to_plane_line": true,
+        "bar_size": "large"
+    },
+    "weapons": {
+        "weapons": [
+            {
+                "weapon": "ancients_aurora_beam",
+                "mesh_point": "weapon.beam-0",
+                "weapon_position": [
+                    167.32410278320313,
+                    -60.57481460571289,
+                    1044.7257080078125
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        329.14654541015625,
+                        -46.05091094970703,
+                        800.1024169921875
+                    ],
+                    [
+                        302.31671142578125,
+                        -32.66868591308594,
+                        813.9183349609375
+                    ],
+                    [
+                        258.5198974609375,
+                        -28.098735809326172,
+                        800.1024169921875
+                    ],
+                    [
+                        5.416534423828125,
+                        -98.02786254882812,
+                        1404.752685546875
+                    ],
+                    [
+                        -58.7791748046875,
+                        -98.02787780761719,
+                        1404.752685546875
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -5,
+                    "max_angle": 5
+                },
+                "pitch_arc": {
+                    "min_angle": -5,
+                    "max_angle": 5
+                }
+            },
+            {
+                "weapon": "ancients_aurora_laser",
+                "mesh_point": "weapon.laser-0",
+                "weapon_position": [
+                    272.6297556559245,
+                    -69.79926045735677,
+                    824.5626220703125
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        310.2352294921875,
+                        -60.37367248535156,
+                        824.5626220703125
+                    ],
+                    [
+                        284.9007568359375,
+                        -74.51204681396484,
+                        824.5626220703125
+                    ],
+                    [
+                        222.75328063964844,
+                        -74.5120620727539,
+                        824.5626220703125
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -5,
+                    "max_angle": 5
+                },
+                "pitch_arc": {
+                    "min_angle": -5,
+                    "max_angle": 5
+                }
+            },
+            {
+                "weapon": "ancients_drone",
+                "mesh_point": "weapon.drone_0",
+                "weapon_position": [
+                    -26.2971,
+                    100.0379,
+                    38.905
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -26.2971,
+                        100.0379,
+                        38.905
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0.965926,
+                    0.258819
+                ],
+                "up": [
+                    0,
+                    0.258819,
+                    -0.965926
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                }
+            },
+            {
+                "weapon": "ancients_drone",
+                "mesh_point": "weapon.drone_1",
+                "weapon_position": [
+                    -26.297,
+                    100.0379,
+                    -42.0848
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -26.297,
+                        100.0379,
+                        -42.0848
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0.965926,
+                    -0.258819
+                ],
+                "up": [
+                    0,
+                    0.258819,
+                    0.965926
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                }
+            },
+            {
+                "weapon": "ancients_drone",
+                "mesh_point": "weapon.drone_2",
+                "weapon_position": [
+                    -40.9058,
+                    90.297,
+                    -432.0355
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -40.9058,
+                        90.297,
+                        -432.0355
+                    ]
+                ],
+                "forward": [
+                    -0.258819,
+                    0.965926,
+                    0
+                ],
+                "up": [
+                    0.965926,
+                    0.258819,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                }
+            },
+            {
+                "weapon": "ancients_drone",
+                "mesh_point": "weapon.drone_3",
+                "weapon_position": [
+                    3.7961,
+                    90.297,
+                    -432.0355
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        3.7961,
+                        90.297,
+                        -432.0355
+                    ]
+                ],
+                "forward": [
+                    0.258819,
+                    0.965926,
+                    0
+                ],
+                "up": [
+                    -0.965926,
+                    0.258819,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                }
+            },
+            {
+                "weapon": "ancients_drone",
+                "mesh_point": "weapon.drone_4",
+                "weapon_position": [
+                    -26.2968,
+                    -97.2173,
+                    38.905
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -26.2968,
+                        -97.2173,
+                        38.905
+                    ]
+                ],
+                "forward": [
+                    0,
+                    -0.965926,
+                    0.258819
+                ],
+                "up": [
+                    0,
+                    0.258819,
+                    0.965926
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                }
+            },
+            {
+                "weapon": "ancients_drone",
+                "mesh_point": "weapon.drone_5",
+                "weapon_position": [
+                    -26.297,
+                    -97.2173,
+                    -42.0848
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -26.297,
+                        -97.2173,
+                        -42.0848
+                    ]
+                ],
+                "forward": [
+                    0,
+                    -0.965926,
+                    -0.258819
+                ],
+                "up": [
+                    0,
+                    0.258819,
+                    -0.965926
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                }
+            },
+            {
+                "weapon": "ancients_drone",
+                "mesh_point": "weapon.drone_6",
+                "weapon_position": [
+                    -38.7746,
+                    -65.1865,
+                    -432.0355
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -38.7746,
+                        -65.1865,
+                        -432.0355
+                    ]
+                ],
+                "forward": [
+                    -0.258819,
+                    -0.965926,
+                    0
+                ],
+                "up": [
+                    -0.965926,
+                    0.258819,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                }
+            },
+            {
+                "weapon": "ancients_drone",
+                "mesh_point": "weapon.drone_7",
+                "weapon_position": [
+                    1.8256,
+                    -65.1865,
+                    -432.0355
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        1.8256,
+                        -65.1865,
+                        -432.0355
+                    ]
+                ],
+                "forward": [
+                    0.258819,
+                    -0.965926,
+                    0
+                ],
+                "up": [
+                    0.965926,
+                    0.258819,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                }
+            },
+            {
+                "weapon": "ancients_pulse_medium",
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_0",
+                "weapon_position": [
+                    -82.6834,
+                    34.3881,
+                    721.0186
+                ],
+                "forward": [
+                    -1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -52,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "ancients_pulse_medium",
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_1",
+                "weapon_position": [
+                    -82.6834,
+                    34.3881,
+                    636.1393
+                ],
+                "forward": [
+                    -1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -45,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -52,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "ancients_pulse_medium",
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_2",
+                "weapon_position": [
+                    -82.6834,
+                    34.3881,
+                    602.9398
+                ],
+                "forward": [
+                    -1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 45
+                },
+                "pitch_arc": {
+                    "min_angle": -52,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "ancients_pulse_medium",
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_3",
+                "weapon_position": [
+                    -82.6834,
+                    34.3881,
+                    517.6255
+                ],
+                "forward": [
+                    -1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -52,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "ancients_pulse_medium",
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_4",
+                "weapon_position": [
+                    31.3189,
+                    31.6085,
+                    721.0186
+                ],
+                "forward": [
+                    1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -52,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "ancients_pulse_medium",
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_5",
+                "weapon_position": [
+                    31.319,
+                    31.6085,
+                    636.1394
+                ],
+                "forward": [
+                    1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 45
+                },
+                "pitch_arc": {
+                    "min_angle": -52,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "ancients_pulse_medium",
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_6",
+                "weapon_position": [
+                    31.319,
+                    31.6089,
+                    602.9398
+                ],
+                "forward": [
+                    1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -45,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -52,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "ancients_pulse_medium",
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_7",
+                "weapon_position": [
+                    31.319,
+                    31.6076,
+                    517.6255
+                ],
+                "forward": [
+                    1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -52,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "ancients_pulse_medium",
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_8",
+                "weapon_position": [
+                    -135.8097,
+                    -70.8395,
+                    1082.9426
+                ],
+                "forward": [
+                    -0.969231,
+                    0.246153,
+                    0
+                ],
+                "up": [
+                    -0.246153,
+                    -0.969231,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -100,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -52,
+                    "max_angle": 0
+                }
+            },
+            {
+                "weapon": "ancients_pulse_medium",
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_9",
+                "weapon_position": [
+                    86.7574,
+                    -70.8395,
+                    1082.9424
+                ],
+                "forward": [
+                    0.969231,
+                    0.246153,
+                    0
+                ],
+                "up": [
+                    0.246153,
+                    -0.969231,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 100
+                },
+                "pitch_arc": {
+                    "min_angle": -52,
+                    "max_angle": 0
+                }
+            },
+            {
+                "weapon": "ancients_pulse_medium",
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_10",
+                "weapon_position": [
+                    -262.8977,
+                    -29.473,
+                    137.4688
+                ],
+                "forward": [
+                    -0.469472,
+                    0.882948,
+                    0
+                ],
+                "up": [
+                    -0.882948,
+                    -0.469472,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -195,
+                    "max_angle": 15
+                },
+                "pitch_arc": {
+                    "min_angle": -52,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "ancients_pulse_medium",
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_11",
+                "weapon_position": [
+                    -263.5339,
+                    -29.559,
+                    101.6516
+                ],
+                "forward": [
+                    -0.469472,
+                    0.882948,
+                    0
+                ],
+                "up": [
+                    -0.882948,
+                    -0.469472,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -210,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -52,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "ancients_pulse_medium",
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_12",
+                "weapon_position": [
+                    -264.6703,
+                    -29.7239,
+                    38.8282
+                ],
+                "forward": [
+                    -0.469472,
+                    0.882948,
+                    0
+                ],
+                "up": [
+                    -0.882948,
+                    -0.469472,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -185,
+                    "max_angle": 15
+                },
+                "pitch_arc": {
+                    "min_angle": -52,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "ancients_pulse_medium",
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_13",
+                "weapon_position": [
+                    -265.2977,
+                    -29.804,
+                    3.0799
+                ],
+                "forward": [
+                    -0.469472,
+                    0.882948,
+                    0
+                ],
+                "up": [
+                    -0.882948,
+                    -0.469472,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -210,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -52,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "ancients_pulse_medium",
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_14",
+                "weapon_position": [
+                    -266.6013,
+                    -29.5878,
+                    -59.9486
+                ],
+                "forward": [
+                    -0.469472,
+                    0.882948,
+                    0
+                ],
+                "up": [
+                    -0.882948,
+                    -0.469472,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -195,
+                    "max_angle": 15
+                },
+                "pitch_arc": {
+                    "min_angle": -52,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "ancients_pulse_medium",
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_15",
+                "weapon_position": [
+                    -267.3109,
+                    -29.6682,
+                    -95.8268
+                ],
+                "forward": [
+                    -0.469472,
+                    0.882948,
+                    0
+                ],
+                "up": [
+                    -0.882948,
+                    -0.469472,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -15,
+                    "max_angle": 195
+                },
+                "pitch_arc": {
+                    "min_angle": -52,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "ancients_pulse_medium",
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_16",
+                "weapon_position": [
+                    353.5449,
+                    -70.4326,
+                    196.5482
+                ],
+                "forward": [
+                    0.990268,
+                    0.139173,
+                    0
+                ],
+                "up": [
+                    0.139173,
+                    -0.990268,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -15,
+                    "max_angle": 95
+                },
+                "pitch_arc": {
+                    "min_angle": -52,
+                    "max_angle": 16
+                }
+            },
+            {
+                "weapon": "ancients_pulse_medium",
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_17",
+                "weapon_position": [
+                    353.5449,
+                    -70.4326,
+                    157.1297
+                ],
+                "forward": [
+                    0.990268,
+                    0.139173,
+                    0
+                ],
+                "up": [
+                    0.139173,
+                    -0.990268,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -45,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -52,
+                    "max_angle": 16
+                }
+            },
+            {
+                "weapon": "ancients_pulse_medium",
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_18",
+                "weapon_position": [
+                    353.5449,
+                    -70.4326,
+                    106.828
+                ],
+                "forward": [
+                    0.990268,
+                    0.139173,
+                    0
+                ],
+                "up": [
+                    0.139173,
+                    -0.990268,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 45
+                },
+                "pitch_arc": {
+                    "min_angle": -52,
+                    "max_angle": 16
+                }
+            },
+            {
+                "weapon": "ancients_pulse_medium",
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_19",
+                "weapon_position": [
+                    353.5482,
+                    -70.4321,
+                    67.369
+                ],
+                "forward": [
+                    0.990268,
+                    0.139173,
+                    0
+                ],
+                "up": [
+                    0.139173,
+                    -0.990268,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -95,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -52,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "ancients_pulse_medium",
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_20",
+                "weapon_position": [
+                    -162.8563,
+                    51.7345,
+                    -471.2717
+                ],
+                "forward": [
+                    -0.737277,
+                    -0.67559,
+                    0
+                ],
+                "up": [
+                    -0.67559,
+                    0.737277,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -30,
+                    "max_angle": 210
+                },
+                "pitch_arc": {
+                    "min_angle": -52,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "ancients_pulse_medium",
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_21",
+                "weapon_position": [
+                    -162.8296,
+                    51.7592,
+                    -541.5266
+                ],
+                "forward": [
+                    -0.737277,
+                    -0.67559,
+                    0
+                ],
+                "up": [
+                    -0.67559,
+                    0.737277,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -52,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "ancients_pulse_medium",
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_22",
+                "weapon_position": [
+                    -162.8296,
+                    51.7592,
+                    -611.7813
+                ],
+                "forward": [
+                    -0.737277,
+                    -0.67559,
+                    0
+                ],
+                "up": [
+                    -0.67559,
+                    0.737277,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -240,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -52,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "ancients_pulse_medium",
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_23",
+                "weapon_position": [
+                    125.9358,
+                    51.7593,
+                    -471.2716
+                ],
+                "forward": [
+                    0.737277,
+                    -0.67559,
+                    0
+                ],
+                "up": [
+                    0.67559,
+                    0.737277,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -210,
+                    "max_angle": 30
+                },
+                "pitch_arc": {
+                    "min_angle": -52,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "ancients_pulse_medium",
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_24",
+                "weapon_position": [
+                    125.9358,
+                    51.7593,
+                    -541.5264
+                ],
+                "forward": [
+                    0.737277,
+                    -0.67559,
+                    0
+                ],
+                "up": [
+                    0.67559,
+                    0.737277,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 60
+                },
+                "pitch_arc": {
+                    "min_angle": -52,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "ancients_pulse_medium",
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_25",
+                "weapon_position": [
+                    125.9359,
+                    51.7593,
+                    -611.7812
+                ],
+                "forward": [
+                    0.737277,
+                    -0.67559,
+                    0
+                ],
+                "up": [
+                    0.67559,
+                    0.737277,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -60,
+                    "max_angle": 240
+                },
+                "pitch_arc": {
+                    "min_angle": -52,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "ancients_aurora_planet_bombing",
+                "mesh_point": "bomb",
+                "weapon_position": [
+                    253.2042,
+                    -61.5251,
+                    864.0858
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        253.2042,
+                        -61.5251,
+                        864.0858
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -2,
+                    "max_angle": 2
+                },
+                "pitch_arc": {
+                    "min_angle": -2,
+                    "max_angle": 2
+                }
+            }
+        ],
+        "max_range_weapon_index": 0
+    },
+    "formation": {
+        "leader_priority": 3,
+        "offsets_per_formation_type": {
+            "ships_and_structures": {
+                "rank": 0,
+                "group": 0
+            }
+        }
+    },
+    "spawn_debris": {
+        "spawn_debris_time": 3,
+        "generic_group_name": "trader",
+        "generic_counts": {
+            "small_debris": [
+                7,
+                8
+            ],
+            "large_debris": [
+                1,
+                2
+            ]
+        }
+    },
+    "health": {
+        "release_time_after_death": 60,
+        "can_collide_duration_after_death": 3.95,
+        "durability": 720,
+        "can_ever_be_resurrected": true,
+        "levels": [
+            {
+                "max_hull_points": 9720,
+                "hull_point_restore_rate": 3,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_point_restore_scalar_after_damage_taken": 0,
+                "hull_crippled_percentage": 0.55,
+                "max_armor_points": 4505,
+                "armor_point_restore_rate": 4,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_point_restore_scalar_after_damage_taken": 0,
+                "armor_strength": 185,
+                "max_shield_points": 15345,
+                "shield_point_restore_rate": 14,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 0,
+                "shield_point_restore_scalar_after_damage_taken": 1,
+                "shield_burst_restore": {
+                    "cooldown_duration": 45,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 800
+            },
+            {
+                "max_hull_points": 10510,
+                "hull_point_restore_rate": 3.33,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_point_restore_scalar_after_damage_taken": 0,
+                "hull_crippled_percentage": 0.6,
+                "max_armor_points": 4870,
+                "armor_point_restore_rate": 4.5,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_point_restore_scalar_after_damage_taken": 0,
+                "armor_strength": 192.2,
+                "max_shield_points": 16765,
+                "shield_point_restore_rate": 15.78,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 0,
+                "shield_point_restore_scalar_after_damage_taken": 1,
+                "shield_burst_restore": {
+                    "cooldown_duration": 44,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 900
+            },
+            {
+                "max_hull_points": 11305,
+                "hull_point_restore_rate": 3.67,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_point_restore_scalar_after_damage_taken": 0,
+                "hull_crippled_percentage": 0.65,
+                "max_armor_points": 5230,
+                "armor_point_restore_rate": 5,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_point_restore_scalar_after_damage_taken": 0,
+                "armor_strength": 199.4,
+                "max_shield_points": 18185,
+                "shield_point_restore_rate": 17.56,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 0,
+                "shield_point_restore_scalar_after_damage_taken": 1,
+                "shield_burst_restore": {
+                    "cooldown_duration": 42,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 1000
+            },
+            {
+                "max_hull_points": 12110,
+                "hull_point_restore_rate": 4,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_point_restore_scalar_after_damage_taken": 0,
+                "hull_crippled_percentage": 0.7,
+                "max_armor_points": 5595,
+                "armor_point_restore_rate": 5.5,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_point_restore_scalar_after_damage_taken": 0,
+                "armor_strength": 206.7,
+                "max_shield_points": 19600,
+                "shield_point_restore_rate": 19.33,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 0,
+                "shield_point_restore_scalar_after_damage_taken": 1,
+                "shield_burst_restore": {
+                    "cooldown_duration": 41,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 1100
+            },
+            {
+                "max_hull_points": 12905,
+                "hull_point_restore_rate": 4.33,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_point_restore_scalar_after_damage_taken": 0,
+                "hull_crippled_percentage": 0.75,
+                "max_armor_points": 5955,
+                "armor_point_restore_rate": 6,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_point_restore_scalar_after_damage_taken": 0,
+                "armor_strength": 213.9,
+                "max_shield_points": 21020,
+                "shield_point_restore_rate": 21.11,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 0,
+                "shield_point_restore_scalar_after_damage_taken": 1,
+                "shield_burst_restore": {
+                    "cooldown_duration": 40,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 1200
+            },
+            {
+                "max_hull_points": 13695,
+                "hull_point_restore_rate": 4.67,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_point_restore_scalar_after_damage_taken": 0,
+                "hull_crippled_percentage": 0.8,
+                "max_armor_points": 6320,
+                "armor_point_restore_rate": 6.5,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_point_restore_scalar_after_damage_taken": 0,
+                "armor_strength": 221.1,
+                "max_shield_points": 22455,
+                "shield_point_restore_rate": 22.89,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 0,
+                "shield_point_restore_scalar_after_damage_taken": 1,
+                "shield_burst_restore": {
+                    "cooldown_duration": 38,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 1300
+            },
+            {
+                "max_hull_points": 14485,
+                "hull_point_restore_rate": 5,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_point_restore_scalar_after_damage_taken": 0,
+                "hull_crippled_percentage": 0.85,
+                "max_armor_points": 6685,
+                "armor_point_restore_rate": 7,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_point_restore_scalar_after_damage_taken": 0,
+                "armor_strength": 228.3,
+                "max_shield_points": 23875,
+                "shield_point_restore_rate": 24.67,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 0,
+                "shield_point_restore_scalar_after_damage_taken": 1,
+                "shield_burst_restore": {
+                    "cooldown_duration": 37,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 1400
+            },
+            {
+                "max_hull_points": 15295,
+                "hull_point_restore_rate": 5.33,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_point_restore_scalar_after_damage_taken": 0,
+                "hull_crippled_percentage": 0.9,
+                "max_armor_points": 7045,
+                "armor_point_restore_rate": 7.5,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_point_restore_scalar_after_damage_taken": 0,
+                "armor_strength": 235.6,
+                "max_shield_points": 25295,
+                "shield_point_restore_rate": 26.44,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 0,
+                "shield_point_restore_scalar_after_damage_taken": 1,
+                "shield_burst_restore": {
+                    "cooldown_duration": 36,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 1500
+            },
+            {
+                "max_hull_points": 16090,
+                "hull_point_restore_rate": 5.67,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_point_restore_scalar_after_damage_taken": 0,
+                "hull_crippled_percentage": 0.95,
+                "max_armor_points": 7410,
+                "armor_point_restore_rate": 8,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_point_restore_scalar_after_damage_taken": 0,
+                "armor_strength": 242.8,
+                "max_shield_points": 26715,
+                "shield_point_restore_rate": 28.22,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 0,
+                "shield_point_restore_scalar_after_damage_taken": 1,
+                "shield_burst_restore": {
+                    "cooldown_duration": 34,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 1600
+            },
+            {
+                "max_hull_points": 16880,
+                "hull_point_restore_rate": 6,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_point_restore_scalar_after_damage_taken": 0,
+                "hull_crippled_percentage": 1,
+                "max_armor_points": 7770,
+                "armor_point_restore_rate": 8.5,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_point_restore_scalar_after_damage_taken": 0,
+                "armor_strength": 250,
+                "max_shield_points": 28135,
+                "shield_point_restore_rate": 30,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 0,
+                "shield_point_restore_scalar_after_damage_taken": 1,
+                "shield_burst_restore": {
+                    "cooldown_duration": 33,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 1700
+            }
+        ]
+    },
+    "corruption": {
+        "max_corruption": 9000,
+        "corruption_decay_rate": 40,
+        "corruption_decay_delay_duration_after_gain": 60,
+        "corruption_thresholds": [
+            0.1,
+            0.5,
+            0.9
+        ],
+        "positive_corruption_buffs": [
+            "ancients_corruption_ship_penalty_mild",
+            "ancients_corruption_ship_penalty_moderate",
+            "ancients_corruption_ship_penalty_extreme"
+        ]
+    },
+    "antimatter": {
+        "max_antimatter": 0,
+        "antimatter_restore_rate": 0
+    },
+    "build": {
+        "build_time": 122,
+        "price": {
+            "credits": 11200,
+            "metal": 2080,
+            "crystal": 1920
+        },
+        "exotic_price": [
+            {
+                "exotic_type": "offense",
+                "count": 2
+            },
+            {
+                "exotic_type": "defense",
+                "count": 2
+            },
+            {
+                "exotic_type": "utility",
+                "count": 1
+            }
+        ],
+        "prerequisites": [
+            [
+                "ancients_research_unlock_ship_orion"
+            ]
+        ],
+        "build_kind": "capital_ship",
+        "supply_cost": 112,
+        "build_group_id": "capital_ship"
+    },
+    "carrier": {
+        "base_max_squadron_capacity": 2,
+        "strikecraft_kinds": [
+            "bomber"
+        ],
+        "launch_destination_formation": "carrier_frigate_strikecraft",
+        "launch_destination_formation_offset": {
+            "rank": 2,
+            "group": 0
+        },
+        "hangar_data": [
+            {
+                "hangar_basis": {
+                    "position": [
+                        125.094307,
+                        -6.893961,
+                        -7.133553
+                    ],
+                    "rotation": [
+                        -1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        -1
+                    ]
+                }
+            }
+        ]
+    },
+    "items": {
+        "levels": [
+            {
+                "max_ship_component_count": 5
+            }
+        ]
+    },
+    "item_builds": [
+        {
+            "weight": 10,
+            "build_group": [
+                "ancients_item_secondary_shield_generators"
+            ]
+        },
+        {
+            "weight": 10,
+            "build_group": [
+                "ancients_item_zpm"
+            ]
+        },
+        {
+            "weight": 8,
+            "build_group": [
+                "ancients_item_control_chair",
+                "ancients_item_penetrating_drones"
+            ]
+        },
+        {
+            "weight": 5,
+            "build_group": [
+                "ancients_item_armor_nanite",
+                "ancients_item_repair_robot"
+            ]
+        },
+        {
+            "weight": 5,
+            "build_group": [
+                "ancients_item_beam_boost",
+                "ancients_item_high_intensity_beam",
+                "ancients_item_energy_booster",
+                "ancients_item_transphasic_charger"
+            ]
+        },
+        {
+            "weight": 1,
+            "build_group": [
+                "ancients_item_tachyon_beam",
+                "ancients_item_tactical_operations_center",
+                "ancients_item_superheavycruiser_extra_squadrons"
+            ]
+        }
+    ],
+    "target_filter_unit_type": "capital_ship",
+    "tags": [
+        "capital_ship",
+        "mem_limited2"
+    ],
+    "is_loot_collector": true,
+    "capture_points": 12,
+    "abilities": [
+        {
+            "abilities": [
+                "ancients_aurora_drone_swarm",
+                "ancients_aurora_powersurge",
+                "ancients_ability_energy_absorptive_shield"
+            ]
+        }
+    ],
+    "ship_roles": [
+        "attack_ship",
+        "bomb_planet"
+    ],
+    "skin_groups": [
+        {
+            "skins": [
+                "ancients_orion"
+            ]
+        }
+    ],
+    "action_effect_size": "medium_unit",
+    "can_join_fleet": true,
+    "levels": {
+        "type": "experience",
+        "levels": [
+            {
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 450,
+                        "antimatter_restore_rate": 1.5
+                    },
+                    "scalar_values": {}
+                },
+                "experience_to_next_level": 450
+            },
+            {
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 500,
+                        "antimatter_restore_rate": 1.72
+                    },
+                    "scalar_values": {}
+                },
+                "experience_to_next_level": 1050,
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.03,
+                        "cooldown_duration": -0.02
+                    }
+                }
+            },
+            {
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 550,
+                        "antimatter_restore_rate": 1.94
+                    },
+                    "scalar_values": {}
+                },
+                "experience_to_next_level": 1850,
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.06,
+                        "cooldown_duration": -0.04
+                    }
+                }
+            },
+            {
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 600,
+                        "antimatter_restore_rate": 2.16
+                    },
+                    "scalar_values": {}
+                },
+                "experience_to_next_level": 3000,
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.09,
+                        "cooldown_duration": -0.06
+                    }
+                }
+            },
+            {
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 650,
+                        "antimatter_restore_rate": 2.38
+                    },
+                    "scalar_values": {}
+                },
+                "experience_to_next_level": 4500,
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.12,
+                        "cooldown_duration": -0.08
+                    }
+                }
+            },
+            {
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 700,
+                        "antimatter_restore_rate": 2.6
+                    },
+                    "scalar_values": {}
+                },
+                "experience_to_next_level": 6400,
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.15,
+                        "cooldown_duration": -0.1
+                    }
+                }
+            },
+            {
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 750,
+                        "antimatter_restore_rate": 2.82
+                    },
+                    "scalar_values": {}
+                },
+                "experience_to_next_level": 8800,
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.18,
+                        "cooldown_duration": -0.12
+                    }
+                }
+            },
+            {
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 800,
+                        "antimatter_restore_rate": 3.04
+                    },
+                    "scalar_values": {}
+                },
+                "experience_to_next_level": 11800,
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.21,
+                        "cooldown_duration": -0.14
+                    }
+                }
+            },
+            {
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 850,
+                        "antimatter_restore_rate": 3.26
+                    },
+                    "scalar_values": {}
+                },
+                "experience_to_next_level": 15500,
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.24,
+                        "cooldown_duration": -0.16
+                    }
+                }
+            },
+            {
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 900,
+                        "antimatter_restore_rate": 3.48
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.27,
+                        "cooldown_duration": -0.18
+                    }
+                }
+            }
+        ]
+    }
+}

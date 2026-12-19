@@ -1,0 +1,44 @@
+{
+    "version": 0,
+    "name": "weapon_name.heavy_plasma",
+    "pitch_speed": 0,
+    "yaw_speed": 0,
+    "range": 7500,
+    "cooldown_duration": 5,
+    "uniforms_target_filter_id": "common_weapon_no_corvette_weapon",
+    "attack_target_type_groups": [
+        "capital_supercapital_heavy",
+        "heavy",
+        "defense"
+    ],
+    "weapon_type": "normal",
+    "damage_affect_type": "hull_and_armor_and_shields",
+    "damage": 115,
+    "penetration": 680,
+    "tags": [
+        "plasma",
+        "energy"
+    ],
+    "acquire_target_logic": "order_target_or_best_target_in_range",
+    "target_acquired_duration_required_to_fire": 0.3,
+    "firing": {
+        "firing_type": "projectile",
+        "travel_speed": 4000
+    },
+    "burst_pattern": [
+        0,
+        0.5
+    ],
+    "effects": {
+        "muzzle_picking_behavior": "sequential",
+        "burst_pattern": [
+            0,
+            0.35
+        ],
+        "muzzle_effect": "wraith_plasma_heavy_muzzle",
+        "projectile_travel_effect": "wraith_plasma_heavy_travel",
+        "hit_hull_effect": "wraith_plasma_heavy_hit_hull",
+        "hit_shield_effect": "wraith_plasma_heavy_hit_shield",
+        "hit_shield_impact_radius_t": 0.7
+    }
+}

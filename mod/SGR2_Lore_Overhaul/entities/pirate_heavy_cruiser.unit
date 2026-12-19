@@ -1,0 +1,507 @@
+{
+    "version": 0,
+    "spatial": {
+        "radius": 344.113617,
+        "box": {
+            "center": [
+                0,
+                37.061245,
+                4.445724
+            ],
+            "extents": [
+                339.824402,
+                160.59285,
+                337.737549
+            ]
+        },
+        "collision_rank": 1
+    },
+    "physics": {
+        "can_move_linear": true,
+        "max_linear_speed": 750,
+        "time_to_max_linear_speed": 6,
+        "arrival_tolerance_spatial_radius_scalar": 0.25,
+        "death_linear_speed_range": [
+            0.75,
+            1.25
+        ],
+        "can_move_angular": true,
+        "max_angular_speed": 24,
+        "time_to_max_angular_speed": 10,
+        "max_bank_angle": 35,
+        "death_angular_speed_range": [
+            3,
+            6
+        ],
+        "linear_acceleration_angle": 90,
+        "can_strafe_linear": true,
+        "strafe_max_linear_speed": 218.75,
+        "time_to_strafe_max_linear_speed": 12.5,
+        "strafe_max_linear_distance_spatial_radius_scalar": 8,
+        "strafe_start_angle": 0,
+        "strafe_stop_angle": 180,
+        "strafe_speed_start_angle": 10,
+        "strafe_max_start_turning_angle": 170
+    },
+    "hyperspace": {
+        "speed": 215000,
+        "speed_between_stars": 752500,
+        "charge_time": 8,
+        "charge_time_variance": 1,
+        "min_charge_angle": 10,
+        "max_charge_angle": 45
+    },
+    "move": {
+        "follow_distance": 654.928284
+    },
+    "attack": {
+        "attack_pattern": {
+            "type": "stop_and_fire"
+        }
+    },
+    "ai": {
+        "attack_target_type_groups": [
+            "light_flak"
+        ],
+        "attack_target_type_groups_to_ignore": [
+            "torpedo_strikecraft"
+        ],
+        "attack_target_type_groups_matching_weapon": "pirate_heavy_cruiser_medium_autocannon",
+        "auto_follow_target_priority": 5,
+        "pursuit": {
+            "min_target_speed": 300,
+            "min_distance_to_target": 5000
+        },
+        "attack_target_type_range_scalar": 2
+    },
+    "ai_attack_target": {
+        "attack_priority": 50,
+        "is_always_a_threat": true,
+        "attack_target_type": "heavy"
+    },
+    "user_interface": {
+        "pip_type": "cruiser",
+        "can_ever_be_selected": true,
+        "selection_priority": 300,
+        "has_sub_selection_grouping": true,
+        "selection_group_unit_type": "combat_ship",
+        "can_move": true,
+        "can_attack": true,
+        "can_show_distance_to_plane_line": true,
+        "can_rotate": true
+    },
+    "weapons": {
+        "weapons": [
+            {
+                "weapon": "sgr_lucian_hatak_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_00",
+                "weapon_position": [
+                    -40.795654,
+                    58.58897,
+                    240.815491
+                ],
+                "forward": [
+                    -0.00067,
+                    -0.189808,
+                    0.981821
+                ],
+                "up": [
+                    0.006997,
+                    0.981796,
+                    0.189808
+                ],
+                "yaw_arc": {
+                    "min_angle": -140,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "sgr_lucian_hatak_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_01",
+                "weapon_position": [
+                    -40.919258,
+                    -9.182827,
+                    242.296219
+                ],
+                "forward": [
+                    -0.064099,
+                    0.232675,
+                    0.97044
+                ],
+                "up": [
+                    -0.007022,
+                    -0.972521,
+                    0.23271
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 140
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "sgr_lucian_hatak_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_02",
+                "weapon_position": [
+                    40.795631,
+                    58.588978,
+                    240.815475
+                ],
+                "forward": [
+                    -0.00067,
+                    -0.189817,
+                    0.981819
+                ],
+                "up": [
+                    -0.006996,
+                    0.981796,
+                    0.189808
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 140
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "sgr_lucian_hatak_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_03",
+                "weapon_position": [
+                    40.919235,
+                    -9.182819,
+                    242.296219
+                ],
+                "forward": [
+                    0.000787,
+                    0.232722,
+                    0.972543
+                ],
+                "up": [
+                    0.007022,
+                    -0.972521,
+                    0.232711
+                ],
+                "yaw_arc": {
+                    "min_angle": -140,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "sgr_lucian_hatak_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_04",
+                "weapon_position": [
+                    -188.15448,
+                    58.588966,
+                    -155.737793
+                ],
+                "forward": [
+                    -0.849947,
+                    -0.189808,
+                    -0.491491
+                ],
+                "up": [
+                    -0.167877,
+                    0.981796,
+                    -0.088845
+                ],
+                "yaw_arc": {
+                    "min_angle": -140,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "sgr_lucian_hatak_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_05",
+                "weapon_position": [
+                    -189.375031,
+                    -9.18282,
+                    -156.585251
+                ],
+                "forward": [
+                    -0.808376,
+                    0.232675,
+                    -0.540732
+                ],
+                "up": [
+                    -0.198022,
+                    -0.972521,
+                    -0.122436
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 140
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "sgr_lucian_hatak_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_06",
+                "weapon_position": [
+                    -228.950104,
+                    58.588978,
+                    -85.077682
+                ],
+                "forward": [
+                    -0.849945,
+                    -0.189817,
+                    -0.49149
+                ],
+                "up": [
+                    -0.16088,
+                    0.981796,
+                    -0.100963
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 140
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "sgr_lucian_hatak_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_07",
+                "weapon_position": [
+                    -230.294327,
+                    -9.182823,
+                    -85.711136
+                ],
+                "forward": [
+                    -0.842641,
+                    0.232722,
+                    -0.48559
+                ],
+                "up": [
+                    -0.205044,
+                    -0.972521,
+                    -0.110274
+                ],
+                "yaw_arc": {
+                    "min_angle": -140,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "sgr_lucian_hatak_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_08",
+                "weapon_position": [
+                    228.950104,
+                    58.588966,
+                    -85.077667
+                ],
+                "forward": [
+                    0.850617,
+                    -0.189808,
+                    -0.49033
+                ],
+                "up": [
+                    0.16088,
+                    0.981796,
+                    -0.100963
+                ],
+                "yaw_arc": {
+                    "min_angle": -140,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "sgr_lucian_hatak_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_09",
+                "weapon_position": [
+                    230.294312,
+                    -9.182821,
+                    -85.711014
+                ],
+                "forward": [
+                    0.872475,
+                    0.232675,
+                    -0.429709
+                ],
+                "up": [
+                    0.205044,
+                    -0.972521,
+                    -0.110274
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 140
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "sgr_lucian_hatak_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_10",
+                "weapon_position": [
+                    188.15451,
+                    58.588982,
+                    -155.737778
+                ],
+                "forward": [
+                    0.850615,
+                    -0.189817,
+                    -0.49033
+                ],
+                "up": [
+                    0.167877,
+                    0.981796,
+                    -0.088845
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 140
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 2
+                }
+            },
+            {
+                "weapon": "sgr_lucian_hatak_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_11",
+                "weapon_position": [
+                    189.375061,
+                    -9.182824,
+                    -156.585312
+                ],
+                "forward": [
+                    0.841853,
+                    0.232722,
+                    -0.486953
+                ],
+                "up": [
+                    0.198022,
+                    -0.972521,
+                    -0.122436
+                ],
+                "yaw_arc": {
+                    "min_angle": -140,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 2
+                }
+            }
+        ],
+        "max_range_weapon_index": 0
+    },
+    "formation": {
+        "leader_priority": 0,
+        "offsets_per_formation_type": {
+            "ships_and_structures": {
+                "rank": 2,
+                "group": 1
+            }
+        }
+    },
+    "spawn_debris": {
+        "spawn_debris_time": 1,
+        "generic_group_name": "vasari",
+        "generic_counts": {
+            "small_debris": [
+                7,
+                8
+            ],
+            "large_debris": [
+                1,
+                2
+            ]
+        }
+    },
+    "health": {
+        "release_time_after_death": 60,
+        "can_collide_duration_after_death": 3.95,
+        "durability": 400,
+        "can_ever_be_resurrected": true,
+        "levels": [
+            {
+                "max_hull_points": 1180,
+                "hull_point_restore_rate": 2,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_point_restore_scalar_after_damage_taken": 0,
+                "max_armor_points": 1235,
+                "armor_point_restore_rate": 3,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_point_restore_scalar_after_damage_taken": 0,
+                "armor_strength": 80,
+                "experience_given_on_death": 165
+            }
+        ]
+    },
+    "corruption": {
+        "max_corruption": 1000,
+        "corruption_decay_rate": 12.5,
+        "corruption_decay_delay_duration_after_gain": 60,
+        "corruption_thresholds": [
+            0.1,
+            0.5,
+            0.9
+        ],
+        "negative_corruption_buffs": [
+            "trader_ship_corruption_penalty_mild",
+            "trader_ship_corruption_penalty_moderate",
+            "trader_ship_corruption_penalty_extreme"
+        ]
+    },
+    "build": {
+        "build_time": 45,
+        "price": {
+            "credits": 675,
+            "metal": 200,
+            "crystal": 115
+        },
+        "build_kind": "cruiser",
+        "supply_cost": 16,
+        "build_group_id": "cruiser"
+    },
+    "target_filter_unit_type": "cruiser",
+    "tags": [
+        "cruiser"
+    ],
+    "ship_roles": [
+        "attack_ship"
+    ],
+    "skin_groups": [
+        {
+            "skins": [
+                "pirate_heavy_cruiser"
+            ]
+        }
+    ],
+    "can_join_fleet": true,
+    "action_effect_size": "small_unit"
+}

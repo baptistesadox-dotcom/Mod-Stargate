@@ -1,0 +1,50 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "asurans_orbital_repair_platform_hud_icon",
+    "tooltip_icon": "asurans_orbital_repair_platform_hud_icon",
+    "tooltip_picture": "asurans_orbital_repair_platform_tooltip_picture",
+    "name": "asurans_item_nanite_dispenser_name",
+    "description": "asurans_item_nanite_dispenser_description",
+    "build_time": 32,
+    "price": {
+        "credits": 650,
+        "metal": 240,
+        "crystal": 120
+    },
+    "max_count_on_unit": 1,
+    "build_group_id": "defense",
+    "required_unit_tags": [
+        "capital_ship",
+        "mem_supercapital",
+        "titan"
+    ],
+    "build_prerequisites": [
+        [
+            "asurans_research_nanite_hull_0"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "hull_point_restore_rate",
+            "value_behavior": "scalar",
+            "values": [
+                0.45
+            ]
+        },
+        {
+            "modifier_type": "armor_point_restore_rate",
+            "value_behavior": "scalar",
+            "values": [
+                0.45
+            ]
+        },
+        {
+            "modifier_type": "hull_point_restore_scalar_after_damage_taken",
+            "value_behavior": "additive",
+            "values": [
+                0.2
+            ]
+        }
+    ]
+}

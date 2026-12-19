@@ -1,0 +1,36 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 1,
+    "field": "civilian_annexation",
+    "field_coord": [
+        3,
+        2
+    ],
+    "research_time": 100,
+    "price": {
+        "credits": 750,
+        "metal": 125,
+        "crystal": 150
+    },
+    "planet_modifiers": [
+        {
+            "modifier_type": "max_population_points",
+            "value_behavior": "additive",
+            "value": 10,
+            "planet_types": [
+                "terran"
+            ]
+        }
+    ],
+    "prerequisites": [
+        [
+            "ori_research_isca_census"
+        ]
+    ],
+    "name": "ori_research_pilgrim_housing_name",
+    "name_uppercase": "ori_research_pilgrim_housing_name_uppercase",
+    "description": "ori_research_pilgrim_housing_description",
+    "hud_icon": "advent_colony_capital_ship_colonize_ability_hud_icon",
+    "tooltip_picture": "advent_colony_capital_ship_colonize_ability_tooltip_picture"
+}

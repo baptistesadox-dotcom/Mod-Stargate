@@ -1,0 +1,239 @@
+{
+    "version": 0,
+    "target_filters": [
+        {
+            "target_filter_id": "dart_kamikaze_high_priority_auto_cast_target_filter",
+            "target_filter": {
+                "unit_types": [
+                    "capital_ship",
+                    "starbase",
+                    "super_capital_ship",
+                    "titan"
+                ],
+                "ownerships": [
+                    "enemy"
+                ],
+                "constraints": [
+                    {
+                        "constraint_type": "is_always_a_threat"
+                    }
+                ]
+            }
+        },
+        {
+            "target_filter_id": "dart_kamikaze_low_priority_auto_cast_target_filter",
+            "target_filter": {
+                "unit_types": [
+                    "cruiser",
+                    "frigate",
+                    "structure"
+                ],
+                "ownerships": [
+                    "enemy"
+                ],
+                "constraints": [
+                    {
+                        "constraint_type": "is_always_a_threat"
+                    }
+                ]
+            }
+        },
+        {
+            "target_filter_id": "dart_kamikaze_target_filter",
+            "target_filter": {
+                "unit_types": [
+                    "capital_ship",
+                    "cruiser",
+                    "frigate",
+                    "starbase",
+                    "structure",
+                    "super_capital_ship",
+                    "titan"
+                ],
+                "ownerships": [
+                    "enemy"
+                ]
+            }
+        },
+        {
+            "target_filter_id": "dart_kamikaze_splash_target_filter",
+            "target_filter": {
+                "unit_types": [
+                    "capital_ship",
+                    "corvette",
+                    "cruiser",
+                    "frigate",
+                    "starbase",
+                    "structure",
+                    "strikecraft",
+                    "titan"
+                ],
+                "ownerships": [
+                    "enemy"
+                ]
+            }
+        }
+    ],
+    "per_buff_memory_declaration": {
+        "float_variable_ids": [
+            "direct_damage",
+            "dart_number"
+        ]
+    },
+    "action_values": [
+        {
+            "action_value_id": "dart_kamikaze_antimatter_cost_value",
+            "action_value": {
+                "values": [
+                    85
+                ]
+            }
+        },
+        {
+            "action_value_id": "dart_kamikaze_cooldown_time_value",
+            "action_value": {
+                "values": [
+                    70
+                ]
+            }
+        },
+        {
+            "action_value_id": "dart_kamikaze_damage_value",
+            "action_value": {
+                "values": [
+                    135
+                ]
+            }
+        },
+        {
+            "action_value_id": "direct_damage_per_level_increase",
+            "action_value": {
+                "transform_type": "per_unit_level",
+                "transform_unit": {
+                    "unit_type": "first_spawner"
+                },
+                "values": [
+                    25
+                ]
+            }
+        },
+        {
+            "action_value_id": "final_direct_damage",
+            "action_value": {
+                "transform_type": "current_buff_memory_value",
+                "memory_float_variable_id": "direct_damage",
+                "values": [
+                    1
+                ]
+            }
+        },
+        {
+            "action_value_id": "dart_kamikaze_splash_damage_value",
+            "action_value": {
+                "values": [
+                    120
+                ]
+            }
+        },
+        {
+            "action_value_id": "dart_kamikaze_penetration_value",
+            "action_value": {
+                "values": [
+                    650
+                ]
+            }
+        },
+        {
+            "action_value_id": "dart_kamikaze_bypass_shields_chance_value",
+            "action_value": {
+                "values": [
+                    0.15
+                ]
+            }
+        },
+        {
+            "action_value_id": "dart_kamikaze_execution_count_value",
+            "action_value": {
+                "values": [
+                    10
+                ]
+            }
+        },
+        {
+            "action_value_id": "dart_number_per_level_increase",
+            "action_value": {
+                "transform_type": "per_unit_level",
+                "transform_unit": {
+                    "unit_type": "first_spawner"
+                },
+                "values": [
+                    2
+                ]
+            }
+        },
+        {
+            "action_value_id": "final_dart_number",
+            "action_value": {
+                "transform_type": "current_buff_memory_value",
+                "memory_float_variable_id": "dart_number",
+                "values": [
+                    1
+                ]
+            }
+        },
+        {
+            "action_value_id": "dart_kamikaze_execution_interval_value",
+            "action_value": {
+                "values": [
+                    0.2
+                ]
+            }
+        },
+        {
+            "action_value_id": "dart_kamikaze_radius_value",
+            "action_value": {
+                "values": [
+                    1500
+                ]
+            }
+        },
+        {
+            "action_value_id": "dart_kamikaze_range_value",
+            "action_value": {
+                "values": [
+                    15000
+                ]
+            }
+        },
+        {
+            "action_value_id": "dart_kamikaze_torpedo_lifetime_value",
+            "action_value": {
+                "values": [
+                    30
+                ]
+            }
+        },
+        {
+            "action_value_id": "dart_kamikaze_torpedo_steering_distance_radius_scalar_value",
+            "action_value": {
+                "values": [
+                    0.25
+                ]
+            }
+        }
+    ],
+    "buff_actions": [
+        {
+            "action_id": "try_make_buff_dead_if_no_child_buffs",
+            "action": {
+                "constraint": {
+                    "constraint_type": "value_comparison",
+                    "value_a": "common_child_buff_count_value",
+                    "comparison_type": "less_than_equal_to",
+                    "value_b": "fixed_zero"
+                },
+                "action_type": "make_buff_dead"
+            }
+        }
+    ]
+}

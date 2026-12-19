@@ -1,0 +1,32 @@
+{
+    "version": 0,
+    "action_data_source": "ori_ability_origin_aura",
+    "passive_actions": {
+        "persistant_buff": "ori_ability_origin_aura_on_self"
+    },
+    "gui": {
+        "hud_icon": "advent_starbase_shield_booster_unit_item_hud_icon",
+        "name": "ori_ability_origin_aura_name",
+        "description": "ori_ability_origin_aura_description",
+        "targeting": {
+            "targeting_type": "radius",
+            "values": {
+                "radius": "origin_aura_radius"
+            }
+        },
+        "tooltip_line_groups": [
+            {
+                "lines": [
+                    {
+                        "rendering_type": "buff_unit_modifier",
+                        "unit_modifier_id": "origin_ally_shield_mod"
+                    },
+                    {
+                        "rendering_type": "buff_weapon_modifier",
+                        "weapon_modifier_id": "origin_enemy_dmg_mod"
+                    }
+                ]
+            }
+        ]
+    }
+}

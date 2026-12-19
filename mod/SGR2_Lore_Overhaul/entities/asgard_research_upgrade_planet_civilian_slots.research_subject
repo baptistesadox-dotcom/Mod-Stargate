@@ -1,0 +1,34 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 3,
+    "field": "civilian_logistics",
+    "field_coord": [
+        6,
+        3
+    ],
+    "research_time": 335,
+    "price": {
+        "credits": 1700,
+        "metal": 300,
+        "crystal": 500
+    },
+    "planet_modifiers": [
+        {
+            "modifier_type": "max_civilian_structure_slots",
+            "value_behavior": "additive",
+            "value": 5,
+            "planet_types": [
+                "city",
+                "desert",
+                "oceanic",
+                "terran"
+            ]
+        }
+    ],
+    "name": "asgard_research_upgrade_planet_civilian_slots_name",
+    "name_uppercase": "asgard_research_upgrade_planet_civilian_slots_name_uppercase",
+    "description": "asgard_research_upgrade_planet_civilian_slots_description",
+    "hud_icon": "trader_planet_civilian_slots_research_subject_hud_icon",
+    "tooltip_picture": "trader_planet_civilian_slots_research_subject_tooltip_picture"
+}

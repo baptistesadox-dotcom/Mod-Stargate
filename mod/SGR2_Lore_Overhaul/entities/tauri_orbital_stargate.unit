@@ -1,0 +1,147 @@
+{
+    "version": 0,
+    "spatial": {
+        "radius": 335.77,
+        "box": {
+            "center": [
+                166.77,
+                161.55,
+                12.62
+            ],
+            "extents": [
+                155.8,
+                154.68,
+                12.55
+            ]
+        },
+        "can_be_displaced_on_collision": false
+    },
+    "physics": {},
+    "ai": {
+        "attack_target_type_groups_to_ignore": [
+            "torpedo_strikecraft"
+        ]
+    },
+    "ai_attack_target": {
+        "attack_priority": 25,
+        "is_always_a_threat": false,
+        "attack_target_type": "civilian"
+    },
+    "user_interface": {
+        "pip_type": "frigate",
+        "can_ever_be_selected": true,
+        "selection_priority": 100,
+        "selection_group_unit_type": "military_structure"
+    },
+    "structure": {
+        "slot_type": "military",
+        "slots_required": 4,
+        "roles": [],
+        "build_group_id": "military"
+    },
+    "formation": {
+        "leader_priority": 3,
+        "offsets_per_formation_type": {
+            "ships_and_structures": {
+                "rank": 4,
+                "group": 5
+            }
+        }
+    },
+    "spawn_debris": {
+        "spawn_debris_time": 1,
+        "generic_group_name": "vasari",
+        "generic_counts": {
+            "small_debris": [
+                14,
+                18
+            ],
+            "large_debris": [
+                3,
+                5
+            ]
+        }
+    },
+    "health": {
+        "release_time_after_death": 60,
+        "can_collide_duration_after_death": 3.8,
+        "durability": 580,
+        "levels": [
+            {
+                "max_hull_points": 2400,
+                "hull_point_restore_rate": 4,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "max_armor_points": 1400,
+                "armor_point_restore_rate": 3.2,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 155,
+                "experience_given_on_death": 75
+            }
+        ]
+    },
+    "corruption": {
+        "max_corruption": 1000,
+        "corruption_decay_rate": 12.5,
+        "corruption_decay_delay_duration_after_gain": 60,
+        "corruption_thresholds": [
+            0.1,
+            0.5,
+            0.9
+        ]
+    },
+    "build": {
+        "build_time": 85,
+        "price": {
+            "credits": 1850,
+            "metal": 340,
+            "crystal": 360
+        },
+        "exotic_price": [
+            {
+                "exotic_type": "utility",
+                "count": 2
+            }
+        ],
+        "prerequisites": [
+            [
+                "tauri_research_v7_midway_network"
+            ]
+        ],
+        "build_kind": "structure",
+        "build_radius": 353,
+        "self_build_time_gravity_well_scalars": {
+            "enemy": [
+                {
+                    "value": 2.5
+                }
+            ],
+            "neutral": [
+                {
+                    "value": 1
+                }
+            ]
+        }
+    },
+    "target_filter_unit_type": "structure",
+    "tags": [
+        "structure",
+        "mem_structure_limited"
+    ],
+    "virtual_supply_cost": 10,
+    "is_phase_lane_stabilizer": true,
+    "abilities": [
+        {
+            "abilities": [
+                "ancients_orbital_spacegate_spawn_phase_lane"
+            ]
+        }
+    ],
+    "skin_groups": [
+        {
+            "skins": [
+                "tauri_orbital_stargate"
+            ]
+        }
+    ],
+    "action_effect_size": "medium_unit"
+}

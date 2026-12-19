@@ -1,0 +1,50 @@
+{
+  "version": 0,
+  "item_type": "ship_component",
+  "hud_icon": "tauri_starbase_hades_hud_icon",
+  "tooltip_picture": "tauri_starbase_hades_tooltip_picture",
+  "name": "tauri_sb_faction_objective_name",
+  "description": "tauri_sb_faction_objective_description",
+  "build_time": 120,
+  "price": {
+    "credits": 25000,
+    "metal": 35000,
+    "crystal": 41000
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "utility",
+      "count": 10
+    },
+    {
+      "exotic_type": "economic",
+      "count": 10
+    },
+    {
+      "exotic_type": "ultimate",
+      "count": 5
+    }
+  ],
+  "required_unit_tags": [
+    "starbase"
+  ],
+  "max_count_on_unit": 1,
+  "build_prerequisites": [
+    [
+      "tauri_research_galactic_federation"
+    ]
+  ],
+  "build_group_id": "utility",
+  "ability": "asgard_item_ancient_repository",
+  "is_factional_victory_item": true,
+  "unit_modifiers": [
+    {
+      "modifier_type": "max_armor_points",
+      "value_behavior": "scalar",
+      "values": [
+        0.08
+      ]
+    }
+  ],
+  "tooltip_icon": "tauri_starbase_hades_hud_icon"
+}

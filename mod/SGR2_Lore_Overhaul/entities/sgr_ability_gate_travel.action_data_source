@@ -1,0 +1,43 @@
+{
+    "version": 0,
+    "target_filters": [
+        {
+            "target_filter_id": "gate_planet",
+            "target_filter": {
+                "unit_types": [
+                    "planet"
+                ],
+                "ownerships": [
+                    "ally",
+                    "self"
+                ],
+                "constraints": [
+                    {
+                        "constraint_type": "has_mutation",
+                        "mutation": "mem_has_phase_stabilizer"
+                    }
+                ]
+            }
+        }
+    ],
+    "action_values": [
+        {
+            "action_value_id": "gate_travel_speed_scalar",
+            "action_value": {
+                "values": [
+                    160
+                ]
+            }
+        }
+    ],
+    "buff_unit_modifiers": [
+        {
+            "buff_unit_modifier_id": "gate_travel_speed_modifier",
+            "buff_unit_modifier": {
+                "modifier_type": "hyperspace_speed",
+                "value_behavior": "scalar",
+                "value_id": "gate_travel_speed_scalar"
+            }
+        }
+    ]
+}

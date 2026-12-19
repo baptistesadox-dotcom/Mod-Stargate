@@ -1,0 +1,69 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 4,
+    "field": "military_development",
+    "field_coord": [
+        8,
+        0
+    ],
+    "research_time": 420,
+    "price": {
+        "credits": 2600,
+        "metal": 500,
+        "crystal": 750
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "ultimate",
+            "count": 1
+        },
+        {
+            "exotic_type": "offense",
+            "count": 2
+        }
+    ],
+    "prerequisites": [
+        [
+            "goauld_research_anubis_shields",
+            "goauld_research_anubis_weapons"
+        ]
+    ],
+    "weapon_modifiers": [
+        {
+            "weapon_type": "planet_bombing",
+            "value_behavior": "scalar",
+            "modifier_type": "damage",
+            "value": 0.4,
+            "tags": [
+                "plasma"
+            ]
+        },
+        {
+            "weapon_type": "planet_bombing",
+            "value_behavior": "scalar",
+            "modifier_type": "cooldown_duration",
+            "value": -0.2,
+            "tags": [
+                "plasma"
+            ]
+        }
+    ],
+    "planet_modifiers": [
+        {
+            "modifier_type": "bombing_population_damage_taken",
+            "value_behavior": "scalar",
+            "value": -0.45
+        },
+        {
+            "modifier_type": "max_garrison_supply",
+            "value_behavior": "additive",
+            "value": 75
+        }
+    ],
+    "name": "goauld_research_anubis_kull_doctrine_name",
+    "name_uppercase": "goauld_research_anubis_kull_doctrine_name_uppercase",
+    "description": "goauld_research_anubis_kull_doctrine_description",
+    "hud_icon": "goauld_titan_anubis_hud_icon",
+    "tooltip_picture": "goauld_titan_anubis_tooltip_picture"
+}

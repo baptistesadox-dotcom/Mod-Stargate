@@ -1,0 +1,67 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 4,
+    "field": "military_mobilization",
+    "field_coord": [
+        8,
+        2
+    ],
+    "research_time": 585,
+    "price": {
+        "credits": 2700,
+        "metal": 520,
+        "crystal": 840
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "ultimate",
+            "count": 1
+        },
+        {
+            "exotic_type": "defense",
+            "count": 2
+        }
+    ],
+    "prerequisites": [
+        [
+            "ori_research_max_supply_3"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_shield_points",
+            "value_behavior": "scalar",
+            "value": 0.08
+        },
+        {
+            "modifier_type": "shield_point_restore_scalar_after_damage_taken",
+            "value_behavior": "additive",
+            "value": 0.18
+        }
+    ],
+    "planet_modifiers": [
+        {
+            "modifier_type": "factory_unit_build_price",
+            "value_behavior": "scalar",
+            "value": -0.12
+        },
+        {
+            "modifier_type": "culture_rate",
+            "value_behavior": "scalar",
+            "value": 0.45
+        }
+    ],
+    "empire_modifiers": [
+        {
+            "modifier_type": "max_supply",
+            "value_behavior": "additive",
+            "value": 200
+        }
+    ],
+    "name": "ori_research_doctrine_doci_name",
+    "name_uppercase": "ori_research_doctrine_doci_name_uppercase",
+    "description": "ori_research_doctrine_doci_description",
+    "hud_icon": "sgr_sgf_ori_research_doctrine_doci_hud_icon",
+    "tooltip_picture": "sgr_sgf_ori_research_doctrine_doci_tooltip_picture"
+}

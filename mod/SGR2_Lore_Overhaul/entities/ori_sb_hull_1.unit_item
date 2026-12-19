@@ -1,0 +1,54 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "trader_starbase_structural_integrity_1_unit_item_hud_icon",
+    "tooltip_icon": "trader_starbase_structural_integrity_1_unit_item_hud_icon",
+    "tooltip_picture": "ori_starbase_tooltip_picture",
+    "name": "ori_sb_hull_1_name",
+    "description": "ori_sb_hull_1_description",
+    "build_time": 65,
+    "price": {
+        "credits": 1700,
+        "metal": 520,
+        "crystal": 340
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "defense",
+            "count": 1
+        }
+    ],
+    "max_count_on_unit": 1,
+    "build_group_id": "defense",
+    "required_unit_tags": [
+        "starbase"
+    ],
+    "build_prerequisites": [
+        [
+            "ori_research_armor_2"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_hull_points",
+            "value_behavior": "additive",
+            "values": [
+                5200
+            ]
+        },
+        {
+            "modifier_type": "max_armor_points",
+            "value_behavior": "additive",
+            "values": [
+                2400
+            ]
+        },
+        {
+            "modifier_type": "armor_strength",
+            "value_behavior": "additive",
+            "values": [
+                35
+            ]
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "version": 0,
+    "target_filters": [
+        {
+            "target_filter_id": "missile_usurpation_target_filter",
+            "target_filter": {
+                "unit_types": [
+                    "torpedo"
+                ],
+                "ownerships": [
+                    "enemy"
+                ]
+            }
+        },
+        {
+            "target_filter_id": "missile_usurpation_retarget_target_filter",
+            "target_filter": {
+                "unit_types": [
+                    "capital_ship",
+                    "corvette",
+                    "cruiser",
+                    "frigate",
+                    "starbase",
+                    "structure",
+                    "super_capital_ship",
+                    "titan"
+                ],
+                "ownerships": [
+                    "enemy"
+                ],
+                "constraints": [
+                    {
+                        "constraint_type": "is_always_a_threat"
+                    }
+                ]
+            }
+        }
+    ],
+    "action_values": [
+        {
+            "action_value_id": "missile_usurpation_cooldown",
+            "action_value": {
+                "values": [
+                    40
+                ]
+            }
+        },
+        {
+            "action_value_id": "missile_usurpation_autocast_min_targets",
+            "action_value": {
+                "values": [
+                    3
+                ]
+            }
+        },
+        {
+            "action_value_id": "missile_usurpation_max_targets",
+            "action_value": {
+                "values": [
+                    18
+                ]
+            }
+        },
+        {
+            "action_value_id": "missile_usurpation_duration",
+            "action_value": {
+                "values": [
+                    30
+                ]
+            }
+        },
+        {
+            "action_value_id": "missile_usurpation_interval_count",
+            "action_value": {
+                "values": [
+                    30
+                ]
+            }
+        },
+        {
+            "action_value_id": "missile_usurpation_interval_value",
+            "action_value": {
+                "values": [
+                    0.5
+                ]
+            }
+        },
+        {
+            "action_value_id": "missile_usurpation_chance",
+            "action_value": {
+                "values": [
+                    0.42
+                ]
+            }
+        },
+        {
+            "action_value_id": "missile_usurpation_range",
+            "action_value": {
+                "values": [
+                    7500
+                ]
+            }
+        },
+        {
+            "action_value_id": "missile_usurpation_retarget_range",
+            "action_value": {
+                "values": [
+                    5000
+                ]
+            }
+        }
+    ]
+}

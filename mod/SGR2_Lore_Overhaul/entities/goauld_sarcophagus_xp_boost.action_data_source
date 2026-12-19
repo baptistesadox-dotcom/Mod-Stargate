@@ -1,0 +1,23 @@
+{
+    "version": 0,
+    "action_values": [
+        {
+            "action_value_id": "sarcophagus_xp_bonus",
+            "action_value": {
+                "values": [
+                    0.25
+                ]
+            }
+        }
+    ],
+    "buff_unit_modifiers": [
+        {
+            "buff_unit_modifier_id": "sarcophagus_xp_mod",
+            "buff_unit_modifier": {
+                "modifier_type": "experience_gained_from_unit_death",
+                "value_behavior": "scalar",
+                "value_id": "sarcophagus_xp_bonus"
+            }
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 3,
+    "field": "military_energy",
+    "field_coord": [
+        6,
+        1
+    ],
+    "research_time": 440,
+    "price": {
+        "credits": 2050,
+        "metal": 340,
+        "crystal": 660
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "utility",
+            "count": 1
+        }
+    ],
+    "prerequisites": [
+        [
+            "ori_research_antimatter_1"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "spell_power",
+            "value_behavior": "additive",
+            "value": 30
+        },
+        {
+            "modifier_type": "ability_cooldown_duration",
+            "value_behavior": "scalar",
+            "value": -0.12
+        }
+    ],
+    "name": "ori_research_origin_aura_mastery_name",
+    "name_uppercase": "ori_research_origin_aura_mastery_name_uppercase",
+    "description": "ori_research_origin_aura_mastery_description",
+    "hud_icon": "advent_enemy_culture_suppression_1_research_subject_hud_icon",
+    "tooltip_picture": "advent_enemy_culture_suppression_1_research_subject_tooltip_picture"
+}

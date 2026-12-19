@@ -1,0 +1,47 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 1,
+    "field": "military_energy",
+    "field_coord": [
+        2,
+        2
+    ],
+    "research_time": 75,
+    "price": {
+        "credits": 700,
+        "metal": 100,
+        "crystal": 125
+    },
+    "prerequisites": [
+        [
+            "asgard_research_upgrade_shield_points_1"
+        ]
+    ],
+    "buff_providers": [
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "capital_ship",
+                    "corvette",
+                    "cruiser",
+                    "frigate",
+                    "starbase",
+                    "structure",
+                    "titan"
+                ],
+                "ownerships": [
+                    "self"
+                ]
+            },
+            "action_data_source": "sgr_ability_unlock_shield_burst_restore",
+            "buff": "sgr_ability_unlock_shield_burst_restore"
+        }
+    ],
+    "name": "advent_unlock_shield_burst_restore_research_subject_name",
+    "name_uppercase": "advent_unlock_shield_burst_restore_research_subject_name_uppercase",
+    "description": "advent_unlock_shield_burst_restore_research_subject_description",
+    "hud_icon": "advent_unlock_shield_burst_restore_research_subject_hud_icon",
+    "tooltip_picture": "advent_unlock_shield_burst_restore_research_subject_tooltip_picture"
+}

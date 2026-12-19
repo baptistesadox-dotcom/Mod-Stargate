@@ -1,0 +1,34 @@
+{
+    "version": 0,
+    "name": "weapon_name.asurans_heavy_nanite_beam",
+    "pitch_speed": 0,
+    "yaw_speed": 0,
+    "range": 8800,
+    "cooldown_duration": 6.2,
+    "uniforms_target_filter_id": "common_weapon_no_corvette_weapon",
+    "attack_target_type_groups": [
+        "capital_supercapital_heavy",
+        "defense"
+    ],
+    "weapon_type": "normal",
+    "damage_affect_type": "hull_and_armor_and_shields",
+    "damage": 261.3,
+    "penetration": 905,
+    "tags": [
+        "beam",
+        "energy"
+    ],
+    "acquire_target_logic": "order_target_or_best_target_in_range",
+    "target_acquired_duration_required_to_fire": 0.5,
+    "firing": {
+        "firing_type": "beam",
+        "beam_duration": 2
+    },
+    "effects": {
+        "muzzle_effect": "asurans_nanite_beam_muzzle",
+        "beam_effect": "asurans_nanite_beam",
+        "hit_hull_effect": "asurans_nanite_beam_hit_hull",
+        "hit_shield_effect": "asurans_nanite_beam_hit_shield",
+        "hit_shield_impact_radius_t": 0.5
+    }
+}

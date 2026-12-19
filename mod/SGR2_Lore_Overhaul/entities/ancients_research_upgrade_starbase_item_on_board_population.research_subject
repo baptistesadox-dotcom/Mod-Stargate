@@ -1,0 +1,50 @@
+{
+    "tooltip_picture": "sgr_sgf_ancients_research_upgrade_starbase_item_on_board_population_tooltip_picture",
+    "version": 0,
+    "domain": "military",
+    "tier": 3,
+    "field": "military_experimental",
+    "field_coord": [
+        6,
+        6
+    ],
+    "research_time": 550,
+    "price": {
+        "credits": 1700,
+        "metal": 300,
+        "crystal": 500
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "economic",
+            "count": 1
+        }
+    ],
+    "prerequisites": [
+        [
+            "ancients_research_unlock_starbase"
+        ]
+    ],
+    "buff_providers": [
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "starbase"
+                ],
+                "ownerships": [
+                    "self"
+                ]
+            },
+            "action_data_source": "ancients_research_upgrade_starbase_item_on_board_population",
+            "buff": "ancients_research_upgrade_starbase_item_on_board_population"
+        }
+    ],
+    "name": "ancients_research_upgrade_starbase_item_on_board_population_name",
+    "name_uppercase": "ancients_research_upgrade_starbase_item_on_board_population_uppercase",
+    "description": "ancients_research_upgrade_starbase_item_on_board_population_description",
+    "hud_icon": "sgr_sgf_ancients_research_upgrade_starbase_item_on_board_population_hud_icon",
+    "extra_text_filter_strings": [
+        "research_text_filter_starbase"
+    ]
+}

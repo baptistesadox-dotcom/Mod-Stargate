@@ -1,0 +1,51 @@
+{
+  "version": 0,
+  "item_type": "planet_component",
+  "hud_icon": "ori_inquisitor_hud_icon",
+  "tooltip_icon": "ori_inquisitor_hud_icon",
+  "tooltip_picture": "ori_inquisitor_tooltip_picture",
+  "name": "ori_planet_scriptorium_mil_name",
+  "description": "ori_planet_scriptorium_mil_description",
+  "build_time": 40,
+  "price": {
+    "credits": 500,
+    "metal": 100,
+    "crystal": 160
+  },
+  "max_count_on_unit": 1,
+  "build_group_id": "utility",
+  "planet_type_groups": [
+    {
+      "planet_types": [
+        "asteroid",
+        "ice_asteroid",
+        "hive_asteroid",
+        "barren",
+        "city",
+        "crystalline",
+        "desert",
+        "ferrous",
+        "gas_giant",
+        "ice",
+        "irradiated",
+        "magnetic",
+        "moon",
+        "ice_moon",
+        "volcanic_moon",
+        "oceanic",
+        "swamp",
+        "terran",
+        "volcanic"
+      ]
+    }
+  ],
+  "planet_modifiers": [
+    {
+      "modifier_type": "military_research_points",
+      "value_behavior": "additive",
+      "values": [
+        1
+      ]
+    }
+  ]
+}

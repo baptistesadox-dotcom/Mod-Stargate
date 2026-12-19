@@ -1,0 +1,39 @@
+{
+    "version": 0,
+    "item_type": "planet_component",
+    "build_group_id": "economy",
+    "hud_icon": "trader_chemical_plant_unit_item_hud_icon",
+    "tooltip_icon": "trader_chemical_plant_unit_item_hud_icon",
+    "tooltip_picture": "trader_chemical_plant_unit_item_tooltip_picture",
+    "name": "wraith_item_planet_origin_planet_name",
+    "description": "wraith_item_planet_origin_planet_description",
+    "max_count_on_unit": 1,
+    "is_finite": true,
+    "add_back_finite_item_to_player_inventory": false,
+    "planet_type_groups": [
+        {
+            "planet_types": [
+                "swamp"
+            ]
+        }
+    ],
+    "planet_modifiers": [
+        {
+            "modifier_type": "commerce_track_credit_income_rate",
+            "value_behavior": "additive",
+            "values": [
+                1.5
+            ]
+        }
+    ],
+    "player_modifiers": {
+        "empire_modifiers": [
+            {
+                "modifier_type": "max_supply",
+                "value_behavior": "additive",
+                "value": 20
+            }
+        ]
+    },
+    "item_ai_valuation": 500
+}

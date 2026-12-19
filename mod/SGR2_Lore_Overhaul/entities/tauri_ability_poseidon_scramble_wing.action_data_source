@@ -1,0 +1,99 @@
+{
+    "version": 0,
+    "action_values": [
+        {
+            "action_value_id": "am",
+            "action_value": {
+                "values": [
+                    90,
+                    105
+                ]
+            }
+        },
+        {
+            "action_value_id": "cd",
+            "action_value": {
+                "values": [
+                    75,
+                    60
+                ]
+            }
+        },
+        {
+            "action_value_id": "dur",
+            "action_value": {
+                "values": [
+                    28,
+                    36
+                ]
+            }
+        },
+        {
+            "action_value_id": "v_wd",
+            "action_value": {
+                "values": [
+                    0.2,
+                    0.3
+                ]
+            }
+        },
+        {
+            "action_value_id": "v_sq",
+            "action_value": {
+                "values": [
+                    2,
+                    3
+                ]
+            }
+        },
+        {
+            "action_value_id": "v_bt",
+            "action_value": {
+                "values": [
+                    -0.45,
+                    -0.6
+                ]
+            }
+        }
+    ],
+    "effect_alias_bindings": [
+        {
+            "alias_name": "cast_vfx",
+            "alias_binding": {
+                "particle_effect": "vfx_tauri_ecm_pulse",
+                "sounds": [
+                    "ability_activate_phase_powersurge"
+                ]
+            }
+        }
+    ],
+    "buff_weapon_modifiers": [
+        {
+            "buff_weapon_modifier_id": "pos_wd",
+            "buff_weapon_modifier": {
+                "modifier_type": "damage",
+                "value_behavior": "scalar",
+                "value_id": "v_wd"
+            }
+        }
+    ],
+    "buff_unit_modifiers": [
+        {
+            "buff_unit_modifier_id": "pos_sq",
+            "buff_unit_modifier": {
+                "modifier_type": "max_squadron_capacity",
+                "value_behavior": "additive",
+                "value_id": "v_sq"
+            }
+        },
+        {
+            "buff_unit_modifier_id": "pos_bt",
+            "buff_unit_modifier": {
+                "modifier_type": "strikecraft_build_time",
+                "value_behavior": "scalar",
+                "value_id": "v_bt"
+            }
+        }
+    ],
+    "level_count": 2
+}

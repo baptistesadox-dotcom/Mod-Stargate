@@ -1,0 +1,105 @@
+{
+    "version": 0,
+    "skin_stages": [
+        {
+            "is_main_view_icon_visible_camera_distance": 2370.31877,
+            "min_camera_distance": 43.726557,
+            "gui": {
+                "hud_icon": "ancients_puddlejumper_hud_icon",
+                "hud_monochrome_icon": "ancients_puddlejumper_main_view_icon",
+                "hud_picture": "ancients_puddlejumper_hud_picture",
+                "tooltip_picture": "ancients_puddlejumper_tooltip_picture",
+                "name": "ancients_puddlejumper_name",
+                "description": "ancients_puddlejumper_description"
+            },
+            "unit_mesh": {
+                "mesh": "ancients_puddlejumper",
+                "shader": "ship",
+                "is_shadow_blocker": true
+            },
+            "main_view_icon": {
+                "group": "ship",
+                "icon": "ancients_puddlejumper_main_view_icon",
+                "selected_icon": "ancients_puddlejumper_main_view_icon_selected",
+                "sub_selected_icon": "ancients_puddlejumper_main_view_icon_sub_selected"
+            },
+            "effects": {
+                "shield_effect": "ancients_puddlejumper_shield",
+                "exhaust_effects": {
+                    "particle_effects": [
+                        {
+                            "particle_effect": "exhaust_tech_tiny_01"
+                        }
+                    ],
+                    "trail_effects": [
+                        {
+                            "trail_effect": "fightertechbomber"
+                        }
+                    ]
+                },
+                "effect_alias_bindings": [
+                    {
+                        "alias_name": "ancients_drone_muzzle",
+                        "alias_binding": {
+                            "particle_effect": "ancients_drone_muzzle",
+                            "sounds": [
+                                "weapon_muzzle_phase_medium_missile",
+                                "weapon_muzzle_phase_medium_missile_01",
+                                "weapon_muzzle_phase_medium_missile_02",
+                                "weapon_muzzle_phase_medium_missile_03"
+                            ]
+                        }
+                    }
+                ]
+            },
+            "sounds": {
+                "move_sounds": {
+                    "engine": "engine_techstrikecraft"
+                },
+                "dialogue": {
+                    "selected": {
+                        "neutral": [
+                            "ancients_avrid_jumper_select1",
+                            "ancients_avrid_jumper_select2"
+                        ],
+                        "scared": [
+                            "ancients_avrid_jumper_select1",
+                            "ancients_avrid_jumper_select2"
+                        ]
+                    },
+                    "order_issued": {
+                        "neutral": [
+                            "ancients_avrid_jumper_order1",
+                            "ancients_avrid_jumper_order2"
+                        ],
+                        "scared": [
+                            "ancients_avrid_jumper_order1",
+                            "ancients_avrid_jumper_order2"
+                        ]
+                    },
+                    "attack_order_issued": {
+                        "neutral": [
+                            "ancients_avrid_jumper_attack1",
+                            "ancients_avrid_jumper_attack2",
+                            "ancients_avrid_jumper_attack3",
+                            "ancients_avrid_jumper_attack4"
+                        ],
+                        "scared": [
+                            "ancients_avrid_jumper_attack1",
+                            "ancients_avrid_jumper_attack2",
+                            "ancients_avrid_jumper_attack3",
+                            "ancients_avrid_jumper_attack4"
+                        ],
+                        "smug": [
+                            "ancients_avrid_jumper_attack1",
+                            "ancients_avrid_jumper_attack2",
+                            "ancients_avrid_jumper_attack3",
+                            "ancients_avrid_jumper_attack4"
+                        ]
+                    }
+                }
+            },
+            "death_sequence_group": "strikecraft0"
+        }
+    ]
+}

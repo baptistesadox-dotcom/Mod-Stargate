@@ -1,0 +1,45 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "asurans_capital_antaeus_hud_icon",
+    "tooltip_icon": "asurans_capital_antaeus_hud_icon",
+    "tooltip_picture": "asurans_capital_antaeus_tooltip_picture",
+    "name": "asurans_item_orbital_purge_array_name",
+    "description": "asurans_item_orbital_purge_array_description",
+    "build_time": 34,
+    "price": {
+        "credits": 780,
+        "metal": 240,
+        "crystal": 220
+    },
+    "max_count_on_unit": 1,
+    "build_group_id": "offense",
+    "required_unit_tags": [
+        "capital_ship",
+        "mem_supercapital",
+        "titan"
+    ],
+    "build_prerequisites": [
+        [
+            "asurans_research_orbital_purge"
+        ]
+    ],
+    "weapon_modifiers": [
+        {
+            "modifier_type": "damage",
+            "value_behavior": "scalar",
+            "values": [
+                0.55
+            ],
+            "weapon_type": "planet_bombing"
+        },
+        {
+            "modifier_type": "cooldown_duration",
+            "value_behavior": "scalar",
+            "values": [
+                -0.2
+            ],
+            "weapon_type": "planet_bombing"
+        }
+    ]
+}

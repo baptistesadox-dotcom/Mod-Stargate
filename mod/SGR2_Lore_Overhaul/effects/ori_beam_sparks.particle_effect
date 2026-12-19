@@ -1,0 +1,113 @@
+{
+    "version": 2,
+    "nodes": [
+        {
+            "id": 1,
+            "name": "Root",
+            "x": [
+                0,
+                0
+            ],
+            "y": [
+                0,
+                0
+            ],
+            "z": [
+                0,
+                0
+            ],
+            "yaw": [
+                0,
+                0
+            ],
+            "pitch": [
+                0,
+                0
+            ],
+            "roll": [
+                0,
+                0
+            ]
+        }
+    ],
+    "emitters": [
+        {
+            "id": 2,
+            "name": "BeamSparks",
+            "type": "point",
+            "emit_rate": {
+                "primary_emit_rate": [
+                    8,
+                    12
+                ]
+            },
+            "particle": {
+                "type": "billboard",
+                "render_layer": 0,
+                "max_duration": [
+                    0.25,
+                    0.45
+                ],
+                "color": "ffff9620",
+                "fade_in_time": [
+                    0.05,
+                    0.05
+                ],
+                "fade_out_time": [
+                    0.85,
+                    1
+                ],
+                "billboard": {
+                    "render_with_additive_blending": true,
+                    "width": [
+                        18,
+                        34
+                    ],
+                    "rotation": [
+                        0,
+                        6.283185
+                    ],
+                    "texture_0": "radial_glow",
+                    "initial_erosion_noise_offset_u": [
+                        0,
+                        0
+                    ],
+                    "initial_erosion_noise_offset_v": [
+                        0,
+                        0
+                    ],
+                    "uber_constants": {
+                        "basic_constants": {
+                            "emissive_factor": 1.4,
+                            "depth_fade_opacity": 0.25
+                        }
+                    }
+                },
+                "mesh": {},
+                "light": {
+                    "type": "point_finite",
+                    "color": "ffffaa33",
+                    "intensity": 140,
+                    "surface_radius": 1
+                }
+            },
+            "forward_velocity": [
+                10,
+                35
+            ],
+            "angle_variance": [
+                0,
+                3.141593
+            ]
+        }
+    ],
+    "modifiers": [],
+    "emitter_to_node_attachments": [
+        {
+            "attacher_id": 2,
+            "attachee_id": 1
+        }
+    ],
+    "modifier_to_emitter_attachments": [],
+    "max_effect_radius_scalar": 1
+}

@@ -1,0 +1,3172 @@
+{
+    "version": 0,
+    "spatial": {
+        "radius": 1073.469971,
+        "box": {
+            "center": [
+                0,
+                61.813717,
+                0
+            ],
+            "extents": [
+                1066.500977,
+                179.916519,
+                1066.500977
+            ]
+        },
+        "collision_rank": 3
+    },
+    "physics": {
+        "can_move_linear": true,
+        "max_linear_speed": 650,
+        "time_to_max_linear_speed": 8,
+        "arrival_tolerance_spatial_radius_scalar": 0.25,
+        "death_linear_speed_range": [
+            0.75,
+            1.25
+        ],
+        "can_move_angular": true,
+        "max_angular_speed": 24,
+        "time_to_max_angular_speed": 10,
+        "max_bank_angle": 35,
+        "death_angular_speed_range": [
+            3,
+            6
+        ],
+        "linear_acceleration_angle": 90,
+        "can_strafe_linear": true,
+        "strafe_max_linear_speed": 218.75,
+        "time_to_strafe_max_linear_speed": 12.5,
+        "strafe_max_linear_distance_spatial_radius_scalar": 8,
+        "strafe_start_angle": 0,
+        "strafe_stop_angle": 180,
+        "strafe_speed_start_angle": 10,
+        "strafe_max_start_turning_angle": 170
+    },
+    "hyperspace": {
+        "speed": 165000,
+        "speed_between_stars": 550000,
+        "charge_time": 10,
+        "charge_time_variance": 1,
+        "min_charge_angle": 10,
+        "max_charge_angle": 45
+    },
+    "move": {
+        "follow_distance": 5298.325684
+    },
+    "attack": {
+        "attack_pattern": {
+            "type": "stop_and_fire"
+        }
+    },
+    "ai": {
+        "attack_target_type_groups": [
+            "capital_supercapital_heavy",
+            "defense"
+        ],
+        "attack_target_type_groups_to_ignore": [
+            "torpedo_strikecraft_corvette"
+        ],
+        "attack_target_type_groups_matching_weapon": "goauld_titan_anubis_plasma_heavy",
+        "auto_follow_target_priority": 5,
+        "pursuit": {
+            "min_target_speed": 100,
+            "min_distance_to_target": 5000
+        },
+        "attack_target_type_range_scalar": 1.5
+    },
+    "ai_attack_target": {
+        "attack_priority": 50,
+        "is_always_a_threat": true,
+        "attack_target_type": "titan"
+    },
+    "user_interface": {
+        "pip_type": "titan",
+        "can_ever_be_selected": true,
+        "selection_priority": 500,
+        "selection_group_unit_type": "combat_ship",
+        "can_move": true,
+        "can_rotate": true,
+        "can_attack": true,
+        "can_show_max_weapon_range_in_tactical_view": true,
+        "can_show_distance_to_plane_line": true
+    },
+    "weapons": {
+        "weapons": [
+            {
+                "weapon": "goauld_titan_anubis_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_00",
+                "weapon_position": [
+                    -41.842525,
+                    -0.140012,
+                    798.969849
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_01",
+                "weapon_position": [
+                    41.842499,
+                    -0.140012,
+                    798.969849
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_02",
+                "weapon_position": [
+                    -594.544128,
+                    -0.140012,
+                    535.369812
+                ],
+                "forward": [
+                    -0.707107,
+                    0,
+                    0.707107
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_03",
+                "weapon_position": [
+                    -535.369873,
+                    -0.140012,
+                    594.544067
+                ],
+                "forward": [
+                    -0.707107,
+                    0,
+                    0.707107
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_04",
+                "weapon_position": [
+                    -798.969849,
+                    -0.140012,
+                    -41.84259
+                ],
+                "forward": [
+                    -1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_05",
+                "weapon_position": [
+                    -798.969788,
+                    -0.140012,
+                    41.842468
+                ],
+                "forward": [
+                    -1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_06",
+                "weapon_position": [
+                    -535.369812,
+                    -0.140012,
+                    -594.544128
+                ],
+                "forward": [
+                    -0.707107,
+                    0,
+                    -0.707107
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_07",
+                "weapon_position": [
+                    -594.544067,
+                    -0.140012,
+                    -535.369873
+                ],
+                "forward": [
+                    -0.707107,
+                    0,
+                    -0.707107
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_08",
+                "weapon_position": [
+                    41.84259,
+                    -0.140012,
+                    -798.969849
+                ],
+                "forward": [
+                    0,
+                    0,
+                    -1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_09",
+                "weapon_position": [
+                    -41.842468,
+                    -0.140012,
+                    -798.969788
+                ],
+                "forward": [
+                    0,
+                    0,
+                    -1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_10",
+                "weapon_position": [
+                    594.544128,
+                    -0.140012,
+                    -535.369812
+                ],
+                "forward": [
+                    0.707107,
+                    0,
+                    -0.707107
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_11",
+                "weapon_position": [
+                    535.369873,
+                    -0.140012,
+                    -594.544067
+                ],
+                "forward": [
+                    0.707107,
+                    0,
+                    -0.707107
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_12",
+                "weapon_position": [
+                    798.969849,
+                    -0.140012,
+                    41.84259
+                ],
+                "forward": [
+                    1,
+                    0,
+                    0.000001
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_13",
+                "weapon_position": [
+                    798.969788,
+                    -0.140012,
+                    -41.842468
+                ],
+                "forward": [
+                    1,
+                    0,
+                    0.000001
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_14",
+                "weapon_position": [
+                    535.369812,
+                    -0.140012,
+                    594.544128
+                ],
+                "forward": [
+                    0.707106,
+                    0,
+                    0.707107
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -105,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_heavy",
+                "mesh_point": "child.goauld_turret_plasma_heavy_mount_15",
+                "weapon_position": [
+                    594.544067,
+                    -0.140012,
+                    535.369873
+                ],
+                "forward": [
+                    0.707106,
+                    0,
+                    0.707107
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 105
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_medium",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_00",
+                "weapon_position": [
+                    -95.711121,
+                    73.040001,
+                    492.26712
+                ],
+                "forward": [
+                    -0.192034,
+                    -0.176319,
+                    0.965419
+                ],
+                "up": [
+                    -0.034398,
+                    0.984333,
+                    0.172931
+                ],
+                "yaw_arc": {
+                    "min_angle": -95,
+                    "max_angle": 95
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 3
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_medium",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_01",
+                "weapon_position": [
+                    99.883904,
+                    72.055618,
+                    491.226166
+                ],
+                "forward": [
+                    0.192034,
+                    -0.176319,
+                    0.965419
+                ],
+                "up": [
+                    0.034398,
+                    0.984333,
+                    0.172931
+                ],
+                "yaw_arc": {
+                    "min_angle": -95,
+                    "max_angle": 95
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 3
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_medium",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_02",
+                "weapon_position": [
+                    -415.763397,
+                    73.040001,
+                    280.40744
+                ],
+                "forward": [
+                    -0.818443,
+                    -0.176319,
+                    0.546866
+                ],
+                "up": [
+                    -0.146604,
+                    0.984333,
+                    0.097958
+                ],
+                "yaw_arc": {
+                    "min_angle": -95,
+                    "max_angle": 95
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 3
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_medium",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_03",
+                "weapon_position": [
+                    -276.720795,
+                    72.055618,
+                    417.977905
+                ],
+                "forward": [
+                    -0.546866,
+                    -0.176319,
+                    0.818443
+                ],
+                "up": [
+                    -0.097958,
+                    0.984333,
+                    0.146604
+                ],
+                "yaw_arc": {
+                    "min_angle": -95,
+                    "max_angle": 95
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 3
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_medium",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_04",
+                "weapon_position": [
+                    -492.26712,
+                    73.040001,
+                    -95.711151
+                ],
+                "forward": [
+                    -0.965419,
+                    -0.176319,
+                    -0.192034
+                ],
+                "up": [
+                    -0.172931,
+                    0.984333,
+                    -0.034398
+                ],
+                "yaw_arc": {
+                    "min_angle": -95,
+                    "max_angle": 95
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 3
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_medium",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_05",
+                "weapon_position": [
+                    -491.226196,
+                    72.055618,
+                    99.88382
+                ],
+                "forward": [
+                    -0.965419,
+                    -0.176319,
+                    0.192034
+                ],
+                "up": [
+                    -0.172931,
+                    0.984333,
+                    0.034398
+                ],
+                "yaw_arc": {
+                    "min_angle": -95,
+                    "max_angle": 95
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 3
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_medium",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_06",
+                "weapon_position": [
+                    -280.40741,
+                    73.040001,
+                    -415.763336
+                ],
+                "forward": [
+                    -0.546866,
+                    -0.176319,
+                    -0.818443
+                ],
+                "up": [
+                    -0.097958,
+                    0.984333,
+                    -0.146604
+                ],
+                "yaw_arc": {
+                    "min_angle": -95,
+                    "max_angle": 95
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 3
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_medium",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_07",
+                "weapon_position": [
+                    -417.977905,
+                    72.055618,
+                    -276.720825
+                ],
+                "forward": [
+                    -0.818443,
+                    -0.176319,
+                    -0.546866
+                ],
+                "up": [
+                    -0.146604,
+                    0.984333,
+                    -0.097958
+                ],
+                "yaw_arc": {
+                    "min_angle": -95,
+                    "max_angle": 95
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 3
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_medium",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_08",
+                "weapon_position": [
+                    95.711182,
+                    73.040016,
+                    -492.26712
+                ],
+                "forward": [
+                    0.192034,
+                    -0.176319,
+                    -0.965419
+                ],
+                "up": [
+                    0.034398,
+                    0.984333,
+                    -0.172931
+                ],
+                "yaw_arc": {
+                    "min_angle": -95,
+                    "max_angle": 95
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 3
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_medium",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_09",
+                "weapon_position": [
+                    -99.883888,
+                    72.055634,
+                    -491.226288
+                ],
+                "forward": [
+                    -0.192034,
+                    -0.176319,
+                    -0.965419
+                ],
+                "up": [
+                    -0.034398,
+                    0.984333,
+                    -0.172931
+                ],
+                "yaw_arc": {
+                    "min_angle": -95,
+                    "max_angle": 95
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 3
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_medium",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_10",
+                "weapon_position": [
+                    415.763397,
+                    73.040009,
+                    -280.407318
+                ],
+                "forward": [
+                    0.818443,
+                    -0.176319,
+                    -0.546866
+                ],
+                "up": [
+                    0.146604,
+                    0.984333,
+                    -0.097958
+                ],
+                "yaw_arc": {
+                    "min_angle": -95,
+                    "max_angle": 95
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 3
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_medium",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_11",
+                "weapon_position": [
+                    276.720856,
+                    72.055634,
+                    -417.977905
+                ],
+                "forward": [
+                    0.546866,
+                    -0.176319,
+                    -0.818443
+                ],
+                "up": [
+                    0.097958,
+                    0.984333,
+                    -0.146604
+                ],
+                "yaw_arc": {
+                    "min_angle": -95,
+                    "max_angle": 95
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 3
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_medium",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_12",
+                "weapon_position": [
+                    492.266998,
+                    73.040001,
+                    95.711166
+                ],
+                "forward": [
+                    0.965419,
+                    -0.176319,
+                    0.192034
+                ],
+                "up": [
+                    0.172931,
+                    0.984333,
+                    0.034398
+                ],
+                "yaw_arc": {
+                    "min_angle": -95,
+                    "max_angle": 95
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 3
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_medium",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_13",
+                "weapon_position": [
+                    491.226196,
+                    72.055634,
+                    -99.883759
+                ],
+                "forward": [
+                    0.96542,
+                    -0.176319,
+                    -0.192034
+                ],
+                "up": [
+                    0.172931,
+                    0.984333,
+                    -0.034398
+                ],
+                "yaw_arc": {
+                    "min_angle": -95,
+                    "max_angle": 95
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 3
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_medium",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_14",
+                "weapon_position": [
+                    280.40741,
+                    73.040001,
+                    415.763519
+                ],
+                "forward": [
+                    0.546866,
+                    -0.176319,
+                    0.818443
+                ],
+                "up": [
+                    0.097958,
+                    0.984333,
+                    0.146604
+                ],
+                "yaw_arc": {
+                    "min_angle": -95,
+                    "max_angle": 95
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 3
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_medium",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_medium",
+                "mesh_point": "child.goauld_turret_plasma_medium_mount_15",
+                "weapon_position": [
+                    417.977905,
+                    72.055634,
+                    276.720825
+                ],
+                "forward": [
+                    0.818443,
+                    -0.176319,
+                    0.546866
+                ],
+                "up": [
+                    0.146604,
+                    0.984333,
+                    0.097958
+                ],
+                "yaw_arc": {
+                    "min_angle": -95,
+                    "max_angle": 95
+                },
+                "pitch_arc": {
+                    "min_angle": -48,
+                    "max_angle": 3
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_light",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_00",
+                "weapon_position": [
+                    -154.920425,
+                    -15.980392,
+                    607.419922
+                ],
+                "forward": [
+                    -0.382684,
+                    0,
+                    0.92388
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -64,
+                    "max_angle": 48
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_light",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_01",
+                "weapon_position": [
+                    -154.920425,
+                    -101.714775,
+                    607.419922
+                ],
+                "forward": [
+                    -0.382684,
+                    0,
+                    0.92388
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -38,
+                    "max_angle": 50
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_light",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_02",
+                "weapon_position": [
+                    -319.376923,
+                    -15.98033,
+                    540.136414
+                ],
+                "forward": [
+                    -0.471397,
+                    0,
+                    0.881921
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -42,
+                    "max_angle": 70
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_light",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_03",
+                "weapon_position": [
+                    -319.376923,
+                    -101.714645,
+                    540.136414
+                ],
+                "forward": [
+                    -0.471397,
+                    0,
+                    0.881921
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -56,
+                    "max_angle": 32
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_light",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_04",
+                "weapon_position": [
+                    -539.05603,
+                    -15.980392,
+                    319.965454
+                ],
+                "forward": [
+                    -0.92388,
+                    0,
+                    0.382683
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -64,
+                    "max_angle": 48
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_light",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_05",
+                "weapon_position": [
+                    -539.05603,
+                    -101.714775,
+                    319.965454
+                ],
+                "forward": [
+                    -0.92388,
+                    0,
+                    0.382683
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -38,
+                    "max_angle": 50
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_light",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_06",
+                "weapon_position": [
+                    -607.7677,
+                    -15.98033,
+                    156.100464
+                ],
+                "forward": [
+                    -0.95694,
+                    0,
+                    0.290285
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -42,
+                    "max_angle": 70
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_light",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_07",
+                "weapon_position": [
+                    -607.7677,
+                    -101.714645,
+                    156.100525
+                ],
+                "forward": [
+                    -0.95694,
+                    0,
+                    0.290285
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -56,
+                    "max_angle": 32
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_light",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_08",
+                "weapon_position": [
+                    -607.419922,
+                    -15.980392,
+                    -154.920471
+                ],
+                "forward": [
+                    -0.92388,
+                    0,
+                    -0.382684
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -64,
+                    "max_angle": 48
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_light",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_09",
+                "weapon_position": [
+                    -607.419922,
+                    -101.714767,
+                    -154.920471
+                ],
+                "forward": [
+                    -0.92388,
+                    0,
+                    -0.382684
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -38,
+                    "max_angle": 50
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_light",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_10",
+                "weapon_position": [
+                    -540.136475,
+                    -15.980329,
+                    -319.377075
+                ],
+                "forward": [
+                    -0.881921,
+                    0,
+                    -0.471397
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -42,
+                    "max_angle": 70
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_light",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_11",
+                "weapon_position": [
+                    -540.136414,
+                    -101.714638,
+                    -319.376953
+                ],
+                "forward": [
+                    -0.881921,
+                    0,
+                    -0.471397
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -56,
+                    "max_angle": 32
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_light",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_12",
+                "weapon_position": [
+                    -319.965393,
+                    -15.980392,
+                    -539.056152
+                ],
+                "forward": [
+                    -0.382683,
+                    0,
+                    -0.92388
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -64,
+                    "max_angle": 48
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_light",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_13",
+                "weapon_position": [
+                    -319.965393,
+                    -101.714767,
+                    -539.056152
+                ],
+                "forward": [
+                    -0.382683,
+                    0,
+                    -0.92388
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -38,
+                    "max_angle": 50
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_light",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_14",
+                "weapon_position": [
+                    -156.100433,
+                    -15.980329,
+                    -607.7677
+                ],
+                "forward": [
+                    -0.290285,
+                    0,
+                    -0.95694
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -42,
+                    "max_angle": 70
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_light",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_15",
+                "weapon_position": [
+                    -156.100494,
+                    -101.714638,
+                    -607.7677
+                ],
+                "forward": [
+                    -0.290285,
+                    0,
+                    -0.95694
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -56,
+                    "max_angle": 32
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_light",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_16",
+                "weapon_position": [
+                    154.920456,
+                    -15.980392,
+                    -607.419922
+                ],
+                "forward": [
+                    0.382684,
+                    0,
+                    -0.92388
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -64,
+                    "max_angle": 48
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_light",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_17",
+                "weapon_position": [
+                    154.920456,
+                    -101.714775,
+                    -607.419922
+                ],
+                "forward": [
+                    0.382684,
+                    0,
+                    -0.92388
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -38,
+                    "max_angle": 50
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_light",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_18",
+                "weapon_position": [
+                    319.377045,
+                    -15.98033,
+                    -540.136536
+                ],
+                "forward": [
+                    0.471397,
+                    0,
+                    -0.881921
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -42,
+                    "max_angle": 70
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_light",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_19",
+                "weapon_position": [
+                    319.376984,
+                    -101.714645,
+                    -540.136414
+                ],
+                "forward": [
+                    0.471397,
+                    0,
+                    -0.881921
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -56,
+                    "max_angle": 32
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_light",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_20",
+                "weapon_position": [
+                    539.056152,
+                    -15.980392,
+                    -319.965454
+                ],
+                "forward": [
+                    0.92388,
+                    0,
+                    -0.382683
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -64,
+                    "max_angle": 48
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_light",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_21",
+                "weapon_position": [
+                    539.056152,
+                    -101.714775,
+                    -319.965454
+                ],
+                "forward": [
+                    0.92388,
+                    0,
+                    -0.382683
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -38,
+                    "max_angle": 50
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_light",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_22",
+                "weapon_position": [
+                    607.7677,
+                    -15.98033,
+                    -156.100403
+                ],
+                "forward": [
+                    0.95694,
+                    0,
+                    -0.290285
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -42,
+                    "max_angle": 70
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_light",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_23",
+                "weapon_position": [
+                    607.7677,
+                    -101.714645,
+                    -156.100464
+                ],
+                "forward": [
+                    0.95694,
+                    0,
+                    -0.290285
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -56,
+                    "max_angle": 32
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_light",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_24",
+                "weapon_position": [
+                    607.419922,
+                    -15.980392,
+                    154.920532
+                ],
+                "forward": [
+                    0.92388,
+                    0,
+                    0.382684
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -64,
+                    "max_angle": 48
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_light",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_25",
+                "weapon_position": [
+                    607.419922,
+                    -101.714767,
+                    154.920532
+                ],
+                "forward": [
+                    0.92388,
+                    0,
+                    0.382684
+                ],
+                "up": [
+                    -0.000001,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -38,
+                    "max_angle": 50
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_light",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_26",
+                "weapon_position": [
+                    540.136475,
+                    -15.980329,
+                    319.377136
+                ],
+                "forward": [
+                    0.881921,
+                    0,
+                    0.471397
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -42,
+                    "max_angle": 70
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_light",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_27",
+                "weapon_position": [
+                    540.136414,
+                    -101.714638,
+                    319.377014
+                ],
+                "forward": [
+                    0.881921,
+                    0,
+                    0.471397
+                ],
+                "up": [
+                    -0.000001,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -56,
+                    "max_angle": 32
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_light",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_28",
+                "weapon_position": [
+                    319.965332,
+                    -15.980392,
+                    539.056152
+                ],
+                "forward": [
+                    0.382683,
+                    0,
+                    0.92388
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -64,
+                    "max_angle": 48
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_light",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_29",
+                "weapon_position": [
+                    319.965332,
+                    -101.714767,
+                    539.056152
+                ],
+                "forward": [
+                    0.382683,
+                    0,
+                    0.92388
+                ],
+                "up": [
+                    -0.000001,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -38,
+                    "max_angle": 50
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_light",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_30",
+                "weapon_position": [
+                    156.100372,
+                    -15.980329,
+                    607.7677
+                ],
+                "forward": [
+                    0.290284,
+                    0,
+                    0.95694
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -42,
+                    "max_angle": 70
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_light",
+                "required_unit_item": "goauld_titan_anubis_unlock_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_31",
+                "weapon_position": [
+                    156.100433,
+                    -101.714638,
+                    607.7677
+                ],
+                "forward": [
+                    0.290284,
+                    0,
+                    0.95694
+                ],
+                "up": [
+                    -0.000001,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -56,
+                    "max_angle": 32
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_00",
+                "weapon_position": [
+                    -50.082733,
+                    114.877426,
+                    258.235718
+                ],
+                "forward": [
+                    -0.19509,
+                    0,
+                    0.980785
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -90,
+                    "max_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_01",
+                "weapon_position": [
+                    52.566208,
+                    114.906906,
+                    257.560638
+                ],
+                "forward": [
+                    0.19509,
+                    0,
+                    0.980785
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -90,
+                    "max_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_02",
+                "weapon_position": [
+                    -221.619949,
+                    -101.214767,
+                    534.268738
+                ],
+                "forward": [
+                    -0.382684,
+                    0,
+                    0.92388
+                ],
+                "up": [
+                    -0.000001,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -42,
+                    "max_angle": 42
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_03",
+                "weapon_position": [
+                    -218.014069,
+                    114.877426,
+                    147.186371
+                ],
+                "forward": [
+                    -0.83147,
+                    0,
+                    0.55557
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -90,
+                    "max_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_04",
+                "weapon_position": [
+                    -144.952942,
+                    114.906906,
+                    219.292786
+                ],
+                "forward": [
+                    -0.55557,
+                    0,
+                    0.83147
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -90,
+                    "max_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_05",
+                "weapon_position": [
+                    -534.494019,
+                    -101.214767,
+                    221.07605
+                ],
+                "forward": [
+                    -0.92388,
+                    0,
+                    0.382684
+                ],
+                "up": [
+                    -0.000001,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -42,
+                    "max_angle": 42
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_06",
+                "weapon_position": [
+                    -258.235718,
+                    114.877419,
+                    -50.082733
+                ],
+                "forward": [
+                    -0.980785,
+                    0,
+                    -0.19509
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -90,
+                    "max_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_07",
+                "weapon_position": [
+                    -257.560608,
+                    114.906898,
+                    52.566193
+                ],
+                "forward": [
+                    -0.980785,
+                    0,
+                    0.19509
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -90,
+                    "max_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_08",
+                "weapon_position": [
+                    -534.268738,
+                    -101.21476,
+                    -221.619995
+                ],
+                "forward": [
+                    -0.92388,
+                    0,
+                    -0.382684
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -42,
+                    "max_angle": 42
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_09",
+                "weapon_position": [
+                    -147.186356,
+                    114.877419,
+                    -218.014069
+                ],
+                "forward": [
+                    -0.55557,
+                    0,
+                    -0.83147
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -90,
+                    "max_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_10",
+                "weapon_position": [
+                    -219.292786,
+                    114.906898,
+                    -144.952942
+                ],
+                "forward": [
+                    -0.83147,
+                    0,
+                    -0.55557
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -90,
+                    "max_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_11",
+                "weapon_position": [
+                    -221.075989,
+                    -101.21476,
+                    -534.49408
+                ],
+                "forward": [
+                    -0.382683,
+                    0,
+                    -0.92388
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -42,
+                    "max_angle": 42
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_12",
+                "weapon_position": [
+                    50.082748,
+                    114.877426,
+                    -258.235718
+                ],
+                "forward": [
+                    0.19509,
+                    0,
+                    -0.980785
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -90,
+                    "max_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_13",
+                "weapon_position": [
+                    -52.566177,
+                    114.906906,
+                    -257.560638
+                ],
+                "forward": [
+                    -0.19509,
+                    0,
+                    -0.980785
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -90,
+                    "max_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_14",
+                "weapon_position": [
+                    221.61998,
+                    -101.214767,
+                    -534.268738
+                ],
+                "forward": [
+                    0.382684,
+                    0,
+                    -0.923879
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -42,
+                    "max_angle": 42
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_15",
+                "weapon_position": [
+                    218.014069,
+                    114.877426,
+                    -147.186371
+                ],
+                "forward": [
+                    0.83147,
+                    0,
+                    -0.55557
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -90,
+                    "max_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_16",
+                "weapon_position": [
+                    144.952942,
+                    114.906906,
+                    -219.292786
+                ],
+                "forward": [
+                    0.55557,
+                    0,
+                    -0.83147
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -90,
+                    "max_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_17",
+                "weapon_position": [
+                    534.494141,
+                    -101.214767,
+                    -221.07605
+                ],
+                "forward": [
+                    0.92388,
+                    0,
+                    -0.382683
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -42,
+                    "max_angle": 42
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_18",
+                "weapon_position": [
+                    258.235718,
+                    114.877419,
+                    50.082748
+                ],
+                "forward": [
+                    0.980785,
+                    0,
+                    0.195091
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -90,
+                    "max_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_19",
+                "weapon_position": [
+                    257.560608,
+                    114.906898,
+                    -52.56617
+                ],
+                "forward": [
+                    0.980785,
+                    0,
+                    -0.19509
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -90,
+                    "max_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_20",
+                "weapon_position": [
+                    534.268738,
+                    -101.21476,
+                    221.620056
+                ],
+                "forward": [
+                    0.92388,
+                    0,
+                    0.382684
+                ],
+                "up": [
+                    -0.000001,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -42,
+                    "max_angle": 42
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_21",
+                "weapon_position": [
+                    147.186325,
+                    114.877419,
+                    218.014069
+                ],
+                "forward": [
+                    0.55557,
+                    0,
+                    0.83147
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -90,
+                    "max_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_22",
+                "weapon_position": [
+                    219.292786,
+                    114.906898,
+                    144.952942
+                ],
+                "forward": [
+                    0.83147,
+                    0,
+                    0.55557
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -90,
+                    "max_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 8
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_plasma_pd",
+                "mesh_point": "child.goauld_turret_plasma_pd_mount_23",
+                "weapon_position": [
+                    221.075928,
+                    -101.21476,
+                    534.49408
+                ],
+                "forward": [
+                    0.382683,
+                    0,
+                    0.92388
+                ],
+                "up": [
+                    -0.000001,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -42,
+                    "max_angle": 42
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "goauld_titan_anubis_planet_bombing",
+                "mesh_point": "bomb",
+                "weapon_position": [
+                    0,
+                    -17.5,
+                    787.122314
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        0,
+                        -17.5,
+                        787.122314
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -10,
+                    "max_angle": 10
+                },
+                "pitch_arc": {
+                    "min_angle": -10,
+                    "max_angle": 10
+                }
+            }
+        ],
+        "max_range_weapon_index": 0
+    },
+    "formation": {
+        "leader_priority": 4,
+        "offsets_per_formation_type": {
+            "ships_and_structures": {
+                "rank": 0,
+                "group": 3
+            }
+        }
+    },
+    "spawn_debris": {
+        "spawn_debris_time": 6.5,
+        "generic_group_name": "trader",
+        "generic_counts": {
+            "small_debris": [
+                50,
+                60
+            ],
+            "large_debris": [
+                50,
+                60
+            ]
+        },
+        "spawn_loot": {
+            "loot_unit": "ship_loot_trader",
+            "loot_name": "goauld_titan_anubis_loot",
+            "loot_level": 1,
+            "experience_given": 1000,
+            "exotics": [
+                {
+                    "bundles": [
+                        {
+                            "types": [
+                                "offense"
+                            ],
+                            "counts": [
+                                1,
+                                2
+                            ]
+                        },
+                        {
+                            "types": [
+                                "utility"
+                            ],
+                            "counts": [
+                                0,
+                                1
+                            ]
+                        },
+                        {
+                            "types": [
+                                "ultimate"
+                            ],
+                            "counts": [
+                                1,
+                                3
+                            ]
+                        }
+                    ],
+                    "weight": 1
+                }
+            ],
+            "assets": {
+                "credits": [
+                    960,
+                    2880
+                ],
+                "metal": [
+                    290,
+                    870
+                ],
+                "crystal": [
+                    190,
+                    570
+                ]
+            }
+        }
+    },
+    "health": {
+        "release_time_after_death": 60,
+        "can_collide_duration_after_death": 6.5,
+        "durability": 750,
+        "levels": [
+            {
+                "max_hull_points": 9440,
+                "hull_point_restore_rate": 6,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.55,
+                "max_armor_points": 4720,
+                "armor_point_restore_rate": 8,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 120,
+                "max_shield_points": 8260,
+                "shield_point_restore_rate": 10,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 70,
+                    "restore_percentage": 0.32
+                },
+                "experience_given_on_death": 400
+            },
+            {
+                "max_hull_points": 10195,
+                "hull_point_restore_rate": 5.5,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.6,
+                "max_armor_points": 5100,
+                "armor_point_restore_rate": 9.2,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 125,
+                "max_shield_points": 9085,
+                "shield_point_restore_rate": 12.5,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 68,
+                    "restore_percentage": 0.34
+                },
+                "experience_given_on_death": 480
+            },
+            {
+                "max_hull_points": 10950,
+                "hull_point_restore_rate": 6,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.65,
+                "max_armor_points": 5475,
+                "armor_point_restore_rate": 10.4,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 130,
+                "max_shield_points": 9910,
+                "shield_point_restore_rate": 15,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 66,
+                    "restore_percentage": 0.36
+                },
+                "experience_given_on_death": 600
+            },
+            {
+                "max_hull_points": 11705,
+                "hull_point_restore_rate": 6.5,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.7,
+                "max_armor_points": 5855,
+                "armor_point_restore_rate": 11.6,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 135,
+                "max_shield_points": 10740,
+                "shield_point_restore_rate": 17.5,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 64,
+                    "restore_percentage": 0.38
+                },
+                "experience_given_on_death": 760
+            },
+            {
+                "max_hull_points": 12460,
+                "hull_point_restore_rate": 7,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.75,
+                "max_armor_points": 6230,
+                "armor_point_restore_rate": 12.8,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 140,
+                "max_shield_points": 11565,
+                "shield_point_restore_rate": 20,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 62,
+                    "restore_percentage": 0.4
+                },
+                "experience_given_on_death": 960
+            },
+            {
+                "max_hull_points": 13215,
+                "hull_point_restore_rate": 7.5,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.8,
+                "max_armor_points": 6610,
+                "armor_point_restore_rate": 14,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 145,
+                "max_shield_points": 12390,
+                "shield_point_restore_rate": 22.5,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 60,
+                    "restore_percentage": 0.42
+                },
+                "experience_given_on_death": 1200
+            },
+            {
+                "max_hull_points": 13970,
+                "hull_point_restore_rate": 8,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.85,
+                "max_armor_points": 6985,
+                "armor_point_restore_rate": 15.2,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 150,
+                "max_shield_points": 13215,
+                "shield_point_restore_rate": 25,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 58,
+                    "restore_percentage": 0.44
+                },
+                "experience_given_on_death": 1480
+            },
+            {
+                "max_hull_points": 14725,
+                "hull_point_restore_rate": 8.5,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.9,
+                "max_armor_points": 7365,
+                "armor_point_restore_rate": 16.4,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 155,
+                "max_shield_points": 14040,
+                "shield_point_restore_rate": 27.5,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 56,
+                    "restore_percentage": 0.46
+                },
+                "experience_given_on_death": 1800
+            },
+            {
+                "max_hull_points": 15480,
+                "hull_point_restore_rate": 9,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.95,
+                "max_armor_points": 7740,
+                "armor_point_restore_rate": 17.6,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 160,
+                "max_shield_points": 14870,
+                "shield_point_restore_rate": 30,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 53,
+                    "restore_percentage": 0.48
+                },
+                "experience_given_on_death": 2160
+            },
+            {
+                "max_hull_points": 16235,
+                "hull_point_restore_rate": 9.5,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 1,
+                "max_armor_points": 8120,
+                "armor_point_restore_rate": 18.8,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 1665,
+                "max_shield_points": 15695,
+                "shield_point_restore_rate": 32.5,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 50,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 2560
+            }
+        ]
+    },
+    "corruption": {
+        "max_corruption": 10000,
+        "corruption_decay_rate": 35,
+        "corruption_decay_delay_duration_after_gain": 60
+    },
+    "antimatter": {
+        "max_antimatter": 0,
+        "antimatter_restore_rate": 0
+    },
+    "levels": {
+        "type": "experience",
+        "levels": [
+            {
+                "experience_to_next_level": 500,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 450,
+                        "antimatter_restore_rate": 1.35,
+                        "max_squadron_capacity": 4
+                    },
+                    "scalar_values": {}
+                }
+            },
+            {
+                "experience_to_next_level": 1250,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 475,
+                        "antimatter_restore_rate": 1.45,
+                        "max_squadron_capacity": 4
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.05,
+                        "cooldown_duration": -0.01
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 2250,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 500,
+                        "antimatter_restore_rate": 1.55,
+                        "max_squadron_capacity": 5
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.1,
+                        "cooldown_duration": -0.02
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 3750,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 525,
+                        "antimatter_restore_rate": 1.65,
+                        "max_squadron_capacity": 5
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.15,
+                        "cooldown_duration": -0.03
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 5750,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 550,
+                        "antimatter_restore_rate": 1.75,
+                        "max_squadron_capacity": 6
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.2,
+                        "cooldown_duration": -0.04
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 8250,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 575,
+                        "antimatter_restore_rate": 1.85,
+                        "max_squadron_capacity": 6
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.25,
+                        "cooldown_duration": -0.05
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 11250,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 600,
+                        "antimatter_restore_rate": 1.85,
+                        "max_squadron_capacity": 7
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.3,
+                        "cooldown_duration": -0.06
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 15000,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 625,
+                        "antimatter_restore_rate": 1.95,
+                        "max_squadron_capacity": 7
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.35,
+                        "cooldown_duration": -0.07
+                    }
+                }
+            },
+            {
+                "experience_to_next_level": 19500,
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 650,
+                        "antimatter_restore_rate": 2.05,
+                        "max_squadron_capacity": 8
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.4,
+                        "cooldown_duration": -0.08
+                    }
+                }
+            },
+            {
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 675,
+                        "antimatter_restore_rate": 2.15,
+                        "max_squadron_capacity": 8
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.45,
+                        "cooldown_duration": -0.09
+                    }
+                }
+            }
+        ]
+    },
+    "build": {
+        "build_time": 300,
+        "price": {
+            "credits": 10000,
+            "metal": 3000,
+            "crystal": 2000
+        },
+        "prerequisites": [
+            [
+                "goauld_research_unlock_ship_titan_anubis"
+            ]
+        ],
+        "exotic_price": [
+            {
+                "exotic_type": "offense",
+                "count": 2
+            },
+            {
+                "exotic_type": "defense",
+                "count": 1
+            },
+            {
+                "exotic_type": "utility",
+                "count": 1
+            },
+            {
+                "exotic_type": "ultimate",
+                "count": 3
+            }
+        ],
+        "build_kind": "titan",
+        "supply_cost": 242,
+        "build_group_id": "titan"
+    },
+    "carrier": {
+        "base_max_squadron_capacity": 0,
+        "strikecraft_kinds": [
+            "interceptor"
+        ],
+        "launch_destination_formation": "titan_strikecraft",
+        "launch_destination_formation_offset": {
+            "rank": 3,
+            "group": 2
+        },
+        "hangar_data": [
+            {
+                "launch_basis": {
+                    "position": [
+                        0,
+                        -22.181442,
+                        0
+                    ],
+                    "rotation": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        -1,
+                        0
+                    ]
+                },
+                "land_basis": {
+                    "position": [
+                        0,
+                        -22.181442,
+                        0
+                    ],
+                    "rotation": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        -1,
+                        0
+                    ]
+                }
+            }
+        ]
+    },
+    "items": {
+        "levels": [
+            {
+                "max_ship_component_count": 8
+            }
+        ]
+    },
+    "item_builds": [
+        {
+            "weight": 8,
+            "build_group": [
+                "goauld_titan_anubis_unlock_plasma_medium",
+                "goauld_titan_hull_plating_0",
+                "goauld_titan_hull_plating_1",
+                "goauld_titan_shield_booster"
+            ]
+        },
+        {
+            "weight": 14,
+            "build_group": [
+                "goauld_titan_anubis_retributive_shield",
+                "goauld_titan_anubis_unlock_plasma_light",
+                "goauld_item_additional_armor"
+            ]
+        },
+        {
+            "weight": 8,
+            "build_group": [
+                "goauld_item_control_crystal_shield",
+                "goauld_item_control_crystal_weapon"
+            ]
+        },
+        {
+            "weight": 5,
+            "build_group": [
+                "goauld_item_control_crystal_generator",
+                "goauld_item_control_crystal_operations",
+                "goauld_item_emergency_shield_storage",
+                "goauld_item_control_crystal_engine",
+                "goauld_item_hangar_expansion_titan"
+            ]
+        },
+        {
+            "weight": 2,
+            "build_group": [
+                "goauld_item_control_crystal_hyperdrive",
+                "goauld_item_throne_room"
+            ]
+        }
+    ],
+    "target_filter_unit_type": "titan",
+    "tags": [
+        "titan",
+        "mem_hero1"
+    ],
+    "is_loot_collector": true,
+    "abilities": [
+        {
+            "abilities": [
+                "goauld_titan_anubis_activated_plasma",
+                "goauld_titan_anubis_reaping",
+                "goauld_titan_anubis_obliteration",
+                "goauld_titan_anubis_storm_of_vengeance"
+            ]
+        }
+    ],
+    "ship_roles": [
+        "attack_ship",
+        "bomb_planet"
+    ],
+    "skin_groups": [
+        {
+            "skins": [
+                "goauld_titan_anubis"
+            ]
+        }
+    ],
+    "action_effect_size": "large_unit",
+    "can_join_fleet": true,
+    "capture_points": 15
+}

@@ -1,0 +1,492 @@
+{
+    "version": 0,
+    "spatial": {
+        "radius": 340,
+        "box": {
+            "center": [
+                0,
+                0,
+                0
+            ],
+            "extents": [
+                294.46,
+                163.64,
+                330
+            ]
+        },
+        "collision_rank": 2
+    },
+    "physics": {
+        "can_move_linear": true,
+        "max_linear_speed": 980,
+        "time_to_max_linear_speed": 5,
+        "arrival_tolerance_spatial_radius_scalar": 0.25,
+        "death_linear_speed_range": [
+            0.75,
+            1.25
+        ],
+        "can_move_angular": true,
+        "max_angular_speed": 56,
+        "time_to_max_angular_speed": 8,
+        "max_bank_angle": 35,
+        "death_angular_speed_range": [
+            3,
+            6
+        ],
+        "linear_acceleration_angle": 90,
+        "can_strafe_linear": true,
+        "strafe_max_linear_speed": 250,
+        "time_to_strafe_max_linear_speed": 12.5,
+        "strafe_max_linear_distance_spatial_radius_scalar": 8,
+        "strafe_start_angle": 0,
+        "strafe_stop_angle": 180,
+        "strafe_speed_start_angle": 10,
+        "strafe_max_start_turning_angle": 170
+    },
+    "hyperspace": {
+        "speed": 260000,
+        "speed_between_stars": 1150000,
+        "charge_time": 5.8,
+        "charge_time_variance": 1,
+        "min_charge_angle": 10,
+        "max_charge_angle": 45
+    },
+    "move": {
+        "follow_distance": 748
+    },
+    "attack": {
+        "attack_pattern": {
+            "type": "stop_and_fire"
+        }
+    },
+    "ai": {
+        "attack_target_type_groups": [
+            "capital_supercapital_heavy",
+            "defense"
+        ],
+        "attack_target_type_groups_to_ignore": [
+            "torpedo_strikecraft_corvette"
+        ],
+        "attack_target_type_groups_matching_weapon": "asurans_gate_satellite_beam",
+        "auto_follow_target_priority": 5,
+        "pursuit": {
+            "min_distance_to_target": 6000
+        }
+    },
+    "ai_attack_target": {
+        "attack_priority": 50,
+        "is_always_a_threat": true,
+        "attack_target_type": "heavy"
+    },
+    "player_ai": {
+        "attack_ship_weight_scalar": 1.12,
+        "max_empire_owned_count_percentage": 0.15,
+        "max_count_to_fleet_supply_ratio": 250
+    },
+    "user_interface": {
+        "pip_type": "cruiser",
+        "can_ever_be_selected": true,
+        "selection_priority": 365,
+        "has_sub_selection_grouping": true,
+        "selection_group_unit_type": "combat_ship",
+        "can_move": true,
+        "can_rotate": true,
+        "can_attack": true,
+        "can_show_distance_to_plane_line": true
+    },
+    "weapons": {
+        "weapons": [
+            {
+                "weapon": "asurans_replicator_block_cannon",
+                "mesh_point": "center",
+                "weapon_position": [
+                    -129.56,
+                    22.91,
+                    214.5
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -129.56,
+                        22.91,
+                        214.5
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -75,
+                    "max_angle": 75
+                }
+            },
+            {
+                "weapon": "asurans_replicator_pulse",
+                "mesh_point": "center",
+                "weapon_position": [
+                    129.56,
+                    22.91,
+                    214.5
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        129.56,
+                        22.91,
+                        214.5
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -75,
+                    "max_angle": 75
+                }
+            },
+            {
+                "weapon": "asurans_replicator_pulse",
+                "mesh_point": "center",
+                "weapon_position": [
+                    -129.56,
+                    22.91,
+                    141.9
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -129.56,
+                        22.91,
+                        141.9
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -75,
+                    "max_angle": 75
+                }
+            },
+            {
+                "weapon": "asurans_replicator_pulse",
+                "mesh_point": "center",
+                "weapon_position": [
+                    129.56,
+                    22.91,
+                    141.9
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        129.56,
+                        22.91,
+                        141.9
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -75,
+                    "max_angle": 75
+                }
+            },
+            {
+                "weapon": "asurans_pulse_pd",
+                "mesh_point": "center",
+                "weapon_position": [
+                    -129.56,
+                    22.91,
+                    69.3
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -129.56,
+                        22.91,
+                        69.3
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -75,
+                    "max_angle": 75
+                }
+            },
+            {
+                "weapon": "asurans_pulse_pd",
+                "mesh_point": "center",
+                "weapon_position": [
+                    129.56,
+                    22.91,
+                    69.3
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        129.56,
+                        22.91,
+                        69.3
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -75,
+                    "max_angle": 75
+                }
+            },
+            {
+                "weapon": "ancients_aurora_planet_bombing",
+                "mesh_point": "center",
+                "weapon_position": [
+                    -129.56,
+                    22.91,
+                    -3.3
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -129.56,
+                        22.91,
+                        -3.3
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -75,
+                    "max_angle": 75
+                }
+            },
+            {
+                "weapon": "asurans_replicator_block_cannon",
+                "mesh_point": "center",
+                "weapon_position": [
+                    -129.56,
+                    22.91,
+                    214.5
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        -129.56,
+                        22.91,
+                        214.5
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -75,
+                    "max_angle": 75
+                }
+            }
+        ],
+        "max_range_weapon_index": 0
+    },
+    "formation": {
+        "leader_priority": 1,
+        "offsets_per_formation_type": {
+            "ships_and_structures": {
+                "rank": 1,
+                "group": 0
+            }
+        }
+    },
+    "spawn_debris": {
+        "spawn_debris_time": 3,
+        "generic_group_name": "trader",
+        "generic_counts": {
+            "small_debris": [
+                7,
+                8
+            ],
+            "large_debris": [
+                1,
+                2
+            ]
+        }
+    },
+    "health": {
+        "durability": 460,
+        "levels": [
+            {
+                "max_hull_points": 5260,
+                "hull_point_restore_rate": 14,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 40,
+                "max_armor_points": 3495,
+                "armor_point_restore_rate": 10,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 40,
+                "armor_strength": 75,
+                "max_shield_points": 6415,
+                "shield_point_restore_rate": 38,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 25,
+                "shield_burst_restore": {
+                    "cooldown_duration": 55,
+                    "restore_percentage": 0.25
+                },
+                "experience_given_on_death": 340
+            }
+        ],
+        "release_time_after_death": 60
+    },
+    "corruption": {
+        "max_corruption": 1500,
+        "corruption_decay_rate": 25,
+        "corruption_decay_delay_duration_after_gain": 60,
+        "corruption_thresholds": [
+            0.1,
+            0.5,
+            0.9
+        ],
+        "positive_corruption_buffs": [
+            "ancients_corruption_ship_penalty_mild",
+            "ancients_corruption_ship_penalty_moderate",
+            "ancients_corruption_ship_penalty_extreme"
+        ]
+    },
+    "antimatter": {
+        "max_antimatter": 260,
+        "antimatter_restore_rate": 2
+    },
+    "build": {
+        "build_time": 78,
+        "price": {
+            "credits": 2655,
+            "metal": 900,
+            "crystal": 655
+        },
+        "supply_cost": 66,
+        "build_group_id": "mem_superheavy_cruiser",
+        "build_kind": "cruiser",
+        "exotic_price": [
+            {
+                "exotic_type": "utility",
+                "count": 1
+            },
+            {
+                "exotic_type": "offense",
+                "count": 1
+            }
+        ],
+        "prerequisites": [
+            [
+                "asurans_research_unlock_replicator_battlecruiser"
+            ]
+        ]
+    },
+    "target_filter_unit_type": "cruiser",
+    "tags": [
+        "cruiser",
+        "mem_superheavy_cruiser",
+        "sgr891_asuran_3"
+    ],
+    "abilities": [
+        {
+            "abilities": [
+                "asurans_ability_block_reconstruct",
+                "asurans_ability_energy_absorb",
+                "asurans_ability_nanite_corrode"
+            ]
+        }
+    ],
+    "ship_roles": [
+        "attack_ship"
+    ],
+    "skin_groups": [
+        {
+            "skins": [
+                "asurans_replicator_beliskner"
+            ]
+        }
+    ],
+    "action_effect_size": "medium_unit",
+    "can_join_fleet": true
+}

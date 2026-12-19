@@ -1,0 +1,43 @@
+{
+    "version": 0,
+    "item_type": "ship_component",
+    "hud_icon": "asurans_replicator_spider_hud_icon",
+    "tooltip_icon": "asurans_replicator_spider_hud_icon",
+    "tooltip_picture": "asurans_replicator_spider_tooltip_picture",
+    "name": "asurans_item_spider_hangar_bays_name",
+    "description": "asurans_item_spider_hangar_bays_description",
+    "build_time": 34,
+    "price": {
+        "credits": 760,
+        "metal": 260,
+        "crystal": 160
+    },
+    "max_count_on_unit": 1,
+    "build_group_id": "offense",
+    "required_unit_tags": [
+        "capital_ship",
+        "mem_supercapital",
+        "titan"
+    ],
+    "build_prerequisites": [
+        [
+            "asurans_research_spider_swarms_0"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_squadron_capacity",
+            "value_behavior": "additive",
+            "values": [
+                2
+            ]
+        },
+        {
+            "modifier_type": "strikecraft_build_time",
+            "value_behavior": "scalar",
+            "values": [
+                -0.25
+            ]
+        }
+    ]
+}

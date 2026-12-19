@@ -1,0 +1,115 @@
+{
+    "version": 0,
+    "action_data_source": "asgard_ability_capital_shield_regeneration",
+    "level_source": "internal_level",
+    "min_required_unit_levels": [
+        0,
+        2,
+        4,
+        6,
+        8
+    ],
+    "active_actions": {
+        "cooldown_time": "cooldown_time_value",
+        "antimatter_cost": "antimatter_cost_value",
+        "actions": {
+            "actions": [
+                {
+                    "action_type": "use_unit_operators_on_single_unit",
+                    "destination_unit": {
+                        "unit_type": "current_spawner"
+                    },
+                    "operators": [
+                        {
+                            "operator_type": "apply_buff",
+                            "buff": "asgard_ability_capital_shield_regeneration"
+                        }
+                    ]
+                }
+            ]
+        },
+        "auto_cast": {
+            "enabled_by_default_behavior": "always",
+            "caster_constraint": {
+                "constraint_type": "composite_or",
+                "constraints": [
+                    {
+                        "constraint_type": "composite_and",
+                        "constraints": [
+                            {
+                                "constraint_type": "unit_passes_unit_constraint",
+                                "unit": {
+                                    "unit_type": "current_spawner"
+                                },
+                                "unit_constraint": {
+                                    "constraint_type": "composite_and",
+                                    "constraints": [
+                                        {
+                                            "constraint_type": "weapon_has_target"
+                                        },
+                                        {
+                                            "constraint_type": "has_missing_shields",
+                                            "percentage_missing_threshold": 0.9
+                                        }
+                                    ]
+                                }
+                            },
+                            {
+                                "constraint_type": "value_comparison",
+                                "value_a": "mem_uniforms_current_spawner_current_antimatter",
+                                "comparison_type": "greater_than_equal_to",
+                                "value_b": "combat_cast_minimum_antimatter_value"
+                            }
+                        ]
+                    },
+                    {
+                        "constraint_type": "unit_passes_unit_constraint",
+                        "unit": {
+                            "unit_type": "current_spawner"
+                        },
+                        "unit_constraint": {
+                            "constraint_type": "composite_and",
+                            "constraints": [
+                                {
+                                    "constraint_type": "composite_not",
+                                    "constraint": {
+                                        "constraint_type": "weapon_has_target"
+                                    }
+                                },
+                                {
+                                    "constraint_type": "has_missing_shields",
+                                    "percentage_missing_threshold": 0.2
+                                }
+                            ]
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "gui": {
+        "hud_icon": "advent_colony_capital_ship_shield_regeneration_ability_hud_icon",
+        "tooltip_picture": "advent_colony_capital_ship_shield_regeneration_ability_tooltip_picture",
+        "name": "tauri_ability_prometheus_shields_name",
+        "description": "tauri_ability_prometheus_shields_description",
+        "tooltip_line_groups": [
+            {
+                "lines": [
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.shield_restore",
+                        "value_id": "shield_regeneration_restore_rate",
+                        "value_color": "positive",
+                        "value_suffix": "per_second"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.duration",
+                        "value_id": "shield_regeneration_execution_count_value",
+                        "value_suffix": "seconds"
+                    }
+                ]
+            }
+        ]
+    }
+}

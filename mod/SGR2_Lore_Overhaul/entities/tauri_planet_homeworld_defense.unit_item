@@ -1,0 +1,69 @@
+{
+    "version": 0,
+    "item_type": "planet_component",
+    "hud_icon": "tauri_orbital_defense_railgun_hud_icon",
+    "tooltip_icon": "tauri_orbital_defense_railgun_hud_icon",
+    "tooltip_picture": "tauri_starbase_hades_tooltip_picture",
+    "name": "tauri_planet_homeworld_defense_name",
+    "description": "tauri_planet_homeworld_defense_description",
+    "build_time": 64,
+    "price": {
+        "credits": 1200,
+        "metal": 300,
+        "crystal": 360
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "defense",
+            "count": 1
+        }
+    ],
+    "max_count_on_unit": 1,
+    "build_group_id": "defense",
+    "planet_type_groups": [
+        {
+            "planet_types": [
+                "asteroid",
+                "ice_asteroid",
+                "hive_asteroid",
+                "barren",
+                "city",
+                "crystalline",
+                "desert",
+                "ferrous",
+                "gas_giant",
+                "ice",
+                "irradiated",
+                "magnetic",
+                "moon",
+                "ice_moon",
+                "volcanic_moon",
+                "oceanic",
+                "swamp",
+                "terran",
+                "volcanic"
+            ],
+            "build_prerequisites": [
+                [
+                    "tauri_research_homeworld_security"
+                ]
+            ]
+        }
+    ],
+    "planet_modifiers": [
+        {
+            "modifier_type": "max_military_structure_slots",
+            "value_behavior": "additive",
+            "values": [
+                4
+            ]
+        },
+        {
+            "modifier_type": "bombing_population_damage_taken",
+            "value_behavior": "scalar",
+            "values": [
+                -0.4
+            ]
+        }
+    ]
+}

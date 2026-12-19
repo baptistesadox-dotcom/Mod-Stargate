@@ -1,0 +1,448 @@
+{
+    "version": 0,
+    "spatial": {
+        "radius": 303.027405,
+        "box": {
+            "center": [
+                0,
+                25.452538,
+                3.093918
+            ],
+            "extents": [
+                298.939758,
+                167.673157,
+                297.870483
+            ]
+        },
+        "collision_rank": 1
+    },
+    "physics": {
+        "can_move_linear": true,
+        "max_linear_speed": 650,
+        "time_to_max_linear_speed": 8,
+        "arrival_tolerance_spatial_radius_scalar": 0.25,
+        "death_linear_speed_range": [
+            0.75,
+            1.25
+        ],
+        "can_move_angular": true,
+        "max_angular_speed": 24,
+        "time_to_max_angular_speed": 10,
+        "max_bank_angle": 35,
+        "death_angular_speed_range": [
+            3,
+            6
+        ],
+        "linear_acceleration_angle": 90,
+        "can_strafe_linear": true,
+        "strafe_max_linear_speed": 218.75,
+        "time_to_strafe_max_linear_speed": 12.5,
+        "strafe_max_linear_distance_spatial_radius_scalar": 8,
+        "strafe_start_angle": 0,
+        "strafe_stop_angle": 180,
+        "strafe_speed_start_angle": 10,
+        "strafe_max_start_turning_angle": 170
+    },
+    "hyperspace": {
+        "speed": 170000,
+        "speed_between_stars": 560000,
+        "charge_time": 9,
+        "charge_time_variance": 1,
+        "min_charge_angle": 10,
+        "max_charge_angle": 45
+    },
+    "move": {
+        "follow_distance": 574.257202
+    },
+    "attack": {
+        "attack_pattern": {
+            "type": "stop_and_fire"
+        }
+    },
+    "ai": {
+        "attack_target_type_groups": [
+            "light_flak",
+            "corvette"
+        ],
+        "attack_target_type_groups_to_ignore": [
+            "torpedo_strikecraft"
+        ],
+        "attack_target_type_groups_matching_weapon": "goauld_cruiser_colony_plasma_light",
+        "pursuit": {
+            "min_target_speed": 100,
+            "min_distance_to_target": 4000
+        },
+        "attack_target_type_range_scalar": 2
+    },
+    "ai_attack_target": {
+        "attack_priority": 49,
+        "is_always_a_threat": false,
+        "attack_target_type": "support"
+    },
+    "player_ai": {
+        "max_empire_owned_count_percentage": 0.05,
+        "max_count_to_fleet_supply_ratio": 100,
+        "attack_ship_weight_scalar": 0.75
+    },
+    "user_interface": {
+        "pip_type": "cruiser",
+        "can_ever_be_selected": true,
+        "selection_priority": 300,
+        "selection_group_unit_type": "colony_ship",
+        "can_move": true,
+        "can_rotate": true,
+        "can_attack": true,
+        "can_show_distance_to_plane_line": true
+    },
+    "weapons": {
+        "weapons": [
+            {
+                "weapon": "goauld_cruiser_colony_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_00",
+                "weapon_position": [
+                    -28.243176,
+                    14.5508,
+                    245.391006
+                ],
+                "forward": [
+                    0,
+                    -0.258819,
+                    0.965926
+                ],
+                "up": [
+                    0,
+                    0.965926,
+                    0.258819
+                ],
+                "yaw_arc": {
+                    "min_angle": -150,
+                    "max_angle": 85
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 0
+                }
+            },
+            {
+                "weapon": "goauld_cruiser_colony_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_01",
+                "weapon_position": [
+                    28.243153,
+                    14.550843,
+                    245.391006
+                ],
+                "forward": [
+                    0,
+                    -0.258819,
+                    0.965926
+                ],
+                "up": [
+                    0,
+                    0.965926,
+                    0.258819
+                ],
+                "yaw_arc": {
+                    "min_angle": -85,
+                    "max_angle": 150
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 0
+                }
+            },
+            {
+                "weapon": "goauld_cruiser_colony_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_02",
+                "weapon_position": [
+                    0.000004,
+                    -66.613403,
+                    265.36499
+                ],
+                "forward": [
+                    0,
+                    0.258819,
+                    0.965926
+                ],
+                "up": [
+                    0,
+                    -0.965926,
+                    0.258819
+                ],
+                "yaw_arc": {
+                    "min_angle": -150,
+                    "max_angle": 150
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 0
+                }
+            },
+            {
+                "weapon": "goauld_cruiser_colony_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_03",
+                "weapon_position": [
+                    -198.39325,
+                    14.550799,
+                    -147.154892
+                ],
+                "forward": [
+                    -0.836516,
+                    -0.258819,
+                    -0.482963
+                ],
+                "up": [
+                    -0.224144,
+                    0.965926,
+                    -0.12941
+                ],
+                "yaw_arc": {
+                    "min_angle": -150,
+                    "max_angle": 85
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 0
+                }
+            },
+            {
+                "weapon": "goauld_cruiser_colony_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_04",
+                "weapon_position": [
+                    -226.636429,
+                    14.550842,
+                    -98.236252
+                ],
+                "forward": [
+                    -0.836516,
+                    -0.258819,
+                    -0.482963
+                ],
+                "up": [
+                    -0.224144,
+                    0.965926,
+                    -0.12941
+                ],
+                "yaw_arc": {
+                    "min_angle": -85,
+                    "max_angle": 150
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 0
+                }
+            },
+            {
+                "weapon": "goauld_cruiser_colony_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_05",
+                "weapon_position": [
+                    -229.81282,
+                    -66.613396,
+                    -132.682556
+                ],
+                "forward": [
+                    -0.836516,
+                    0.258819,
+                    -0.482963
+                ],
+                "up": [
+                    -0.224144,
+                    -0.965926,
+                    -0.12941
+                ],
+                "yaw_arc": {
+                    "min_angle": -150,
+                    "max_angle": 150
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 0
+                }
+            },
+            {
+                "weapon": "goauld_cruiser_colony_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_06",
+                "weapon_position": [
+                    226.636444,
+                    14.550799,
+                    -98.236252
+                ],
+                "forward": [
+                    0.836516,
+                    -0.258819,
+                    -0.482963
+                ],
+                "up": [
+                    0.224144,
+                    0.965926,
+                    -0.12941
+                ],
+                "yaw_arc": {
+                    "min_angle": -150,
+                    "max_angle": 85
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 0
+                }
+            },
+            {
+                "weapon": "goauld_cruiser_colony_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_07",
+                "weapon_position": [
+                    198.393265,
+                    14.550842,
+                    -147.154861
+                ],
+                "forward": [
+                    0.836516,
+                    -0.258819,
+                    -0.482963
+                ],
+                "up": [
+                    0.224144,
+                    0.965926,
+                    -0.12941
+                ],
+                "yaw_arc": {
+                    "min_angle": -85,
+                    "max_angle": 150
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 0
+                }
+            },
+            {
+                "weapon": "goauld_cruiser_colony_plasma_light",
+                "mesh_point": "child.goauld_turret_plasma_light_mount_08",
+                "weapon_position": [
+                    229.81282,
+                    -66.613396,
+                    -132.682556
+                ],
+                "forward": [
+                    0.836516,
+                    0.258819,
+                    -0.482963
+                ],
+                "up": [
+                    0.224144,
+                    -0.965926,
+                    -0.129409
+                ],
+                "yaw_arc": {
+                    "min_angle": -150,
+                    "max_angle": 150
+                },
+                "pitch_arc": {
+                    "min_angle": -90,
+                    "max_angle": 0
+                }
+            }
+        ],
+        "max_range_weapon_index": 0
+    },
+    "formation": {
+        "leader_priority": 0,
+        "offsets_per_formation_type": {
+            "ships_and_structures": {
+                "rank": 3,
+                "group": 0
+            }
+        }
+    },
+    "spawn_debris": {
+        "spawn_debris_time": 1,
+        "generic_group_name": "vasari",
+        "generic_counts": {
+            "small_debris": [
+                7,
+                8
+            ],
+            "large_debris": [
+                1,
+                2
+            ]
+        }
+    },
+    "health": {
+        "release_time_after_death": 60,
+        "can_collide_duration_after_death": 0.8,
+        "durability": 200,
+        "can_ever_be_resurrected": true,
+        "levels": [
+            {
+                "max_hull_points": 1800,
+                "hull_point_restore_rate": 2,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "max_armor_points": 600,
+                "armor_point_restore_rate": 3,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 60,
+                "max_shield_points": 1200,
+                "shield_point_restore_rate": 4,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 40,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 15
+            }
+        ]
+    },
+    "corruption": {
+        "max_corruption": 1000,
+        "corruption_decay_rate": 10,
+        "corruption_decay_delay_duration_after_gain": 60,
+        "corruption_thresholds": [
+            0.1,
+            0.5,
+            0.9
+        ],
+        "negative_corruption_buffs": [
+            "goauld_corruption_ship_penalty_mild",
+            "goauld_corruption_ship_penalty_moderate",
+            "goauld_corruption_ship_penalty_extreme"
+        ]
+    },
+    "antimatter": {
+        "max_antimatter": 225,
+        "antimatter_restore_rate": 0.5
+    },
+    "build": {
+        "build_time": 40,
+        "price": {
+            "credits": 900,
+            "metal": 150,
+            "crystal": 50
+        },
+        "build_kind": "cruiser",
+        "supply_cost": 18,
+        "build_group_id": "cruiser"
+    },
+    "target_filter_unit_type": "cruiser",
+    "tags": [
+        "cruiser"
+    ],
+    "abilities": [
+        {
+            "abilities": [
+                "goauld_cruiser_colony_colonize"
+            ]
+        }
+    ],
+    "ship_roles": [
+        "colonize",
+        "attack_ship"
+    ],
+    "colonize_ability": "goauld_cruiser_colony_colonize",
+    "skin_groups": [
+        {
+            "skins": [
+                "goauld_cruiser_colony"
+            ]
+        }
+    ],
+    "action_effect_size": "large_unit",
+    "can_join_fleet": true
+}

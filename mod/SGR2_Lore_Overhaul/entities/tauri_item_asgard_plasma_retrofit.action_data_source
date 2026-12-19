@@ -1,0 +1,154 @@
+{
+  "version": 0,
+  "target_filters": [
+    {
+      "target_filter_id": "beam_auto_cast_high_priority_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "starbase",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_always_a_threat"
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "beam_auto_cast_low_priority_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "cruiser",
+          "frigate",
+          "structure"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_always_a_threat"
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "beam_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "cruiser",
+          "frigate",
+          "starbase",
+          "structure",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "antimatter_cost_value",
+      "action_value": {
+        "values": [
+          40
+        ]
+      }
+    },
+    {
+      "action_value_id": "cooldown_time_value",
+      "action_value": {
+        "values": [
+          16
+        ]
+      }
+    },
+    {
+      "action_value_id": "beam_charge_value",
+      "action_value": {
+        "values": [
+          1.5
+        ]
+      }
+    },
+    {
+      "action_value_id": "beam_execution_count_value",
+      "action_value": {
+        "values": [
+          4
+        ]
+      }
+    },
+    {
+      "action_value_id": "beam_damage_rate_value",
+      "action_value": {
+        "values": [
+          155
+        ]
+      }
+    },
+    {
+      "action_value_id": "beam_penetration_value",
+      "action_value": {
+        "values": [
+          1100
+        ]
+      }
+    },
+    {
+      "action_value_id": "beam_range_value",
+      "action_value": {
+        "values": [
+          8500
+        ]
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "tauri_plasma_beam_muzzle",
+      "alias_binding": {
+        "particle_effect": "tauri_plasma_beam_muzzle"
+      }
+    },
+    {
+      "alias_name": "tauri_plasma_beam",
+      "alias_binding": {
+        "beam": "sgr86_retrofit",
+        "sounds": [
+          "weapon_asgard_beam_travel"
+        ]
+      }
+    },
+    {
+      "alias_name": "tauri_plasma_beam_hit_hull",
+      "alias_binding": {
+        "particle_effect": "tauri_plasma_beam_impact",
+        "sounds": [
+          "weapon_impact_energy_heavy_hithull",
+          "weapon_impact_energy_heavy_hithull_01"
+        ]
+      }
+    },
+    {
+      "alias_name": "tauri_plasma_beam_hit_shield",
+      "alias_binding": {
+        "particle_effect": "tauri_plasma_beam_impact",
+        "sounds": [
+          "weapon_impact_generic_heavy_hitshields",
+          "weapon_impact_generic_heavy_hitshields_01"
+        ]
+      }
+    }
+  ]
+}

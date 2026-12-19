@@ -1,0 +1,61 @@
+{
+    "version": 0,
+    "make_dead_when_no_child_buffs_exist": true,
+    "make_dead_when_no_child_buffs_exist_delay_time": "beam_charge_value",
+    "stacking_limit": {
+        "stacking_limit": "fixed_one",
+        "stacking_limit_met_behavior": "restart_existing_buff"
+    },
+    "stacking_ownership_type": "for_all_players",
+    "restart_other_stacked_buffs_when_started": true,
+    "time_actions": [
+        {
+            "execution_interval_count_value": "fixed_one",
+            "action_group": {
+                "actions": [
+                    {
+                        "action_type": "use_unit_operators_on_single_unit",
+                        "destination_unit": {
+                            "unit_type": "target"
+                        },
+                        "operators": [
+                            {
+                                "operator_type": "play_weapon_effects",
+                                "effect_alias_binding": "action_data_source",
+                                "mesh_point": "center",
+                                "effects": {
+                                    "muzzle_effect": "asgard_beam_muzzle",
+                                    "beam_effect": "asgard_beam",
+                                    "hit_hull_effect": "asgard_beam_hit_hull",
+                                    "hit_shield_effect": "asgard_beam_hit_shield"
+                                },
+                                "charge_duration": "beam_charge_value",
+                                "beam_duration": "beam_execution_count_value"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "first_action_delay_time_value": "beam_charge_value",
+            "execution_interval_count_value": "fixed_one",
+            "action_group": {
+                "actions": [
+                    {
+                        "action_type": "use_unit_operators_on_single_unit",
+                        "destination_unit": {
+                            "unit_type": "target"
+                        },
+                        "operators": [
+                            {
+                                "operator_type": "apply_buff",
+                                "buff": "asgard_item_plasma_beam_retrofit_on_target"
+                            }
+                        ]
+                    }
+                ]
+            }
+        }
+    ]
+}

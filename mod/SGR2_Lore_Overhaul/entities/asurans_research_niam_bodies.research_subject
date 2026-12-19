@@ -1,0 +1,37 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 3,
+    "field": "civilian_industry",
+    "field_coord": [
+        7,
+        1
+    ],
+    "research_time": 350,
+    "price": {
+        "credits": 1800,
+        "metal": 520,
+        "crystal": 380
+    },
+    "unit_factory_modifiers": [
+        {
+            "modifier_type": "build_time",
+            "value_behavior": "scalar",
+            "value": -0.06,
+            "build_kinds": [
+                "frigate"
+            ]
+        }
+    ],
+    "prerequisites": [
+        [
+            "asurans_research_nanite_templates",
+            "asurans_research_niam_treaty"
+        ]
+    ],
+    "name": "asurans_research_niam_bodies_name",
+    "name_uppercase": "asurans_research_niam_bodies_name_uppercase",
+    "description": "asurans_research_niam_bodies_description",
+    "hud_icon": "trader_starbase_unit_factory_unit_item_hud_icon",
+    "tooltip_picture": "trader_starbase_unit_factory_unit_item_tooltip_picture"
+}

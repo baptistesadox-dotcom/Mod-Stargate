@@ -1,0 +1,159 @@
+{
+    "version": 0,
+    "spatial": {
+        "radius": 1596.258179,
+        "box": {
+            "center": [
+                0,
+                202.297668,
+                393.855011
+            ],
+            "extents": [
+                580.948425,
+                379.597656,
+                1174.687744
+            ]
+        },
+        "can_be_displaced_on_collision": false
+    },
+    "physics": {},
+    "ai": {
+        "attack_target_type_groups_to_ignore": [
+            "torpedo_strikecraft"
+        ]
+    },
+    "ai_attack_target": {
+        "attack_priority": 25,
+        "is_always_a_threat": false,
+        "attack_target_type": "civilian"
+    },
+    "user_interface": {
+        "can_be_controlled_by_selected_planet": true,
+        "pip_type": "frigate",
+        "can_ever_be_selected": true,
+        "selection_priority": 100,
+        "has_sub_selection_grouping": true,
+        "selection_group_unit_type": "factory_structure"
+    },
+    "structure": {
+        "slot_type": "civilian",
+        "slots_required": 1,
+        "roles": [
+            "unit_factory"
+        ],
+        "build_group_id": "civilian"
+    },
+    "formation": {
+        "leader_priority": 3,
+        "offsets_per_formation_type": {
+            "ships_and_structures": {
+                "rank": 4,
+                "group": 5
+            }
+        }
+    },
+    "spawn_debris": {
+        "spawn_debris_time": 1,
+        "generic_group_name": "trader",
+        "generic_counts": {
+            "small_debris": [
+                14,
+                18
+            ],
+            "large_debris": [
+                3,
+                5
+            ]
+        }
+    },
+    "health": {
+        "release_time_after_death": 60,
+        "can_collide_duration_after_death": 3.8,
+        "durability": 600,
+        "levels": [
+            {
+                "max_hull_points": 1500,
+                "hull_point_restore_rate": 4,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "max_armor_points": 500,
+                "armor_point_restore_rate": 3.2,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 75,
+                "experience_given_on_death": 25
+            }
+        ]
+    },
+    "corruption": {
+        "max_corruption": 2000,
+        "corruption_decay_rate": 20,
+        "corruption_decay_delay_duration_after_gain": 60,
+        "corruption_thresholds": [
+            0.1,
+            0.5,
+            0.9
+        ]
+    },
+    "unit_factory": {
+        "build_kinds": [
+            "corvette",
+            "frigate",
+            "cruiser",
+            "mem_superheavy_cruiser",
+            "mem_utility"
+        ],
+        "default_rally_point_offset": [
+            0,
+            0,
+            3000
+        ],
+        "base_build_point": {
+            "position": [
+                -0.000054,
+                0,
+                718.20813
+            ],
+            "rotation": [
+                1,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                1
+            ]
+        }
+    },
+    "build": {
+        "build_time": 60,
+        "price": {
+            "credits": 385,
+            "metal": 75,
+            "crystal": 40
+        },
+        "build_kind": "structure",
+        "build_radius": 1310.493164
+    },
+    "ship_component_shop": {},
+    "target_filter_unit_type": "structure",
+    "tags": [
+        "structure"
+    ],
+    "virtual_supply_cost": 10,
+    "abilities": [
+        {
+            "abilities": [
+                "ancients_orbital_factory_frigate_retrofit"
+            ]
+        }
+    ],
+    "skin_groups": [
+        {
+            "skins": [
+                "ancients_orbital_factory_frigate"
+            ]
+        }
+    ],
+    "action_effect_size": "medium_unit"
+}

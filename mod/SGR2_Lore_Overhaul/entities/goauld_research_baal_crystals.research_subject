@@ -1,0 +1,60 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 3,
+    "field": "military_development",
+    "field_coord": [
+        7,
+        5
+    ],
+    "research_time": 280,
+    "price": {
+        "credits": 1900,
+        "metal": 300,
+        "crystal": 600
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "utility",
+            "count": 2
+        }
+    ],
+    "prerequisites": [
+        [
+            "goauld_research_unlock_ship_titan_baal",
+            "goauld_research_unlock_item_control_crystal_operations"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "ability_cooldown_duration",
+            "value_behavior": "scalar",
+            "value": -0.2
+        },
+        {
+            "modifier_type": "antimatter_restore_rate",
+            "value_behavior": "scalar",
+            "value": 0.25
+        },
+        {
+            "modifier_type": "max_linear_speed",
+            "value_behavior": "scalar",
+            "value": 0.18
+        },
+        {
+            "modifier_type": "max_angular_speed",
+            "value_behavior": "scalar",
+            "value": 0.2
+        },
+        {
+            "modifier_type": "strikecraft_build_time",
+            "value_behavior": "scalar",
+            "value": -0.25
+        }
+    ],
+    "name": "goauld_research_baal_crystals_name",
+    "name_uppercase": "goauld_research_baal_crystals_name_uppercase",
+    "description": "goauld_research_baal_crystals_description",
+    "hud_icon": "goauld_item_control_crystal_purple_hud_icon",
+    "tooltip_picture": "goauld_item_control_crystal_purple_tooltip_picture"
+}

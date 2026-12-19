@@ -1,0 +1,57 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 3,
+    "field": "military_energy",
+    "field_coord": [
+        7,
+        0
+    ],
+    "research_time": 355,
+    "price": {
+        "credits": 1660,
+        "metal": 320,
+        "crystal": 450
+    },
+    "prerequisites": [
+        [
+            "sgr89_ori_fleet_2",
+            "ori_research_unlock_mothership"
+        ]
+    ],
+    "name": "sgr89_ori_fleet_3_name",
+    "name_uppercase": "sgr89_ori_fleet_3_uppercase",
+    "description": "sgr89_ori_fleet_3_description",
+    "hud_icon": "ori_mothership_hud_icon",
+    "tooltip_picture": "ori_mothership_tooltip_picture",
+    "buff_providers": [
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "capital_ship"
+                ],
+                "ownerships": [
+                    "self"
+                ],
+                "constraints": [
+                    {
+                        "constraint_type": "composite_or",
+                        "constraints": [
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "ori_mothership"
+                            },
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "ori_capital_deliverance"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "action_data_source": "sgr89_ori_fleet_3_effect",
+            "buff": "sgr89_ori_fleet_3_effect"
+        }
+    ]
+}

@@ -1,0 +1,284 @@
+{
+    "version": 2,
+    "nodes": [
+        {
+            "id": 1,
+            "name": "Root",
+            "x": [
+                0,
+                0
+            ],
+            "y": [
+                0,
+                0
+            ],
+            "z": [
+                0,
+                0
+            ],
+            "yaw": [
+                0,
+                0
+            ],
+            "pitch": [
+                0,
+                0
+            ],
+            "roll": [
+                0,
+                0
+            ]
+        }
+    ],
+    "emitters": [
+        {
+            "id": 2,
+            "name": "Flash",
+            "type": "point",
+            "emit_max_particle_count": [
+                2,
+                3
+            ],
+            "emit_rate": {
+                "primary_emit_rate": [
+                    100,
+                    120
+                ]
+            },
+            "particle": {
+                "type": "billboard",
+                "render_layer": 1,
+                "max_duration": [
+                    0.7875000000000001,
+                    1.05
+                ],
+                "color": "ff38a8ff",
+                "fade_in_time": [
+                    0,
+                    0
+                ],
+                "fade_out_time": [
+                    0.95,
+                    1
+                ],
+                "billboard": {
+                    "render_with_additive_blending": true,
+                    "width": [
+                        204,
+                        300
+                    ],
+                    "rotation": [
+                        0,
+                        6.283185
+                    ],
+                    "texture_0": "radial_glow",
+                    "initial_erosion_noise_offset_u": [
+                        0,
+                        0
+                    ],
+                    "initial_erosion_noise_offset_v": [
+                        0,
+                        0
+                    ],
+                    "uber_constants": {
+                        "basic_constants": {
+                            "emissive_factor": 2.2,
+                            "depth_fade_opacity": 0.25
+                        }
+                    }
+                },
+                "mesh": {},
+                "light": {
+                    "type": "point_finite",
+                    "color": "ff55ccff",
+                    "intensity": 420,
+                    "surface_radius": 1
+                }
+            },
+            "forward_velocity": [
+                0,
+                0
+            ],
+            "angle_variance": [
+                0,
+                3.141593
+            ]
+        },
+        {
+            "id": 3,
+            "name": "HotCore",
+            "type": "point",
+            "emit_max_particle_count": [
+                2,
+                2
+            ],
+            "emit_rate": {
+                "primary_emit_rate": [
+                    100,
+                    100
+                ]
+            },
+            "particle": {
+                "type": "billboard",
+                "render_layer": 1,
+                "max_duration": [
+                    0.47250000000000003,
+                    0.63
+                ],
+                "color": "ffe8f8ff",
+                "fade_in_time": [
+                    0,
+                    0
+                ],
+                "fade_out_time": [
+                    1,
+                    1
+                ],
+                "billboard": {
+                    "render_with_additive_blending": true,
+                    "width": [
+                        96,
+                        156
+                    ],
+                    "rotation": [
+                        0,
+                        6.283185
+                    ],
+                    "texture_0": "cricle_cloud_01",
+                    "initial_erosion_noise_offset_u": [
+                        0,
+                        0
+                    ],
+                    "initial_erosion_noise_offset_v": [
+                        0,
+                        0
+                    ],
+                    "uber_constants": {
+                        "basic_constants": {
+                            "emissive_factor": 3,
+                            "depth_fade_opacity": 0.5
+                        }
+                    }
+                },
+                "mesh": {}
+            },
+            "forward_velocity": [
+                0,
+                0
+            ],
+            "angle_variance": [
+                0,
+                3.141593
+            ]
+        },
+        {
+            "id": 4,
+            "name": "Sparks",
+            "type": "point",
+            "emit_max_particle_count": [
+                18,
+                24
+            ],
+            "emit_rate": {
+                "primary_emit_rate": [
+                    240,
+                    300
+                ]
+            },
+            "particle": {
+                "type": "billboard",
+                "render_layer": 0,
+                "max_duration": [
+                    0.525,
+                    1.1550000000000002
+                ],
+                "color": "ff38a8ff",
+                "fade_in_time": [
+                    0,
+                    0
+                ],
+                "fade_out_time": [
+                    1,
+                    1
+                ],
+                "billboard": {
+                    "render_with_additive_blending": true,
+                    "facing_type": "face_camera_by_rotating_on_particle_direction",
+                    "width": [
+                        3.5,
+                        7.5
+                    ],
+                    "height": [
+                        12,
+                        26
+                    ],
+                    "texture_0": "heavy_autocannon_bolt",
+                    "initial_erosion_noise_offset_u": [
+                        0,
+                        0
+                    ],
+                    "initial_erosion_noise_offset_v": [
+                        0,
+                        0
+                    ],
+                    "uber_constants": {
+                        "basic_constants": {
+                            "emissive_factor": 2,
+                            "depth_fade_opacity": 1.5
+                        }
+                    }
+                },
+                "mesh": {}
+            },
+            "forward_velocity": [
+                90,
+                290
+            ],
+            "angle_variance": [
+                0,
+                3.141593
+            ]
+        }
+    ],
+    "modifiers": [
+        {
+            "id": 10,
+            "name": "Expand",
+            "type": "float_property",
+            "property_type": "width_and_height_scale",
+            "property_value": {
+                "type": "ease",
+                "range": [
+                    0,
+                    0
+                ],
+                "easing_function": "out_quad",
+                "easing_values": [
+                    0.35,
+                    1.45
+                ]
+            }
+        }
+    ],
+    "emitter_to_node_attachments": [
+        {
+            "attacher_id": 2,
+            "attachee_id": 1
+        },
+        {
+            "attacher_id": 3,
+            "attachee_id": 1
+        },
+        {
+            "attacher_id": 4,
+            "attachee_id": 1
+        }
+    ],
+    "modifier_to_emitter_attachments": [
+        {
+            "attacher_id": 10,
+            "attachee_id": 2
+        }
+    ],
+    "max_effect_radius_scalar": 2
+}

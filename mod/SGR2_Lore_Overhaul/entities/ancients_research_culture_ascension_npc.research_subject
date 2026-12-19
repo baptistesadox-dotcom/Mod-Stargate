@@ -1,0 +1,42 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 4,
+    "field": "civilian_policy",
+    "field_coord": [
+        8,
+        1
+    ],
+    "research_time": 855,
+    "price": {
+        "credits": 2200,
+        "metal": 400,
+        "crystal": 700
+    },
+    "prerequisites": [
+        [
+            "ancients_research_upgrade_influence_2",
+            "ancients_research_culture_ascension"
+        ]
+    ],
+    "empire_modifiers": [
+        {
+            "value_behavior": "additive",
+            "modifier_type": "max_influence_points",
+            "value": 3
+        },
+        {
+            "value_behavior": "scalar",
+            "modifier_type": "influence_points_recharge_rate",
+            "value": 0.5
+        }
+    ],
+    "windfall": {
+        "influence_points_given": 2
+    },
+    "name": "ancients_research_culture_ascension_npc_name",
+    "name_uppercase": "ancients_research_culture_ascension_npc_name_uppercase",
+    "description": "ancients_research_culture_ascension_npc_description",
+    "hud_icon": "sgr_sgf_ancients_research_culture_ascension_npc_hud_icon",
+    "tooltip_picture": "sgr_sgf_ancients_research_culture_ascension_npc_tooltip_picture"
+}

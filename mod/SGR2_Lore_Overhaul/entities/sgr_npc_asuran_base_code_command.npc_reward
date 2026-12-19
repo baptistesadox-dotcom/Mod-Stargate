@@ -1,0 +1,59 @@
+{
+  "version": 0,
+  "gui": {
+    "hud_icon": "ancients_aurora_hud_icon",
+    "name": "npc_reward.sgr_npc_asuran_base_code_command.name",
+    "description": "sgr85_offer_sgr_npc_asuran_base_code_command",
+    "gravity_well_fixture_target_filter_description": "npc_reward.gravity_well_target_filter_description.uniforms_npc_raid_targets"
+  },
+  "gravity_well_fixture_target_filter_id": "uniforms_npc_raid_targets",
+  "uses_range": false,
+  "type": "spawn_units",
+  "spawn_units": {
+    "player_ai_usage": "raid_enemy_planet",
+    "special_operation_unit_kind": "sgr_npc_asuran_attack_ships",
+    "spawn_units": {
+      "required_units": [
+        {
+          "unit": "sgr_npc_asuran_aurora",
+          "count": [
+            2,
+            2
+          ]
+        },
+        {
+          "unit": "sgr_npc_asuran_battlecruiser",
+          "count": [
+            1,
+            1
+          ]
+        }
+      ],
+      "random_units": [
+        {
+          "unit": "sgr_npc_asuran_aurora",
+          "weight": 0.45
+        },
+        {
+          "unit": "sgr_npc_asuran_battlecruiser",
+          "weight": 0.25
+        },
+        {
+          "unit": "sgr_npc_asuran_adamas",
+          "weight": 0.1
+        },
+        {
+          "unit": "ancients_cruiser_mirus",
+          "weight": 0.1
+        },
+        {
+          "unit": "ancients_cruiser_tantillus",
+          "weight": 0.1
+        }
+      ]
+    },
+    "supply": 1000,
+    "spawn_units_ownership_type": "npc_player",
+    "arrival_delay_duration": 60
+  }
+}

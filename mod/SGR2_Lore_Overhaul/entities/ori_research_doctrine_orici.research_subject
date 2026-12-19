@@ -1,0 +1,66 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 3,
+    "field": "military_mobilization",
+    "field_coord": [
+        7,
+        2
+    ],
+    "research_time": 505,
+    "price": {
+        "credits": 2400,
+        "metal": 480,
+        "crystal": 780
+    },
+    "exotic_price": [
+        {
+            "exotic_type": "offense",
+            "count": 2
+        }
+    ],
+    "prerequisites": [
+        [
+            "ori_research_unlock_starbase"
+        ]
+    ],
+    "unit_modifiers": [
+        {
+            "modifier_type": "spell_power",
+            "value_behavior": "additive",
+            "value": 30
+        }
+    ],
+    "weapon_modifiers": [
+        {
+            "modifier_type": "damage",
+            "value_behavior": "scalar",
+            "value": 0.08,
+            "tags": [
+                "beam",
+                "plasma"
+            ]
+        },
+        {
+            "modifier_type": "cooldown_duration",
+            "value_behavior": "scalar",
+            "value": -0.03,
+            "tags": [
+                "beam"
+            ]
+        }
+    ],
+    "bonus_unit_limits": {
+        "global": [
+            {
+                "tag": "mem_supercapital",
+                "unit_limit": 1
+            }
+        ]
+    },
+    "name": "ori_research_doctrine_orici_name",
+    "name_uppercase": "ori_research_doctrine_orici_name_uppercase",
+    "description": "ori_research_doctrine_orici_description",
+    "hud_icon": "sgr_sgf_ori_research_doctrine_orici_hud_icon",
+    "tooltip_picture": "sgr_sgf_ori_research_doctrine_orici_tooltip_picture"
+}
