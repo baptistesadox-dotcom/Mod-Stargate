@@ -628,7 +628,24 @@
             ],
             "free_starting_capital_ship": false,
             "home_planet": {
-                "starting_units_in_gravity_well": {},
+                "starting_units_in_gravity_well": {
+                    "required_units": [
+                        {
+                            "unit": "tauri_orbital_lab_civilian",
+                            "count": [
+                                1,
+                                1
+                            ]
+                        },
+                        {
+                            "unit": "tauri_orbital_lab_military",
+                            "count": [
+                                1,
+                                1
+                            ]
+                        }
+                    ]
+                },
                 "starting_units_in_formations": [
                     {
                         "required_units": [
@@ -654,10 +671,17 @@
                                 ]
                             },
                             {
+                                "unit": "tauri_frigate_morpheus",
+                                "count": [
+                                    4,
+                                    4
+                                ]
+                            },
+                            {
                                 "unit": "tauri_scout",
                                 "count": [
-                                    2,
-                                    2
+                                    3,
+                                    3
                                 ]
                             }
                         ]
@@ -667,16 +691,30 @@
                 "home_planet_starting_population": [
                     240,
                     240
-                ]
+                ],
+                "home_planet_track_levels": {
+                    "logistics": 2,
+                    "defense": 1,
+                    "commerce": 3,
+                    "mining": 2,
+                    "research": 1,
+                    "focus": 0,
+                    "corruption": 0,
+                    "industry": 0,
+                    "influence": 0,
+                    "culture": 0,
+                    "population": 0,
+                    "surveying": 0
+                }
             },
             "starting_research": {
                 "starting_civilian_tier": 1,
                 "starting_military_tier": 1,
                 "starting_research_subjects": [
-                    "asgard_research_max_supply_0",
-                    "asgard_research_unlock_planet_desert",
-                    "asgard_research_unlock_planet_ice",
-                    "asgard_research_upgrade_planet_surveying_track"
+                    "tauri_research_max_supply_0",
+                    "tauri_research_planet_unlock_desert",
+                    "tauri_research_planet_unlock_ice",
+                    "tauri_research_malp_survey"
                 ]
             },
             "starting_player_inventory_items": [],
@@ -724,6 +762,20 @@
                                 "is_temporary_ruler_ship": true,
                                 "forced_leveled_up_ability": "ancients_capital_colonize"
                             }
+                        },
+                        {
+                            "unit": "asurans_frigate_light",
+                            "count": [
+                                3,
+                                3
+                            ]
+                        },
+                        {
+                            "unit": "asurans_frigate_scout",
+                            "count": [
+                                2,
+                                2
+                            ]
                         }
                     ]
                 },
@@ -737,10 +789,10 @@
                 "starting_civilian_tier": 1,
                 "starting_military_tier": 1,
                 "starting_research_subjects": [
-                    "ancients_research_max_supply_0",
-                    "ancients_research_planet_unlock_swamp",
-                    "ancients_research_planet_unlock_ice",
-                    "ancients_research_planet_unlock_volcanic"
+                    "asurans_research_max_supply_0",
+                    "asurans_research_planet_unlock_desert",
+                    "asurans_research_planet_unlock_ice",
+                    "asurans_research_planet_unlock_volcanic"
                 ]
             },
             "starting_player_inventory_items": [],
@@ -790,8 +842,18 @@
                             }
                         },
                         {
+                            "unit": "ori_frigate_knight",
+                            "count": [
+                                4,
+                                4
+                            ]
+                        },
+                        {
                             "unit": "ori_scout",
-                            "options": {}
+                            "count": [
+                                3,
+                                3
+                            ]
                         }
                     ]
                 },
@@ -805,10 +867,10 @@
                 "starting_civilian_tier": 1,
                 "starting_military_tier": 1,
                 "starting_research_subjects": [
-                    "ancients_research_max_supply_0",
-                    "ancients_research_planet_unlock_swamp",
-                    "ancients_research_planet_unlock_ice",
-                    "ancients_research_planet_unlock_volcanic"
+                    "ori_research_max_supply_0",
+                    "ori_research_planet_unlock_desert",
+                    "ori_research_planet_unlock_ice",
+                    "ori_research_planet_unlock_volcanic"
                 ]
             },
             "starting_player_inventory_items": [],

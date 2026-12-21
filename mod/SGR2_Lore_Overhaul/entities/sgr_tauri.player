@@ -5,9 +5,9 @@
         "levels": [
             {
                 "income_rates": {
-                    "credits": 1.65,
-                    "metal": 0.74,
-                    "crystal": 0.68
+                    "credits": 2.38,
+                    "metal": 1.3,
+                    "crystal": 1.24
                 },
                 "modifier_values": {
                     "max_civilian_structure_slots": {
@@ -605,7 +605,7 @@
                     },
                     {
                         "acquire_time": 180,
-                        "required_research_points": 15,
+                        "required_research_points": 13,
                         "price": {
                             "credits": 3200,
                             "metal": 600,
@@ -630,7 +630,7 @@
                     },
                     {
                         "acquire_time": 240,
-                        "required_research_points": 25,
+                        "required_research_points": 21,
                         "price": {
                             "credits": 6400,
                             "metal": 1200,
@@ -753,7 +753,7 @@
                     },
                     {
                         "acquire_time": 180,
-                        "required_research_points": 15,
+                        "required_research_points": 13,
                         "price": {
                             "credits": 3200,
                             "metal": 600,
@@ -778,7 +778,7 @@
                     },
                     {
                         "acquire_time": 240,
-                        "required_research_points": 25,
+                        "required_research_points": 21,
                         "price": {
                             "credits": 6400,
                             "metal": 1200,
@@ -5064,10 +5064,10 @@
     "max_supply": {
         "levels": [
             {
-                "max_supply": 130
+                "max_supply": 170
             },
             {
-                "max_supply": 290,
+                "max_supply": 430,
                 "prerequisites": [
                     [
                         "tauri_research_max_supply_0"
@@ -5075,7 +5075,7 @@
                 ]
             },
             {
-                "max_supply": 560,
+                "max_supply": 850,
                 "prerequisites": [
                     [
                         "tauri_research_max_supply_1"
@@ -5083,7 +5083,7 @@
                 ]
             },
             {
-                "max_supply": 950,
+                "max_supply": 1290,
                 "prerequisites": [
                     [
                         "tauri_research_max_supply_2"
@@ -5091,7 +5091,7 @@
                 ]
             },
             {
-                "max_supply": 1400,
+                "max_supply": 1660,
                 "prerequisites": [
                     [
                         "tauri_research_max_supply_3"
@@ -5099,7 +5099,7 @@
                 ]
             },
             {
-                "max_supply": 1800,
+                "max_supply": 1820,
                 "prerequisites": [
                     [
                         "tauri_research_max_supply_4"
@@ -6004,7 +6004,7 @@
             "entries": [
                 {
                     "id": "fleet_capital_floor",
-                    "priority": 3,
+                    "priority": 2,
                     "doctrine": {
                         "type": "fleet_capital_floor",
                         "supply_per_capital": 150,
@@ -6014,7 +6014,7 @@
                 },
                 {
                     "id": "capital_growth",
-                    "priority": 3,
+                    "priority": 2,
                     "doctrine": {
                         "type": "capital_growth",
                         "capital_growth_supply_per_capital": 150,
@@ -6024,7 +6024,7 @@
                 },
                 {
                     "id": "exotic_throughput",
-                    "priority": 5,
+                    "priority": 3,
                     "doctrine": {
                         "type": "exotic_throughput",
                         "min_factories": 2
@@ -6040,7 +6040,7 @@
                 },
                 {
                     "id": "economy_planet_items",
-                    "priority": 5,
+                    "priority": 7,
                     "doctrine": {
                         "type": "planet_items",
                         "items": [
@@ -6111,7 +6111,7 @@
                 },
                 {
                     "id": "fleet_strength_early",
-                    "priority": 3,
+                    "priority": 2,
                     "doctrine": {
                         "type": "fleet_supply_below",
                         "used_fraction": 0.67,
@@ -6187,7 +6187,7 @@
                 },
                 {
                     "id": "mining_track",
-                    "priority": 5,
+                    "priority": 3,
                     "doctrine": {
                         "type": "commerce_income",
                         "planet_track": "mining"
@@ -6195,7 +6195,7 @@
                 },
                 {
                     "id": "commerce_track",
-                    "priority": 4,
+                    "priority": 5,
                     "doctrine": {
                         "type": "commerce_income"
                     }
@@ -6286,9 +6286,9 @@
     "diplomatic_tag": "diplomatic",
     "trade": {
         "trade_income_rates": {
-            "credits": 2.2,
-            "metal": 1,
-            "crystal": 1
+            "credits": 1.8,
+            "metal": 0.9,
+            "crystal": 0.9
         },
         "trade_ship_death_assets": {
             "credits": 100

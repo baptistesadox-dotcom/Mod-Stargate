@@ -1,7 +1,8 @@
 // High-resolution 1-second Tactical Gravity-Well Combat Simulator for Sins II / SGR2
-// Models: exact Sins II armor formula (100/(100+max(0,armStr-pen))), shield bypass, shield burst restore,
-// in-combat regen, engagement range & closing speed, PD interception vs missiles & strikecraft,
-// real carrier hangar rebuild timers, active abilities (AM + CD), Capital/Titan XP leveling, and hyperspace retreat.
+// Models: exact Sins II durability/penetration (100/(100+max(0,durability-pen))) + armor mitigation (100/(100+armorStr)),
+// shield bypass, shield burst restore, in-combat regen, max_range_weapon_index stand-off & closing speed,
+// weapon target filters with retargeting, PD interception vs missiles & strikecraft,
+// per-level carrier hangar capacity & rebuild timers, level/tech-gated active abilities, Capital/Titan XP, and hyperspace retreat.
 
 export function computeFactionModifiers(factionData, completedTechsSet) {
   const wpnByTag = {}; // tag -> { damage, cooldown_duration, range, penetration }
@@ -56,7 +57,7 @@ export function computeFactionModifiers(factionData, completedTechsSet) {
     }
   }
 
-  return { wpnByTag, unitByTag, emp };
+  return { wpnByTag, unitByTag, emp, unlocked: new Set(completedTechsSet) };
 }
 
 function sumTagMod(modMap, entityTags, key) {
@@ -123,7 +124,8 @@ export function buildCombatUnitInstance(unitDef, factionData, mods, level = 1, i
         bypass: w.bypassShields,
         isMissile: false,
         isDrone: false,
-        isPD: true
+        isPD: true,
+        validTargets: w.validTargets || null
       });
       totalEstDps += effDps * 0.65;
       if (effRange > maxRange) maxRange = effRange;
@@ -135,22 +137,26 @@ export function buildCombatUnitInstance(unitDef, factionData, mods, level = 1, i
         bypass: Math.min(1, w.bypassShields + sumTagMod(mods.wpnByTag, w.tags, 'bypass_shields_chance')),
         isMissile: w.isMissile,
         isDrone: !!w.isDrone,
-        isPD: false
+        isPD: false,
+        validTargets: w.validTargets || null
       });
       totalEstDps += effDps;
       if (effRange > maxRange) maxRange = effRange;
     }
   }
 
-  // Carrier squadrons
+  // Carrier squadrons (using per-level squadron capacity when available)
   const squadrons = [];
-  if (unitDef.squadCap > 0 && factionData.strikecraft.length > 0) {
+  const effSquadCap = (unitDef.squads && unitDef.squads.length > 0)
+    ? (unitDef.squads[Math.min(lvIdx, unitDef.squads.length - 1)] ?? unitDef.squadCap)
+    : unitDef.squadCap;
+  if (effSquadCap > 0 && factionData.strikecraft.length > 0) {
     const bombers = factionData.strikecraft.filter(s => s.strikecraft && s.strikecraft.kind === 'bomber');
     const fighters = factionData.strikecraft.filter(s => !s.strikecraft || s.strikecraft.kind !== 'bomber');
     const primaryBomber = bombers[0] || fighters[0];
     const primaryFighter = fighters[0] || bombers[0];
 
-    for (let i = 0; i < unitDef.squadCap; i++) {
+    for (let i = 0; i < effSquadCap; i++) {
       // Standard mix: ~60% bomber (anti-ship) + ~40% fighter (air superiority) when both exist
       const scDef = (bombers.length && fighters.length) ? (i % 5 < 3 ? primaryBomber : primaryFighter) : (primaryBomber || primaryFighter);
       const sz = scDef.strikecraft ? scDef.strikecraft.squadronSize : 1;
@@ -181,16 +187,27 @@ export function buildCombatUnitInstance(unitDef, factionData, mods, level = 1, i
     }
   }
 
-  // Abilities
-  const abilities = unitDef.abilities.map(a => ({
-    ...a,
-    effCd: a.cooldown * abCdMult,
-    cdLeft: Math.min(6, a.cooldown * 0.15) // brief initial lock before first cast
-  }));
+  // Abilities (gated by unit level & unlocked tech prerequisites)
+  const unlockedSet = mods.unlocked || new Set();
+  const abilities = unitDef.abilities
+    .filter(a => {
+      if (level < (a.minimum || 1)) return false;
+      if (a.levelPrereqs && a.levelPrereqs.length > 0) {
+        return a.levelPrereqs.some(grp => grp.every(k => unlockedSet.has(k)));
+      }
+      return true;
+    })
+    .map(a => ({
+      ...a,
+      effCd: a.cooldown * abCdMult,
+      cdLeft: Math.min(6, a.cooldown * 0.15) // brief initial lock before first cast
+    }));
 
   return {
     uid: unitDef.id,
     role: unitDef.role,
+    kind: unitDef.kind || null,
+    durability: unitDef.durability || 0,
     isStructure: unitDef.role === 'starbase' || unitDef.role === 'defense' || unitDef.role === 'inhibitor' || unitDef.role === 'repair_bay',
     isInhibitor: unitDef.role === 'inhibitor',
     isRepairBay: unitDef.role === 'repair_bay',
@@ -211,6 +228,7 @@ export function buildCombatUnitInstance(unitDef, factionData, mods, level = 1, i
     burstCdLeft: 0,
     weapons,
     maxRange: maxRange || 5000,
+    rangeIndex: unitDef.rangeIndex || null,
     pdDps,
     bombDps,
     totalEstDps,
@@ -230,10 +248,13 @@ export function buildCombatUnitInstance(unitDef, factionData, mods, level = 1, i
   };
 }
 
-function applyDamageToUnit(target, rawDmg, pen, bypass, pdMissileMitigation = 0, isMissile = false) {
+export function applyDamageToUnit(target, rawDmg, pen, bypass, pdMissileMitigation = 0, isMissile = false) {
   if (!target.alive || rawDmg <= 0) return 0;
   let dmg = isMissile ? rawDmg * (1 - pdMissileMitigation) : rawDmg;
   if (dmg <= 0) return 0;
+
+  // Exact Sins II durability vs penetration multiplier (applied before shields/armor/hull)
+  dmg *= 100 / (100 + Math.max(0, (target.durability || 0) - pen));
 
   let dealt = 0;
   const bypassDmg = dmg * bypass;
@@ -253,10 +274,10 @@ function applyDamageToUnit(target, rawDmg, pen, bypass, pdMissileMitigation = 0,
     }
   }
 
-  // 2. Armor (exact Sins II damage reduction formula)
+  // 2. Armor (exact Sins II armor strength reduction, distinct from durability/penetration)
   let toArmorHull = normalDmg + bypassDmg;
   if (toArmorHull > 0 && target.armor > 0) {
-    const armMult = 100 / (100 + Math.max(0, target.armorStr - pen));
+    const armMult = 100 / (100 + Math.max(0, target.armorStr));
     const effDmg = toArmorHull * armMult;
     if (effDmg <= target.armor) {
       target.armor -= effDmg;
@@ -401,8 +422,9 @@ export function resolveTacticalBattle(unitsA, unitsB, opts = {}) {
       }
     }
 
-    // Process each side
-    for (let s = 0; s < 2; s++) {
+    // Process each side (alternate first-acting side each second to eliminate tick-order bias)
+    const sideOrder = (sec & 1) ? [0, 1] : [1, 0];
+    for (const s of sideOrder) {
       const friends = aliveSides[s];
       const enemies = aliveSides[1 - s];
       if (!enemies.length) break;
@@ -443,7 +465,7 @@ export function resolveTacticalBattle(unitsA, unitsB, opts = {}) {
         if (!target) continue;
 
         const dist = Math.abs(target.x - u.x);
-        const desiredRange = u.maxRange * 0.85;
+        const desiredRange = (u.rangeIndex || u.maxRange) * 0.85;
         if (!u.isStructure && !u.retreating && dist > desiredRange && u.speed > 0) {
           const stepDist = Math.min(u.speed, dist - desiredRange);
           u.x += (target.x > u.x ? stepDist : -stepDist);
@@ -452,19 +474,35 @@ export function resolveTacticalBattle(unitsA, unitsB, opts = {}) {
         const newDist = Math.abs(target.x - u.x);
         const dpsMult = u.dpsBuffMult * u.jamDebuffMult;
 
-        // 1. Ship weapons fire if in range (PD turrets split fire: spare capacity engages ships!)
+        // 1. Ship weapons fire if in range (respecting target filters with retargeting; PD splits fire)
         const pdBusyFrac = Math.min(0.75, (incomingMissileDps[s] * 0.012 + activeSq[1 - s].length * 0.08));
         for (const w of u.weapons) {
-          if (newDist <= w.range) {
-            const wasAlive = target.alive;
+          let victim = target;
+          if (w.validTargets && w.validTargets.length > 0 && !w.validTargets.includes(target.kind || target.role)) {
+            victim = null;
+            let bestDist = Infinity;
+            for (const h of enemies) {
+              if (!h.alive || h.escaped) continue;
+              if (!w.validTargets.includes(h.kind || h.role)) continue;
+              const hd = Math.abs(h.x - u.x);
+              if (hd <= w.range && hd < bestDist) {
+                victim = h;
+                bestDist = hd;
+              }
+            }
+            if (!victim) continue;
+          }
+          const wDist = victim === target ? newDist : Math.abs(victim.x - u.x);
+          if (wDist <= w.range) {
+            const wasAlive = victim.alive;
             const effMult = w.isPD ? (1 - pdBusyFrac) : 1;
             const misMit = w.isMissile ? (w.isDrone ? Math.min(0.25, pdMissileMit[1 - s] * 0.5) : pdMissileMit[1 - s]) : 0;
-            const d = applyDamageToUnit(target, w.dps * dpsMult * effMult, w.pen, w.bypass, misMit, w.isMissile);
+            const d = applyDamageToUnit(victim, w.dps * dpsMult * effMult, w.pen, w.bypass, misMit, w.isMissile);
             u.dmgDealt += d;
             stats.gunDmg[s] += d;
-            if (wasAlive && !target.alive) {
+            if (wasAlive && !victim.alive) {
               stats.kills[s]++;
-              stats.supplyLost[1 - s] += target.supply;
+              stats.supplyLost[1 - s] += victim.supply;
             }
           }
         }

@@ -9,6 +9,7 @@ for (const job of jobs) {
     const res = simulateFullMatch(gameData, [job.fA, job.fB], {
       seed: job.seed,
       mapSize: job.mapSize,
+      maxTimeSec: job.maxTimeSec,
       ecoBias: job.ecoBias,
       militiaMult: job.militiaMult,
       marketsEnabled: job.marketsEnabled,
@@ -19,7 +20,8 @@ for (const job of jobs) {
   } else if (job.kind === 'ffa') {
     const res = simulateFullMatch(gameData, job.factions, {
       seed: job.seed,
-      mapSize: 'large',
+      mapSize: job.mapSize || 'large',
+      maxTimeSec: job.maxTimeSec,
       ecoBias: job.ecoBias,
       militiaMult: job.militiaMult,
       marketsEnabled: job.marketsEnabled,

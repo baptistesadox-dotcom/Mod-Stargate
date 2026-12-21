@@ -67,7 +67,7 @@
         "attack_target_type_groups_to_ignore": [
             "torpedo_strikecraft_corvette"
         ],
-        "attack_target_type_groups_matching_weapon": "ori_pulse_heavy",
+        "attack_target_type_groups_matching_weapon": "ori_beam_medium",
         "auto_follow_target_priority": 5,
         "pursuit": {
             "min_distance_to_target": 5000
@@ -79,8 +79,8 @@
         "attack_target_type": "capital"
     },
     "player_ai": {
-        "max_count_to_fleet_supply_ratio": 6000,
-        "attack_ship_weight_scalar": 0.05
+        "max_count_to_fleet_supply_ratio": 1600,
+        "attack_ship_weight_scalar": 1
     },
     "user_interface": {
         "pip_type": "capital_ship",
@@ -97,7 +97,7 @@
     "weapons": {
         "weapons": [
             {
-                "weapon": "ori_pulse_heavy",
+                "weapon": "ori_beam_medium",
                 "mesh_point": "weapon.0.front",
                 "weapon_position": [
                     0,
@@ -237,6 +237,40 @@
                     "min_angle": -55,
                     "max_angle": 70
                 }
+            },
+            {
+                "weapon": "ori_planet_bombing",
+                "mesh_point": "weapon.0.front",
+                "weapon_position": [
+                    0,
+                    150.8,
+                    84.66
+                ],
+                "non_turret_muzzle_positions": [
+                    [
+                        0,
+                        150.8,
+                        84.66
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -80,
+                    "max_angle": 80
+                },
+                "pitch_arc": {
+                    "min_angle": -55,
+                    "max_angle": 65
+                }
             }
         ],
         "max_range_weapon_index": 0
@@ -339,215 +373,215 @@
     "health": {
         "release_time_after_death": 60,
         "can_collide_duration_after_death": 6,
-        "durability": 260,
+        "durability": 436,
         "can_ever_be_resurrected": true,
         "levels": [
             {
-                "max_hull_points": 660,
-                "hull_point_restore_rate": 4,
+                "max_hull_points": 2040,
+                "hull_point_restore_rate": 4.8,
                 "hull_point_restore_cooldown_duration_after_damage_taken": 60,
                 "hull_crippled_percentage": 0.55,
-                "max_armor_points": 290,
-                "armor_point_restore_rate": 4,
+                "max_armor_points": 969,
+                "armor_point_restore_rate": 4.8,
                 "armor_point_restore_cooldown_duration_after_damage_taken": 60,
-                "armor_strength": 60,
-                "max_shield_points": 1320,
-                "shield_point_restore_rate": 6,
+                "armor_strength": 96,
+                "max_shield_points": 3315,
+                "shield_point_restore_rate": 8.5,
                 "shield_point_restore_cooldown_duration_after_damage_taken": 0,
                 "shield_burst_restore": {
                     "cooldown_duration": 50,
                     "restore_percentage": 0.3
                 },
-                "experience_given_on_death": 200,
+                "experience_given_on_death": 230,
                 "hull_point_restore_scalar_after_damage_taken": 0,
                 "armor_point_restore_scalar_after_damage_taken": 0,
                 "shield_point_restore_scalar_after_damage_taken": 1
             },
             {
-                "max_hull_points": 715,
-                "hull_point_restore_rate": 4.5,
+                "max_hull_points": 2213,
+                "hull_point_restore_rate": 5.3,
                 "hull_point_restore_cooldown_duration_after_damage_taken": 60,
                 "hull_crippled_percentage": 0.6,
-                "max_armor_points": 325,
-                "armor_point_restore_rate": 4.75,
+                "max_armor_points": 1081,
+                "armor_point_restore_rate": 5.4,
                 "armor_point_restore_cooldown_duration_after_damage_taken": 60,
-                "armor_strength": 63.8,
-                "max_shield_points": 1460,
-                "shield_point_restore_rate": 6.75,
+                "armor_strength": 99.5,
+                "max_shield_points": 3631,
+                "shield_point_restore_rate": 9.4,
                 "shield_point_restore_cooldown_duration_after_damage_taken": 0,
                 "shield_burst_restore": {
                     "cooldown_duration": 48,
                     "restore_percentage": 0.32
                 },
-                "experience_given_on_death": 240,
+                "experience_given_on_death": 275,
                 "hull_point_restore_scalar_after_damage_taken": 0,
                 "armor_point_restore_scalar_after_damage_taken": 0,
                 "shield_point_restore_scalar_after_damage_taken": 1
             },
             {
-                "max_hull_points": 765,
-                "hull_point_restore_rate": 5,
+                "max_hull_points": 2387,
+                "hull_point_restore_rate": 5.8,
                 "hull_point_restore_cooldown_duration_after_damage_taken": 60,
                 "hull_crippled_percentage": 0.65,
-                "max_armor_points": 365,
-                "armor_point_restore_rate": 5.5,
+                "max_armor_points": 1193,
+                "armor_point_restore_rate": 6,
                 "armor_point_restore_cooldown_duration_after_damage_taken": 60,
-                "armor_strength": 67.7,
-                "max_shield_points": 1575,
-                "shield_point_restore_rate": 7.5,
+                "armor_strength": 103,
+                "max_shield_points": 3947,
+                "shield_point_restore_rate": 10.3,
                 "shield_point_restore_cooldown_duration_after_damage_taken": 0,
                 "shield_burst_restore": {
                     "cooldown_duration": 46,
                     "restore_percentage": 0.34
                 },
-                "experience_given_on_death": 300,
+                "experience_given_on_death": 340,
                 "hull_point_restore_scalar_after_damage_taken": 0,
                 "armor_point_restore_scalar_after_damage_taken": 0,
                 "shield_point_restore_scalar_after_damage_taken": 1
             },
             {
-                "max_hull_points": 820,
-                "hull_point_restore_rate": 5.5,
+                "max_hull_points": 2560,
+                "hull_point_restore_rate": 6.3,
                 "hull_point_restore_cooldown_duration_after_damage_taken": 60,
                 "hull_crippled_percentage": 0.7,
-                "max_armor_points": 420,
-                "armor_point_restore_rate": 6.25,
+                "max_armor_points": 1306,
+                "armor_point_restore_rate": 6.6,
                 "armor_point_restore_cooldown_duration_after_damage_taken": 60,
-                "armor_strength": 71.5,
-                "max_shield_points": 1695,
-                "shield_point_restore_rate": 8.25,
+                "armor_strength": 106.5,
+                "max_shield_points": 4264,
+                "shield_point_restore_rate": 11.2,
                 "shield_point_restore_cooldown_duration_after_damage_taken": 0,
                 "shield_burst_restore": {
                     "cooldown_duration": 44,
                     "restore_percentage": 0.36
                 },
-                "experience_given_on_death": 390,
+                "experience_given_on_death": 420,
                 "hull_point_restore_scalar_after_damage_taken": 0,
                 "armor_point_restore_scalar_after_damage_taken": 0,
                 "shield_point_restore_scalar_after_damage_taken": 1
             },
             {
-                "max_hull_points": 875,
-                "hull_point_restore_rate": 6,
+                "max_hull_points": 2734,
+                "hull_point_restore_rate": 6.8,
                 "hull_point_restore_cooldown_duration_after_damage_taken": 60,
                 "hull_crippled_percentage": 0.75,
-                "max_armor_points": 475,
-                "armor_point_restore_rate": 7,
+                "max_armor_points": 1418,
+                "armor_point_restore_rate": 7.2,
                 "armor_point_restore_cooldown_duration_after_damage_taken": 60,
-                "armor_strength": 75.3,
-                "max_shield_points": 1815,
-                "shield_point_restore_rate": 9,
+                "armor_strength": 110,
+                "max_shield_points": 4580,
+                "shield_point_restore_rate": 12.1,
                 "shield_point_restore_cooldown_duration_after_damage_taken": 0,
                 "shield_burst_restore": {
                     "cooldown_duration": 42,
                     "restore_percentage": 0.38
                 },
-                "experience_given_on_death": 480,
+                "experience_given_on_death": 520,
                 "hull_point_restore_scalar_after_damage_taken": 0,
                 "armor_point_restore_scalar_after_damage_taken": 0,
                 "shield_point_restore_scalar_after_damage_taken": 1
             },
             {
-                "max_hull_points": 930,
-                "hull_point_restore_rate": 6.5,
+                "max_hull_points": 2907,
+                "hull_point_restore_rate": 7.3,
                 "hull_point_restore_cooldown_duration_after_damage_taken": 60,
                 "hull_crippled_percentage": 0.8,
-                "max_armor_points": 520,
-                "armor_point_restore_rate": 7.75,
+                "max_armor_points": 1530,
+                "armor_point_restore_rate": 7.8,
                 "armor_point_restore_cooldown_duration_after_damage_taken": 60,
-                "armor_strength": 79.1,
-                "max_shield_points": 1935,
-                "shield_point_restore_rate": 9.75,
+                "armor_strength": 113.5,
+                "max_shield_points": 4896,
+                "shield_point_restore_rate": 13,
                 "shield_point_restore_cooldown_duration_after_damage_taken": 0,
                 "shield_burst_restore": {
                     "cooldown_duration": 40,
                     "restore_percentage": 0.4
                 },
-                "experience_given_on_death": 600,
+                "experience_given_on_death": 640,
                 "hull_point_restore_scalar_after_damage_taken": 0,
                 "armor_point_restore_scalar_after_damage_taken": 0,
                 "shield_point_restore_scalar_after_damage_taken": 1
             },
             {
-                "max_hull_points": 970,
-                "hull_point_restore_rate": 7,
+                "max_hull_points": 3080,
+                "hull_point_restore_rate": 7.8,
                 "hull_point_restore_cooldown_duration_after_damage_taken": 60,
                 "hull_crippled_percentage": 0.85,
-                "max_armor_points": 570,
-                "armor_point_restore_rate": 8.5,
+                "max_armor_points": 1642,
+                "armor_point_restore_rate": 8.4,
                 "armor_point_restore_cooldown_duration_after_damage_taken": 60,
-                "armor_strength": 83,
-                "max_shield_points": 2050,
-                "shield_point_restore_rate": 10.5,
+                "armor_strength": 117,
+                "max_shield_points": 5212,
+                "shield_point_restore_rate": 13.9,
                 "shield_point_restore_cooldown_duration_after_damage_taken": 0,
                 "shield_burst_restore": {
                     "cooldown_duration": 38,
                     "restore_percentage": 0.42
                 },
-                "experience_given_on_death": 740,
+                "experience_given_on_death": 780,
                 "hull_point_restore_scalar_after_damage_taken": 0,
                 "armor_point_restore_scalar_after_damage_taken": 0,
                 "shield_point_restore_scalar_after_damage_taken": 1
             },
             {
-                "max_hull_points": 1035,
-                "hull_point_restore_rate": 7.5,
+                "max_hull_points": 3254,
+                "hull_point_restore_rate": 8.3,
                 "hull_point_restore_cooldown_duration_after_damage_taken": 60,
                 "hull_crippled_percentage": 0.9,
-                "max_armor_points": 615,
-                "armor_point_restore_rate": 9.25,
+                "max_armor_points": 1754,
+                "armor_point_restore_rate": 9,
                 "armor_point_restore_cooldown_duration_after_damage_taken": 60,
-                "armor_strength": 86.8,
-                "max_shield_points": 2170,
-                "shield_point_restore_rate": 11.24,
+                "armor_strength": 120.5,
+                "max_shield_points": 5528,
+                "shield_point_restore_rate": 14.8,
                 "shield_point_restore_cooldown_duration_after_damage_taken": 0,
                 "shield_burst_restore": {
                     "cooldown_duration": 36,
                     "restore_percentage": 0.44
                 },
-                "experience_given_on_death": 900,
+                "experience_given_on_death": 940,
                 "hull_point_restore_scalar_after_damage_taken": 0,
                 "armor_point_restore_scalar_after_damage_taken": 0,
                 "shield_point_restore_scalar_after_damage_taken": 1
             },
             {
-                "max_hull_points": 1080,
-                "hull_point_restore_rate": 8,
+                "max_hull_points": 3427,
+                "hull_point_restore_rate": 8.8,
                 "hull_point_restore_cooldown_duration_after_damage_taken": 60,
                 "hull_crippled_percentage": 0.95,
-                "max_armor_points": 670,
-                "armor_point_restore_rate": 10,
+                "max_armor_points": 1867,
+                "armor_point_restore_rate": 9.6,
                 "armor_point_restore_cooldown_duration_after_damage_taken": 60,
-                "armor_strength": 90.6,
-                "max_shield_points": 2290,
-                "shield_point_restore_rate": 12,
+                "armor_strength": 124,
+                "max_shield_points": 5845,
+                "shield_point_restore_rate": 15.7,
                 "shield_point_restore_cooldown_duration_after_damage_taken": 0,
                 "shield_burst_restore": {
                     "cooldown_duration": 33,
                     "restore_percentage": 0.47
                 },
-                "experience_given_on_death": 1080,
+                "experience_given_on_death": 1130,
                 "hull_point_restore_scalar_after_damage_taken": 0,
                 "armor_point_restore_scalar_after_damage_taken": 0,
                 "shield_point_restore_scalar_after_damage_taken": 1
             },
             {
-                "max_hull_points": 1135,
-                "hull_point_restore_rate": 8.5,
+                "max_hull_points": 3601,
+                "hull_point_restore_rate": 9.3,
                 "hull_point_restore_cooldown_duration_after_damage_taken": 60,
                 "hull_crippled_percentage": 1,
-                "max_armor_points": 715,
-                "armor_point_restore_rate": 10.75,
+                "max_armor_points": 1979,
+                "armor_point_restore_rate": 10.2,
                 "armor_point_restore_cooldown_duration_after_damage_taken": 60,
-                "armor_strength": 94.5,
-                "max_shield_points": 2410,
-                "shield_point_restore_rate": 12.75,
+                "armor_strength": 128,
+                "max_shield_points": 6161,
+                "shield_point_restore_rate": 16.6,
                 "shield_point_restore_cooldown_duration_after_damage_taken": 0,
                 "shield_burst_restore": {
                     "cooldown_duration": 30,
                     "restore_percentage": 0.5
                 },
-                "experience_given_on_death": 1280,
+                "experience_given_on_death": 1350,
                 "hull_point_restore_scalar_after_damage_taken": 0,
                 "armor_point_restore_scalar_after_damage_taken": 0,
                 "shield_point_restore_scalar_after_damage_taken": 1
@@ -741,11 +775,11 @@
         ]
     },
     "build": {
-        "build_time": 26,
+        "build_time": 64,
         "price": {
-            "credits": 700,
-            "metal": 115,
-            "crystal": 180
+            "credits": 2450,
+            "metal": 480,
+            "crystal": 650
         },
         "exotic_price": [
             {
@@ -758,7 +792,7 @@
             }
         ],
         "build_kind": "capital_ship",
-        "supply_cost": 12,
+        "supply_cost": 52,
         "build_group_id": "capital_ship"
     },
     "carrier": {
@@ -859,6 +893,7 @@
     ],
     "ship_roles": [
         "attack_ship",
+        "bomb_planet",
         "colonize"
     ],
     "colonize_ability": "ancients_capital_colonize",

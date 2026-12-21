@@ -1,13 +1,17 @@
 import fs from 'fs';
 import path from 'path';
 
-const LOCAL_APP_DATA = (process.env.LOCALAPPDATA || 'C:/Users/bapti/AppData/Local').replace(/\\/g, '/');
+const LOCAL_APP_DATA = (process.env.LOCALAPPDATA || 'C:/Users/baptiste/AppData/Local').replace(/\\/g, '/');
 const SINS2_GAME_DIR = (process.env.SINS2_DIR || 'C:/Program Files (x86)/Steam/steamapps/common/Sins2').replace(/\\/g, '/');
-const INSTALLED_MOD_DIR = `${LOCAL_APP_DATA}/sins2/mods/SGR2_Lore_Overhaul`;
-const REPO_MOD_DIR = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')), '../../mod/SGR2_Lore_Overhaul').replace(/\\/g, '/');
+export const INSTALLED_MOD_DIR = `${LOCAL_APP_DATA}/sins2/mods/SGR2_Lore_Overhaul`;
+export const REPO_MOD_DIR = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')), '../../mod/SGR2_Lore_Overhaul').replace(/\\/g, '/');
+
+const PRIMARY_MOD_DIR = process.env.SGR2_MOD_DIR
+  ? process.env.SGR2_MOD_DIR.replace(/\\/g, '/')
+  : (fs.existsSync(REPO_MOD_DIR) ? REPO_MOD_DIR : INSTALLED_MOD_DIR);
 
 export const LAYERS = [
-  fs.existsSync(INSTALLED_MOD_DIR) ? INSTALLED_MOD_DIR : REPO_MOD_DIR,
+  PRIMARY_MOD_DIR,
   `${LOCAL_APP_DATA}/sins2/mods/modio/5762/mods/4286987`,
   `${LOCAL_APP_DATA}/sins2/mods/modio/5762/mods/4527333`,
   SINS2_GAME_DIR
@@ -172,6 +176,10 @@ function parseAbility(abId) {
     return null;
   }
 
+  const minimum = ((ab.min_required_unit_levels && ab.min_required_unit_levels[0]) || 0) + 1;
+  const levelPrereqs = ((ab.level_prerequisites && ab.level_prerequisites[0]) || [])
+    .map(g => Array.isArray(g) ? g : [g]);
+
   return {
     id: abId,
     kind,
@@ -179,8 +187,23 @@ function parseAbility(abId) {
     cooldown: Math.max(10, cd || 40),
     antimatter: Math.max(0, am || 45),
     radius: radiusVal || (kind === 'aoe_damage' ? 2000 : 0),
-    duration: durVal || 15
+    duration: durVal || 15,
+    minimum,
+    levelPrereqs
   };
+}
+
+let cachedTargetFilters = null;
+function getCommonTargetFilters() {
+  if (cachedTargetFilters) return cachedTargetFilters;
+  cachedTargetFilters = new Map();
+  const tf = readLayerJson('uniforms/target_filter.uniforms');
+  for (const entry of (tf && tf.common_target_filters || [])) {
+    if (entry && entry.target_filter_id && entry.target_filter && Array.isArray(entry.target_filter.unit_types)) {
+      cachedTargetFilters.set(entry.target_filter_id, entry.target_filter.unit_types);
+    }
+  }
+  return cachedTargetFilters;
 }
 
 function parseWeapon(wid) {
@@ -204,6 +227,9 @@ function parseWeapon(wid) {
   const bombDps = isBombing ? (w.bombing_damage || w.damage || 80) / cd : 0;
   const torpDef = w.firing && w.firing.torpedo_firing_definition;
   const bypassShields = w.bypass_shields_chance || (torpDef && torpDef.bypass_shields_chance) || 0;
+  const tfMap = getCommonTargetFilters();
+  const validTargets = (w.uniforms_target_filter_id && tfMap.get(w.uniforms_target_filter_id))
+    || (w.target_filter && Array.isArray(w.target_filter.unit_types) ? w.target_filter.unit_types : null);
 
   return {
     id: wid,
@@ -218,7 +244,8 @@ function parseWeapon(wid) {
     dmgPerCycle,
     penetration: w.penetration || 0,
     range: w.range || 5000,
-    bypassShields
+    bypassShields,
+    validTargets
   };
 }
 
@@ -259,11 +286,13 @@ function parseUnit(uid) {
       })
     : [{ max: baseAmMax, regen: baseAmRegen, wpnDmgBonus: 0, wpnCdBonus: 0, xpNext: 0 }];
 
-  // Group weapons by weapon id for speed in combat sim
+  // Group stock weapons by weapon id for speed in combat sim (exclude conditional item/research mounts)
   const weaponMap = new Map();
   let maxCombatRange = 0;
   let totalBaseDps = 0, totalPdDps = 0, totalBombDps = 0;
-  for (const wRef of (u.weapons && u.weapons.weapons || [])) {
+  const rawWeaponMounts = (u.weapons && u.weapons.weapons) || [];
+  for (const wRef of rawWeaponMounts) {
+    if (wRef.required_unit_item || wRef.required_research_prerequisites) continue;
     const pw = parseWeapon(wRef.weapon);
     if (!pw) continue;
     if (!weaponMap.has(pw.id)) weaponMap.set(pw.id, { ...pw, count: 0 });
@@ -280,6 +309,16 @@ function parseUnit(uid) {
     }
   }
   const weapons = [...weaponMap.values()];
+
+  // Real Sins II engagement stand-off range (max_range_weapon_index)
+  let rangeIndex = null;
+  if (u.weapons && typeof u.weapons.max_range_weapon_index === 'number') {
+    const idxRef = rawWeaponMounts[u.weapons.max_range_weapon_index];
+    if (idxRef && idxRef.weapon) {
+      const idxW = parseWeapon(idxRef.weapon);
+      if (idxW && idxW.range > 0) rangeIndex = idxW.range;
+    }
+  }
 
   // Parse combat abilities
   const abilities = [];
@@ -304,7 +343,13 @@ function parseUnit(uid) {
   const prereqs = (u.build && u.build.prerequisites || []).map(g => Array.isArray(g) ? g : [g]);
   const supply = (u.build && u.build.supply_cost) || 0;
   const buildTime = (u.build && u.build.build_time) || 30;
-  const squadCap = (u.carrier && u.carrier.base_max_squadron_capacity) || 0;
+  const baseSquadCap = (u.carrier && u.carrier.base_max_squadron_capacity) || 0;
+  const squads = expLevels.length > 0
+    ? expLevels.map(lv => u.carrier ? (baseSquadCap + ((lv.unit_modifiers && lv.unit_modifiers.additive_values && lv.unit_modifiers.additive_values.max_squadron_capacity) || 0)) : 0)
+    : [baseSquadCap];
+  const squadCap = squads[0] ?? baseSquadCap;
+  const durability = (u.health && u.health.durability) || 0;
+  const kind = u.target_filter_unit_type || null;
   const speed = (u.physics && u.physics.max_linear_speed) || (u.move && u.move.max_linear_speed) || 0;
   const hyperSpeed = (u.hyperspace && u.hyperspace.speed) || 155000;
   const hyperCharge = (u.hyperspace && u.hyperspace.charge_time) || 8;
@@ -346,6 +391,8 @@ function parseUnit(uid) {
     id: uid,
     tags,
     role,
+    kind,
+    durability,
     isScout,
     isColonyShip,
     canColonize,
@@ -358,6 +405,7 @@ function parseUnit(uid) {
     totalPdDps,
     totalBombDps,
     maxCombatRange: maxCombatRange || 5000,
+    rangeIndex,
     price: {
       credits: price.credits || 0,
       metal: price.metal || 0,
@@ -368,6 +416,7 @@ function parseUnit(uid) {
     buildTime,
     prereqs,
     squadCap,
+    squads,
     speed,
     hyperSpeed,
     hyperCharge,
@@ -414,7 +463,11 @@ function parseUnitItem(itemId) {
   const p = it.price || {};
   const exotics = {};
   for (const e of (it.exotic_price || [])) exotics[e.exotic_type] = (exotics[e.exotic_type] || 0) + (e.count || 0);
-  const prereqs = (it.prerequisites || []).map(g => Array.isArray(g) ? g : [g]);
+  const prereqs = (it.build_prerequisites || it.prerequisites || []).map(g => Array.isArray(g) ? g : [g]);
+  const empireMods = [
+    ...(Array.isArray(it.empire_modifiers) ? it.empire_modifiers : []),
+    ...(Array.isArray(it.player_modifiers && it.player_modifiers.empire_modifiers) ? it.player_modifiers.empire_modifiers : [])
+  ];
   return {
     id: itemId,
     itemType: it.item_type || 'ship_component',
@@ -424,17 +477,22 @@ function parseUnitItem(itemId) {
     prereqs,
     weaponMods: it.weapon_modifiers || [],
     unitMods: it.unit_modifiers || [],
-    empireMods: it.empire_modifiers || [],
+    empireMods,
     planetMods: it.planet_modifiers || []
   };
 }
 
 export function loadAllGameData() {
   const factions = {};
+  const normalStartMode = readLayerJson('entities/normal_start_mode.start_mode');
+  const startCfgByFaction = new Map(
+    ((normalStartMode && normalStartMode.faction_configurations) || []).map(c => [c.player_definition_id, c])
+  );
 
   for (const fId of PLAYABLE_FACTIONS) {
     const pl = readLayerJson(`entities/${fId}.player`);
     if (!pl) throw new Error(`Missing player: ${fId}`);
+    const startCfg = startCfgByFaction.get(fId) || null;
 
     // Research tree
     const research = {};
@@ -443,7 +501,7 @@ export function loadAllGameData() {
       if (pr) research[rId] = pr;
     }
 
-    // Units (ships + structures + strikecraft + starting units)
+    // Units (ships + structures + strikecraft + starting units from normal_start_mode / player)
     const unitIds = new Set([
       ...(pl.buildable_units || []),
       ...(pl.faction_buildable_units || []),
@@ -451,21 +509,43 @@ export function loadAllGameData() {
       ...(pl.buildable_strikecraft || [])
     ]);
     if (pl.titan) unitIds.add(pl.titan);
+
     const startCapUnits = [];
     const startStructures = [];
+    const arrivals = [];
+    let extraSupply = 0;
     const rawStartUnits = [];
-    if (pl.starting_units_in_hyperspace && Array.isArray(pl.starting_units_in_hyperspace.required_units)) {
-      for (const su of pl.starting_units_in_hyperspace.required_units) {
-        const uid = typeof su === 'string' ? su : su.unit;
-        if (uid) { unitIds.add(uid); rawStartUnits.push({ uid, count: 1 }); }
+
+    const collectStartUnitGroups = (hpCfg) => {
+      if (!hpCfg) return;
+      if (hpCfg.starting_units_in_hyperspace && Array.isArray(hpCfg.starting_units_in_hyperspace.required_units)) {
+        const delay = hpCfg.starting_units_in_hyperspace_duration || 0;
+        for (const su of hpCfg.starting_units_in_hyperspace.required_units) {
+          const uid = typeof su === 'string' ? su : su.unit;
+          const count = typeof su.count === 'number' ? su.count : (Array.isArray(su.count) ? (su.count[0] || 1) : 1);
+          if (uid) { unitIds.add(uid); rawStartUnits.push({ uid, count, delay }); }
+        }
       }
-    }
-    for (const form of (pl.starting_units_in_formations || [])) {
-      for (const su of (form.required_units || [])) {
-        const uid = typeof su === 'string' ? su : su.unit;
-        const count = Array.isArray(su.count) ? (su.count[0] || 1) : (su.count || 1);
-        if (uid) { unitIds.add(uid); rawStartUnits.push({ uid, count }); }
+      if (hpCfg.starting_units_in_gravity_well && Array.isArray(hpCfg.starting_units_in_gravity_well.required_units)) {
+        for (const su of hpCfg.starting_units_in_gravity_well.required_units) {
+          const uid = typeof su === 'string' ? su : su.unit;
+          const count = typeof su.count === 'number' ? su.count : (Array.isArray(su.count) ? (su.count[0] || 1) : 1);
+          if (uid) { unitIds.add(uid); rawStartUnits.push({ uid, count, delay: 0 }); }
+        }
       }
+      for (const form of (hpCfg.starting_units_in_formations || [])) {
+        for (const su of (form.required_units || [])) {
+          const uid = typeof su === 'string' ? su : su.unit;
+          const count = typeof su.count === 'number' ? su.count : (Array.isArray(su.count) ? (su.count[0] || 1) : 1);
+          if (uid) { unitIds.add(uid); rawStartUnits.push({ uid, count, delay: 0 }); }
+        }
+      }
+    };
+
+    if (startCfg && startCfg.home_planet) {
+      collectStartUnitGroups(startCfg.home_planet);
+    } else {
+      collectStartUnitGroups(pl);
     }
 
     const units = {};
@@ -474,13 +554,48 @@ export function loadAllGameData() {
       if (pu) units[uid] = pu;
     }
 
-    for (const { uid, count } of rawStartUnits) {
+    for (const { uid, count, delay } of rawStartUnits) {
       const u = units[uid];
       if (!u) continue;
-      if (['frigate_factory', 'capital_factory', 'repair_bay', 'civ_lab', 'mil_lab'].includes(u.role)) {
+      if (u.isScout) {
+        extraSupply += u.supply * count;
+      } else if (u.tags.includes('structure')) {
         for (let c = 0; c < count; c++) startStructures.push({ uid, role: u.role });
-      } else if (['corvette', 'frigate', 'cruiser', 'superheavy', 'capital', 'titan'].includes(u.role) && !u.isScout && !u.isColonyShip) {
-        for (let c = 0; c < count; c++) startCapUnits.push(uid);
+      } else if (['corvette', 'frigate', 'cruiser', 'superheavy', 'capital', 'titan'].includes(u.role)) {
+        for (let c = 0; c < count; c++) {
+          if (delay > 0) arrivals.push({ uid, rem: delay });
+          else startCapUnits.push(uid);
+        }
+      }
+    }
+
+    // Real Sins II mechanic: starting_free_unit_build_kinds (e.g. Goa'uld & Ba'al build 1 free capital_ship over its buildTime)
+    const hasFreeCap = (startCfg && startCfg.free_starting_capital_ship === true)
+      || (startCfg && startCfg.free_starting_capital_ship === undefined && Array.isArray(pl.starting_free_unit_build_kinds) && pl.starting_free_unit_build_kinds.includes('capital_ship'))
+      || (!startCfg && Array.isArray(pl.starting_free_unit_build_kinds) && pl.starting_free_unit_build_kinds.includes('capital_ship'));
+    if (startCapUnits.length === 0 && arrivals.length === 0 && hasFreeCap) {
+      const freeCap = units.goauld_capital_carrier
+        || Object.values(units).find(u => u.role === 'capital' && (!u.prereqs || u.prereqs.length === 0));
+      if (freeCap) arrivals.push({ uid: freeCap.id, rem: freeCap.buildTime });
+    }
+
+    // Real starting homeworld state, starter techs & exotics from normal_start_mode.start_mode
+    const hCfg = (startCfg && startCfg.home_planet) || {};
+    const tb = hCfg.home_planet_track_levels || (pl.home_planet && pl.home_planet.starting_track_levels) || {};
+    const initial = {
+      pop: (Array.isArray(hCfg.home_planet_starting_population) && hCfg.home_planet_starting_population[0]) || 180,
+      commLv: tb.commerce ?? 0,
+      mineLv: tb.mining ?? 0,
+      logLv: tb.logistics ?? 0,
+      defLv: tb.defense ?? 0,
+      type: fId === 'sgr_wraith' ? 'swamp' : 'terran'
+    };
+    const starterTech = (startCfg && startCfg.starting_research && startCfg.starting_research.starting_research_subjects) || [];
+    const initExo = { defense: 1, offense: 1, utility: 1, economic: 1, ultimate: 0 };
+    if (startCfg && Array.isArray(startCfg.starting_exotics)) {
+      initExo.defense = 0; initExo.offense = 0; initExo.utility = 0; initExo.economic = 0; initExo.ultimate = 0;
+      for (const ex of startCfg.starting_exotics) {
+        initExo[ex.exotic_type] = (initExo[ex.exotic_type] || 0) + (ex.count || 0);
       }
     }
 
@@ -494,6 +609,32 @@ export function loadAllGameData() {
     // Starting planet components (e.g. wraith_item_planet_origin_planet, goauld_item_planet_temple_ascension)
     const startPlanetComps = (pl.home_planet && pl.home_planet.starting_planet_components || [])
       .map(parseUnitItem).filter(Boolean);
+
+    // Dynamic Wraith colonize population -> max_supply factor + planet item supply bonuses
+    let wraithPopSupplyFactor = 0.25;
+    if (fId === 'sgr_wraith') {
+      const wcol = readLayerJson('entities/wraith_colonize.action_data_source');
+      const vEntry = wcol && Array.isArray(wcol.action_values)
+        ? wcol.action_values.find(v => v.action_value_id === 'wraith_planet_supply_value')
+        : null;
+      if (vEntry && vEntry.action_value && Array.isArray(vEntry.action_value.values) && typeof vEntry.action_value.values[0] === 'number') {
+        wraithPopSupplyFactor = vEntry.action_value.values[0];
+      }
+    }
+    const planetItemSupplyMap = {};
+    for (const pi of planetItems) {
+      let add = 0;
+      for (const m of (pi.empireMods || [])) {
+        if (m.modifier_type === 'max_supply' && m.value_behavior !== 'scalar') add += (m.value || 0);
+      }
+      if (add !== 0) planetItemSupplyMap[pi.id] = add;
+    }
+    let startPlanetSupplyAdd = 0;
+    for (const spc of startPlanetComps) {
+      for (const m of (spc.empireMods || [])) {
+        if (m.modifier_type === 'max_supply' && m.value_behavior !== 'scalar') startPlanetSupplyAdd += (m.value || 0);
+      }
+    }
 
     // Economy: home planet + average planet track incomes from real planet_types
     const homeIncome = (pl.home_planet && pl.home_planet.levels && pl.home_planet.levels[0] && pl.home_planet.levels[0].income_rates)
@@ -523,8 +664,9 @@ export function loadAllGameData() {
       if (lim.tag) globalLimits[lim.tag] = lim.unit_limit;
     }
 
-    // Exotic build costs/times
+    // Exotic build costs/times + ultimate exotic unlock tech & windfall
     const exoticsDef = {};
+    let ultimateTech = null;
     for (const ex of (pl.buildable_exotics || [])) {
       const d = ex.exotic_definition || {};
       const pr = d.factory_build_price || {};
@@ -532,6 +674,52 @@ export function loadAllGameData() {
         time: d.factory_build_time || 120,
         price: { credits: pr.credits || 400, metal: pr.metal || 125, crystal: pr.crystal || 125 }
       };
+      if (ex.exotic_name === 'ultimate' && Array.isArray(d.factory_build_prerequisites)) {
+        ultimateTech = d.factory_build_prerequisites.flat()[0] || null;
+      }
+    }
+    const ultRs = ultimateTech ? readLayerJson(`entities/${ultimateTech}.research_subject`) : null;
+    const freeUltimate = (ultRs && ultRs.windfall && Array.isArray(ultRs.windfall.exotics_given))
+      ? ((ultRs.windfall.exotics_given.find(t => t.exotic_type === 'ultimate') || {}).count || 0)
+      : 0;
+    const visitChain = (startId, outSet) => {
+      if (!startId || outSet.has(startId) || !research[startId]) return;
+      outSet.add(startId);
+      const prereqs = research[startId].prereqs || [];
+      if (prereqs.length > 0) {
+        const branch = prereqs.reduce((best, g) => (!best || g.length < best.length ? g : best), null) || [];
+        for (const pre of branch) visitChain(pre, outSet);
+      }
+    };
+    const ultimateChain = new Set();
+    if (ultimateTech) visitChain(ultimateTech, ultimateChain);
+
+    // Shortest research chain to unlock the faction's Titan + Titan factory
+    const titanChain = new Set();
+    const titanUnits = Object.values(units).filter(u => u.role === 'titan');
+    const titanFac = Object.values(units).find(u => u.role === 'titan_factory');
+    const bestTitanBranch = list => {
+      if (!list || !list.length) return [];
+      let best = null, bestLen = Infinity;
+      for (const grp of list) {
+        const tmp = new Set();
+        for (const r of grp) visitChain(r, tmp);
+        if (tmp.size < bestLen) { best = grp; bestLen = tmp.size; }
+      }
+      return best || [];
+    };
+    if (titanFac && titanFac.prereqs.length) {
+      for (const r of bestTitanBranch(titanFac.prereqs)) visitChain(r, titanChain);
+    }
+    if (titanUnits.length) {
+      // Pick the Titan with shortest prerequisite chain
+      let bestSet = null;
+      for (const tu of titanUnits) {
+        const tmp = new Set();
+        for (const r of bestTitanBranch(tu.prereqs)) visitChain(r, tmp);
+        if (!bestSet || tmp.size < bestSet.size) bestSet = tmp;
+      }
+      if (bestSet) for (const r of bestSet) titanChain.add(r);
     }
 
     // Real unlocked tech tier requirements from pl.research.research_domains
@@ -543,15 +731,25 @@ export function loadAllGameData() {
       military: milTiers.length ? milTiers : [1, 4, 8, 15, 25]
     };
 
+    const sAssets = (startCfg && startCfg.starting_assets) || pl.default_starting_assets || {};
+
     factions[fId] = {
       id: fId,
       label: FACTION_LABELS[fId] || fId,
       isWraithSupply: fId === 'sgr_wraith',
+      wraithPopSupplyFactor,
+      planetItemSupplyMap,
+      startPlanetSupplyAdd,
       startAssets: {
-        credits: (pl.default_starting_assets && pl.default_starting_assets.credits) || 4500,
-        metal: (pl.default_starting_assets && pl.default_starting_assets.metal) || 950,
-        crystal: (pl.default_starting_assets && pl.default_starting_assets.crystal) || 850
+        credits: sAssets.credits || 4500,
+        metal: sAssets.metal || 950,
+        crystal: sAssets.crystal || 850
       },
+      initial,
+      initExo,
+      starterTech,
+      extraSupply,
+      arrivals,
       homeIncome,
       startPlanetComps,
       asteroidRates: pl.asteroid_extraction_rates || { metal: 0.3, crystal: 0.3 },
@@ -560,6 +758,10 @@ export function loadAllGameData() {
       supplyLevels,
       globalLimits,
       exoticsDef,
+      ultimateTech,
+      freeUltimate,
+      ultimateChain: [...ultimateChain],
+      titanChain: [...titanChain],
       researchTiers,
       startCapUnits,
       startStructures,

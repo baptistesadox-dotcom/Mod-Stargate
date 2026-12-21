@@ -3,8 +3,8 @@ import os from 'os';
 import path from 'path';
 import { Worker } from 'worker_threads';
 import { fileURLToPath } from 'url';
-import { loadAllGameData, PLAYABLE_FACTIONS, FACTION_LABELS } from './data_loader.mjs';
-import { DOCTRINES, MAP_SIZES } from './match_engine.mjs';
+import { loadAllGameData, LAYERS, PLAYABLE_FACTIONS, FACTION_LABELS } from './data_loader.mjs';
+import { DOCTRINES, MAP_SIZES, MAP_PLANET_COUNTS } from './match_engine.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
@@ -18,6 +18,7 @@ function parseArgs(argv) {
     marketsEnabled: true,
     raidsEnabled: true,
     matchup: null,
+    mapSizes: [...MAP_SIZES],
     outJson: path.join(__dirname, 'simulation_results.json')
   };
   for (let i = 2; i < argv.length; i++) {
@@ -30,8 +31,10 @@ function parseArgs(argv) {
     else if (a === '--no-markets') opts.marketsEnabled = false;
     else if (a === '--no-raids') opts.raidsEnabled = false;
     else if (a === '--matchup' && argv[i + 1]) opts.matchup = argv[++i].split(',');
+    else if (a === '--map-sizes' && argv[i + 1]) opts.mapSizes = argv[++i].split(',').filter(m => MAP_SIZES.includes(m));
     else if (a === '--out' && argv[i + 1]) opts.outJson = argv[++i];
   }
+  if (!opts.mapSizes.length) opts.mapSizes = [...MAP_SIZES];
   return opts;
 }
 
@@ -68,6 +71,8 @@ async function main() {
   const opts = parseArgs(process.argv);
   const t0 = Date.now();
   console.log('=== SGR2 Lore & Balance Overhaul — Simulateur Multi-Cœurs ===');
+  console.log(`Couche primaire L1 : ${LAYERS[0]}`);
+  console.log(`Tailles de cartes  : ${opts.mapSizes.join(', ')} planètes`);
   console.log(`Chargement des 4 couches du mod...`);
   const gameData = loadAllGameData();
   console.log(`Données chargées en ${Date.now() - t0} ms (${PLAYABLE_FACTIONS.length} factions).`);
@@ -88,16 +93,17 @@ async function main() {
     }
   }
 
-  // 1. Full 1v1 Matches (balanced across map sizes, eco biases, and doctrines!)
+  // 1. Full 1v1 Matches (orthogonal across map sizes, eco biases, slot swaps, and doctrines!)
+  const activeSizes = opts.mapSizes;
   for (const [fA, fB] of pairs) {
     for (let k = 0; k < opts.matchesPerPair; k++) {
-      const mapSize = MAP_SIZES[k % MAP_SIZES.length];
-      const ecoBias = ecoBiases[k % ecoBiases.length];
+      const mapSize = activeSizes[k % activeSizes.length];
+      const ecoBias = ecoBiases[Math.floor(k / activeSizes.length) % ecoBiases.length];
       const docA = DOCTRINES[k % DOCTRINES.length];
-      const docB = DOCTRINES[(k * 3 + Math.floor(k / 5)) % DOCTRINES.length];
+      const docB = DOCTRINES[(k * 3 + Math.floor(k / DOCTRINES.length)) % DOCTRINES.length];
       const militiaMult = 0.8 + ((k % 9) * 0.05);
-      // Swap slot order half the time to eliminate any slot-0 bias
-      const swap = (k % 2 === 1);
+      // Swap slot order orthogonally to mapSize and ecoBias
+      const swap = (Math.floor(k / (activeSizes.length * ecoBiases.length)) % 2 === 1);
       jobs.push({
         kind: '1v1',
         fA: swap ? fB : fA,
@@ -113,7 +119,7 @@ async function main() {
     }
   }
 
-  // 2. Full 8-player FFA Matches
+  // 2. Full 8-player FFA Matches (cycling across all active map sizes, including 200-planet massive!)
   if (!opts.matchup) {
     for (let k = 0; k < opts.ffaCount; k++) {
       // Deterministic Fisher-Yates shuffle of faction seat order
@@ -127,7 +133,8 @@ async function main() {
       jobs.push({
         kind: 'ffa',
         factions: seats,
-        ecoBias: ecoBiases[k % ecoBiases.length],
+        mapSize: activeSizes[k % activeSizes.length],
+        ecoBias: ecoBiases[Math.floor(k / activeSizes.length) % ecoBiases.length],
         militiaMult: 0.85 + ((k % 7) * 0.05),
         marketsEnabled: opts.marketsEnabled,
         raidsEnabled: opts.raidsEnabled,
@@ -195,7 +202,7 @@ async function main() {
   for (const fId of PLAYABLE_FACTIONS) {
     agg.v1[fId] = {
       games: 0, wins: 0, elimWins: 0, timeoutWins: 0,
-      byMap: { small: { g: 0, w: 0 }, medium: { g: 0, w: 0 }, large: { g: 0, w: 0 } },
+      byMap: Object.fromEntries(MAP_SIZES.map(m => [m, { g: 0, w: 0, sumPeakSup: 0, sumPeakPls: 0 }])),
       byPhase: { early_lt25: { g: 0, w: 0 }, mid_25_45: { g: 0, w: 0 }, late_45_70: { g: 0, w: 0 }, superlate_70p: { g: 0, w: 0 } },
       byDoctrine: Object.fromEntries(DOCTRINES.map(d => [d, { g: 0, w: 0 }])),
       byEco: { balanced: { g: 0, w: 0 }, metal_rich: { g: 0, w: 0 }, crystal_rich: { g: 0, w: 0 }, commerce_rich: { g: 0, w: 0 } },
@@ -209,6 +216,7 @@ async function main() {
 
     agg.ffa[fId] = {
       games: 0, wins: 0, survived: 0,
+      byMap: Object.fromEntries(MAP_SIZES.map(m => [m, { g: 0, w: 0, sumPeakPls: 0, sumPeakSup: 0 }])),
       sumPlanetsEnd: 0, sumPeakPlanets: 0, sumTechs: 0, sumMaxTier: 0,
       titansBuilt: 0, sumStarbases: 0, sumSupKilled: 0, sumSupLost: 0
     };
@@ -245,6 +253,8 @@ async function main() {
           else st.timeoutWins++;
         }
         st.byMap[r.mapSize].g++; if (won) st.byMap[r.mapSize].w++;
+        st.byMap[r.mapSize].sumPeakSup += (p.peakMaxSupply || 0);
+        st.byMap[r.mapSize].sumPeakPls += (p.peakPlanets || 0);
         st.byPhase[phaseKey].g++; if (won) st.byPhase[phaseKey].w++;
         st.byDoctrine[p.doctrine].g++; if (won) st.byDoctrine[p.doctrine].w++;
         st.byEco[r.ecoBias].g++; if (won) st.byEco[r.ecoBias].w++;
@@ -273,9 +283,16 @@ async function main() {
       const r = item.res;
       for (const p of r.players) {
         const st = agg.ffa[p.factionId];
+        const won = (r.winnerIdx === p.idx);
         st.games++;
-        if (r.winnerIdx === p.idx) st.wins++;
+        if (won) st.wins++;
         if (p.alive) st.survived++;
+        if (st.byMap[r.mapSize]) {
+          st.byMap[r.mapSize].g++;
+          if (won) st.byMap[r.mapSize].w++;
+          st.byMap[r.mapSize].sumPeakPls += (p.peakPlanets || 0);
+          st.byMap[r.mapSize].sumPeakSup += (p.peakMaxSupply || 0);
+        }
         st.sumPlanetsEnd += p.planetsEnd;
         st.sumPeakPlanets += p.peakPlanets;
         st.sumTechs += p.techsDone;
@@ -336,6 +353,20 @@ async function main() {
     );
   }
 
+  console.log(`\n=== 1B. WINRATE 1v1 PAR TAILLE DE CARTE (ET PIC RAVITAILLEMENT MOYEN) ===`);
+  console.log(`  ${'Faction'.padEnd(10)} | ` + activeSizes.map(m => m.padStart(13)).join(' | ') + ' |   Global');
+  for (const fId of ranked1v1) {
+    const s = agg.v1[fId];
+    const cols = activeSizes.map(m => {
+      const bm = s.byMap[m] || { g: 0, w: 0, sumPeakSup: 0 };
+      const wr = bm.g ? ((bm.w / bm.g) * 100).toFixed(1) + '%' : '-';
+      const sup = bm.g ? Math.round(bm.sumPeakSup / bm.g) : 0;
+      return `${wr} (${sup})`.padStart(13);
+    });
+    const glob = ((s.wins / Math.max(1, s.games)) * 100).toFixed(1).padStart(7) + '%';
+    console.log(`  ${FACTION_LABELS[fId].padEnd(10)} | ${cols.join(' | ')} | ${glob}`);
+  }
+
   if (agg.meta.matchesFfa > 0) {
     console.log(`\n=== 2. CLASSEMENT FFA 8 JOUEURS (${agg.meta.matchesFfa} parties, baseline équilibre = 12.5%) ===`);
     const rankedFfa = [...PLAYABLE_FACTIONS].sort((a, b) => agg.ffa[b].wins - agg.ffa[a].wins);
@@ -345,9 +376,23 @@ async function main() {
       const surv = ((s.survived / Math.max(1, s.games)) * 100).toFixed(1);
       const kd = (s.sumSupKilled / Math.max(1, s.sumSupLost)).toFixed(2);
       const titPct = ((s.titansBuilt / Math.max(1, s.games)) * 100).toFixed(1);
+      const avgPl = (s.sumPeakPlanets / Math.max(1, s.games)).toFixed(1);
       console.log(
-        `  ${FACTION_LABELS[fId].padEnd(10)} | Victoires: ${wr.padStart(5)}% | Survie: ${surv.padStart(5)}% | K/D: ${kd.padStart(5)} | Titan: ${titPct.padStart(5)}%`
+        `  ${FACTION_LABELS[fId].padEnd(10)} | Victoires: ${wr.padStart(5)}% | Survie: ${surv.padStart(5)}% | PkPls: ${avgPl.padStart(4)} | K/D: ${kd.padStart(5)} | Titan: ${titPct.padStart(5)}%`
       );
+    }
+    console.log(`\n=== 2B. WINRATE FFA PAR TAILLE DE CARTE (ET PIC PLANÈTES MOYEN) ===`);
+    console.log(`  ${'Faction'.padEnd(10)} | ` + activeSizes.map(m => m.padStart(13)).join(' | ') + ' |   Global');
+    for (const fId of rankedFfa) {
+      const s = agg.ffa[fId];
+      const cols = activeSizes.map(m => {
+        const bm = s.byMap[m] || { g: 0, w: 0, sumPeakPls: 0 };
+        const wr = bm.g ? ((bm.w / bm.g) * 100).toFixed(1) + '%' : '-';
+        const pls = bm.g ? (bm.sumPeakPls / bm.g).toFixed(1) : '0';
+        return `${wr} (${pls})`.padStart(13);
+      });
+      const glob = ((s.wins / Math.max(1, s.games)) * 100).toFixed(1).padStart(7) + '%';
+      console.log(`  ${FACTION_LABELS[fId].padEnd(10)} | ${cols.join(' | ')} | ${glob}`);
     }
   }
 

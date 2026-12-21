@@ -2,6 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { loadAllGameData, PLAYABLE_FACTIONS, FACTION_LABELS } from './data_loader.mjs';
+import { MAP_SIZES } from './match_engine.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const d = loadAllGameData();
@@ -36,14 +37,15 @@ for (const fid of PLAYABLE_FACTIONS) {
 console.log('\n=== B. 1v1 WINRATE BY PHASE, MAP SIZE & DOCTRINE ===');
 for (const fid of PLAYABLE_FACTIONS) {
   const v = r.v1[fid];
-  const p = o => o.g ? ((o.w / o.g) * 100).toFixed(0).padStart(3) + '%' : '  - ';
+  const p = o => (o && o.g) ? ((o.w / o.g) * 100).toFixed(0).padStart(3) + '%' : '  - ';
+  const mapStr = MAP_SIZES.map(m => `${m}: ${p(v.byMap[m])}`).join(' ');
   console.log(
     FACTION_LABELS[fid].padEnd(9),
     '| <25m:', p(v.byPhase.early_lt25), `(${v.byPhase.early_lt25.g})`,
     '25-45m:', p(v.byPhase.mid_25_45), `(${v.byPhase.mid_25_45.g})`,
     '45-70m:', p(v.byPhase.late_45_70), `(${v.byPhase.late_45_70.g})`,
     '70m+:', p(v.byPhase.superlate_70p), `(${v.byPhase.superlate_70p.g})`,
-    '| Sm:', p(v.byMap.small), 'Md:', p(v.byMap.medium), 'Lg:', p(v.byMap.large),
+    '|', mapStr,
     '| Rush:', p(v.byDoctrine.rush), 'Bal:', p(v.byDoctrine.balanced), 'Tech:', p(v.byDoctrine.tech_boom), 'Carr:', p(v.byDoctrine.carrier_swarm), 'Fort:', p(v.byDoctrine.fortress)
   );
 }
