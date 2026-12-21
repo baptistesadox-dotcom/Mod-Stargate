@@ -1,0 +1,135 @@
+[1] L1 JSON syntax check: 2428 files parsed, 0 parse errors, 0 files with duplicate keys.
+
+[2] Start Modes Check:
+  - normal_start_mode.start_mode: 8 faction_configurations | assets variants: 1 ({"credits":4500,"metal":950,"crystal":850}) | exotics variants: 2
+  - quick_start_mode.start_mode: 8 faction_configurations | assets variants: 1 ({"credits":10000,"metal":2250,"crystal":1600}) | exotics variants: 2
+  - advanced_start_mode.start_mode: 8 faction_configurations | assets variants: 1 ({"credits":15000,"metal":4500,"crystal":3500}) | exotics variants: 2
+  - basic_start_mode.start_mode: 8 faction_configurations | assets variants: 1 ({"credits":1200,"metal":400,"crystal":250}) | exotics variants: 2
+
+[3] Research Trees Validation (all 8 factions):
+  - sgr_ancients: 186 techs | collisions: 0 | tier inversions: 0
+  - sgr_asgard: 178 techs | collisions: 0 | tier inversions: 0
+  - sgr_goauld: 165 techs | collisions: 0 | tier inversions: 0
+  - sgr_goauld_baal: 163 techs | collisions: 0 | tier inversions: 0
+  - sgr_wraith: 124 techs | collisions: 0 | tier inversions: 0
+  - sgr_tauri: 151 techs | collisions: 0 | tier inversions: 0
+  - sgr_asurans: 143 techs | collisions: 0 | tier inversions: 0
+  - sgr_ori: 143 techs | collisions: 0 | tier inversions: 0
+  -> Atlantis tech: tier=3, field=military_experimental, coord=[7,0], price={"credits":2600,"metal":550,"crystal":750}, time=420
+
+[4] Fixed Buffs Check:
+  - ancients_cruiser_mirus_bolster_shields.buff: dups=0, triggers=[on_try_prevent_damage, on_buff_started]
+  - wraith_cruiser_battlecruiser_dart_kamikaze_on_target.buff: dups=0, triggers=[on_buff_started, on_current_spawner_current_gravity_well_changed]
+  - goauld_item_emergency_shield_storage.buff: dups=0, triggers=[]
+
+[5] Spawn-Torpedo effects.burst_pattern Check (resolved L1+L2):
+  - tauri_bc305_missile_mark9.weapon: root burst_pattern=[0,0.3], effects.burst_pattern=none
+  - tauri_bomber_missile.weapon: root burst_pattern=[0,0.25], effects.burst_pattern=none
+  - tauri_mine_detonator.weapon: root burst_pattern=null, effects.burst_pattern=none
+  - tauri_missile_mark8.weapon: root burst_pattern=[0,0.35], effects.burst_pattern=none
+  - tauri_missile_mark9.weapon: root burst_pattern=[0,0.3], effects.burst_pattern=none
+  - tauri_siege_nuke.weapon: root burst_pattern=null, effects.burst_pattern=none
+  - tauri_siege_nuke__tauri_frigate_zephyr.weapon: root burst_pattern=null, effects.burst_pattern=none
+  - tauri_starbase_hades_missile_mark9.weapon: root burst_pattern=[0,0.3], effects.burst_pattern=none
+  -> Total spawn_torpedo weapons checked: 26 | bad effects.burst_pattern: 0
+
+[6] AI Uniforms Check:
+  - research_labs: {"labs_at_start":2,"labs_per_planet":2,"labs_max":34,"military_lab_share":0.5,"escrow_fraction":0.18,"labs_max_pending":1,"labs_per_planet_cap":4,"zero_lab_planet_types":["asteroid","ice_asteroid","hive_asteroid"],"labs_min_credit_reserve":1000,"one_lab_per_domain":true,"blocked_purchase_demand":true}
+
+[7] Localized Text Check (FR & EN):
+  - Remaining '\bsupply\b' in FR: 0 | double-number typos: 0
+  - Supply tech values vs player max_supply.levels:
+    sgr_ancients: levels=[150,300,600,1100,1600,2200]
+    sgr_asgard: levels=[135,300,800,1200,1600,2000]
+    sgr_goauld: levels=[130,290,500,1000,1500,2000]
+    sgr_goauld_baal: levels=[130,290,500,1000,1500,2000]
+    sgr_wraith: levels=[100]
+    sgr_tauri: levels=[130,290,560,950,1400,1800]
+    sgr_asurans: levels=[140,300,600,1020,1450,1850]
+    sgr_ori: levels=[150,330,480,840,1280,1750]
+    FR asgard_item_planet_auxiliary_supply_depot_name: Installations de soutien étranger
+    FR asgard_item_planet_auxiliary_supply_depot_description: Des installations dédiées à assister les agents étrangers de factions mineures dans l'exécution de leurs ordres au sein de cette région de votre empire.
+    FR asgard_research_unlock_item_planet_auxiliary_supply_depot_name: Installations de soutien étranger
+    FR wraith_planet_supply_name: Capacité de flotte de la planète
+    FR asurans_research_max_supply_0_name: Bande Passante d'Essaim I (300 ravitaillement)
+    FR asurans_research_max_supply_0_description: Étend la capacité de commande subspatiale du Collectif à 300 de ravitaillement.
+    FR asurans_research_max_supply_1_name: Bande Passante d'Essaim II (600 ravitaillement)
+    FR asurans_research_max_supply_1_description: Porte le plafond de ravitaillement du Collectif à 600.
+    FR asurans_research_max_supply_2_name: Bande Passante d'Essaim III (1 020 ravitaillement)
+    FR asurans_research_max_supply_2_description: Porte le plafond de ravitaillement du Collectif à 1 020.
+    FR asurans_research_max_supply_3_name: Bande Passante d'Essaim IV (1 450 ravitaillement)
+    FR asurans_research_max_supply_3_description: Porte le plafond de ravitaillement du Collectif à 1 450.
+    FR asurans_research_max_supply_4_name: Bande Passante d'Essaim V (1 850 ravitaillement)
+    FR asurans_research_max_supply_4_description: Maximise le ravitaillement du Collectif à 1 850 (la plus grande armada high-tech hors Wraith de Pégase).
+    FR ori_research_max_supply_0_name: Mobilisation de la Croisade I (330 ravitaillement)
+    FR ori_research_max_supply_0_description: Porte le plafond de ravitaillement Ori à 330.
+    FR ori_research_max_supply_1_name: Mobilisation de la Croisade II (480 ravitaillement)
+    FR ori_research_max_supply_1_description: Porte le plafond de ravitaillement Ori à 480.
+    FR ori_research_max_supply_2_name: Mobilisation de la Croisade III (840 ravitaillement)
+    FR ori_research_max_supply_2_description: Porte le plafond de ravitaillement Ori à 840.
+    FR ori_research_max_supply_3_name: Mobilisation de la Croisade IV (1 280 ravitaillement)
+    FR ori_research_max_supply_3_description: Porte le plafond de ravitaillement Ori à 1 280.
+    FR ori_research_max_supply_4_name: Mobilisation de la Croisade V (1 750 ravitaillement)
+    FR ori_research_max_supply_4_description: Porte le ravitaillement Ori à son maximum canon de 1 750 (armada compacte de colosses).
+    FR tauri_research_max_supply_0_name: Flotte Homeworld Command I (290 ravitaillement)
+    FR tauri_research_max_supply_0_description: Étend le plafond de ravitaillement du SGC à 290.
+    FR tauri_research_max_supply_1_name: Flotte Homeworld Command II (560 ravitaillement)
+    FR tauri_research_max_supply_1_description: Étend le plafond de ravitaillement du SGC à 560.
+    FR tauri_research_max_supply_2_name: Flotte Homeworld Command III (950 ravitaillement)
+    FR tauri_research_max_supply_2_description: Étend le plafond de ravitaillement du SGC à 950.
+    FR tauri_research_max_supply_3_name: Flotte Homeworld Command IV (1 400 ravitaillement)
+    FR tauri_research_max_supply_3_description: Étend le plafond de ravitaillement du SGC à 1 400.
+    FR tauri_research_max_supply_4_name: Flotte Homeworld Command V (1 800 ravitaillement)
+    FR tauri_research_max_supply_4_description: Porte le ravitaillement maximal de la flotte Tau'ri à 1 800.
+    FR wraith_research_max_supply_0_name: Terrains de chasse I
+    FR wraith_research_max_supply_0_description: Étend les réseaux de récolte planétaires, augmentant de 120 la capacité maximale de flotte Wraith.
+    FR wraith_research_max_supply_1_name: Terrains de chasse II
+    FR wraith_research_max_supply_1_description: Optimise la croissance organique des Vaisseaux-Ruches, augmentant de 180 la capacité maximale de flotte Wraith.
+    FR wraith_research_max_supply_2_name: Éveil des Ruches I
+    FR wraith_research_max_supply_2_description: Réveille les couvées dormantes dans les secteurs périphériques, augmentant de 240 la capacité maximale de flotte Wraith.
+    FR wraith_research_max_supply_3_name: Éveil des Ruches II
+    FR wraith_research_max_supply_3_description: Coordonne plusieurs Ruches majeures autour de vos terrains de chasse, augmentant de 300 la capacité maximale de flotte Wraith.
+    FR wraith_research_max_supply_4_name: Moisson galactique
+    FR wraith_research_max_supply_4_description: Mobilise l’ensemble des lignées Wraith pour une moisson totale, augmentant de 360 la capacité maximale de flotte Wraith.
+  - Faction picker blurbs (FR):
+    sgr_ability_hyperspace_jamming_description: Déstabilise le subespace dans la zone, rendant plus difficile pour les vaisseaux ennemis de calculer et d'exécuter des sauts dans ce puits g...
+    sgr_npc_aschen_empire_ai_maintenance_description: Routine d'IA de maintenance planétaire aschen....
+    sgr_npc_aschen_federation_membership_description: Cette planète natale appartient à un empire membre de la Fédération Aschen....
+    sgr_npc_aschen_harvester_description: Un grand vaisseau conçu pour l'entretien de l'empire ainsi que l'expansion et la défense du territoire aschen....
+    sgr_npc_aschen_harvester_bioweapon_description: Libère une arme biologique artificielle sur la cible, infligeant des dégâts et entravant son fonctionnement tant qu'elle reste active....
+    sgr_npc_aschen_harvester_planet_support_description: Le moissonneur stimule la productivité des ressources de la planète hôte, au prix d'une partie de l'individualité de ses habitants....
+    sgr_npc_asuran_empire_ai_cleanse_area_description: Surveille les environs et envoie des vaisseaux d'attaque si des empires hostiles sont détectés....
+    sgr_npc_asuran_gate_satellite_description: Un petit vaisseau construit autour d'une porte spatiale, utilisé pour assiéger une planète ennemie à distance....
+    sgr_npc_asuran_gate_satellite_beam_description: Tire un rayon soutenu sur la planète ennemie ciblée. Tant que le rayon est actif, les boucliers y puisent également de l'énergie et se recha...
+    sgr_npc_asuran_planet_shield_from_titan_description: Confère un bouclier à la planète si l'Atlantis asuran est présent dans le puits gravitationnel....
+    sgr_asurans_faction_description: Collectif machine froid et auto-réplicateur alliant flotte Asuran de Pégase et essaims Réplicateurs (1 850 ravitaillement, 143 recherches) :...
+    sgr_ability_arg_disruptor_description: Onde de 5 600 de rayon. Inflige 360 dégâts de coque et blindage aux navires et bases admissibles de toute faction, plus 120 aux sept coques ...
+    sgr_item_tollan_phase_matrix_description: Technologie de déphasage de la Curie Tollan : renforce massivement les boucliers (+2 200 PV, +25 % régénération) et réduit le temps de recha...
+    sgr_item_tollan_orbital_grid_description: Batteries planétaires à ions Tollan : +4 emplacements militaires orbitaux, +1 500 PV planétaires et -25 % dégâts subis par bombardement....
+    sgr_item_ursini_heavy_plating_description: Alliage de l'espace profond du Collectif Ursini : +1 800 points de coque, +1 200 points d'armure et +25 résistance d'armure....
+    sgr_item_ursini_deep_foundry_description: Raffinerie automatisée du Collectif Ursini : +1,8 Métal/s, +1,2 Cristal/s et -20 % temps de construction des vaisseaux....
+    sgr_item_nakai_bio_weapon_core_description: Condensateur d'arme bio-métallique Nakai : +20 % dégâts des armes, -15 % temps de recharge et +12 % portée de tir....
+    sgr_item_aschen_bio_stasis_core_description: Technologie médicale et métallurgique Aschen renforçant l'armure (+1 600), la solidité (+25), la portée (+15 %) et l'antimatière (+120) d'un...
+    sgr_npc_aschen_bio_stasis_reward_description: Octroie un composant de vaisseau capital Noyau Bio-Stase Aschen....
+    sgr_item_traveler_plasma_array_description: Armement plasma suralimenté de Pégase (+22 % dégâts, -15 % temps de recharge, +15 % vitesse linéaire)....
+    sgr_item_traveler_hyperdrive_description: Moteurs hyperespace optimisés pour la survie nomade (+35 % vitesse hyperespace, -30 % temps de charge, +1 400 boucliers)....
+    sgr_npc_travelers_plasma_array_reward_description: Octroie un composant de vaisseau capital Batteries Plasma des Voyageurs....
+    sgr_npc_travelers_hyperdrive_reward_description: Octroie un composant de vaisseau capital Hyperpropulsion Nomade....
+    sgr_goauld_anubis_description: Forgez une flotte d’élite autour du Ha’tak d’Anubis. Déployez les Kull pour les assauts planétaires et renforcez vos garnisons. Cette voie e...
+    sgr_goauld_baal_description: Étendez votre empire grâce aux chantiers de Ba’al. Les cristaux de contrôle et la guerre gravitationnelle améliorent toute la flotte. Cette ...
+    wraith_research_starting_space_faring_race_description: L'espèce Wraith a évolué pour vivre principalement à bord de ses Vaisseaux-Ruches et ne dépend donc pas fortement du développement à la surf...
+    npc_grace_mothership_description: Énigmatique cuirassé massif de nébuleuse rencontré par le Prométhée (SG-1 « Grâce »), surpassant les vaisseaux standards par son endurance p...
+    tauri_research_no_trace_description: Le programme préparé pendant le siège d'Atlantis devait empêcher l'ennemi de récupérer les archives....
+  - Thor actual max_shield_points: 19200
+  - Adria actual max_shield_points: 19460
+    FR asgard_item_titan_thor_upgrade_shield_0_name: Améliorations de boucliers I
+    FR asgard_item_titan_thor_upgrade_shield_0_description: Les performances des émetteurs de bouclier sont accrues, offrant au vaisseau une protection plus fiable et renforcée.
+    FR asgard_item_titan_thor_upgrade_shield_1_name: Améliorations de boucliers II
+    FR asgard_item_titan_thor_upgrade_shield_1_description: De nouveaux perfectionnements apportés aux émetteurs de bouclier confèrent au vaisseau une protection encore supérieure.
+    FR asgard_titan_thor_description: Colosse plasma · Le Ragnarok déchaîne 19 200 points de bouclier, rayons dévastateurs, décimation de flotte et déflagration temporelle. Sans hangar, entourez-le d'escorteurs antiaériens.
+    FR asgard_research_unlock_item_titan_thor_upgrade_shield_1_name: Améliorations avancées des boucliers
+    FR ori_adria_titan_description: Titan de la Croisade · Le vaisseau d'Adria commande 10 escadrilles, tire à 10 500 m derrière 19 460 points de bouclier et balaie la zone par sa Vague Psychique. Lent et peu antiaérien, entourez-le d'Inquisiteurs.
+
+================ SUMMARY ================
+Errors (0):
+Warnings (0):

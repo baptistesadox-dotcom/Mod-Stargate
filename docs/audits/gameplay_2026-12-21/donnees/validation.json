@@ -1,0 +1,76 @@
+{
+  "statut_validateur": 0,
+  "principaux": [
+    "[1] L1 JSON syntax check: 2463 files parsed, 0 parse errors, 0 files with duplicate keys.",
+    "  - normal_start_mode.start_mode: 8 faction_configurations | assets variants: 1 ({\"credits\":4500,\"metal\":950,\"crystal\":850}) | exotics variants: 2",
+    "  - quick_start_mode.start_mode: 8 faction_configurations | assets variants: 1 ({\"credits\":10000,\"metal\":2250,\"crystal\":1600}) | exotics variants: 2",
+    "  - advanced_start_mode.start_mode: 8 faction_configurations | assets variants: 1 ({\"credits\":15000,\"metal\":4500,\"crystal\":3500}) | exotics variants: 1",
+    "  - basic_start_mode.start_mode: 8 faction_configurations | assets variants: 1 ({\"credits\":1200,\"metal\":400,\"crystal\":250}) | exotics variants: 2",
+    "  - sgr_ancients: 186 techs | collisions: 0 | tier inversions: 0",
+    "  - sgr_asgard: 178 techs | collisions: 0 | tier inversions: 0",
+    "  - sgr_goauld: 165 techs | collisions: 0 | tier inversions: 0",
+    "  - sgr_goauld_baal: 162 techs | collisions: 0 | tier inversions: 0",
+    "  - sgr_wraith: 124 techs | collisions: 0 | tier inversions: 0",
+    "  - sgr_tauri: 151 techs | collisions: 0 | tier inversions: 0",
+    "  - sgr_asurans: 143 techs | collisions: 0 | tier inversions: 0",
+    "  - sgr_ori: 143 techs | collisions: 0 | tier inversions: 0",
+    "  -> Total spawn_torpedo weapons checked: 26 | bad effects.burst_pattern: 0",
+    "Errors (0):",
+    "Warnings (0):"
+  ],
+  "mirus": [
+    {
+      "Taille": "small",
+      "Alias": "advent_colony_capital_ship_shield_regeneration_buff_on_target_small",
+      "Source": "L1/entities/ancients_cruiser_mirus_bolster_shields.buff:38",
+      "Liaison": "L1/entities/ancients_cruiser_mirus.unit_skin:322",
+      "Effet": "shield_regeneration_small",
+      "Couche": 4
+    },
+    {
+      "Taille": "medium",
+      "Alias": "advent_colony_capital_ship_shield_regeneration_buff_on_target_medium",
+      "Source": "L1/entities/ancients_cruiser_mirus_bolster_shields.buff:39",
+      "Liaison": "L1/entities/ancients_cruiser_mirus.unit_skin:313",
+      "Effet": "shield_regeneration_medium",
+      "Couche": 4
+    },
+    {
+      "Taille": "large",
+      "Alias": "advent_colony_capital_ship_shield_regeneration_buff_on_target_large",
+      "Source": "L1/entities/ancients_cruiser_mirus_bolster_shields.buff:40",
+      "Liaison": "L1/entities/ancients_cruiser_mirus.unit_skin:304",
+      "Effet": "shield_regeneration_large",
+      "Couche": 4
+    }
+  ],
+  "peuples": [
+    "sgr_ancients",
+    "sgr_asgard",
+    "sgr_goauld",
+    "sgr_goauld_baal",
+    "sgr_wraith",
+    "sgr_asurans",
+    "sgr_ori",
+    "sgr_tauri"
+  ],
+  "conditions": 1477,
+  "variantes_de_départ": 16,
+  "laboratoires": {
+    "labs_at_start": 2,
+    "labs_per_planet": 2,
+    "labs_max": 52,
+    "military_lab_share": 0.5,
+    "escrow_fraction": 0.18,
+    "labs_max_pending": 1,
+    "labs_per_planet_cap": 5,
+    "zero_lab_planet_types": [
+      "asteroid",
+      "ice_asteroid",
+      "hive_asteroid"
+    ],
+    "labs_min_credit_reserve": 1000,
+    "one_lab_per_domain": true,
+    "blocked_purchase_demand": true
+  }
+}

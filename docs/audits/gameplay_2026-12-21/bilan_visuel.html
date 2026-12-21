@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Audit Gameplay SGR2 — Bilan visuel (43 200 matchs + variantes)</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: var(--font-sans, system-ui, -apple-system, sans-serif);
+    color: var(--foreground, #e5e7eb);
+    font-size: 13px;
+    line-height: 1.45;
+  }
+  .stack { display: flex; flex-direction: column; gap: 14px; }
+  .panel {
+    background: var(--card, rgba(255,255,255,0.03));
+    border: 1px solid var(--border, rgba(255,255,255,0.1));
+    border-radius: var(--radius, 10px);
+    padding: 16px;
+  }
+  .panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+  }
+  .panel-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--foreground);
+  }
+  .panel-sub {
+    font-size: 11.5px;
+    color: var(--muted-foreground, #9ca3af);
+  }
+  .kpi-row {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .kpi {
+    background: var(--card, rgba(255,255,255,0.03));
+    border: 1px solid var(--border, rgba(255,255,255,0.1));
+    border-radius: var(--radius, 10px);
+    padding: 12px 14px;
+  }
+  .kpi-val {
+    font-size: 20px;
+    font-weight: 700;
+    font-family: var(--font-mono, ui-monospace, monospace);
+    color: var(--foreground);
+  }
+  .kpi-val.ok { color: var(--success, #22c55e); }
+  .kpi-lbl {
+    font-size: 11px;
+    color: var(--muted-foreground, #9ca3af);
+    margin-top: 2px;
+  }
+  .table-wrap { overflow-x: auto; }
+  table.heat {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 3px;
+    font-size: 12px;
+  }
+  table.heat th {
+    font-weight: 600;
+    color: var(--muted-foreground, #9ca3af);
+    padding: 4px 6px;
+    text-align: center;
+    font-size: 11px;
+  }
+  table.heat th:first-child { text-align: left; }
+  table.heat td {
+    padding: 6px 6px;
+    text-align: center;
+    border-radius: 5px;
+    font-family: var(--font-mono, ui-monospace, monospace);
+    font-size: 11.5px;
+    font-weight: 600;
+  }
+  table.heat td:first-child {
+    text-align: left;
+    font-family: var(--font-sans, system-ui, sans-serif);
+    font-weight: 600;
+    color: var(--foreground);
+    padding-left: 4px;
+    white-space: nowrap;
+  }
+  table.heat td.avg-col {
+    border: 1px solid var(--border, rgba(255,255,255,0.14));
+  }
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+  @media (max-width: 620px) {
+    .kpi-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid-2 { grid-template-columns: 1fr; }
+  }
+  .legend {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    font-size: 11px;
+    color: var(--muted-foreground, #9ca3af);
+    margin-bottom: 8px;
+  }
+  .leg-item { display: inline-flex; align-items: center; gap: 5px; }
+  .leg-dot { width: 9px; height: 9px; border-radius: 2px; display: inline-block; }
+  svg { display: block; width: 100%; }
+</style>
+</head>
+<body>
+<div class="stack">
+  <div class="kpi-row">
+    <div class="kpi">
+      <div class="kpi-val ok">0 / 0</div>
+      <div class="kpi-lbl">Erreurs / Avertissements (2 463 JSON)</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-val ok">0 / 0</div>
+      <div class="kpi-lbl">Pistes hors limite / Déficits colonies</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-val">92 000</div>
+      <div class="kpi-lbl">Matchs macro simulés (actuel + variantes)</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-val">34,5 %</div>
+      <div class="kpi-lbl">Dispersion actuelle (48,6 % en combiné)</div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <div class="panel-header">
+      <span class="panel-title">Duel par taille de carte — Série actuel (33 600 matchs, cible 50 %)</span>
+      <span class="panel-sub">Moyenne globale propre (46,5–54,5 %), mais forts contrastes 20p vs 200p</span>
+    </div>
+    <div class="table-wrap">
+      <table class="heat" id="heat-table"></table>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="panel">
+      <div class="panel-header">
+        <span class="panel-title">FFA 8 joueurs (9 600 matchs)</span>
+        <span class="panel-sub">Cible 12,5 % — score</span>
+      </div>
+      <svg id="ffa-svg" height="224" viewBox="0 0 330 224"></svg>
+    </div>
+    <div class="panel">
+      <div class="panel-header">
+        <span class="panel-title">Arène tactique T1–T4 (28 672 combats)</span>
+        <span class="panel-sub">Moyenne + creux T1</span>
+      </div>
+      <svg id="arena-svg" height="224" viewBox="0 0 330 224"></svg>
+    </div>
+  </div>
+
+  <div class="panel">
+    <div class="panel-header">
+      <span class="panel-title">Sensibilité du simulateur en Duel — actuel vs paliers, vitesse et combiné (8 640 matchs chacun)</span>
+      <span class="panel-sub">Coût des paliers (+15,3 pts) et hyperespace réel (+8,8 pts) renversent plusieurs factions</span>
+    </div>
+    <div class="legend">
+      <span class="leg-item"><span class="leg-dot" style="background:var(--chart-1,#60a5fa)"></span>actuel (témoin)</span>
+      <span class="leg-item"><span class="leg-dot" style="background:var(--chart-2,#f59e0b)"></span>paliers payants</span>
+      <span class="leg-item"><span class="leg-dot" style="background:var(--chart-3,#10b981)"></span>vitesse hyperespace</span>
+      <span class="leg-item"><span class="leg-dot" style="background:var(--chart-4,#a78bfa)"></span>combiné (paliers+sauts+vitesse)</span>
+    </div>
+    <svg id="sens-svg" height="240" viewBox="0 0 690 240"></svg>
+  </div>
+</div>
+
+<script>
+const factions = ['Anciens','Asgard','Anubis',"Ba'al",'Wraith',"Tau'ri",'Asurans','Ori'];
+const sizes = ['20p','40p','70p','100p','150p','200p'];
+const duelData = {
+  'Anciens': [28.4, 70.6, 64.4, 55.6, 37.4, 31.6, 48.0],
+  'Asgard':  [59.0, 58.4, 47.1, 41.9, 42.6, 41.0, 48.3],
+  'Anubis':  [64.4, 66.9, 58.0, 48.1, 43.1, 36.4, 52.8],
+  "Ba'al":   [58.6, 65.4, 56.8, 47.5, 41.0, 30.9, 50.0],
+  'Wraith':  [82.9, 33.9, 35.9, 39.4, 38.8, 48.4, 46.5],
+  "Tau'ri":  [28.3, 16.3, 34.4, 47.8, 69.0, 84.6, 46.7],
+  'Asurans': [36.3, 42.4, 53.9, 67.0, 66.9, 60.6, 54.5],
+  'Ori':     [42.3, 46.1, 49.4, 52.7, 61.1, 66.6, 53.0]
+};
+const ffaData = [
+  ['Wraith', 21.6], ['Anciens', 21.4], ['Asgard', 16.1], ["Tau'ri", 11.9],
+  ["Ba'al", 10.0], ['Anubis', 9.7], ['Asurans', 5.7], ['Ori', 3.6]
+];
+const arenaData = [
+  ["Ba'al", 63.8, 84.9], ['Anubis', 62.1, 90.0], ['Anciens', 58.1, 26.0], ['Asurans', 49.2, 43.2],
+  ['Wraith', 47.8, 41.4], ["Tau'ri", 41.2, 49.3], ['Asgard', 39.1, 53.4], ['Ori', 38.6, 11.8]
+];
+const sensData = {
+  'Anciens': [48.0, 51.2, 62.4, 61.1],
+  'Asgard':  [48.3, 41.0, 83.8, 81.9],
+  'Anubis':  [52.8, 71.3, 48.9, 61.7],
+  "Ba'al":   [50.0, 74.1, 49.8, 63.0],
+  'Wraith':  [46.5, 38.0, 12.0, 9.6],
+  "Tau'ri":  [46.7, 40.7, 29.2, 24.2],
+  'Asurans': [54.5, 52.4, 65.8, 63.1],
+  'Ori':     [53.0, 31.4, 48.0, 35.4]
+};
+
+function heatColor(v) {
+  const d = v - 50;
+  if (Math.abs(d) <= 6) return 'color-mix(in srgb, var(--success, #22c55e) 18%, transparent)';
+  if (d > 20) return 'color-mix(in srgb, var(--chart-1, #3b82f6) 44%, transparent)';
+  if (d > 6)  return 'color-mix(in srgb, var(--chart-1, #3b82f6) 24%, transparent)';
+  if (d < -20) return 'color-mix(in srgb, var(--destructive, #ef4444) 44%, transparent)';
+  return 'color-mix(in srgb, var(--warning, #f59e0b) 28%, transparent)';
+}
+
+// 1. Heatmap
+const tbl = document.getElementById('heat-table');
+let html = '<thead><tr><th>Faction</th>' + sizes.map(s => `<th>${s}</th>`).join('') + '<th>Moyenne</th></tr></thead><tbody>';
+for (const f of factions) {
+  const row = duelData[f];
+  html += `<tr><td>${f}</td>`;
+  for (let i = 0; i < 6; i++) {
+    html += `<td style="background:${heatColor(row[i])}">${row[i].toFixed(1).replace('.',',')}%</td>`;
+  }
+  html += `<td class="avg-col" style="background:${heatColor(row[6])}">${row[6].toFixed(1).replace('.',',')}%</td></tr>`;
+}
+html += '</tbody>';
+tbl.innerHTML = html;
+
+// 2. FFA horizontal bars
+const ffaSvg = document.getElementById('ffa-svg');
+const maxFfa = 26;
+const x0 = 64, xW = 224;
+const targetX = x0 + (12.5 / maxFfa) * xW;
+let ffaOut = `<line x1="${targetX}" y1="6" x2="${targetX}" y2="210" stroke="var(--muted-foreground,#9ca3af)" stroke-dasharray="3 3" stroke-width="1"/>`;
+ffaOut += `<text x="${targetX + 3}" y="14" fill="var(--muted-foreground,#9ca3af)" font-size="10">12,5%</text>`;
+ffaData.forEach(([f, v], idx) => {
+  const y = 24 + idx * 24;
+  const w = (v / maxFfa) * xW;
+  const col = v > 16 ? 'var(--chart-1,#60a5fa)' : v < 8 ? 'var(--destructive,#ef4444)' : 'var(--success,#22c55e)';
+  ffaOut += `<text x="${x0 - 6}" y="${y + 12}" text-anchor="end" fill="var(--foreground,#e5e7eb)" font-size="11.5" font-weight="600">${f}</text>`;
+  ffaOut += `<rect x="${x0}" y="${y + 2}" width="${w.toFixed(1)}" height="13" rx="3" fill="${col}" fill-opacity="0.85"/>`;
+  ffaOut += `<text x="${(x0 + w + 5).toFixed(1)}" y="${y + 12}" fill="var(--foreground,#e5e7eb)" font-size="11" font-family="var(--font-mono,monospace)">${v.toFixed(1).replace('.',',')}%</text>`;
+});
+ffaSvg.innerHTML = ffaOut;
+
+// 3. Arena bars + T1 marker
+const arSvg = document.getElementById('arena-svg');
+const arTarget = x0 + (50 / 100) * xW;
+let arOut = `<line x1="${arTarget}" y1="6" x2="${arTarget}" y2="210" stroke="var(--muted-foreground,#9ca3af)" stroke-dasharray="3 3" stroke-width="1"/>`;
+arOut += `<text x="${arTarget + 3}" y="14" fill="var(--muted-foreground,#9ca3af)" font-size="10">50% (● T1)</text>`;
+arenaData.forEach(([f, avg, t1], idx) => {
+  const y = 24 + idx * 24;
+  const w = (avg / 100) * xW;
+  const t1x = x0 + (t1 / 100) * xW;
+  const col = avg >= 58 ? 'var(--chart-1,#60a5fa)' : avg < 42 ? 'var(--warning,#f59e0b)' : 'var(--success,#22c55e)';
+  arOut += `<text x="${x0 - 6}" y="${y + 12}" text-anchor="end" fill="var(--foreground,#e5e7eb)" font-size="11.5" font-weight="600">${f}</text>`;
+  arOut += `<rect x="${x0}" y="${y + 2}" width="${w.toFixed(1)}" height="13" rx="3" fill="${col}" fill-opacity="0.82"/>`;
+  arOut += `<circle cx="${t1x.toFixed(1)}" cy="${y + 8.5}" r="3.5" fill="var(--foreground,#fff)" stroke="var(--card,#111)" stroke-width="1.2"/>`;
+  arOut += `<text x="${(x0 + xW + 5).toFixed(1)}" y="${y + 12}" fill="var(--foreground,#e5e7eb)" font-size="10.5" font-family="var(--font-mono,monospace)">${avg.toFixed(1).replace('.',',')}%</text>`;
+});
+arSvg.innerHTML = arOut;
+
+// 4. Sensitivity grouped vertical bars
+const sSvg = document.getElementById('sens-svg');
+const padL = 34, padR = 12, padT = 14, padB = 28;
+const plotW = 690 - padL - padR, plotH = 240 - padT - padB;
+const cols = ['var(--chart-1,#60a5fa)', 'var(--chart-2,#f59e0b)', 'var(--chart-3,#10b981)', 'var(--chart-4,#a78bfa)'];
+let sOut = '';
+for (const pct of [0, 25, 50, 75, 100]) {
+  const y = padT + plotH - (pct / 100) * plotH;
+  const dash = pct === 50 ? 'stroke-dasharray="4 3"' : '';
+  const op = pct === 50 ? '0.65' : '0.18';
+  sOut += `<line x1="${padL}" y1="${y}" x2="${690 - padR}" y2="${y}" stroke="var(--muted-foreground,#9ca3af)" stroke-opacity="${op}" ${dash} stroke-width="1"/>`;
+  sOut += `<text x="${padL - 5}" y="${y + 3.5}" text-anchor="end" fill="var(--muted-foreground,#9ca3af)" font-size="10">${pct}%</text>`;
+}
+const grpW = plotW / factions.length;
+const barW = 13, gap = 3;
+factions.forEach((f, i) => {
+  const gx = padL + i * grpW + (grpW - (4 * barW + 3 * gap)) / 2;
+  const vals = sensData[f];
+  vals.forEach((v, j) => {
+    const h = (v / 100) * plotH;
+    const x = gx + j * (barW + gap);
+    const y = padT + plotH - h;
+    sOut += `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${barW}" height="${h.toFixed(1)}" rx="2.5" fill="${cols[j]}" fill-opacity="0.88"/>`;
+  });
+  const cx = padL + i * grpW + grpW / 2;
+  sOut += `<text x="${cx.toFixed(1)}" y="${240 - 9}" text-anchor="middle" fill="var(--foreground,#e5e7eb)" font-size="11.5" font-weight="600">${f}</text>`;
+});
+sSvg.innerHTML = sOut;
+</script>
+</body>
+</html>
