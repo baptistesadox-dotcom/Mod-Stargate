@@ -1,0 +1,40 @@
+{
+    "version": 0,
+    "name": "weapon_name.pd_plasma",
+    "pitch_speed": 0,
+    "yaw_speed": 0,
+    "range": 3500,
+    "cooldown_duration": 2,
+    "uniforms_target_filter_id": "common_and_strikecraft_and_torpedo_weapon",
+    "attack_target_type_groups": [
+        "torpedo_strikecraft",
+        "corvette"
+    ],
+    "weapon_type": "normal",
+    "damage_affect_type": "hull_and_armor_and_shields",
+    "damage": 6.5,
+    "penetration": 0,
+    "tags": [
+        "plasma",
+        "energy",
+        "point_defense"
+    ],
+    "always_check_is_dead_soon": true,
+    "acquire_target_logic": "best_target_in_range",
+    "firing": {
+        "firing_type": "projectile",
+        "travel_speed": 4000
+    },
+    "effects": {
+        "muzzle_picking_behavior": "sequential",
+        "burst_pattern": [
+            0,
+            0.15
+        ],
+        "muzzle_effect": "wraith_plasma_pd_muzzle",
+        "projectile_travel_effect": "wraith_plasma_pd_travel",
+        "hit_hull_effect": "wraith_plasma_pd_hit_hull",
+        "hit_shield_effect": "wraith_plasma_pd_hit_shield",
+        "hit_shield_impact_radius_t": 0.1
+    }
+}

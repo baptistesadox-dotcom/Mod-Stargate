@@ -1,0 +1,30 @@
+{
+  "version": 0,
+  "gui": {
+    "hud_icon": "sgr_sgf_tauri_research_tokra_intel_hud_icon",
+    "name": "npc_reward.sgr_npc_tokra_raid.name",
+    "description": "sgr86_terms_sgr_npc_tokra_raid",
+    "gravity_well_fixture_target_filter_description": "npc_reward.gravity_well_target_filter_description.uniforms_npc_raid_targets"
+  },
+  "gravity_well_fixture_target_filter_id": "uniforms_npc_raid_targets",
+  "uses_range": true,
+  "type": "spawn_units",
+  "spawn_units": {
+    "player_ai_usage": "raid_enemy_planet",
+    "special_operation_unit_kind": "sgr_npc_tokra_attack_ships",
+    "spawn_units": {
+      "required_units": [
+        {
+          "unit": "sgr87_aux_goauld_cruiser_hatak",
+          "count": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    "supply": 30,
+    "spawn_units_ownership_type": "npc_player",
+    "arrival_delay_duration": 35
+  }
+}

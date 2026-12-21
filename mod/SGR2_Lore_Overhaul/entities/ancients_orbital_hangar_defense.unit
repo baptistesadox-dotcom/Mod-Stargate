@@ -1,0 +1,335 @@
+{
+    "version": 0,
+    "spatial": {
+        "radius": 170.898788,
+        "box": {
+            "center": [-0.039764, 24.802410, 36.896870],
+            "extents": [152.556915, 75.005905, 133.244537]
+        },
+        "can_be_displaced_on_collision": false
+    },
+    "physics": {},
+    "attack": {
+        "attack_pattern": {
+            "type": "immobile"
+        }
+    },
+    "ai": {
+        "attack_target_type_groups": [
+            "torpedo_strikecraft"
+        ],
+        "attack_target_type_groups_matching_weapon": "ancients_pulse_medium"
+    },
+    "ai_attack_target": {
+        "attack_priority": 50.0,
+        "is_always_a_threat": true,
+        "attack_target_type": "defense"
+    },
+    "user_interface": {
+        "can_be_controlled_by_selected_planet": true,
+        "pip_type": "cruiser",
+        "can_ever_be_selected": true,
+        "selection_priority": 100,
+        "has_sub_selection_grouping": true,
+        "selection_group_unit_type": "military_structure",
+        "can_attack": true,
+        "can_show_max_weapon_range_in_tactical_view": true
+    },
+    "structure": {
+        "slot_type": "military",
+        "slots_required": 3,
+        "roles": [
+            "defense"
+        ],
+        "build_group_id": "military"
+    },
+    "weapons": {
+        "weapons": [
+            {
+                "weapon": "ancients_pulse_medium",
+                "required_research_prerequisites": [
+                    [
+                        "ancients_research_unlock_orbital_hangar_defense_pd"
+                    ]
+                ],
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_0",
+                "weapon_position": [-26.920181, -8.404961, 46.623253],
+                "forward": [-0.50, -0.0, 0.866025],
+                "up": [0.0, 1.0, 0.0],
+                "yaw_arc": {
+                    "min_angle": -105.0,
+                    "max_angle": 40.0
+                },
+                "pitch_arc": {
+                    "min_angle": -52.0,
+                    "max_angle": 10.0
+                }
+            },
+            {
+                "weapon": "ancients_pulse_medium",
+                "required_research_prerequisites": [
+                    [
+                        "ancients_research_unlock_orbital_hangar_defense_pd"
+                    ]
+                ],
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_1",
+                "weapon_position": [-53.813904, -8.404970, -0.009827],
+                "forward": [-1.0, 0.0, -0.0],
+                "up": [0.0, 1.0, 0.0],
+                "yaw_arc": {
+                    "min_angle": -40.0,
+                    "max_angle": 105.0
+                },
+                "pitch_arc": {
+                    "min_angle": -52.0,
+                    "max_angle": 10.0
+                }
+            },
+            {
+                "weapon": "ancients_pulse_medium",
+                "required_research_prerequisites": [
+                    [
+                        "ancients_research_unlock_orbital_hangar_defense_pd"
+                    ]
+                ],
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_2",
+                "weapon_position": [-27.869833, -40.703354, 16.068537],
+                "forward": [-0.866025, 0.0, 0.50],
+                "up": [-0.0, -1.0, -0.0],
+                "yaw_arc": {
+                    "min_angle": -80.0,
+                    "max_angle": 80.0
+                },
+                "pitch_arc": {
+                    "min_angle": -52.0,
+                    "max_angle": 10.0
+                }
+            },
+            {
+                "weapon": "ancients_pulse_medium",
+                "required_research_prerequisites": [
+                    [
+                        "ancients_research_unlock_orbital_hangar_defense_pd"
+                    ]
+                ],
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_3",
+                "weapon_position": [-26.916826, -8.404960, -46.625191],
+                "forward": [-0.50, 0.0, -0.866025],
+                "up": [0.0, 1.0, 0.0],
+                "yaw_arc": {
+                    "min_angle": -105.0,
+                    "max_angle": 40.0
+                },
+                "pitch_arc": {
+                    "min_angle": -52.0,
+                    "max_angle": 10.0
+                }
+            },
+            {
+                "weapon": "ancients_pulse_medium",
+                "required_research_prerequisites": [
+                    [
+                        "ancients_research_unlock_orbital_hangar_defense_pd"
+                    ]
+                ],
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_4",
+                "weapon_position": [26.915466, -8.404969, -46.599293],
+                "forward": [0.50, 0.0, -0.866026],
+                "up": [0.0, 1.0, 0.0],
+                "yaw_arc": {
+                    "min_angle": -40.0,
+                    "max_angle": 105.0
+                },
+                "pitch_arc": {
+                    "min_angle": -52.0,
+                    "max_angle": 10.0
+                }
+            },
+            {
+                "weapon": "ancients_pulse_medium",
+                "required_research_prerequisites": [
+                    [
+                        "ancients_research_unlock_orbital_hangar_defense_pd"
+                    ]
+                ],
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_5",
+                "weapon_position": [0.019156, -40.703354, -32.170250],
+                "forward": [0.0, -0.0, -1.0],
+                "up": [0.0, -1.0, 0.0],
+                "yaw_arc": {
+                    "min_angle": -80.0,
+                    "max_angle": 80.0
+                },
+                "pitch_arc": {
+                    "min_angle": -52.0,
+                    "max_angle": 10.0
+                }
+            },
+            {
+                "weapon": "ancients_pulse_medium",
+                "required_research_prerequisites": [
+                    [
+                        "ancients_research_unlock_orbital_hangar_defense_pd"
+                    ]
+                ],
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_6",
+                "weapon_position": [53.837021, -8.404959, 0.001942],
+                "forward": [1.0, 0.0, -0.0],
+                "up": [0.0, 1.0, 0.0],
+                "yaw_arc": {
+                    "min_angle": -105.0,
+                    "max_angle": 40.0
+                },
+                "pitch_arc": {
+                    "min_angle": -52.0,
+                    "max_angle": 10.0
+                }
+            },
+            {
+                "weapon": "ancients_pulse_medium",
+                "required_research_prerequisites": [
+                    [
+                        "ancients_research_unlock_orbital_hangar_defense_pd"
+                    ]
+                ],
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_7",
+                "weapon_position": [26.898438, -8.404968, 46.609127],
+                "forward": [0.50, 0.0, 0.866025],
+                "up": [0.0, 1.0, 0.0],
+                "yaw_arc": {
+                    "min_angle": -40.0,
+                    "max_angle": 105.0
+                },
+                "pitch_arc": {
+                    "min_angle": -52.0,
+                    "max_angle": 10.0
+                }
+            },
+            {
+                "weapon": "ancients_pulse_medium",
+                "required_research_prerequisites": [
+                    [
+                        "ancients_research_unlock_orbital_hangar_defense_pd"
+                    ]
+                ],
+                "mesh_point": "child.ancients_turret_pulse_medium_mount_8",
+                "weapon_position": [27.850672, -40.703350, 16.101717],
+                "forward": [0.866025, -0.0, 0.50],
+                "up": [-0.0, -1.0, 0.0],
+                "yaw_arc": {
+                    "min_angle": -80.0,
+                    "max_angle": 80.0
+                },
+                "pitch_arc": {
+                    "min_angle": -52.0,
+                    "max_angle": 10.0
+                }
+            }
+        ],
+        "max_range_weapon_index": 0
+    },
+    "formation": {
+        "leader_priority": 1,
+        "offsets_per_formation_type": {
+            "ships_and_structures": {
+                "rank": 1,
+                "group": 2
+            }
+        }
+    },
+    "spawn_debris": {
+        "spawn_debris_time": 1.0,
+        "generic_group_name": "trader",
+        "generic_counts": {
+            "small_debris": [14, 18],
+            "large_debris": [3, 5]
+        }
+    },
+    "health": {
+        "release_time_after_death": 60.0,
+        "can_collide_duration_after_death": 3.80,
+        "durability": 600.0,
+        "levels": [
+            {
+                "max_hull_points": 1800.0,
+                "hull_point_restore_rate": 5.0,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60.0,
+                "max_armor_points": 1200.0,
+                "armor_point_restore_rate": 4.0,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60.0,
+                "armor_strength": 80.0,
+                "max_shield_points": 2000.0,
+                "shield_point_restore_rate": 5.0,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 0.0,
+                "shield_burst_restore": {
+                    "cooldown_duration": 45.0,
+                    "restore_percentage": 0.50
+                },
+                "experience_given_on_death": 100.0
+            }
+        ]
+    },
+    "corruption": {
+        "max_corruption": 1000.0,
+        "corruption_decay_rate": 12.5,
+        "corruption_decay_delay_duration_after_gain": 60.0,
+        "corruption_thresholds": [0.1, 0.5, 0.9]
+    },
+    "build": {
+        "build_time": 90.0,
+        "price": {
+            "credits": 1000.0,
+            "metal": 200.0,
+            "crystal": 150.0
+        },
+        "prerequisites": [
+            [
+                "ancients_research_unlock_orbital_hangar_defense"
+            ]
+        ],
+        "build_kind": "structure",
+        "build_radius": 202.553009
+    },
+    "unit_modifiers": [
+        {
+            "modifier_type": "shield_point_restore_rate",
+            "value_behavior": "additive",
+            "value": 5.0,
+            "prerequisites": [
+                ["ancients_research_upgrade_defense_shields_regen"]
+            ]
+        }
+    ],
+    "carrier": {
+        "base_max_squadron_capacity": 3,
+        "strikecraft_kinds": [
+            "bomber"
+        ],
+        "launch_destination_formation": "hangar_defense_structure_strikecraft",
+        "launch_destination_formation_offset": {
+            "rank": 2,
+            "group": 0
+        },
+        "hangar_data": [
+            {
+                "hangar_basis": {
+                    "position": [-0.005360, -47.551018, -0.008370],
+                    "rotation": [1.0, 0.0, 0.0, 0.0, -0.0, 1.0, 0.0, -1.0, -0.0]
+                }
+            }
+        ]
+    },
+    "target_filter_unit_type": "structure",
+    "tags": [
+        "structure"
+    ],
+    "virtual_supply_cost": 10,
+    "skin_groups": [
+        {
+            "skins": [
+                "ancients_orbital_hangar_defense"
+            ]
+        }
+    ],
+    "action_effect_size": "medium_unit"
+}
