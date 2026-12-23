@@ -1,0 +1,201 @@
+{
+  "version": 0,
+  "level_count": 5,
+  "target_filters": [
+    {
+      "target_filter_id": "emp_autocast_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "cruiser",
+          "frigate",
+          "structure"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_fully_built"
+          },
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_mutation",
+              "mutation": "mem_is_superheavy_cruiser"
+            }
+          },
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_buff",
+              "buff": "asgard_capital_danieljackson_emp_burst",
+              "include_pending_buffs": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "emp_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "cruiser",
+          "frigate",
+          "structure"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_fully_built"
+          },
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_mutation",
+              "mutation": "mem_is_superheavy_cruiser"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "emp_corruption_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "corvette",
+          "cruiser",
+          "frigate",
+          "starbase",
+          "structure",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy",
+          "ally",
+          "self"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "can_purge_corruption",
+            "minimum_purge_amount": 0.01
+          }
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "antimatter_cost_value",
+      "action_value": {
+        "values": [
+          200,
+          200,
+          200,
+          175,
+          150
+        ]
+      }
+    },
+    {
+      "action_value_id": "cooldown_time_value",
+      "action_value": {
+        "values": [
+          120,
+          105,
+          90,
+          75,
+          60
+        ]
+      }
+    },
+    {
+      "action_value_id": "emp_range",
+      "action_value": {
+        "values": [
+          5000,
+          5000,
+          5000,
+          5000,
+          5000
+        ]
+      }
+    },
+    {
+      "action_value_id": "emp_autocast_min_target_count",
+      "action_value": {
+        "values": [
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "action_value_id": "emp_duration",
+      "action_value": {
+        "values": [
+          15,
+          15,
+          15,
+          15,
+          15
+        ]
+      }
+    },
+    {
+      "action_value_id": "weapon_cooldown_buff_value",
+      "action_value": {
+        "values": [
+          -0.1,
+          -0.15,
+          -0.2,
+          -0.275,
+          -0.4
+        ]
+      }
+    },
+    {
+      "action_value_id": "corruption_nullified",
+      "action_value": {
+        "values": [
+          400,
+          500,
+          600,
+          750,
+          1000
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            2,
+            2.5,
+            3,
+            3.75,
+            5
+          ]
+        }
+      }
+    }
+  ],
+  "buff_weapon_modifiers": [
+    {
+      "buff_weapon_modifier_id": "weapon_cooldown_buff",
+      "buff_weapon_modifier": {
+        "modifier_type": "cooldown_duration",
+        "value_behavior": "scalar",
+        "value_id": "weapon_cooldown_buff_value",
+        "tags": [
+          "energy"
+        ]
+      }
+    }
+  ]
+}

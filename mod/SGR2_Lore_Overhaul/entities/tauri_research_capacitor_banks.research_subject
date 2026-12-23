@@ -4,8 +4,8 @@
     "tier": 2,
     "field": "military_energy",
     "field_coord": [
-        5,
-        0
+        4,
+        3
     ],
     "research_time": 284,
     "price": {
@@ -17,7 +17,15 @@
         {
             "modifier_type": "antimatter_restore_rate",
             "value_behavior": "scalar",
-            "value": 0.1,
+            "value": 0.3,
+            "tags": [
+                "structure"
+            ]
+        },
+        {
+            "modifier_type": "shield_point_restore_rate",
+            "value_behavior": "scalar",
+            "value": 0.25,
             "tags": [
                 "structure"
             ]

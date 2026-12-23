@@ -1,0 +1,104 @@
+{
+  "version": 0,
+  "level_count": 2,
+  "action_values": [
+    {
+      "action_value_id": "will_to_survive_antimatter_cost",
+      "action_value": {
+        "values": [
+          100,
+          100
+        ]
+      }
+    },
+    {
+      "action_value_id": "will_to_survive_cooldown_time",
+      "action_value": {
+        "values": [
+          240,
+          180
+        ]
+      }
+    },
+    {
+      "action_value_id": "will_to_survive_execution_count",
+      "action_value": {
+        "values": [
+          60,
+          90
+        ]
+      }
+    },
+    {
+      "action_value_id": "will_to_survive_hull_point_restore_rate",
+      "action_value": {
+        "values": [
+          20,
+          30
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.1,
+            0.15
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "will_to_survive_max_linear_speed",
+      "action_value": {
+        "values": [
+          0.35,
+          0.5
+        ]
+      }
+    },
+    {
+      "action_value_id": "will_to_survive_max_linear_acceleration",
+      "action_value": {
+        "values": [
+          0.35,
+          0.5
+        ]
+      }
+    },
+    {
+      "action_value_id": "will_to_survive_weapon_damage_debuff",
+      "action_value": {
+        "values": [
+          -0.15,
+          -0.15
+        ]
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "will_to_survive_max_linear_speed",
+      "buff_unit_modifier": {
+        "modifier_type": "max_linear_speed",
+        "value_behavior": "scalar",
+        "value_id": "will_to_survive_max_linear_speed"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "will_to_survive_max_linear_acceleration",
+      "buff_unit_modifier": {
+        "modifier_type": "max_linear_acceleration",
+        "value_behavior": "scalar",
+        "value_id": "will_to_survive_max_linear_acceleration"
+      }
+    }
+  ],
+  "buff_weapon_modifiers": [
+    {
+      "buff_weapon_modifier_id": "damage",
+      "buff_weapon_modifier": {
+        "modifier_type": "damage",
+        "value_behavior": "scalar",
+        "value_id": "will_to_survive_weapon_damage_debuff"
+      }
+    }
+  ]
+}

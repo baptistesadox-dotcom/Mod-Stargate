@@ -1,0 +1,462 @@
+{
+  "version": 0,
+  "skin_stages": [
+    {
+      "is_main_view_icon_visible_camera_distance": 18989.671278,
+      "min_camera_distance": 470.00772,
+      "gui": {
+        "hud_icon": "ancients_frigate_destroyer_hud_icon",
+        "hud_monochrome_icon": "ancients_frigate_destroyer_main_view_icon",
+        "hud_picture": "ancients_frigate_destroyer_hud_picture",
+        "tooltip_picture": "ancients_frigate_destroyer_tooltip_picture",
+        "name": "ancients_frigate_destroyer_name",
+        "description": "ancients_frigate_destroyer_description"
+      },
+      "unit_mesh": {
+        "mesh": "ancients_frigate_destroyer",
+        "shader": "ship",
+        "is_shadow_blocker": true
+      },
+      "main_view_icon": {
+        "group": "ship",
+        "icon": "ancients_frigate_destroyer_main_view_icon",
+        "selected_icon": "ancients_frigate_destroyer_main_view_icon_selected",
+        "sub_selected_icon": "ancients_frigate_destroyer_main_view_icon_sub_selected"
+      },
+      "effects": {
+        "hyperspace_effects": {
+          "charge_effect": "hyperspace_tech_frigate_chargeup",
+          "charge_effect_between_stars": "hyperspace_tech_frigate_chargeup_interstellar",
+          "charge_effect_destabilized": "hyperspace_tech_frigate_chargeup_unstable",
+          "travel_effect": "hyperspace_tech_frigate_travel",
+          "travel_effect_between_stars": "hyperspace_tech_frigate_travel_interstellar",
+          "travel_effect_destabilized": "hyperspace_tech_frigate_travel_unstable",
+          "exit_effect": "hyperspace_tech_frigate_exit",
+          "charge_sound": "hyperspace_chargeup",
+          "enter_sound": "sgr_eaw_sfx_engine_hyperspace_enter",
+          "exit_sound": "sgr_eaw_sfx_engine_hyperspace_off"
+        },
+        "damage_effects": {
+          "max_damage_effect_count": 7,
+          "damage_effects": [
+            {
+              "max_count": 2,
+              "weight": 4,
+              "hull_percentage_threshold": 0.99,
+              "particle_effect": "tec_damage_embers"
+            },
+            {
+              "max_count": 2,
+              "weight": 4,
+              "hull_percentage_threshold": 0.99,
+              "particle_effect": "damage_smoke_1"
+            },
+            {
+              "max_count": 2,
+              "weight": 4,
+              "hull_percentage_threshold": 0.99,
+              "particle_effect": "damage_smoke_2"
+            },
+            {
+              "max_count": 1,
+              "weight": 3,
+              "hull_percentage_threshold": 0.99,
+              "particle_effect": "damage_electricity",
+              "sound": "ambient_loop_electrical_damage"
+            },
+            {
+              "max_count": 1,
+              "weight": 2,
+              "hull_percentage_threshold": 0.75,
+              "particle_effect": "damage_electricity_2",
+              "sound": "ambient_loop_electrical_damage_01"
+            },
+            {
+              "max_count": 2,
+              "weight": 3,
+              "hull_percentage_threshold": 0.75,
+              "particle_effect": "tec_damage_plasma_sparks"
+            },
+            {
+              "max_count": 2,
+              "weight": 2,
+              "hull_percentage_threshold": 0.75,
+              "particle_effect": "damage_air_decompression",
+              "sound": "ambient_loop_airdecompression"
+            },
+            {
+              "max_count": 3,
+              "hull_percentage_threshold": 0.75,
+              "particle_effect": "damage_fire_pillar",
+              "sound": "ambient_loop_firepillar_damage"
+            }
+          ]
+        },
+        "flair_effects": [
+          {
+            "mesh_point_name": "center",
+            "particle_effect": "tec_damage_cruiser",
+            "constraint": "is_crippled"
+          }
+        ],
+        "shield_effect": "ancients_frigate_destroyer_shield",
+        "effect_alias_bindings": [
+          {
+            "alias_name": "ancients_laser_medium_muzzle",
+            "alias_binding": {
+              "particle_effect": "ancients_laser_medium_muzzle",
+              "sounds": [
+                "sgr_eaw_sfx_weapon_ancient_anti_ship"
+              ]
+            }
+          },
+          {
+            "alias_name": "ancients_laser_medium_travel",
+            "alias_binding": {
+              "particle_effect": "ancients_laser_medium"
+            }
+          },
+          {
+            "alias_name": "ancients_laser_medium_hit_hull",
+            "alias_binding": {
+              "particle_effect": "ancients_laser_medium_impact",
+              "sounds": [
+                "weapon_impact_energy_medium_hithull",
+                "weapon_impact_energy_medium_hithull_01",
+                "weapon_impact_energy_medium_hithull_02"
+              ]
+            }
+          },
+          {
+            "alias_name": "ancients_laser_medium_hit_shield",
+            "alias_binding": {
+              "particle_effect": "ancients_laser_medium_impact",
+              "sounds": [
+                "weapon_impact_generic_medium_hitshields",
+                "weapon_impact_generic_medium_hitshields_01",
+                "weapon_impact_generic_medium_hitshields_02",
+                "weapon_impact_generic_medium_hitshields_03"
+              ]
+            }
+          },
+          {
+            "alias_name": "ancients_drone_muzzle",
+            "alias_binding": {
+              "particle_effect": "ancients_drone_muzzle",
+              "sounds": [
+                "weapon_muzzle_phase_medium_missile",
+                "weapon_muzzle_phase_medium_missile_01",
+                "weapon_muzzle_phase_medium_missile_02",
+                "weapon_muzzle_phase_medium_missile_03"
+              ]
+            }
+          },
+          {
+            "alias_name": "vasari_siege_cruiser_planet_bombing_weapon_muzzle",
+            "alias_binding": {
+              "particle_effect": "vasari_planet_bomb_beam_muzzle",
+              "sounds": [
+                "weapon_muzzle_phase_energy_planetbomb"
+              ]
+            }
+          },
+          {
+            "alias_name": "vasari_siege_cruiser_planet_bombing_weapon_beam",
+            "alias_binding": {
+              "beam": "vasari_planet_bomb_beam",
+              "sounds": [
+                "weapon_loop_phase_energy_planetbomb"
+              ]
+            }
+          },
+          {
+            "alias_name": "vasari_siege_cruiser_planet_bombing_weapon_hit_hull",
+            "alias_binding": {
+              "particle_effect": "vasari_planet_bomb_beam_impact",
+              "sounds": [
+                "weapon_impact_phase_energy_planetbomb_hithull"
+              ]
+            }
+          },
+          {
+            "alias_name": "vasari_siege_cruiser_planet_bombing_weapon_hit_shield",
+            "alias_binding": {
+              "particle_effect": "vasari_planet_bomb_beam_impact",
+              "sounds": [
+                "weapon_impact_generic_heavy_hitshields",
+                "weapon_impact_generic_heavy_hitshields_01",
+                "weapon_impact_generic_heavy_hitshields_02",
+                "weapon_impact_generic_heavy_hitshields_03"
+              ]
+            }
+          },
+          {
+            "alias_name": "trader_support_capital_ship_emp_charge_buff_on_spawner_start",
+            "alias_binding": {
+              "particle_effect": "trader_robotics_cruiser_emp_droids_radius_spawn_default",
+              "sounds": [
+                "ability_impact_tech_empdroids_roboticscruiser"
+              ]
+            }
+          },
+          {
+            "alias_name": "trader_support_capital_ship_emp_charge_muzzle",
+            "alias_binding": {
+              "particle_effect": "weapon_techcapitalplanetbombing_muzzle",
+              "sounds": [
+                "ability_muzzle_tech_empcharge",
+                "sgr_eaw_sfx_weapon_anti_replicator_weapon"
+              ]
+            }
+          },
+          {
+            "alias_name": "trader_support_capital_ship_emp_charge_projectile_travel",
+            "alias_binding": {
+              "particle_effect": "trader_robotics_cruiser_emp_droids_projectile_travel"
+            }
+          },
+          {
+            "alias_name": "ancients_frigate_destroyer_jam_weapons_buff_start",
+            "alias_binding": {
+              "particle_effect": "cast_jam_weapons",
+              "sounds": [
+                "ability_loop_phase_jamweapons"
+              ]
+            }
+          },
+          {
+            "alias_name": "ancients_frigate_destroyer_jam_weapons_on_spawner",
+            "alias_binding": {
+              "particle_effect": "cast_jam_weapons_on_spawner",
+              "sounds": [
+                "ability_loop_phase_jamweapons"
+              ]
+            }
+          }
+        ]
+      },
+      "sounds": {
+        "move_sounds": {
+          "engine": "sgr_eaw_sfx_engine_ancient_low_engine",
+          "hyperspace_travel": "hyperspace_travel"
+        },
+        "dialogue": {
+          "spawned": {
+            "neutral": [
+              "sgr_eaw_vox_aurora_aurora_select_1",
+              "sgr_eaw_vox_aurora_aurora_select_2",
+              "sgr_eaw_vox_aurora_aurora_select_3",
+              "sgr_eaw_vox_aurora_aurora_select_4",
+              "sgr_eaw_vox_melia_melia_select_1",
+              "sgr_eaw_vox_melia_melia_select_2",
+              "sgr_eaw_vox_melia_melia_select_3"
+            ]
+          },
+          "selected": {
+            "neutral": [
+              "sgr_eaw_vox_aurora_aurora_select_1",
+              "sgr_eaw_vox_aurora_aurora_select_2",
+              "sgr_eaw_vox_aurora_aurora_select_3",
+              "sgr_eaw_vox_aurora_aurora_select_4",
+              "sgr_eaw_vox_melia_melia_select_1",
+              "sgr_eaw_vox_melia_melia_select_2",
+              "sgr_eaw_vox_melia_melia_select_3"
+            ],
+            "scared": [
+              "sgr_eaw_vox_aurora_aurora_select_1",
+              "sgr_eaw_vox_aurora_aurora_select_2",
+              "sgr_eaw_vox_aurora_aurora_select_3",
+              "sgr_eaw_vox_aurora_aurora_select_4",
+              "sgr_eaw_vox_melia_melia_select_1",
+              "sgr_eaw_vox_melia_melia_select_2",
+              "sgr_eaw_vox_melia_melia_select_3"
+            ]
+          },
+          "order_issued": {
+            "neutral": [
+              "sgr_eaw_vox_aurora_aurora_move_1",
+              "sgr_eaw_vox_aurora_aurora_move_2",
+              "sgr_eaw_vox_aurora_aurora_move_3",
+              "sgr_eaw_vox_aurora_aurora_move_4",
+              "sgr_eaw_vox_melia_melia_move_1",
+              "sgr_eaw_vox_melia_melia_move_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_aurora_aurora_move_1",
+              "sgr_eaw_vox_aurora_aurora_move_2",
+              "sgr_eaw_vox_aurora_aurora_move_3",
+              "sgr_eaw_vox_aurora_aurora_move_4",
+              "sgr_eaw_vox_melia_melia_move_1",
+              "sgr_eaw_vox_melia_melia_move_2"
+            ],
+            "smug": [
+              "sgr_eaw_vox_aurora_aurora_move_1",
+              "sgr_eaw_vox_aurora_aurora_move_2",
+              "sgr_eaw_vox_aurora_aurora_move_3",
+              "sgr_eaw_vox_aurora_aurora_move_4",
+              "sgr_eaw_vox_melia_melia_move_1",
+              "sgr_eaw_vox_melia_melia_move_2"
+            ]
+          },
+          "attack_order_issued": {
+            "neutral": [
+              "sgr_eaw_vox_aurora_aurora_attack_1",
+              "sgr_eaw_vox_aurora_aurora_attack_2",
+              "sgr_eaw_vox_aurora_aurora_attack_3",
+              "sgr_eaw_vox_aurora_aurora_attack_4",
+              "sgr_eaw_vox_melia_melia_attack_1",
+              "sgr_eaw_vox_melia_melia_attack_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_aurora_aurora_attack_1",
+              "sgr_eaw_vox_aurora_aurora_attack_2",
+              "sgr_eaw_vox_aurora_aurora_attack_3",
+              "sgr_eaw_vox_aurora_aurora_attack_4",
+              "sgr_eaw_vox_melia_melia_attack_1",
+              "sgr_eaw_vox_melia_melia_attack_2"
+            ],
+            "smug": [
+              "sgr_eaw_vox_aurora_aurora_attack_1",
+              "sgr_eaw_vox_aurora_aurora_attack_2",
+              "sgr_eaw_vox_aurora_aurora_attack_3",
+              "sgr_eaw_vox_aurora_aurora_attack_4",
+              "sgr_eaw_vox_melia_melia_attack_1",
+              "sgr_eaw_vox_melia_melia_attack_2"
+            ]
+          },
+          "hyperspace_charge_started": {
+            "neutral": [
+              "sgr_eaw_vox_aurora_aurora_move_1",
+              "sgr_eaw_vox_aurora_aurora_move_2",
+              "sgr_eaw_vox_aurora_aurora_move_3",
+              "sgr_eaw_vox_aurora_aurora_move_4",
+              "sgr_eaw_vox_melia_melia_move_1",
+              "sgr_eaw_vox_melia_melia_move_2"
+            ]
+          },
+          "retreat": {
+            "neutral": [
+              "sgr_eaw_vox_aurora_aurora_move_1",
+              "sgr_eaw_vox_aurora_aurora_move_2",
+              "sgr_eaw_vox_aurora_aurora_move_3",
+              "sgr_eaw_vox_aurora_aurora_move_4",
+              "sgr_eaw_vox_melia_melia_move_1",
+              "sgr_eaw_vox_melia_melia_move_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_aurora_aurora_move_1",
+              "sgr_eaw_vox_aurora_aurora_move_2",
+              "sgr_eaw_vox_aurora_aurora_move_3",
+              "sgr_eaw_vox_aurora_aurora_move_4",
+              "sgr_eaw_vox_melia_melia_move_1",
+              "sgr_eaw_vox_melia_melia_move_2"
+            ]
+          },
+          "shields_down": {
+            "neutral": [
+              "sgr_eaw_vox_aurora_aurora_defeat",
+              "sgr_eaw_vox_melia_melia_attack_1",
+              "sgr_eaw_vox_melia_melia_attack_2",
+              "sgr_eaw_vox_melia_melia_move_1",
+              "sgr_eaw_vox_melia_melia_move_2",
+              "sgr_eaw_vox_melia_melia_select_1",
+              "sgr_eaw_vox_melia_melia_select_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_aurora_aurora_defeat",
+              "sgr_eaw_vox_melia_melia_attack_1",
+              "sgr_eaw_vox_melia_melia_attack_2",
+              "sgr_eaw_vox_melia_melia_move_1",
+              "sgr_eaw_vox_melia_melia_move_2",
+              "sgr_eaw_vox_melia_melia_select_1",
+              "sgr_eaw_vox_melia_melia_select_2"
+            ]
+          },
+          "armor_down": {
+            "neutral": [
+              "sgr_eaw_vox_aurora_aurora_defeat",
+              "sgr_eaw_vox_melia_melia_attack_1",
+              "sgr_eaw_vox_melia_melia_attack_2",
+              "sgr_eaw_vox_melia_melia_move_1",
+              "sgr_eaw_vox_melia_melia_move_2",
+              "sgr_eaw_vox_melia_melia_select_1",
+              "sgr_eaw_vox_melia_melia_select_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_aurora_aurora_defeat",
+              "sgr_eaw_vox_melia_melia_attack_1",
+              "sgr_eaw_vox_melia_melia_attack_2",
+              "sgr_eaw_vox_melia_melia_move_1",
+              "sgr_eaw_vox_melia_melia_move_2",
+              "sgr_eaw_vox_melia_melia_select_1",
+              "sgr_eaw_vox_melia_melia_select_2"
+            ]
+          },
+          "became_crippled": {
+            "neutral": [
+              "sgr_eaw_vox_aurora_aurora_defeat",
+              "sgr_eaw_vox_melia_melia_attack_1",
+              "sgr_eaw_vox_melia_melia_attack_2",
+              "sgr_eaw_vox_melia_melia_move_1",
+              "sgr_eaw_vox_melia_melia_move_2",
+              "sgr_eaw_vox_melia_melia_select_1",
+              "sgr_eaw_vox_melia_melia_select_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_aurora_aurora_defeat",
+              "sgr_eaw_vox_melia_melia_attack_1",
+              "sgr_eaw_vox_melia_melia_attack_2",
+              "sgr_eaw_vox_melia_melia_move_1",
+              "sgr_eaw_vox_melia_melia_move_2",
+              "sgr_eaw_vox_melia_melia_select_1",
+              "sgr_eaw_vox_melia_melia_select_2"
+            ]
+          },
+          "destroyed": {
+            "neutral": [
+              "sgr_eaw_vox_aurora_aurora_defeat",
+              "sgr_eaw_vox_melia_melia_attack_1",
+              "sgr_eaw_vox_melia_melia_attack_2",
+              "sgr_eaw_vox_melia_melia_move_1",
+              "sgr_eaw_vox_melia_melia_move_2",
+              "sgr_eaw_vox_melia_melia_select_1",
+              "sgr_eaw_vox_melia_melia_select_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_aurora_aurora_defeat",
+              "sgr_eaw_vox_melia_melia_attack_1",
+              "sgr_eaw_vox_melia_melia_attack_2",
+              "sgr_eaw_vox_melia_melia_move_1",
+              "sgr_eaw_vox_melia_melia_move_2",
+              "sgr_eaw_vox_melia_melia_select_1",
+              "sgr_eaw_vox_melia_melia_select_2"
+            ]
+          },
+          "cannot_hyperspace": {
+            "neutral": [
+              "sgr_eaw_vox_aurora_aurora_attack_1",
+              "sgr_eaw_vox_aurora_aurora_attack_2",
+              "sgr_eaw_vox_aurora_aurora_attack_3",
+              "sgr_eaw_vox_aurora_aurora_attack_4",
+              "sgr_eaw_vox_aurora_aurora_critical_hp",
+              "sgr_eaw_vox_aurora_aurora_defeat",
+              "sgr_eaw_vox_melia_melia_attack_1",
+              "sgr_eaw_vox_melia_melia_attack_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_aurora_aurora_attack_1",
+              "sgr_eaw_vox_aurora_aurora_attack_2",
+              "sgr_eaw_vox_aurora_aurora_attack_3",
+              "sgr_eaw_vox_aurora_aurora_attack_4",
+              "sgr_eaw_vox_aurora_aurora_critical_hp",
+              "sgr_eaw_vox_aurora_aurora_defeat",
+              "sgr_eaw_vox_melia_melia_attack_1",
+              "sgr_eaw_vox_melia_melia_attack_2"
+            ]
+          }
+        }
+      },
+      "death_sequence_group": "cruiser0"
+    }
+  ]
+}

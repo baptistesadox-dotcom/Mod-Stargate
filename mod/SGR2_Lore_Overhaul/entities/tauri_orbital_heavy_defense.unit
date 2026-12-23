@@ -31,15 +31,13 @@
     },
     "ai": {
         "attack_target_type_groups": [
-            "light_flak",
-            "corvette",
-            "heavy",
-            "capital"
+            "capital_supercapital_heavy",
+            "defense"
         ],
         "attack_target_type_groups_to_ignore": [
             "torpedo_strikecraft_corvette"
         ],
-        "attack_target_type_groups_matching_weapon": "tauri_railgun_heavy",
+        "attack_target_type_groups_matching_weapon": "tauri_ag3_plasma_beam",
         "auto_follow_target_priority": 1
     },
     "ai_attack_target": {
@@ -68,7 +66,7 @@
     "weapons": {
         "weapons": [
             {
-                "weapon": "tauri_asgard_plasma_beam",
+                "weapon": "tauri_ag3_plasma_beam",
                 "mesh_point": "center",
                 "weapon_position": [
                     123.62,
@@ -80,244 +78,6 @@
                         123.62,
                         37.96,
                         0
-                    ]
-                ],
-                "forward": [
-                    0,
-                    0,
-                    1
-                ],
-                "up": [
-                    0,
-                    1,
-                    0
-                ],
-                "yaw_arc": {
-                    "min_angle": -180,
-                    "max_angle": 180
-                },
-                "pitch_arc": {
-                    "min_angle": -85,
-                    "max_angle": 85
-                }
-            },
-            {
-                "weapon": "tauri_asgard_plasma_beam",
-                "mesh_point": "center",
-                "weapon_position": [
-                    87.42,
-                    37.96,
-                    79.45
-                ],
-                "non_turret_muzzle_positions": [
-                    [
-                        87.42,
-                        37.96,
-                        79.45
-                    ]
-                ],
-                "forward": [
-                    0,
-                    0,
-                    1
-                ],
-                "up": [
-                    0,
-                    1,
-                    0
-                ],
-                "yaw_arc": {
-                    "min_angle": -180,
-                    "max_angle": 180
-                },
-                "pitch_arc": {
-                    "min_angle": -85,
-                    "max_angle": 85
-                }
-            },
-            {
-                "weapon": "tauri_railgun_heavy",
-                "mesh_point": "center",
-                "weapon_position": [
-                    0,
-                    37.96,
-                    112.36
-                ],
-                "non_turret_muzzle_positions": [
-                    [
-                        0,
-                        37.96,
-                        112.36
-                    ]
-                ],
-                "forward": [
-                    0,
-                    0,
-                    1
-                ],
-                "up": [
-                    0,
-                    1,
-                    0
-                ],
-                "yaw_arc": {
-                    "min_angle": -180,
-                    "max_angle": 180
-                },
-                "pitch_arc": {
-                    "min_angle": -85,
-                    "max_angle": 85
-                }
-            },
-            {
-                "weapon": "tauri_railgun_heavy",
-                "mesh_point": "center",
-                "weapon_position": [
-                    -87.42,
-                    37.96,
-                    79.45
-                ],
-                "non_turret_muzzle_positions": [
-                    [
-                        -87.42,
-                        37.96,
-                        79.45
-                    ]
-                ],
-                "forward": [
-                    0,
-                    0,
-                    1
-                ],
-                "up": [
-                    0,
-                    1,
-                    0
-                ],
-                "yaw_arc": {
-                    "min_angle": -180,
-                    "max_angle": 180
-                },
-                "pitch_arc": {
-                    "min_angle": -85,
-                    "max_angle": 85
-                }
-            },
-            {
-                "weapon": "tauri_railgun_pd",
-                "mesh_point": "center",
-                "weapon_position": [
-                    -123.62,
-                    37.96,
-                    0
-                ],
-                "non_turret_muzzle_positions": [
-                    [
-                        -123.62,
-                        37.96,
-                        0
-                    ]
-                ],
-                "forward": [
-                    0,
-                    0,
-                    1
-                ],
-                "up": [
-                    0,
-                    1,
-                    0
-                ],
-                "yaw_arc": {
-                    "min_angle": -180,
-                    "max_angle": 180
-                },
-                "pitch_arc": {
-                    "min_angle": -85,
-                    "max_angle": 85
-                }
-            },
-            {
-                "weapon": "tauri_railgun_pd",
-                "mesh_point": "center",
-                "weapon_position": [
-                    -87.42,
-                    37.96,
-                    -79.45
-                ],
-                "non_turret_muzzle_positions": [
-                    [
-                        -87.42,
-                        37.96,
-                        -79.45
-                    ]
-                ],
-                "forward": [
-                    0,
-                    0,
-                    1
-                ],
-                "up": [
-                    0,
-                    1,
-                    0
-                ],
-                "yaw_arc": {
-                    "min_angle": -180,
-                    "max_angle": 180
-                },
-                "pitch_arc": {
-                    "min_angle": -85,
-                    "max_angle": 85
-                }
-            },
-            {
-                "weapon": "tauri_railgun_pd",
-                "mesh_point": "center",
-                "weapon_position": [
-                    0,
-                    37.96,
-                    -112.36
-                ],
-                "non_turret_muzzle_positions": [
-                    [
-                        0,
-                        37.96,
-                        -112.36
-                    ]
-                ],
-                "forward": [
-                    0,
-                    0,
-                    1
-                ],
-                "up": [
-                    0,
-                    1,
-                    0
-                ],
-                "yaw_arc": {
-                    "min_angle": -180,
-                    "max_angle": 180
-                },
-                "pitch_arc": {
-                    "min_angle": -85,
-                    "max_angle": 85
-                }
-            },
-            {
-                "weapon": "tauri_railgun_pd",
-                "mesh_point": "center",
-                "weapon_position": [
-                    87.42,
-                    37.96,
-                    -79.45
-                ],
-                "non_turret_muzzle_positions": [
-                    [
-                        87.42,
-                        37.96,
-                        -79.45
                     ]
                 ],
                 "forward": [

@@ -1,0 +1,159 @@
+{
+  "version": 0,
+  "level_count": 5,
+  "target_filters": [
+    {
+      "target_filter_id": "debuff_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "cruiser",
+          "frigate",
+          "starbase",
+          "structure",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "has_antimatter"
+          }
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "cooldown_time",
+      "action_value": {
+        "values": [
+          100,
+          90,
+          80,
+          70,
+          60
+        ]
+      }
+    },
+    {
+      "action_value_id": "antimatter_cost",
+      "action_value": {
+        "values": [
+          75,
+          75,
+          75,
+          75,
+          75
+        ]
+      }
+    },
+    {
+      "action_value_id": "buff_duration",
+      "action_value": {
+        "values": [
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      }
+    },
+    {
+      "action_value_id": "weapon_damage_scalar_value",
+      "action_value": {
+        "values": [
+          0.1,
+          0.15,
+          0.2,
+          0.25,
+          0.3
+        ]
+      }
+    },
+    {
+      "action_value_id": "debuff_chance",
+      "action_value": {
+        "values": [
+          0.3,
+          0.3,
+          0.3,
+          0.4,
+          0.5
+        ]
+      }
+    },
+    {
+      "action_value_id": "antimatter_removed_value",
+      "action_value": {
+        "values": [
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.05,
+            0.075,
+            0.1,
+            0.125,
+            0.15
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "ability_cooldown_debuff_value",
+      "action_value": {
+        "values": [
+          0.15,
+          0.3,
+          0.45,
+          0.6,
+          0.75
+        ]
+      }
+    },
+    {
+      "action_value_id": "debuff_duration",
+      "action_value": {
+        "values": [
+          15,
+          15,
+          15,
+          15,
+          15
+        ]
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "ability_cooldown_debuff",
+      "buff_unit_modifier": {
+        "modifier_type": "ability_cooldown_duration",
+        "value_behavior": "scalar",
+        "value_id": "ability_cooldown_debuff_value"
+      }
+    }
+  ],
+  "buff_weapon_modifiers": [
+    {
+      "buff_weapon_modifier_id": "weapon_damage_bonus",
+      "buff_weapon_modifier": {
+        "modifier_type": "damage",
+        "value_behavior": "scalar",
+        "value_id": "weapon_damage_scalar_value",
+        "tags": [
+          "mem_unique_buff1"
+        ]
+      }
+    }
+  ]
+}

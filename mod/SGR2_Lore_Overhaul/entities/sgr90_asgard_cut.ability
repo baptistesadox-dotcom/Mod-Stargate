@@ -1,0 +1,104 @@
+{
+  "version": 0,
+  "action_data_source": "sgr90_asgard_cut",
+  "level_source": "internal_level",
+  "min_required_unit_levels": [
+    5,
+    9
+  ],
+  "is_ultimate_ability": true,
+  "active_actions": {
+    "cooldown_time": "cd",
+    "actions": {
+      "actions": [
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "target"
+          },
+          "operators": [
+            {
+              "operator_type": "play_point_effect",
+              "effect_definition": {
+                "binding": "action_data_source",
+                "mesh_point": "center",
+                "effect": "cast"
+              }
+            }
+          ]
+        },
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "target"
+          },
+          "operators": [
+            {
+              "operator_type": "apply_damage",
+              "damage_source": "ability",
+              "damage_affect_type": "hull_and_armor_and_shields",
+              "damage_value": "damage_0",
+              "penetration_value": "pen_0"
+            },
+            {
+              "operator_type": "apply_buff",
+              "buff": "sgr90_asgard_cut_0"
+            }
+          ]
+        }
+      ]
+    },
+    "auto_cast": {
+      "enabled_by_default_behavior": "always",
+      "target_definitions": [
+        {
+          "target_filter": "target"
+        }
+      ]
+    },
+    "antimatter_cost": "am",
+    "targeting_type": "unit_targeted",
+    "target_filters": [
+      "target"
+    ],
+    "range": "range"
+  },
+  "gui": {
+    "hud_icon": "trader_battle_capital_ship_experimental_beam_ability_hud_icon",
+    "name": "sgr90_asgard_cut_name",
+    "description": "sgr90_asgard_cut_description",
+    "targeting": {
+      "targeting_type": "range",
+      "values": {
+        "range": "range"
+      }
+    },
+    "tooltip_line_groups": [
+      {
+        "header_text": "sgr90_target_enemy_siege",
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.damage",
+            "value_id": "damage_0"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.armor_penetration",
+            "value_id": "pen_0"
+          },
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "m00_0"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.duration",
+            "value_id": "dur_0",
+            "value_suffix": "seconds"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "version": 0,
+  "skin_stages": [
+    {
+      "is_main_view_icon_visible_camera_distance": 60000,
+      "min_camera_distance": 600,
+      "gui": {
+        "hud_icon": "goauld_orbital_culture_hud_icon",
+        "hud_monochrome_icon": "goauld_orbital_culture_main_view_icon",
+        "hud_picture": "goauld_orbital_culture_hud_picture",
+        "tooltip_picture": "goauld_orbital_culture_tooltip_picture",
+        "name": "goauld_orbital_culture_name",
+        "description": "goauld_orbital_culture_description"
+      },
+      "unit_mesh": {
+        "mesh": "goauld_orbital_culture",
+        "shader": "ship",
+        "is_shadow_blocker": true
+      },
+      "main_view_icon": {
+        "group": "structure",
+        "icon": "goauld_orbital_culture_main_view_icon",
+        "selected_icon": "goauld_orbital_culture_main_view_icon_selected",
+        "sub_selected_icon": "goauld_orbital_culture_main_view_icon_sub_selected",
+        "has_rotation": false
+      },
+      "effects": {
+        "damage_effects": {
+          "max_damage_effect_count": 20,
+          "damage_effects": [
+            {
+              "max_count": 5,
+              "weight": 2,
+              "hull_percentage_threshold": 0.5,
+              "particle_effect": "damage_air_decompression",
+              "sound": "ambient_loop_airdecompression"
+            },
+            {
+              "max_count": 5,
+              "weight": 2,
+              "hull_percentage_threshold": 0.5,
+              "particle_effect": "tec_damage_plasma_sparks"
+            },
+            {
+              "max_count": 2,
+              "weight": 2,
+              "hull_percentage_threshold": 0.45,
+              "particle_effect": "damage_smoke_1"
+            },
+            {
+              "max_count": 2,
+              "weight": 3,
+              "hull_percentage_threshold": 0.45,
+              "particle_effect": "damage_smoke_2"
+            },
+            {
+              "max_count": 2,
+              "weight": 3,
+              "hull_percentage_threshold": 0.45,
+              "particle_effect": "damage_smoke_3"
+            },
+            {
+              "max_count": 3,
+              "weight": 3,
+              "hull_percentage_threshold": 0.42,
+              "particle_effect": "tec_damage_escaping_gas",
+              "sound": "ambient_loop_tech_escaping_gas"
+            },
+            {
+              "max_count": 2,
+              "weight": 4,
+              "hull_percentage_threshold": 0.4,
+              "particle_effect": "damage_electricity",
+              "sound": "ambient_loop_electrical_damage"
+            },
+            {
+              "max_count": 2,
+              "weight": 4,
+              "hull_percentage_threshold": 0.4,
+              "particle_effect": "damage_electricity_2",
+              "sound": "ambient_loop_electrical_damage_01"
+            },
+            {
+              "max_count": 7,
+              "weight": 4,
+              "hull_percentage_threshold": 0.38,
+              "particle_effect": "tec_damage_embers"
+            },
+            {
+              "max_count": 7,
+              "weight": 6,
+              "hull_percentage_threshold": 0.35,
+              "particle_effect": "damage_fire",
+              "sound": "ambient_loop_firedamage"
+            },
+            {
+              "max_count": 2,
+              "weight": 2,
+              "hull_percentage_threshold": 0.3,
+              "particle_effect": "damage_fire_pillar",
+              "sound": "ambient_loop_firepillar_damage"
+            }
+          ]
+        },
+        "flair_effects": []
+      },
+      "sounds": {
+        "dialogue": {
+          "spawned": {
+            "neutral": [
+              "sgr_eaw_vox_goauld_space_station_gstation_sensor_destroyed",
+              "sgr_eaw_vox_ra_ra_spawn_1",
+              "sgr_eaw_vox_seth_seth_select_1",
+              "sgr_eaw_vox_seth_seth_select_2"
+            ]
+          },
+          "selected": {
+            "neutral": [
+              "sgr_eaw_vox_goauld_space_station_gstation_sensor_destroyed",
+              "sgr_eaw_vox_ra_ra_select_1",
+              "sgr_eaw_vox_ra_ra_select_2",
+              "sgr_eaw_vox_ra_ra_select_3",
+              "sgr_eaw_vox_seth_seth_select_1"
+            ],
+            "scared": [
+              "sgr_eaw_vox_goauld_space_station_gstation_sensor_destroyed",
+              "sgr_eaw_vox_ra_ra_select_1",
+              "sgr_eaw_vox_ra_ra_select_2"
+            ]
+          }
+        }
+      },
+      "death_sequence_group": "capitalship0"
+    }
+  ]
+}

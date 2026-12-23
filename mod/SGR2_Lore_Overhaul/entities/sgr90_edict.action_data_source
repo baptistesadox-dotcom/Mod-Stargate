@@ -1,0 +1,131 @@
+{
+  "version": 0,
+  "level_count": 5,
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          60,
+          60,
+          60,
+          60,
+          60
+        ]
+      }
+    },
+    {
+      "action_value_id": "am",
+      "action_value": {
+        "values": [
+          82,
+          82,
+          82,
+          82,
+          82
+        ]
+      }
+    },
+    {
+      "action_value_id": "range",
+      "action_value": {
+        "values": [
+          8500,
+          8500,
+          8500,
+          8500,
+          8500
+        ]
+      }
+    },
+    {
+      "action_value_id": "drain_0",
+      "action_value": {
+        "values": [
+          55,
+          70,
+          85,
+          100,
+          115
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.275,
+            0.35,
+            0.425,
+            0.5,
+            0.575
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "dur_0",
+      "action_value": {
+        "values": [
+          10,
+          12,
+          14,
+          16,
+          18
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.025,
+            0.03,
+            0.035,
+            0.04,
+            0.045
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "v_m00_0",
+      "action_value": {
+        "values": [
+          0.2,
+          0.24,
+          0.28,
+          0.32,
+          0.36
+        ]
+      }
+    }
+  ],
+  "target_filters": [
+    {
+      "target_filter_id": "target",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "cast",
+      "alias_binding": {
+        "particle_effect": "vfx_ori_psychic_wave"
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "m00_0",
+      "buff_unit_modifier": {
+        "modifier_type": "ability_cooldown_duration",
+        "value_behavior": "scalar",
+        "value_id": "v_m00_0"
+      }
+    }
+  ]
+}

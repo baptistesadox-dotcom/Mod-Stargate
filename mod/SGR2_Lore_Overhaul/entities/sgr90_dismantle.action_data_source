@@ -1,0 +1,89 @@
+{
+  "version": 0,
+  "level_count": 2,
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          115,
+          95
+        ]
+      }
+    },
+    {
+      "action_value_id": "am",
+      "action_value": {
+        "values": [
+          180,
+          180
+        ]
+      }
+    },
+    {
+      "action_value_id": "range",
+      "action_value": {
+        "values": [
+          9800,
+          9800
+        ]
+      }
+    },
+    {
+      "action_value_id": "dur_0",
+      "action_value": {
+        "values": [
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "action_value_id": "damage_0",
+      "action_value": {
+        "values": [
+          420,
+          620
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            2.1,
+            3.1
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "pen_0",
+      "action_value": {
+        "values": [
+          920,
+          920
+        ]
+      }
+    }
+  ],
+  "target_filters": [
+    {
+      "target_filter_id": "target",
+      "target_filter": {
+        "unit_types": [
+          "structure",
+          "starbase"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "cast",
+      "alias_binding": {
+        "particle_effect": "vfx_asurans_nanite_pulse"
+      }
+    }
+  ]
+}

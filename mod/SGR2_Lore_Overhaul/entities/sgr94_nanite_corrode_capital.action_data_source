@@ -1,0 +1,160 @@
+{
+  "version": 0,
+  "target_filters": [
+    {
+      "target_filter_id": "corrode_enemy_filter",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan",
+          "starbase"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "cor_am",
+      "action_value": {
+        "values": [
+          60,
+          60,
+          60,
+          60,
+          60
+        ]
+      }
+    },
+    {
+      "action_value_id": "cor_cd",
+      "action_value": {
+        "values": [
+          48,
+          48,
+          48,
+          48,
+          48
+        ]
+      }
+    },
+    {
+      "action_value_id": "cor_range",
+      "action_value": {
+        "values": [
+          6400,
+          6400,
+          6400,
+          6400,
+          6400
+        ]
+      }
+    },
+    {
+      "action_value_id": "cor_radius",
+      "action_value": {
+        "values": [
+          3000,
+          3000,
+          3000,
+          3000,
+          3000
+        ]
+      }
+    },
+    {
+      "action_value_id": "cor_dur",
+      "action_value": {
+        "values": [
+          14,
+          14,
+          14,
+          14,
+          14
+        ]
+      }
+    },
+    {
+      "action_value_id": "cor_arm_pen",
+      "action_value": {
+        "values": [
+          -45,
+          -55,
+          -65,
+          -75,
+          -85
+        ]
+      }
+    },
+    {
+      "action_value_id": "cor_wcd_pen",
+      "action_value": {
+        "values": [
+          0.28,
+          0.31,
+          0.34,
+          0.37,
+          0.4
+        ]
+      }
+    },
+    {
+      "action_value_id": "cor_spd_pen",
+      "action_value": {
+        "values": [
+          -0.22,
+          -0.25,
+          -0.28,
+          -0.31,
+          -0.34
+        ]
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "cor_u_arm",
+      "buff_unit_modifier": {
+        "modifier_type": "armor_strength",
+        "value_behavior": "additive",
+        "value_id": "cor_arm_pen"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "cor_u_spd",
+      "buff_unit_modifier": {
+        "modifier_type": "max_linear_speed",
+        "value_behavior": "scalar",
+        "value_id": "cor_spd_pen"
+      }
+    }
+  ],
+  "buff_weapon_modifiers": [
+    {
+      "buff_weapon_modifier_id": "cor_w_cd",
+      "buff_weapon_modifier": {
+        "modifier_type": "cooldown_duration",
+        "value_behavior": "scalar",
+        "value_id": "cor_wcd_pen"
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "cor_vfx",
+      "alias_binding": {
+        "particle_effect": "vfx_asurans_nanite_pulse",
+        "sounds": [
+          "weapon_impact_energy_medium_hithull"
+        ]
+      }
+    }
+  ],
+  "level_count": 5
+}

@@ -36,8 +36,8 @@
           "travel_effect_destabilized": "hyperspace_asgard_capital_travel_unstable",
           "exit_effect": "hyperspace_asgard_capital_exit",
           "charge_sound": "hyperspace_chargeup",
-          "enter_sound": "hyperspace_entry",
-          "exit_sound": "hyperspace_exit"
+          "enter_sound": "sgr_eaw_sfx_engine_hyperspace_enter",
+          "exit_sound": "sgr_eaw_sfx_engine_hyperspace_off"
         },
         "damage_effects": {
           "max_damage_effect_count": 20,
@@ -310,7 +310,7 @@
       },
       "sounds": {
         "move_sounds": {
-          "engine": "ambient_loop_psi_engine_capship",
+          "engine": "sgr_eaw_sfx_engine_asgard_heavy_engine",
           "hyperspace_travel": "hyperspace_travel"
         },
         "dialogue": {
@@ -319,7 +319,9 @@
               "sgr893_asgard_thor_spawn1",
               "sgr893_asgard_thor_spawn2",
               "sgr893_asgard_thor_spawn3",
-              "sgr893_asgard_thor_spawn4"
+              "sgr893_asgard_thor_spawn4",
+              "sgr_eaw_vox_thor_thor_spawn",
+              "sgr_eaw_vox_asgard_oneill_asgard_spawn"
             ]
           },
           "selected": {
@@ -327,13 +329,21 @@
               "sgr893_asgard_thor_select5",
               "sgr893_asgard_thor_select6",
               "sgr893_asgard_thor_select7",
-              "sgr893_asgard_thor_select8"
+              "sgr893_asgard_thor_select8",
+              "sgr_eaw_vox_thor_thor_select_1",
+              "sgr_eaw_vox_thor_thor_select_2",
+              "sgr_eaw_vox_thor_thor_select_3",
+              "sgr_eaw_vox_thor_thor_select_4"
             ],
             "scared": [
               "sgr893_asgard_thor_select7",
               "sgr893_asgard_thor_select8",
               "sgr893_asgard_thor_select1",
-              "sgr893_asgard_thor_select2"
+              "sgr893_asgard_thor_select2",
+              "sgr_eaw_vox_thor_thor_select_1",
+              "sgr_eaw_vox_thor_thor_select_2",
+              "sgr_eaw_vox_thor_thor_select_3",
+              "sgr_eaw_vox_thor_thor_select_4"
             ]
           },
           "order_issued": {
@@ -341,13 +351,29 @@
               "sgr893_asgard_thor_order13",
               "sgr893_asgard_thor_order2",
               "sgr893_asgard_thor_order3",
-              "sgr893_asgard_thor_order4"
+              "sgr893_asgard_thor_order4",
+              "sgr_eaw_vox_thor_thor_move_1",
+              "sgr_eaw_vox_thor_thor_move_2",
+              "sgr_eaw_vox_thor_thor_move_3",
+              "sgr_eaw_vox_thor_thor_move_4"
             ],
             "scared": [
               "sgr893_asgard_thor_order3",
               "sgr893_asgard_thor_order4",
               "sgr893_asgard_thor_order5",
-              "sgr893_asgard_thor_order6"
+              "sgr893_asgard_thor_order6",
+              "sgr_eaw_vox_thor_thor_move_1",
+              "sgr_eaw_vox_thor_thor_move_2",
+              "sgr_eaw_vox_thor_thor_move_3",
+              "sgr_eaw_vox_thor_thor_move_4"
+            ],
+            "smug": [
+              "sgr_eaw_vox_thor_thor_move_1",
+              "sgr_eaw_vox_thor_thor_move_2",
+              "sgr_eaw_vox_thor_thor_move_3",
+              "sgr_eaw_vox_thor_thor_move_4",
+              "sgr_eaw_vox_asgard_oneill_asgard_move_1",
+              "sgr_eaw_vox_asgard_oneill_asgard_move_2"
             ]
           },
           "attack_order_issued": {
@@ -355,90 +381,162 @@
               "sgr893_asgard_thor_attack5",
               "sgr893_asgard_thor_attack6",
               "sgr893_asgard_thor_attack1",
-              "sgr893_asgard_thor_attack2"
+              "sgr893_asgard_thor_attack2",
+              "sgr_eaw_vox_thor_thor_attack_1",
+              "sgr_eaw_vox_thor_thor_attack_2",
+              "sgr_eaw_vox_thor_thor_attack_3",
+              "sgr_eaw_vox_thor_thor_attack_4"
             ],
             "scared": [
               "sgr893_asgard_thor_attack1",
               "sgr893_asgard_thor_attack2",
               "sgr893_asgard_thor_attack3",
-              "sgr893_asgard_thor_attack4"
+              "sgr893_asgard_thor_attack4",
+              "sgr_eaw_vox_thor_thor_attack_1",
+              "sgr_eaw_vox_thor_thor_attack_2",
+              "sgr_eaw_vox_thor_thor_attack_3",
+              "sgr_eaw_vox_thor_thor_attack_4"
             ],
             "smug": [
               "sgr893_asgard_thor_attack5",
               "sgr893_asgard_thor_attack6",
               "sgr893_asgard_thor_attack1",
-              "sgr893_asgard_thor_attack2"
-            ]
-          },
-          "retreat": {
-            "neutral": [
-              "asgard_thor_underestimatedstrength"
-            ],
-            "scared": [
-              "asgard_thor_underestimatedstrength"
+              "sgr893_asgard_thor_attack2",
+              "sgr_eaw_vox_thor_thor_attack_1",
+              "sgr_eaw_vox_thor_thor_attack_2",
+              "sgr_eaw_vox_thor_thor_attack_3",
+              "sgr_eaw_vox_thor_thor_attack_4"
             ]
           },
           "hyperspace_charge_started": {
             "neutral": [
-              "sgr893_asgard_thor_enterhyperspace"
+              "sgr893_asgard_thor_enterhyperspace",
+              "sgr_eaw_vox_thor_thor_move_1",
+              "sgr_eaw_vox_thor_thor_move_2",
+              "sgr_eaw_vox_thor_thor_move_3",
+              "sgr_eaw_vox_thor_thor_move_4",
+              "sgr_eaw_vox_asgard_oneill_asgard_move_1",
+              "sgr_eaw_vox_asgard_oneill_asgard_move_2"
             ]
           },
-          "cannot_hyperspace": {
+          "retreat": {
             "neutral": [
-              "asgard_thor_cannotleavesector"
+              "sgr_eaw_vox_thor_thor_move_1",
+              "sgr_eaw_vox_thor_thor_move_2",
+              "sgr_eaw_vox_thor_thor_move_3",
+              "sgr_eaw_vox_thor_thor_move_4",
+              "sgr_eaw_vox_asgard_oneill_asgard_move_1",
+              "sgr_eaw_vox_asgard_oneill_asgard_move_2"
             ],
             "scared": [
-              "asgard_thor_cannotleavesector"
+              "sgr_eaw_vox_thor_thor_move_1",
+              "sgr_eaw_vox_thor_thor_move_2",
+              "sgr_eaw_vox_thor_thor_move_3",
+              "sgr_eaw_vox_thor_thor_move_4",
+              "sgr_eaw_vox_asgard_oneill_asgard_move_1",
+              "sgr_eaw_vox_asgard_oneill_asgard_move_2"
             ]
           },
           "shields_down": {
             "neutral": [
-              "asgard_heimdall_shieldsdown"
+              "sgr_eaw_vox_thor_thor_attack_1",
+              "sgr_eaw_vox_thor_thor_attack_2",
+              "sgr_eaw_vox_thor_thor_attack_3",
+              "sgr_eaw_vox_thor_thor_attack_4",
+              "sgr_eaw_vox_thor_thor_attack_5",
+              "sgr_eaw_vox_thor_thor_critical_hp",
+              "sgr_eaw_vox_asgard_oneill_asgard_defeat"
             ],
             "scared": [
-              "asgard_heimdall_shieldsdown"
+              "sgr_eaw_vox_thor_thor_attack_1",
+              "sgr_eaw_vox_thor_thor_attack_2",
+              "sgr_eaw_vox_thor_thor_attack_3",
+              "sgr_eaw_vox_thor_thor_attack_4",
+              "sgr_eaw_vox_thor_thor_attack_5",
+              "sgr_eaw_vox_thor_thor_critical_hp",
+              "sgr_eaw_vox_asgard_oneill_asgard_defeat"
             ]
           },
           "armor_down": {
+            "neutral": [
+              "sgr_eaw_vox_thor_thor_attack_1",
+              "sgr_eaw_vox_thor_thor_attack_2",
+              "sgr_eaw_vox_thor_thor_attack_3",
+              "sgr_eaw_vox_thor_thor_attack_4",
+              "sgr_eaw_vox_thor_thor_attack_5",
+              "sgr_eaw_vox_thor_thor_critical_hp",
+              "sgr_eaw_vox_asgard_oneill_asgard_defeat"
+            ],
             "scared": [
-              "asgard_heimdall_hulldamaged"
+              "sgr_eaw_vox_thor_thor_attack_1",
+              "sgr_eaw_vox_thor_thor_attack_2",
+              "sgr_eaw_vox_thor_thor_attack_3",
+              "sgr_eaw_vox_thor_thor_attack_4",
+              "sgr_eaw_vox_thor_thor_attack_5",
+              "sgr_eaw_vox_thor_thor_critical_hp",
+              "sgr_eaw_vox_asgard_oneill_asgard_defeat"
             ]
           },
           "became_crippled": {
             "neutral": [
-              "asgard_thor_systemsdown"
+              "sgr_eaw_vox_thor_thor_attack_1",
+              "sgr_eaw_vox_thor_thor_attack_2",
+              "sgr_eaw_vox_thor_thor_attack_3",
+              "sgr_eaw_vox_thor_thor_attack_4",
+              "sgr_eaw_vox_thor_thor_attack_5",
+              "sgr_eaw_vox_thor_thor_critical_hp",
+              "sgr_eaw_vox_asgard_oneill_asgard_defeat"
             ],
             "scared": [
-              "asgard_thor_systemsdown"
+              "sgr_eaw_vox_thor_thor_attack_1",
+              "sgr_eaw_vox_thor_thor_attack_2",
+              "sgr_eaw_vox_thor_thor_attack_3",
+              "sgr_eaw_vox_thor_thor_attack_4",
+              "sgr_eaw_vox_thor_thor_attack_5",
+              "sgr_eaw_vox_thor_thor_critical_hp",
+              "sgr_eaw_vox_asgard_oneill_asgard_defeat"
             ]
           },
           "destroyed": {
             "neutral": [
-              "asgard_thor_lostcontact"
+              "sgr_eaw_vox_thor_thor_attack_1",
+              "sgr_eaw_vox_thor_thor_attack_2",
+              "sgr_eaw_vox_thor_thor_attack_3",
+              "sgr_eaw_vox_thor_thor_attack_4",
+              "sgr_eaw_vox_thor_thor_attack_5",
+              "sgr_eaw_vox_thor_thor_critical_hp",
+              "sgr_eaw_vox_asgard_oneill_asgard_defeat"
             ],
             "scared": [
-              "asgard_thor_lostcontact"
+              "sgr_eaw_vox_thor_thor_attack_1",
+              "sgr_eaw_vox_thor_thor_attack_2",
+              "sgr_eaw_vox_thor_thor_attack_3",
+              "sgr_eaw_vox_thor_thor_attack_4",
+              "sgr_eaw_vox_thor_thor_attack_5",
+              "sgr_eaw_vox_thor_thor_critical_hp",
+              "sgr_eaw_vox_asgard_oneill_asgard_defeat"
             ]
           },
-          "ship_component_finished_building": {
+          "cannot_hyperspace": {
             "neutral": [
-              "asgard_thor_newshipsystemsonline"
-            ]
-          },
-          "ability_cooldown_is_not_completed": {
-            "neutral": [
-              "asgard_thor_notpossible"
+              "sgr_eaw_vox_thor_thor_attack_1",
+              "sgr_eaw_vox_thor_thor_attack_2",
+              "sgr_eaw_vox_thor_thor_attack_3",
+              "sgr_eaw_vox_thor_thor_attack_4",
+              "sgr_eaw_vox_thor_thor_attack_5",
+              "sgr_eaw_vox_thor_thor_critical_hp",
+              "sgr_eaw_vox_asgard_oneill_asgard_attack_1",
+              "sgr_eaw_vox_asgard_oneill_asgard_attack_2"
             ],
             "scared": [
-              "asgard_thor_notpossible"
-            ]
-          },
-          "insufficient_antimatter": {
-            "neutral": [
-              "asgard_thor_notpossible"
-            ],
-            "scared": [
-              "asgard_thor_notpossible"
+              "sgr_eaw_vox_thor_thor_attack_1",
+              "sgr_eaw_vox_thor_thor_attack_2",
+              "sgr_eaw_vox_thor_thor_attack_3",
+              "sgr_eaw_vox_thor_thor_attack_4",
+              "sgr_eaw_vox_thor_thor_attack_5",
+              "sgr_eaw_vox_thor_thor_critical_hp",
+              "sgr_eaw_vox_asgard_oneill_asgard_attack_1",
+              "sgr_eaw_vox_asgard_oneill_asgard_attack_2"
             ]
           }
         }

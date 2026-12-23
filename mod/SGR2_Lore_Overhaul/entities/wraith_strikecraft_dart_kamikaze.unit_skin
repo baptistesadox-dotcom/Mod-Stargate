@@ -80,29 +80,190 @@
       },
       "sounds": {
         "move_sounds": {
-          "engine": "ambient_loop_psi_engine_strikecraft"
+          "engine": "sgr_eaw_sfx_engine_wraith_dart_engine"
         },
         "dialogue": {
+          "spawned": {
+            "neutral": [
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_select_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_select_2",
+              "sgr_eaw_vox_wraith_brute_wbrute_select_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_select_2"
+            ]
+          },
           "selected": {
             "neutral": [
-              "wraith_defiantone_dart_select1",
-              "wraith_defiantone_dart_select2",
-              "wraith_defiantone_dart_select3"
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_select_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_select_2",
+              "sgr_eaw_vox_wraith_brute_wbrute_select_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_select_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_select_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_select_2",
+              "sgr_eaw_vox_wraith_brute_wbrute_select_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_select_2"
             ]
           },
           "order_issued": {
             "neutral": [
-              "wraith_defiantone_dart_order1",
-              "wraith_defiantone_dart_order2",
-              "wraith_defiantone_dart_order3"
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_move_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_move_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_move_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_move_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_move_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_move_2"
+            ],
+            "smug": [
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_move_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_move_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_move_2"
             ]
           },
           "attack_order_issued": {
             "neutral": [
-              "wraith_defiantone_snarl1",
-              "wraith_defiantone_dart_attack1",
-              "wraith_defiantone_dart_attack2",
-              "wraith_defiantone_dart_attack3"
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_attack_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_attack_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_attack_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_attack_2"
+            ],
+            "smug": [
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_attack_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_attack_2"
+            ]
+          },
+          "hyperspace_charge_started": {
+            "neutral": [
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_move_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_move_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_move_2"
+            ]
+          },
+          "retreat": {
+            "neutral": [
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_guard_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_move_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_move_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_guard_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_move_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_move_2"
+            ]
+          },
+          "shields_down": {
+            "neutral": [
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_guard_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_move_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_select_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_select_2",
+              "sgr_eaw_vox_wraith_brute_wbrute_attack_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_attack_2",
+              "sgr_eaw_vox_wraith_brute_wbrute_move_1"
+            ],
+            "scared": [
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_guard_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_move_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_select_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_select_2",
+              "sgr_eaw_vox_wraith_brute_wbrute_attack_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_attack_2",
+              "sgr_eaw_vox_wraith_brute_wbrute_move_1"
+            ]
+          },
+          "armor_down": {
+            "neutral": [
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_guard_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_move_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_select_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_select_2",
+              "sgr_eaw_vox_wraith_brute_wbrute_attack_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_attack_2",
+              "sgr_eaw_vox_wraith_brute_wbrute_move_1"
+            ],
+            "scared": [
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_guard_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_move_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_select_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_select_2",
+              "sgr_eaw_vox_wraith_brute_wbrute_attack_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_attack_2",
+              "sgr_eaw_vox_wraith_brute_wbrute_move_1"
+            ]
+          },
+          "became_crippled": {
+            "neutral": [
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_guard_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_move_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_select_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_select_2",
+              "sgr_eaw_vox_wraith_brute_wbrute_attack_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_attack_2",
+              "sgr_eaw_vox_wraith_brute_wbrute_move_1"
+            ],
+            "scared": [
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_guard_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_move_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_select_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_select_2",
+              "sgr_eaw_vox_wraith_brute_wbrute_attack_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_attack_2",
+              "sgr_eaw_vox_wraith_brute_wbrute_move_1"
+            ]
+          },
+          "destroyed": {
+            "neutral": [
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_guard_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_move_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_select_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_select_2",
+              "sgr_eaw_vox_wraith_brute_wbrute_attack_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_attack_2",
+              "sgr_eaw_vox_wraith_brute_wbrute_move_1"
+            ],
+            "scared": [
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_guard_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_move_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_select_1",
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_select_2",
+              "sgr_eaw_vox_wraith_brute_wbrute_attack_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_attack_2",
+              "sgr_eaw_vox_wraith_brute_wbrute_move_1"
+            ]
+          },
+          "cannot_hyperspace": {
+            "neutral": [
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_guard_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_attack_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_attack_2",
+              "sgr_eaw_vox_wraith_brute_wbrute_move_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_move_2",
+              "sgr_eaw_vox_wraith_brute_wbrute_select_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_select_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_wraith_fighter_bomber_fb_guard_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_attack_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_attack_2",
+              "sgr_eaw_vox_wraith_brute_wbrute_move_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_move_2",
+              "sgr_eaw_vox_wraith_brute_wbrute_select_1",
+              "sgr_eaw_vox_wraith_brute_wbrute_select_2"
             ]
           }
         }

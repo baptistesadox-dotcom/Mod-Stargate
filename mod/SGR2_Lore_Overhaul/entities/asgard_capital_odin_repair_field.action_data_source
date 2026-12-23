@@ -1,0 +1,95 @@
+{
+  "version": 0,
+  "level_count": 5,
+  "target_filters": [
+    {
+      "target_filter_id": "repair_field_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "corvette",
+          "cruiser",
+          "frigate",
+          "starbase",
+          "structure",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "friendly"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_fully_built"
+          },
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_buff",
+              "buff": "asgard_capital_odin_repair_field",
+              "include_pending_buffs": true
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "repair_field_range",
+      "action_value": {
+        "values": [
+          3000,
+          4000,
+          5000,
+          6000,
+          7500
+        ]
+      }
+    },
+    {
+      "action_value_id": "repair_field_rate",
+      "action_value": {
+        "values": [
+          10,
+          14,
+          18,
+          22,
+          26
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.05,
+            0.07,
+            0.09,
+            0.11,
+            0.13
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "antimatter_restore_rate_cost",
+      "action_value": {
+        "values": [
+          -0.4,
+          -0.5,
+          -0.6,
+          -0.7,
+          -0.8
+        ]
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "antimatter_restore_rate_modifier",
+      "buff_unit_modifier": {
+        "modifier_type": "antimatter_restore_rate",
+        "value_behavior": "additive",
+        "value_id": "antimatter_restore_rate_cost"
+      }
+    }
+  ]
+}

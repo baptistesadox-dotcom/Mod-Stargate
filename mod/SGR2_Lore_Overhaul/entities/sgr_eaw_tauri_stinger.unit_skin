@@ -1,0 +1,47 @@
+{
+  "version": 0,
+  "skin_stages": [
+    {
+      "is_main_view_icon_visible_camera_distance": 93119.665977,
+      "min_camera_distance": 41.272892,
+      "gui": {
+        "hud_icon": "trader_medium_torpedo_hud_icon",
+        "hud_monochrome_icon": "trader_medium_torpedo_main_view_icon",
+        "name": "tauri_torpedo_mark8_name",
+        "description": "tauri_torpedo_mark8_description"
+      },
+      "unit_mesh": {
+        "mesh": "sgr_eaw_tauri_stinger",
+        "shader": "ship",
+        "is_shadow_blocker": true
+      },
+      "main_view_icon": {
+        "group": "strikecraft",
+        "icon": "trader_medium_torpedo_main_view_icon",
+        "selected_icon": "trader_medium_torpedo_main_view_icon_selected",
+        "sub_selected_icon": "trader_medium_torpedo_main_view_icon_sub_selected"
+      },
+      "effects": {
+        "flair_effects": [
+          {
+            "mesh_point_name": "center",
+            "particle_effect": "tauri_missile_glow_mark8"
+          }
+        ],
+        "exhaust_effects": {
+          "trail_effects": [
+            {
+              "trail_effect": "tauri_missile_trail_mark8"
+            }
+          ]
+        }
+      },
+      "sounds": {
+        "move_sounds": {
+          "engine": "sgr_eaw_sfx_engine_tauri_f302_engine"
+        }
+      },
+      "death_sequence_group": "tauri_missile_hit_mark8"
+    }
+  ]
+}

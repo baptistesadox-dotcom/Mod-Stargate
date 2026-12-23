@@ -19,9 +19,9 @@
       },
       "main_view_icon": {
         "group": "structure",
-        "icon": "advent_ship_factory_structure_main_view_icon",
-        "selected_icon": "advent_ship_factory_structure_main_view_icon_selected",
-        "sub_selected_icon": "advent_ship_factory_structure_main_view_icon_sub_selected",
+        "icon": "ori_orbital_factory_frigate_main_view_icon",
+        "selected_icon": "ori_orbital_factory_frigate_main_view_icon_selected",
+        "sub_selected_icon": "ori_orbital_factory_frigate_main_view_icon_sub_selected",
         "has_rotation": false
       },
       "effects": {
@@ -62,17 +62,86 @@
             "alias_binding": {
               "particle_effect": "advent_frigate_factory_repair_on_small"
             }
+          },
+          {
+            "alias_name": "ori_super_bolt_travel",
+            "alias_binding": {
+              "particle_effect": "ori_super_bolt_travel"
+            }
+          },
+          {
+            "alias_name": "ori_adria_bolt_travel",
+            "alias_binding": {
+              "particle_effect": "ori_adria_bolt_travel"
+            }
+          },
+          {
+            "alias_name": "ori_super_beam_muzzle",
+            "alias_binding": {
+              "particle_effect": "ori_super_beam_muzzle",
+              "sounds": [
+                "sgr_eaw_sfx_weapon_ori_superlaser",
+                "sgr_eaw_sfx_weapon_ori_superlaser_2"
+              ]
+            }
+          },
+          {
+            "alias_name": "ori_super_beam",
+            "alias_binding": {
+              "beam": "ori_super_beam"
+            }
+          },
+          {
+            "alias_name": "ori_adria_beam",
+            "alias_binding": {
+              "beam": "ori_adria_beam"
+            }
+          },
+          {
+            "alias_name": "ori_super_beam_hit_hull",
+            "alias_binding": {
+              "particle_effect": "ori_super_beam_impact",
+              "sounds": [
+                "sgr_eaw_sfx_effects_missile_death_1",
+                "weapon_impact_energy_heavy_hithull",
+                "weapon_impact_energy_heavy_hithull_01"
+              ]
+            }
+          },
+          {
+            "alias_name": "ori_super_beam_hit_shield",
+            "alias_binding": {
+              "particle_effect": "ori_super_beam_impact",
+              "sounds": [
+                "weapon_impact_generic_heavy_hitshields",
+                "weapon_impact_generic_heavy_hitshields_01"
+              ]
+            }
           }
         ]
       },
       "sounds": {
         "dialogue": {
+          "spawned": {
+            "neutral": [
+              "sgr_eaw_vox_priest_priest_select_1",
+              "sgr_eaw_vox_priest_priest_select_2",
+              "sgr_eaw_vox_ori_prior_ori_p_select_1",
+              "sgr_eaw_vox_ori_prior_ori_p_select_2"
+            ]
+          },
           "selected": {
             "neutral": [
-              "planetmodule_psiorbitalfrigatefactory_onselection_0"
+              "sgr_eaw_vox_priest_priest_select_1",
+              "sgr_eaw_vox_priest_priest_select_2",
+              "sgr_eaw_vox_ori_prior_ori_p_select_1",
+              "sgr_eaw_vox_ori_prior_ori_p_select_2",
+              "sgr_eaw_vox_ori_prior_ori_p_select_3"
             ],
             "scared": [
-              "planetmodule_psiorbitalfrigatefactory_onselection_0"
+              "sgr_eaw_vox_priest_priest_select_1",
+              "sgr_eaw_vox_priest_priest_select_2",
+              "sgr_eaw_vox_ori_prior_ori_p_select_1"
             ]
           }
         }

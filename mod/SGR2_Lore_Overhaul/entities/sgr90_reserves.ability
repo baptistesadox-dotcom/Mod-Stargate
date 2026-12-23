@@ -1,0 +1,92 @@
+{
+  "version": 0,
+  "action_data_source": "sgr90_reserves",
+  "active_actions": {
+    "cooldown_time": "cd",
+    "actions": {
+      "actions": [
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "target"
+          },
+          "operators": [
+            {
+              "operator_type": "restore_antimatter",
+              "antimatter_restore_value": "give_0"
+            }
+          ]
+        },
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "current_spawner"
+          },
+          "operators": [
+            {
+              "operator_type": "restore_antimatter",
+              "antimatter_restore_value": "give_1"
+            }
+          ]
+        }
+      ]
+    },
+    "auto_cast": {
+      "enabled_by_default_behavior": "always",
+      "target_definitions": [
+        {
+          "target_filter": "target",
+          "target_constraint": {
+            "constraint_type": "unit_passes_unit_constraint",
+            "unit": {
+              "unit_type": "target"
+            },
+            "unit_constraint": {
+              "constraint_type": "has_missing_antimatter",
+              "amount_missing_threshold": 65
+            }
+          }
+        }
+      ]
+    },
+    "antimatter_cost": "am",
+    "targeting_type": "unit_targeted",
+    "target_filters": [
+      "target"
+    ],
+    "range": "range"
+  },
+  "gui": {
+    "hud_icon": "trader_robotics_cruiser_antimatter_droids_ability_hud_icon",
+    "name": "sgr90_reserves_name",
+    "description": "sgr90_reserves_description",
+    "targeting": {
+      "targeting_type": "range",
+      "values": {
+        "range": "range"
+      }
+    },
+    "tooltip_line_groups": [
+      {
+        "header_text": "sgr90_target_ally_line",
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.antimatter_restore",
+            "value_id": "give_0"
+          }
+        ]
+      },
+      {
+        "header_text": "sgr90_on_self",
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.antimatter_restore",
+            "value_id": "give_1"
+          }
+        ]
+      }
+    ]
+  }
+}

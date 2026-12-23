@@ -1,0 +1,121 @@
+{
+  "version": 0,
+  "level_count": 2,
+  "target_filters": [
+    {
+      "target_filter_id": "auto_cast_high_priority_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "super_capital_ship",
+          "starbase"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_always_a_threat"
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "auto_cast_low_priority_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "cruiser",
+          "frigate",
+          "structure"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_always_a_threat"
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "deconstruction_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "cruiser",
+          "frigate",
+          "starbase",
+          "structure",
+          "super_capital_ship"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "antimatter_cost_value",
+      "action_value": {
+        "values": [
+          150,
+          150
+        ]
+      }
+    },
+    {
+      "action_value_id": "cooldown_time_value",
+      "action_value": {
+        "values": [
+          120,
+          90
+        ]
+      }
+    },
+    {
+      "action_value_id": "deconstruction_duration",
+      "action_value": {
+        "values": [
+          12,
+          15
+        ]
+      }
+    },
+    {
+      "action_value_id": "deconstruction_damage_rate",
+      "action_value": {
+        "values": [
+          150,
+          180
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.75,
+            0.9
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "deconstruction_penetration_value",
+      "action_value": {
+        "values": [
+          750,
+          850
+        ]
+      }
+    },
+    {
+      "action_value_id": "deconstruction_range",
+      "action_value": {
+        "values": [
+          8000,
+          8000
+        ]
+      }
+    }
+  ]
+}

@@ -1,34 +1,34 @@
 {
   "version": 1,
-  "glow_texture": "sgr893_oribeam",
-  "core_texture": "sgr893_oribeam",
-  "glow_color": "ffff9d37",
-  "core_color": "fffff7cf",
+  "glow_texture": "sgr_eaw_ori_beam_glow",
+  "core_texture": "sgr_eaw_ori_beam_core",
+  "glow_color": "ffffc848",
+  "core_color": "ffffffff",
   "width": 46,
-  "glow_tiling_animation_rate": 2,
-  "core_tiling_animation_rate": 4,
-  "core_fade_in_duration": 0.05,
-  "core_fade_out_duration": 0.12,
+  "glow_tiling_animation_rate": 3,
+  "core_tiling_animation_rate": 5.5,
+  "core_fade_in_duration": 0.04,
+  "core_fade_out_duration": 0.14,
+  "use_length_based_fade": true,
+  "front_fade_distance": 600,
+  "back_fade_distance": 1100,
+  "bolt_travel_speed_multiplier": 1.6,
+  "front_fade_speed_multiplier": 6.5,
+  "back_fade_speed_multiplier": 4.8,
+  "back_fade_delay": 1.25,
+  "front_width_multiplier": 1.75,
+  "back_width_multiplier": 0.8,
   "light": {
     "type": "line",
-    "color": "ffff9d37",
-    "intensity": 900,
-    "surface_radius": 6
+    "color": "ffffbe42",
+    "intensity": 1150,
+    "surface_radius": 9
   },
   "basic_constants": {
-    "emissive_factor": 1.5,
+    "emissive_factor": 2.1,
     "depth_fade_opacity": 4,
     "depth_fade_distance": 3,
-    "alpha_ramp_curvature": 1.5,
-    "alpha_ramp_steepness": 0.8
-  },
-  "particle_effects": [
-    {
-      "particle_effect": "ori_beam_sparks",
-      "interval_distance": [
-        45,
-        45
-      ]
-    }
-  ]
+    "alpha_ramp_curvature": 1.35,
+    "alpha_ramp_steepness": 0.85
+  }
 }

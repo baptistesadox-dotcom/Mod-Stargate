@@ -6,7 +6,7 @@
     "field": "military_armament",
     "field_coord": [
         7,
-        0
+        6
     ],
     "research_time": 525,
     "price": {
@@ -73,7 +73,24 @@
                 ]
             },
             "action_data_source": "ancients_research_unlock_corruption_conversion_drones",
-            "buff": "ancients_research_unlock_corruption_conversion_drones_on_unit"
+            "buff": "ancients_research_unlock_corruption_conversion_drones_on_unit",
+            "tooltip_sub_header_label": "sgr.tooltip.on_drones_launched_tooltip_lines_sub_header_label",
+            "tooltip_lines": [
+                {
+                    "rendering_type": "single_value",
+                    "label_text": "tooltip.ability.corruption_purged",
+                    "value_id": "corruption_purged",
+                    "value_color": "positive",
+                    "value_float_format": "one_decimal_place"
+                },
+                {
+                    "rendering_type": "single_value",
+                    "label_text": "tooltip.ability.damage",
+                    "value_id": "damage_increase",
+                    "value_color": "positive",
+                    "value_float_format": "one_decimal_place_with_sign"
+                }
+            ]
         }
     ],
     "name": "ancients_research_unlock_corruption_conversion_name",

@@ -23,7 +23,8 @@
     "required_unit_tags": [
         "capital_ship",
         "mem_supercapital",
-        "titan"
+        "titan",
+        "mem_superheavy_cruiser"
     ],
     "build_prerequisites": [
         [
@@ -53,5 +54,18 @@
                 "laser"
             ]
         }
-    ]
+    ],
+    "owner_constraint": {
+        "constraint_type": "composite_or",
+        "constraints": [
+            {
+                "constraint_type": "has_weapon",
+                "weapon_tag": "beam"
+            },
+            {
+                "constraint_type": "has_weapon",
+                "weapon_tag": "laser"
+            }
+        ]
+    }
 }

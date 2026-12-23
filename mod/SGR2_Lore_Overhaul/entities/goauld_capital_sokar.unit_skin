@@ -92,8 +92,8 @@
           "travel_effect_destabilized": "hyperspace_tech_capital_travel_unstable",
           "exit_effect": "hyperspace_tech_capital_exit",
           "charge_sound": "hyperspace_chargeup",
-          "enter_sound": "hyperspace_entry",
-          "exit_sound": "hyperspace_exit"
+          "enter_sound": "sgr_eaw_sfx_engine_hyperspace_enter",
+          "exit_sound": "sgr_eaw_sfx_engine_hyperspace_off"
         },
         "damage_effects": {
           "max_damage_effect_count": 20,
@@ -324,7 +324,8 @@
             "alias_binding": {
               "particle_effect": "goauld_planet_bombing_muzzle",
               "sounds": [
-                "sgr893_weapon_goauld_plasma_heavybomb_muzzle"
+                "sgr893_weapon_goauld_plasma_heavybomb_muzzle",
+                "sgr_eaw_sfx_weapon_goauld_orbital_strike"
               ]
             }
           },
@@ -466,132 +467,233 @@
       },
       "sounds": {
         "move_sounds": {
-          "engine": "engine_techcapitalship",
+          "engine": "sgr_eaw_sfx_engine_goauld_hatak_engine",
           "hyperspace_travel": "hyperspace_travel"
         },
         "dialogue": {
           "spawned": {
             "neutral": [
-              "sgr893_goauld_sokar_spawn1"
+              "sgr893_goauld_sokar_spawn1",
+              "sgr_eaw_vox_sokar_sokar_spawn_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_spawn"
             ]
           },
           "selected": {
             "neutral": [
               "sgr893_goauld_sokar_select1",
               "sgr893_goauld_sokar_select2",
-              "sgr893_goauld_sokar_select3"
+              "sgr893_goauld_sokar_select3",
+              "sgr_eaw_vox_sokar_sokar_select_1",
+              "sgr_eaw_vox_sokar_sokar_select_2",
+              "sgr_eaw_vox_sokar_sokar_select_3",
+              "sgr_eaw_vox_sokar_sokar_select_4",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_select_1"
             ],
             "scared": [
               "sgr893_goauld_sokar_select3",
               "sgr893_goauld_sokar_select1",
-              "sgr893_goauld_sokar_select2"
+              "sgr893_goauld_sokar_select2",
+              "sgr_eaw_vox_sokar_sokar_select_1",
+              "sgr_eaw_vox_sokar_sokar_select_2",
+              "sgr_eaw_vox_sokar_sokar_select_3",
+              "sgr_eaw_vox_sokar_sokar_select_4",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_select_1"
             ]
           },
           "order_issued": {
             "neutral": [
               "sgr893_goauld_sokar_order1",
               "sgr893_goauld_sokar_order2",
-              "sgr893_goauld_sokar_order3"
+              "sgr893_goauld_sokar_order3",
+              "sgr_eaw_vox_sokar_sokar_move_1",
+              "sgr_eaw_vox_sokar_sokar_move_2",
+              "sgr_eaw_vox_sokar_sokar_move_3",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_2"
             ],
             "scared": [
               "sgr893_goauld_sokar_order3",
               "sgr893_goauld_sokar_order1",
-              "sgr893_goauld_sokar_order2"
+              "sgr893_goauld_sokar_order2",
+              "sgr_eaw_vox_sokar_sokar_move_1",
+              "sgr_eaw_vox_sokar_sokar_move_2",
+              "sgr_eaw_vox_sokar_sokar_move_3",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_2"
+            ],
+            "smug": [
+              "sgr_eaw_vox_sokar_sokar_move_1",
+              "sgr_eaw_vox_sokar_sokar_move_2",
+              "sgr_eaw_vox_sokar_sokar_move_3",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_2"
             ]
           },
           "attack_order_issued": {
             "neutral": [
               "sgr893_goauld_sokar_attack1",
               "sgr893_goauld_sokar_attack2",
-              "sgr893_goauld_sokar_attack3"
+              "sgr893_goauld_sokar_attack3",
+              "sgr_eaw_vox_sokar_sokar_attack_1",
+              "sgr_eaw_vox_sokar_sokar_attack_2",
+              "sgr_eaw_vox_sokar_sokar_attack_3",
+              "sgr_eaw_vox_sokar_sokar_special_attack",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_1"
             ],
             "scared": [
               "sgr893_goauld_sokar_attack3",
               "sgr893_goauld_sokar_attack1",
-              "sgr893_goauld_sokar_attack2"
+              "sgr893_goauld_sokar_attack2",
+              "sgr_eaw_vox_sokar_sokar_attack_1",
+              "sgr_eaw_vox_sokar_sokar_attack_2",
+              "sgr_eaw_vox_sokar_sokar_attack_3",
+              "sgr_eaw_vox_sokar_sokar_special_attack",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_1"
             ],
             "smug": [
               "sgr893_goauld_sokar_attack1",
               "sgr893_goauld_sokar_attack2",
-              "sgr893_goauld_sokar_attack3"
-            ]
-          },
-          "retreat": {
-            "neutral": [
-              "goauld_sokar_order1",
-              "goauld_sokar_order2",
-              "goauld_sokar_order3"
-            ],
-            "scared": [
-              "goauld_sokar_order1",
-              "goauld_sokar_order2",
-              "goauld_sokar_order3"
+              "sgr893_goauld_sokar_attack3",
+              "sgr_eaw_vox_sokar_sokar_attack_1",
+              "sgr_eaw_vox_sokar_sokar_attack_2",
+              "sgr_eaw_vox_sokar_sokar_attack_3",
+              "sgr_eaw_vox_sokar_sokar_special_attack",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_1"
             ]
           },
           "hyperspace_charge_started": {
             "neutral": [
-              "goauld_heruur_statement"
+              "sgr_eaw_vox_sokar_sokar_move_1",
+              "sgr_eaw_vox_sokar_sokar_move_2",
+              "sgr_eaw_vox_sokar_sokar_move_3",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_2"
             ]
           },
-          "cannot_hyperspace": {
+          "retreat": {
             "neutral": [
-              "goauld_cronus_notpossible"
+              "sgr_eaw_vox_sokar_sokar_move_1",
+              "sgr_eaw_vox_sokar_sokar_move_2",
+              "sgr_eaw_vox_sokar_sokar_move_3",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_2"
             ],
             "scared": [
-              "goauld_cronus_notpossible"
+              "sgr_eaw_vox_sokar_sokar_move_1",
+              "sgr_eaw_vox_sokar_sokar_move_2",
+              "sgr_eaw_vox_sokar_sokar_move_3",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_2"
             ]
           },
           "shields_down": {
             "neutral": [
-              "goauld_jaffa8_shieldsdown"
+              "sgr_eaw_vox_sokar_sokar_attack_1",
+              "sgr_eaw_vox_sokar_sokar_attack_2",
+              "sgr_eaw_vox_sokar_sokar_attack_3",
+              "sgr_eaw_vox_sokar_sokar_critical_hp",
+              "sgr_eaw_vox_sokar_sokar_low_hp",
+              "sgr_eaw_vox_sokar_sokar_move_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_2"
             ],
             "scared": [
-              "goauld_jaffa8_shieldsdown"
+              "sgr_eaw_vox_sokar_sokar_attack_1",
+              "sgr_eaw_vox_sokar_sokar_attack_2",
+              "sgr_eaw_vox_sokar_sokar_attack_3",
+              "sgr_eaw_vox_sokar_sokar_critical_hp",
+              "sgr_eaw_vox_sokar_sokar_low_hp",
+              "sgr_eaw_vox_sokar_sokar_move_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_2"
             ]
           },
           "armor_down": {
             "neutral": [
-              "goauld_heruur_warning"
+              "sgr_eaw_vox_sokar_sokar_attack_1",
+              "sgr_eaw_vox_sokar_sokar_attack_2",
+              "sgr_eaw_vox_sokar_sokar_attack_3",
+              "sgr_eaw_vox_sokar_sokar_critical_hp",
+              "sgr_eaw_vox_sokar_sokar_low_hp",
+              "sgr_eaw_vox_sokar_sokar_move_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_2"
             ],
             "scared": [
-              "goauld_heruur_warning"
+              "sgr_eaw_vox_sokar_sokar_attack_1",
+              "sgr_eaw_vox_sokar_sokar_attack_2",
+              "sgr_eaw_vox_sokar_sokar_attack_3",
+              "sgr_eaw_vox_sokar_sokar_critical_hp",
+              "sgr_eaw_vox_sokar_sokar_low_hp",
+              "sgr_eaw_vox_sokar_sokar_move_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_2"
             ]
           },
           "became_crippled": {
             "neutral": [
-              "goauld_jaffa8_controlsoffline"
+              "sgr_eaw_vox_sokar_sokar_attack_1",
+              "sgr_eaw_vox_sokar_sokar_attack_2",
+              "sgr_eaw_vox_sokar_sokar_attack_3",
+              "sgr_eaw_vox_sokar_sokar_critical_hp",
+              "sgr_eaw_vox_sokar_sokar_low_hp",
+              "sgr_eaw_vox_sokar_sokar_move_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_2"
             ],
             "scared": [
-              "goauld_jaffa8_controlsoffline"
+              "sgr_eaw_vox_sokar_sokar_attack_1",
+              "sgr_eaw_vox_sokar_sokar_attack_2",
+              "sgr_eaw_vox_sokar_sokar_attack_3",
+              "sgr_eaw_vox_sokar_sokar_critical_hp",
+              "sgr_eaw_vox_sokar_sokar_low_hp",
+              "sgr_eaw_vox_sokar_sokar_move_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_2"
             ]
           },
           "destroyed": {
             "neutral": [
-              "goauld_sokar_roar"
+              "sgr_eaw_vox_sokar_sokar_attack_1",
+              "sgr_eaw_vox_sokar_sokar_attack_2",
+              "sgr_eaw_vox_sokar_sokar_attack_3",
+              "sgr_eaw_vox_sokar_sokar_critical_hp",
+              "sgr_eaw_vox_sokar_sokar_low_hp",
+              "sgr_eaw_vox_sokar_sokar_move_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_2"
             ],
             "scared": [
-              "goauld_sokar_roar"
+              "sgr_eaw_vox_sokar_sokar_attack_1",
+              "sgr_eaw_vox_sokar_sokar_attack_2",
+              "sgr_eaw_vox_sokar_sokar_attack_3",
+              "sgr_eaw_vox_sokar_sokar_critical_hp",
+              "sgr_eaw_vox_sokar_sokar_low_hp",
+              "sgr_eaw_vox_sokar_sokar_move_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_2"
             ]
           },
-          "ship_component_finished_building": {
+          "cannot_hyperspace": {
             "neutral": [
-              "goauld_sokar_donewell"
-            ]
-          },
-          "ability_cooldown_is_not_completed": {
-            "neutral": [
-              "goauld_cronus_notpossible"
+              "sgr_eaw_vox_sokar_sokar_attack_1",
+              "sgr_eaw_vox_sokar_sokar_attack_2",
+              "sgr_eaw_vox_sokar_sokar_attack_3",
+              "sgr_eaw_vox_sokar_sokar_critical_hp",
+              "sgr_eaw_vox_sokar_sokar_low_hp",
+              "sgr_eaw_vox_sokar_sokar_move_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_2"
             ],
             "scared": [
-              "goauld_cronus_notpossible"
-            ]
-          },
-          "insufficient_antimatter": {
-            "neutral": [
-              "goauld_cronus_notpossible"
-            ],
-            "scared": [
-              "goauld_cronus_notpossible"
+              "sgr_eaw_vox_sokar_sokar_attack_1",
+              "sgr_eaw_vox_sokar_sokar_attack_2",
+              "sgr_eaw_vox_sokar_sokar_attack_3",
+              "sgr_eaw_vox_sokar_sokar_critical_hp",
+              "sgr_eaw_vox_sokar_sokar_low_hp",
+              "sgr_eaw_vox_sokar_sokar_move_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_2"
             ]
           }
         }

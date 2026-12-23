@@ -1,0 +1,65 @@
+{
+  "version": 0,
+  "skin_stages": [
+    {
+      "is_main_view_icon_visible_camera_distance": 100000,
+      "min_camera_distance": 2000,
+      "gui": {
+        "hud_icon": "asgard_orbital_factory_frigate_hud_icon",
+        "hud_monochrome_icon": "asgard_orbital_factory_frigate_main_view_icon",
+        "hud_picture": "asgard_orbital_factory_frigate_hud_picture",
+        "tooltip_picture": "asgard_orbital_factory_frigate_tooltip_picture",
+        "name": "asgard_orbital_factory_frigate_name",
+        "description": "asgard_orbital_factory_frigate_description"
+      },
+      "unit_mesh": {
+        "mesh": "asgard_orbital_factory_frigate",
+        "shader": "ship",
+        "is_shadow_blocker": true
+      },
+      "main_view_icon": {
+        "group": "structure",
+        "icon": "asgard_orbital_factory_frigate_main_view_icon",
+        "selected_icon": "asgard_orbital_factory_frigate_main_view_icon_selected",
+        "sub_selected_icon": "asgard_orbital_factory_frigate_main_view_icon_sub_selected"
+      },
+      "effects": {
+        "flair_effects": [
+          {
+            "mesh_point_name": "center",
+            "particle_effect": "advent_construct",
+            "constraint": "is_unit_factory_busy"
+          }
+        ],
+        "shield_effect": "asgard_orbital_factory_frigate_shield",
+        "effect_alias_bindings": []
+      },
+      "sounds": {
+        "dialogue": {
+          "spawned": {
+            "neutral": [
+              "sgr_eaw_vox_asgard_beliskner_asgard_spawn",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_spawn",
+              "sgr_eaw_vox_thor_thor_spawn"
+            ]
+          },
+          "selected": {
+            "neutral": [
+              "sgr_eaw_vox_asgard_beliskner_asgard_select_1",
+              "sgr_eaw_vox_asgard_beliskner_asgard_select_2",
+              "sgr_eaw_vox_asgard_beliskner_asgard_select_3",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_select_1",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_select_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_asgard_beliskner_asgard_select_1",
+              "sgr_eaw_vox_asgard_beliskner_asgard_select_2",
+              "sgr_eaw_vox_asgard_beliskner_asgard_select_3"
+            ]
+          }
+        }
+      },
+      "death_sequence_group": "advent_planetmodulelarge"
+    }
+  ]
+}

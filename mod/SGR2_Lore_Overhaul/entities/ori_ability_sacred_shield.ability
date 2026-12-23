@@ -1,14 +1,7 @@
 {
     "version": 0,
-    "action_data_source": "ancients_ability_energy_absorptive_shield",
-    "level_source": "research_prerequisites_per_level",
-    "level_prerequisites": [
-        [
-            [
-                "ori_research_unlock_mothership"
-            ]
-        ]
-    ],
+    "action_data_source": "ori_ability_sacred_shield",
+    "level_source": "internal_level",
     "passive_actions": {
         "persistant_buff": "ancients_ability_energy_absorptive_shield_on_self"
     },
@@ -38,5 +31,12 @@
                 ]
             }
         ]
-    }
+    },
+    "min_required_unit_levels": [
+        0,
+        2,
+        4,
+        6,
+        8
+    ]
 }

@@ -1,0 +1,57 @@
+{
+  "version": 0,
+  "make_dead_on_all_finite_time_actions_done": true,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "replace_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "gui": {
+    "hud_icon": "trader_constructor_ship_build_structure_ability_hud_icon",
+    "name": "sgr90_fabrication_name",
+    "visibility_scope": "positive",
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.hull_and_armor_restore_rate",
+            "value_id": "regen_hull_0",
+            "value_float_format": "percentage_one_decimal_place",
+            "value_color": "positive",
+            "value_suffix": "per_second"
+          }
+        ]
+      }
+    ]
+  },
+  "time_actions": [
+    {
+      "execution_interval_value": "fixed_one",
+      "execution_interval_count_value": "dur_0",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "repair_damage",
+                "affect_type": "hull_only",
+                "repair_value": "regen_hull_0"
+              },
+              {
+                "operator_type": "repair_damage",
+                "affect_type": "armor_only",
+                "repair_value": "regen_armor_0"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

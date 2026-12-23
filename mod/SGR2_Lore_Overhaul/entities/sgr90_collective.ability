@@ -1,0 +1,157 @@
+{
+  "version": 0,
+  "action_data_source": "sgr90_collective",
+  "level_source": "internal_level",
+  "min_required_unit_levels": [
+    5,
+    9
+  ],
+  "is_ultimate_ability": true,
+  "active_actions": {
+    "cooldown_time": "cd",
+    "actions": {
+      "actions": [
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "current_spawner"
+          },
+          "operators": [
+            {
+              "operator_type": "play_point_effect",
+              "effect_definition": {
+                "binding": "action_data_source",
+                "mesh_point": "center",
+                "effect": "cast"
+              }
+            }
+          ]
+        },
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "current_spawner"
+          },
+          "operators": [
+            {
+              "operator_type": "apply_buff",
+              "buff": "sgr90_collective_0"
+            }
+          ]
+        },
+        {
+          "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+          "radius_origin_unit": {
+            "unit_type": "current_spawner"
+          },
+          "radius_value": "radius_1",
+          "operators": [
+            {
+              "operator_type": "apply_buff",
+              "buff": "sgr90_collective_1",
+              "constraint": {
+                "constraint_type": "unit_passes_target_filter",
+                "unit": {
+                  "unit_type": "operand_destination"
+                },
+                "target_filter_id": "area_1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "auto_cast": {
+      "enabled_by_default_behavior": "always",
+      "caster_constraint": {
+        "constraint_type": "composite_and",
+        "constraints": [
+          {
+            "constraint_type": "unit_passes_unit_constraint",
+            "unit": {
+              "unit_type": "current_spawner"
+            },
+            "unit_constraint": {
+              "constraint_type": "has_recently_been_damaged"
+            }
+          },
+          {
+            "constraint_type": "has_valid_targets_in_radius",
+            "radius_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "target_filter_id": "injured_1",
+            "radius_value": "radius_1",
+            "target_count_value": "need_1"
+          }
+        ]
+      }
+    },
+    "antimatter_cost": "am"
+  },
+  "gui": {
+    "hud_icon": "trader_colony_capital_ship_inspiring_broadcast_ability_hud_icon",
+    "name": "sgr90_collective_name",
+    "description": "sgr90_collective_description",
+    "targeting": {
+      "targeting_type": "radius",
+      "values": {
+        "radius": "radius_1"
+      }
+    },
+    "tooltip_line_groups": [
+      {
+        "header_text": "sgr90_on_self",
+        "lines": [
+          {
+            "rendering_type": "buff_weapon_modifier",
+            "weapon_modifier_id": "m00_0"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.duration",
+            "value_id": "dur_0",
+            "value_suffix": "seconds"
+          }
+        ]
+      },
+      {
+        "header_text": "sgr90_in_range_ally_ships",
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.hull_and_armor_restore_rate",
+            "value_id": "regen_hull_1",
+            "value_float_format": "percentage_one_decimal_place",
+            "value_color": "positive",
+            "value_suffix": "per_second"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr90_total_repair",
+            "value_id": "regen_hull_1",
+            "value_float_format": "percentage_one_decimal_place",
+            "value_color": "positive",
+            "value_modifiers": [
+              {
+                "operator_type": "multiply",
+                "operand_value": "dur_1"
+              }
+            ]
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.duration",
+            "value_id": "dur_1",
+            "value_suffix": "seconds"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.radius",
+            "value_id": "radius_1"
+          }
+        ]
+      }
+    ]
+  }
+}

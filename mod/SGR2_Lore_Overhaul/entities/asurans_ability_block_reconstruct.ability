@@ -24,6 +24,10 @@
                                 "mesh_point": "center",
                                 "effect": "rec_vfx"
                             }
+                        },
+                        {
+                            "operator_type": "apply_buff",
+                            "buff": "sgr91_block_linger"
                         }
                     ]
                 }
@@ -53,9 +57,36 @@
                 "lines": [
                     {
                         "rendering_type": "single_value",
-                        "label_text": "tooltip.ability.hull_restore",
+                        "label_text": "sgr90_repaired",
                         "value_id": "rec_hull",
                         "value_color": "positive"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.hull_and_armor_restore_rate",
+                        "value_id": "linger_hull",
+                        "value_float_format": "percentage_one_decimal_place",
+                        "value_color": "positive",
+                        "value_suffix": "per_second"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "sgr90_total_repair",
+                        "value_id": "linger_hull",
+                        "value_float_format": "percentage_one_decimal_place",
+                        "value_color": "positive",
+                        "value_modifiers": [
+                            {
+                                "operator_type": "multiply",
+                                "operand_value": "linger_duration"
+                            }
+                        ]
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.duration",
+                        "value_id": "linger_duration",
+                        "value_suffix": "seconds"
                     }
                 ]
             }

@@ -63,8 +63,8 @@
           "travel_effect_destabilized": "hyperspace_ancients_supercapital_travel_unstable",
           "exit_effect": "hyperspace_ancients_supercapital_exit",
           "charge_sound": "hyperspace_chargeup",
-          "enter_sound": "hyperspace_entry",
-          "exit_sound": "hyperspace_exit"
+          "enter_sound": "sgr_eaw_sfx_engine_hyperspace_enter",
+          "exit_sound": "sgr_eaw_sfx_engine_hyperspace_off"
         },
         "damage_effects": {
           "max_damage_effect_count": 20,
@@ -147,8 +147,7 @@
             "alias_binding": {
               "particle_effect": "ancients_laser_medium_muzzle",
               "sounds": [
-                "weapon_psicapitallaserheavy_muzzle",
-                "weapon_psicapitallaserheavy_muzzle_alt1"
+                "sgr_eaw_sfx_weapon_ancient_anti_ship"
               ]
             }
           },
@@ -196,7 +195,10 @@
           {
             "alias_name": "ancients_beam_muzzle",
             "alias_binding": {
-              "particle_effect": "ancients_beam_muzzle"
+              "particle_effect": "ancients_beam_muzzle",
+              "sounds": [
+                "sgr_eaw_sfx_weapon_ancient_superlaser"
+              ]
             }
           },
           {
@@ -368,128 +370,172 @@
       },
       "sounds": {
         "move_sounds": {
-          "engine": "engine_techcapitalship",
+          "engine": "sgr_eaw_sfx_engine_ancient_heavy_engine",
           "hyperspace_travel": "hyperspace_travel"
         },
         "dialogue": {
           "spawned": {
             "neutral": [
-              "ancients_janus_revenantspawn"
+              "sgr_eaw_vox_helia_helia_select_1",
+              "sgr_eaw_vox_helia_helia_select_2",
+              "sgr_eaw_vox_helia_helia_select_3",
+              "sgr_eaw_vox_helia_helia_select_4",
+              "sgr_eaw_vox_helia_helia_select_5",
+              "sgr_eaw_vox_moros_moros_select_1",
+              "sgr_eaw_vox_moros_moros_select_2"
             ]
           },
           "selected": {
             "neutral": [
-              "ancients_janus_select1",
-              "ancients_janus_select2",
-              "ancients_janus_select3"
+              "sgr_eaw_vox_helia_helia_select_1",
+              "sgr_eaw_vox_helia_helia_select_2",
+              "sgr_eaw_vox_helia_helia_select_3",
+              "sgr_eaw_vox_helia_helia_select_4",
+              "sgr_eaw_vox_helia_helia_select_5",
+              "sgr_eaw_vox_moros_moros_select_1",
+              "sgr_eaw_vox_moros_moros_select_2"
             ],
             "scared": [
-              "ancients_janus_select1",
-              "ancients_janus_select2",
-              "ancients_janus_select3"
+              "sgr_eaw_vox_helia_helia_select_1",
+              "sgr_eaw_vox_helia_helia_select_2",
+              "sgr_eaw_vox_helia_helia_select_3",
+              "sgr_eaw_vox_helia_helia_select_4",
+              "sgr_eaw_vox_helia_helia_select_5",
+              "sgr_eaw_vox_moros_moros_select_1",
+              "sgr_eaw_vox_moros_moros_select_2"
             ]
           },
           "order_issued": {
             "neutral": [
-              "ancients_janus_order1",
-              "ancients_janus_order2",
-              "ancients_janus_order3"
+              "sgr_eaw_vox_helia_helia_move_1",
+              "sgr_eaw_vox_helia_helia_move_2",
+              "sgr_eaw_vox_helia_helia_move_3",
+              "sgr_eaw_vox_helia_helia_move_4",
+              "sgr_eaw_vox_moros_moros_move_1"
             ],
             "scared": [
-              "ancients_janus_order1",
-              "ancients_janus_order2",
-              "ancients_janus_order3"
+              "sgr_eaw_vox_helia_helia_move_1",
+              "sgr_eaw_vox_helia_helia_move_2",
+              "sgr_eaw_vox_helia_helia_move_3",
+              "sgr_eaw_vox_helia_helia_move_4",
+              "sgr_eaw_vox_moros_moros_move_1"
+            ],
+            "smug": [
+              "sgr_eaw_vox_helia_helia_move_1",
+              "sgr_eaw_vox_helia_helia_move_2",
+              "sgr_eaw_vox_helia_helia_move_3",
+              "sgr_eaw_vox_helia_helia_move_4",
+              "sgr_eaw_vox_moros_moros_move_1"
             ]
           },
           "attack_order_issued": {
             "neutral": [
-              "ancients_janus_attack1",
-              "ancients_janus_attack2",
-              "ancients_janus_attack3",
-              "ancients_janus_attack4"
+              "sgr_eaw_vox_helia_helia_attack_1",
+              "sgr_eaw_vox_helia_helia_attack_2",
+              "sgr_eaw_vox_helia_helia_attack_3",
+              "sgr_eaw_vox_helia_helia_attack_4",
+              "sgr_eaw_vox_moros_moros_attack_1"
             ],
             "scared": [
-              "ancients_janus_attack1",
-              "ancients_janus_attack2",
-              "ancients_janus_attack3",
-              "ancients_janus_attack4"
+              "sgr_eaw_vox_helia_helia_attack_1",
+              "sgr_eaw_vox_helia_helia_attack_2",
+              "sgr_eaw_vox_helia_helia_attack_3",
+              "sgr_eaw_vox_helia_helia_attack_4",
+              "sgr_eaw_vox_moros_moros_attack_1"
             ],
             "smug": [
-              "ancients_janus_attack1",
-              "ancients_janus_attack2",
-              "ancients_janus_attack3",
-              "ancients_janus_attack4"
-            ]
-          },
-          "retreat": {
-            "neutral": [
-              "ancients_janus_retreat"
-            ],
-            "scared": [
-              "ancients_janus_retreat"
+              "sgr_eaw_vox_helia_helia_attack_1",
+              "sgr_eaw_vox_helia_helia_attack_2",
+              "sgr_eaw_vox_helia_helia_attack_3",
+              "sgr_eaw_vox_helia_helia_attack_4",
+              "sgr_eaw_vox_moros_moros_attack_1"
             ]
           },
           "hyperspace_charge_started": {
             "neutral": [
-              "ancients_janus_hyperspacestarted"
+              "sgr_eaw_vox_helia_helia_move_1",
+              "sgr_eaw_vox_helia_helia_move_2",
+              "sgr_eaw_vox_helia_helia_move_3",
+              "sgr_eaw_vox_helia_helia_move_4",
+              "sgr_eaw_vox_moros_moros_move_1"
             ]
           },
-          "cannot_hyperspace": {
+          "retreat": {
             "neutral": [
-              "ancients_janus_cannothyperspaces"
+              "sgr_eaw_vox_helia_helia_move_1",
+              "sgr_eaw_vox_helia_helia_move_2",
+              "sgr_eaw_vox_helia_helia_move_3",
+              "sgr_eaw_vox_helia_helia_move_4",
+              "sgr_eaw_vox_moros_moros_move_1"
             ],
             "scared": [
-              "ancients_janus_cannothyperspaces"
+              "sgr_eaw_vox_helia_helia_move_1",
+              "sgr_eaw_vox_helia_helia_move_2",
+              "sgr_eaw_vox_helia_helia_move_3",
+              "sgr_eaw_vox_helia_helia_move_4",
+              "sgr_eaw_vox_moros_moros_move_1"
             ]
           },
           "shields_down": {
             "neutral": [
-              "ancients_janus_shieldsdown"
+              "sgr_eaw_vox_helia_helia_defeat",
+              "sgr_eaw_vox_moros_moros_defeat"
             ],
             "scared": [
-              "ancients_janus_shieldsdown"
+              "sgr_eaw_vox_helia_helia_defeat",
+              "sgr_eaw_vox_moros_moros_defeat"
             ]
           },
           "armor_down": {
+            "neutral": [
+              "sgr_eaw_vox_helia_helia_defeat",
+              "sgr_eaw_vox_moros_moros_defeat"
+            ],
             "scared": [
-              "ancients_janus_armordown"
+              "sgr_eaw_vox_helia_helia_defeat",
+              "sgr_eaw_vox_moros_moros_defeat"
             ]
           },
           "became_crippled": {
             "neutral": [
-              "ancients_janus_shipcrippled"
+              "sgr_eaw_vox_helia_helia_defeat",
+              "sgr_eaw_vox_moros_moros_defeat"
             ],
             "scared": [
-              "ancients_janus_shipcrippled"
+              "sgr_eaw_vox_helia_helia_defeat",
+              "sgr_eaw_vox_moros_moros_defeat"
             ]
           },
           "destroyed": {
             "neutral": [
-              "ancients_moros_capitalshipdestroyed"
+              "sgr_eaw_vox_helia_helia_defeat",
+              "sgr_eaw_vox_moros_moros_defeat"
             ],
             "scared": [
-              "ancients_moros_capitalshipdestroyed"
+              "sgr_eaw_vox_helia_helia_defeat",
+              "sgr_eaw_vox_moros_moros_defeat"
             ]
           },
-          "ship_component_finished_building": {
+          "cannot_hyperspace": {
             "neutral": [
-              "ancients_janus_upgradecomplete"
-            ]
-          },
-          "ability_cooldown_is_not_completed": {
-            "neutral": [
-              "ancients_janus_notpossible"
+              "sgr_eaw_vox_helia_helia_attack_1",
+              "sgr_eaw_vox_helia_helia_attack_2",
+              "sgr_eaw_vox_helia_helia_attack_3",
+              "sgr_eaw_vox_helia_helia_attack_4",
+              "sgr_eaw_vox_helia_helia_defeat",
+              "sgr_eaw_vox_helia_helia_low_hp",
+              "sgr_eaw_vox_moros_moros_attack_1",
+              "sgr_eaw_vox_moros_moros_defeat"
             ],
             "scared": [
-              "ancients_janus_notpossible"
-            ]
-          },
-          "insufficient_antimatter": {
-            "neutral": [
-              "ancients_janus_notpossible"
-            ],
-            "scared": [
-              "ancients_janus_notpossible"
+              "sgr_eaw_vox_helia_helia_attack_1",
+              "sgr_eaw_vox_helia_helia_attack_2",
+              "sgr_eaw_vox_helia_helia_attack_3",
+              "sgr_eaw_vox_helia_helia_attack_4",
+              "sgr_eaw_vox_helia_helia_defeat",
+              "sgr_eaw_vox_helia_helia_low_hp",
+              "sgr_eaw_vox_moros_moros_attack_1",
+              "sgr_eaw_vox_moros_moros_defeat"
             ]
           }
         }

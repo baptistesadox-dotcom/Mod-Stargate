@@ -1,0 +1,83 @@
+{
+  "version": 0,
+  "action_data_source": "sgr93_ori_favor_mothership",
+  "level_source": "research_prerequisites_per_level",
+  "level_prerequisites": [
+    [
+      [
+        "ori_research_unlock_mothership"
+      ]
+    ]
+  ],
+  "active_actions": {
+    "cooldown_time": "favor_cooldown",
+    "credits_cost": "favor_credits",
+    "metal_cost": "favor_metal",
+    "crystal_cost": "favor_crystal",
+    "required_available_supply": "favor_supply",
+    "actions": {
+      "actions": [
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "current_spawner"
+          },
+          "operators": [
+            {
+              "operator_type": "spawn_units",
+              "units": {
+                "required_units": [
+                  {
+                    "unit": "ori_mothership",
+                    "count": [
+                      1,
+                      1
+                    ]
+                  }
+                ]
+              },
+              "in_hyperspace": true,
+              "arrival_delay_value": "favor_delay",
+              "owner_player": {
+                "player_type": "unit_owner",
+                "owned_unit": {
+                  "unit_type": "current_spawner"
+                }
+              },
+              "available_supply_value": "favor_supply",
+              "constrain_available_supply_to_owner_player": true,
+              "check_research_prerequisites": true
+            }
+          ]
+        }
+      ]
+    },
+    "auto_cast": {
+      "enabled_by_default_behavior": "never"
+    }
+  },
+  "gui": {
+    "hud_icon": "ori_mothership_hud_icon",
+    "tooltip_picture": "ori_mothership_tooltip_picture",
+    "name": "sgr93_ori_favor_mothership_name",
+    "description": "sgr93_ori_favor_mothership_description",
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.supply_value_label",
+            "value_id": "favor_supply",
+            "value_color": "positive"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.arrival_delay",
+            "value_id": "favor_delay",
+            "value_suffix": "seconds"
+          }
+        ]
+      }
+    ]
+  }
+}

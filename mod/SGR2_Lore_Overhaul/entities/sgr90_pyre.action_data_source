@@ -1,0 +1,105 @@
+{
+  "version": 0,
+  "level_count": 2,
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          125,
+          100
+        ]
+      }
+    },
+    {
+      "action_value_id": "am",
+      "action_value": {
+        "values": [
+          155,
+          155
+        ]
+      }
+    },
+    {
+      "action_value_id": "dur_0",
+      "action_value": {
+        "values": [
+          20,
+          28
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.05,
+            0.07
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "v_m00_0",
+      "action_value": {
+        "values": [
+          0.38,
+          0.55
+        ]
+      }
+    },
+    {
+      "action_value_id": "v_m01_0",
+      "action_value": {
+        "values": [
+          -0.16,
+          -0.16
+        ]
+      }
+    },
+    {
+      "action_value_id": "v_m02_0",
+      "action_value": {
+        "values": [
+          -0.65,
+          -0.65
+        ]
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "cast",
+      "alias_binding": {
+        "particle_effect": "vfx_ori_holy_aura"
+      }
+    }
+  ],
+  "buff_weapon_modifiers": [
+    {
+      "buff_weapon_modifier_id": "m00_0",
+      "buff_weapon_modifier": {
+        "modifier_type": "damage",
+        "value_behavior": "scalar",
+        "value_id": "v_m00_0",
+        "weapon_type": "planet_bombing"
+      }
+    },
+    {
+      "buff_weapon_modifier_id": "m01_0",
+      "buff_weapon_modifier": {
+        "modifier_type": "cooldown_duration",
+        "value_behavior": "scalar",
+        "value_id": "v_m01_0",
+        "weapon_type": "planet_bombing"
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "m02_0",
+      "buff_unit_modifier": {
+        "modifier_type": "max_linear_speed",
+        "value_behavior": "scalar",
+        "value_id": "v_m02_0"
+      }
+    }
+  ]
+}

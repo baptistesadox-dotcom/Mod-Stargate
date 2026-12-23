@@ -1,0 +1,171 @@
+{
+  "version": 0,
+  "level_count": 5,
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          50,
+          50,
+          50,
+          50,
+          50
+        ]
+      }
+    },
+    {
+      "action_value_id": "am",
+      "action_value": {
+        "values": [
+          50,
+          50,
+          50,
+          50,
+          50
+        ]
+      }
+    },
+    {
+      "action_value_id": "dur_0",
+      "action_value": {
+        "values": [
+          12,
+          12,
+          12,
+          12,
+          12
+        ]
+      }
+    },
+    {
+      "action_value_id": "regen_hull_0",
+      "action_value": {
+        "transform_type": "per_max_hull_points",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          0.008,
+          0.01,
+          0.012,
+          0.014,
+          0.016
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.00004,
+            0.00005,
+            0.00006,
+            0.00007,
+            0.00008
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "regen_armor_0",
+      "action_value": {
+        "transform_type": "per_max_armor_points",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          0.008,
+          0.01,
+          0.012,
+          0.014,
+          0.016
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.00004,
+            0.00005,
+            0.00006,
+            0.00007,
+            0.00008
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "radius_0",
+      "action_value": {
+        "values": [
+          3200,
+          3600,
+          4000,
+          4400,
+          4800
+        ]
+      }
+    },
+    {
+      "action_value_id": "need_0",
+      "action_value": {
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "cast",
+      "alias_binding": {
+        "particle_effect": "sgr85_aegis"
+      }
+    }
+  ],
+  "target_filters": [
+    {
+      "target_filter_id": "area_0",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser"
+        ],
+        "ownerships": [
+          "self",
+          "friendly"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "injured_0",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser"
+        ],
+        "ownerships": [
+          "self",
+          "friendly"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "composite_or",
+            "constraints": [
+              {
+                "constraint_type": "has_missing_armor",
+                "percentage_missing_threshold": 0.12
+              },
+              {
+                "constraint_type": "has_missing_hull",
+                "percentage_missing_threshold": 0.08
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

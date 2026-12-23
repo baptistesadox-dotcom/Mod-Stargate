@@ -36,7 +36,16 @@
             ]
         }
     ],
-    "unit_modifiers": [
+    "player_modifiers": {
+        "empire_modifiers": [
+            {
+                "modifier_type": "civilian_research_rate",
+                "value_behavior": "scalar",
+                "value": 0.08
+            }
+        ]
+    },
+    "planet_modifiers": [
         {
             "modifier_type": "military_research_points",
             "value_behavior": "additive",
@@ -51,14 +60,5 @@
                 2
             ]
         }
-    ],
-    "player_modifiers": {
-        "empire_modifiers": [
-            {
-                "modifier_type": "civilian_research_rate",
-                "value_behavior": "scalar",
-                "value": 0.08
-            }
-        ]
-    }
+    ]
 }

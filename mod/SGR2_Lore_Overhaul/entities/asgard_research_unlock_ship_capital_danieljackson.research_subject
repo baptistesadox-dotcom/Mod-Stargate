@@ -5,7 +5,7 @@
     "field": "military_engineering",
     "field_coord": [
         6,
-        4
+        16
     ],
     "research_time": 295,
     "price": {
@@ -23,5 +23,23 @@
     "name_uppercase": "asgard_research_unlock_ship_capital_danieljackson_name_uppercase",
     "description": "asgard_research_unlock_ship_capital_danieljackson_description",
     "hud_icon": "asgard_capital_danieljackson_hud_icon",
-    "tooltip_picture": "asgard_capital_danieljackson_tooltip_picture"
+    "tooltip_picture": "asgard_capital_danieljackson_tooltip_picture",
+    "unit_modifiers": [
+        {
+            "modifier_type": "max_antimatter",
+            "value_behavior": "scalar",
+            "value": 0.15,
+            "tags": [
+                "capital_ship"
+            ]
+        },
+        {
+            "modifier_type": "antimatter_restore_rate",
+            "value_behavior": "scalar",
+            "value": 0.15,
+            "tags": [
+                "capital_ship"
+            ]
+        }
+    ]
 }

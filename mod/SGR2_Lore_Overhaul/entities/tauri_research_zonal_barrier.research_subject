@@ -5,7 +5,7 @@
     "field": "military_energy",
     "field_coord": [
         7,
-        1
+        2
     ],
     "research_time": 700,
     "price": {
@@ -32,5 +32,20 @@
     "name_uppercase": "tauri_research_zonal_barrier_name_uppercase",
     "description": "tauri_research_zonal_barrier_description",
     "hud_icon": "advent_upgrade_shield_burst_restore_1_research_subject_hud_icon",
-    "tooltip_picture": "advent_upgrade_shield_burst_restore_1_research_subject_tooltip_picture"
+    "tooltip_picture": "advent_upgrade_shield_burst_restore_1_research_subject_tooltip_picture",
+    "buff_providers": [
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "capital_ship"
+                ],
+                "ownerships": [
+                    "self"
+                ]
+            },
+            "action_data_source": "sgr_ability_unlock_shield_burst_restore",
+            "buff": "sgr_ability_unlock_shield_burst_restore"
+        }
+    ]
 }

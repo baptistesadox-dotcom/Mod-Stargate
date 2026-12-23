@@ -1,0 +1,264 @@
+{
+  "version": 0,
+  "level_count": 5,
+  "target_filters": [
+    {
+      "target_filter_id": "barrage_auto_cast_high_priority_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "starbase",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_always_a_threat"
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "barrage_auto_cast_low_priority_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "cruiser",
+          "frigate",
+          "structure"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_always_a_threat"
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "barrage_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "cruiser",
+          "frigate",
+          "starbase",
+          "structure",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "antimatter_cost_value",
+      "action_value": {
+        "values": [
+          50,
+          50,
+          50,
+          50,
+          50
+        ]
+      }
+    },
+    {
+      "action_value_id": "cooldown_time_value",
+      "action_value": {
+        "values": [
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      }
+    },
+    {
+      "action_value_id": "barrage_shot_damage_value",
+      "action_value": {
+        "values": [
+          500,
+          750,
+          1000,
+          1250,
+          1500
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            2.5,
+            3.75,
+            5,
+            6.25,
+            7.5
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "barrage_penetration_value",
+      "action_value": {
+        "values": [
+          1000,
+          1000,
+          1000,
+          1000,
+          1000
+        ]
+      }
+    },
+    {
+      "action_value_id": "barrage_shot_count",
+      "action_value": {
+        "values": [
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      }
+    },
+    {
+      "action_value_id": "barrage_bypass_shields_chance_value",
+      "action_value": {
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "action_value_id": "barrage_execution_count_value",
+      "action_value": {
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "action_value_id": "barrage_execution_interval_value",
+      "action_value": {
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "action_value_id": "barrage_range_value",
+      "action_value": {
+        "values": [
+          12000,
+          12000,
+          12000,
+          12000,
+          12000
+        ]
+      }
+    },
+    {
+      "action_value_id": "barrage_delay_0",
+      "action_value": {
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "action_value_id": "barrage_delay_1",
+      "action_value": {
+        "values": [
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3
+        ]
+      }
+    },
+    {
+      "action_value_id": "barrage_delay_2",
+      "action_value": {
+        "values": [
+          0.6,
+          0.6,
+          0.6,
+          0.6,
+          0.6
+        ]
+      }
+    },
+    {
+      "action_value_id": "barrage_delay_3",
+      "action_value": {
+        "values": [
+          0.9,
+          0.9,
+          0.9,
+          0.9,
+          0.9
+        ]
+      }
+    },
+    {
+      "action_value_id": "barrage_delay_4",
+      "action_value": {
+        "values": [
+          1.2,
+          1.2,
+          1.2,
+          1.2,
+          1.2
+        ]
+      }
+    },
+    {
+      "action_value_id": "barrage_delay_5",
+      "action_value": {
+        "values": [
+          1.5,
+          1.5,
+          1.5,
+          1.5,
+          1.5
+        ]
+      }
+    },
+    {
+      "action_value_id": "barrage_travel_speed",
+      "action_value": {
+        "values": [
+          2000,
+          2000,
+          2000,
+          2000,
+          2000
+        ]
+      }
+    }
+  ]
+}

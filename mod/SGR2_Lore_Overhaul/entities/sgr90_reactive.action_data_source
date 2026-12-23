@@ -1,0 +1,82 @@
+{
+  "version": 0,
+  "level_count": 5,
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          55,
+          55,
+          55,
+          55,
+          55
+        ]
+      }
+    },
+    {
+      "action_value_id": "am",
+      "action_value": {
+        "values": [
+          40,
+          40,
+          40,
+          40,
+          40
+        ]
+      }
+    },
+    {
+      "action_value_id": "dur_0",
+      "action_value": {
+        "values": [
+          12,
+          14,
+          16,
+          18,
+          20
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.03,
+            0.035,
+            0.04,
+            0.045,
+            0.05
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "v_m00_0",
+      "action_value": {
+        "values": [
+          25,
+          30,
+          35,
+          40,
+          45
+        ]
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "cast",
+      "alias_binding": {
+        "particle_effect": "sgr85_aegis"
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "m00_0",
+      "buff_unit_modifier": {
+        "modifier_type": "armor_strength",
+        "value_behavior": "additive",
+        "value_id": "v_m00_0"
+      }
+    }
+  ]
+}

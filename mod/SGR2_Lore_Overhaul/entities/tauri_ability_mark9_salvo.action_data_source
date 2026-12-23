@@ -1,90 +1,97 @@
 {
-    "version": 0,
-    "target_filters": [
-        {
-            "target_filter_id": "mark9_salvo_enemy_filter",
-            "target_filter": {
-                "unit_types": [
-                    "corvette",
-                    "frigate",
-                    "cruiser",
-                    "capital_ship",
-                    "super_capital_ship",
-                    "titan",
-                    "starbase"
-                ],
-                "ownerships": [
-                    "enemy"
-                ]
-            }
+  "version": 0,
+  "target_filters": [
+    {
+      "target_filter_id": "mark9_salvo_enemy_filter",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan",
+          "starbase"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "m9_am",
+      "action_value": {
+        "values": [
+          110,
+          125
+        ]
+      }
+    },
+    {
+      "action_value_id": "m9_cd",
+      "action_value": {
+        "values": [
+          75,
+          62
+        ]
+      }
+    },
+    {
+      "action_value_id": "m9_range",
+      "action_value": {
+        "values": [
+          8200,
+          9000
+        ]
+      }
+    },
+    {
+      "action_value_id": "m9_radius",
+      "action_value": {
+        "values": [
+          3400,
+          4000
+        ]
+      }
+    },
+    {
+      "action_value_id": "m9_dmg",
+      "action_value": {
+        "values": [
+          540,
+          840
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            2.7,
+            4.2
+          ]
         }
-    ],
-    "action_values": [
-        {
-            "action_value_id": "m9_am",
-            "action_value": {
-                "values": [
-                    110,
-                    125
-                ]
-            }
-        },
-        {
-            "action_value_id": "m9_cd",
-            "action_value": {
-                "values": [
-                    75,
-                    62
-                ]
-            }
-        },
-        {
-            "action_value_id": "m9_range",
-            "action_value": {
-                "values": [
-                    8200,
-                    9000
-                ]
-            }
-        },
-        {
-            "action_value_id": "m9_radius",
-            "action_value": {
-                "values": [
-                    3400,
-                    4000
-                ]
-            }
-        },
-        {
-            "action_value_id": "m9_dmg",
-            "action_value": {
-                "values": [
-                    540,
-                    840
-                ]
-            }
-        },
-        {
-            "action_value_id": "m9_pen",
-            "action_value": {
-                "values": [
-                    980,
-                    1150
-                ]
-            }
-        }
-    ],
-    "effect_alias_bindings": [
-        {
-            "alias_name": "m9_blast_vfx",
-            "alias_binding": {
-                "particle_effect": "vfx_tauri_nuke_detonation",
-                "sounds": [
-                    "weapon_impact_tech_planetbomb"
-                ]
-            }
-        }
-    ],
-    "level_count": 2
+      }
+    },
+    {
+      "action_value_id": "m9_pen",
+      "action_value": {
+        "values": [
+          980,
+          1150
+        ]
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "m9_blast_vfx",
+      "alias_binding": {
+        "particle_effect": "vfx_tauri_nuke_detonation",
+        "sounds": [
+          "sgr_eaw_sfx_explosions_explosion_vbig"
+        ]
+      }
+    }
+  ],
+  "level_count": 2
 }

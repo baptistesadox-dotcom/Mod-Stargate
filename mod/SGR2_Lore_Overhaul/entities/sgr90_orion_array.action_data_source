@@ -1,0 +1,100 @@
+{
+  "version": 0,
+  "level_count": 5,
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          58,
+          58,
+          58,
+          58,
+          58
+        ]
+      }
+    },
+    {
+      "action_value_id": "am",
+      "action_value": {
+        "values": [
+          68,
+          68,
+          68,
+          68,
+          68
+        ]
+      }
+    },
+    {
+      "action_value_id": "dur_0",
+      "action_value": {
+        "values": [
+          12,
+          14,
+          16,
+          18,
+          20
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.03,
+            0.035,
+            0.04,
+            0.045,
+            0.05
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "v_m00_0",
+      "action_value": {
+        "values": [
+          -0.14,
+          -0.17,
+          -0.2,
+          -0.23,
+          -0.26
+        ]
+      }
+    },
+    {
+      "action_value_id": "v_m01_0",
+      "action_value": {
+        "values": [
+          0.1,
+          0.12,
+          0.14,
+          0.16,
+          0.18
+        ]
+      }
+    }
+  ],
+  "buff_weapon_modifiers": [
+    {
+      "buff_weapon_modifier_id": "m00_0",
+      "buff_weapon_modifier": {
+        "modifier_type": "cooldown_duration",
+        "value_behavior": "scalar",
+        "value_id": "v_m00_0",
+        "tags": [
+          "mem_drone"
+        ]
+      }
+    },
+    {
+      "buff_weapon_modifier_id": "m01_0",
+      "buff_weapon_modifier": {
+        "modifier_type": "range",
+        "value_behavior": "scalar",
+        "value_id": "v_m01_0",
+        "tags": [
+          "mem_drone"
+        ]
+      }
+    }
+  ]
+}

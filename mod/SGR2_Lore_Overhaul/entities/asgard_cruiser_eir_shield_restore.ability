@@ -1,0 +1,136 @@
+{
+  "version": 0,
+  "action_data_source": "asgard_cruiser_eir_shield_restore",
+  "level_source": "research_prerequisites_per_level",
+  "level_prerequisites": [
+    [
+      [
+        "asgard_research_unlock_ship_cruiser_eir"
+      ]
+    ],
+    [
+      [
+        "asgard_research_upgrade_ability_eir_shield_restore"
+      ]
+    ]
+  ],
+  "active_actions": {
+    "cooldown_time": "cooldown_time_value",
+    "antimatter_cost": "antimatter_cost_value",
+    "actions": {
+      "actions": [
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "target"
+          },
+          "operators": [
+            {
+              "operator_type": "repair_damage",
+              "affect_type": "shields_only",
+              "repair_value": "shield_restore_value"
+            },
+            {
+              "operator_type": "play_point_effect",
+              "effect_definition": {
+                "binding": "unit_skin",
+                "mesh_point": "center",
+                "effect": "asgard_cruiser_eir_shield_restore"
+              }
+            },
+            {
+              "operator_type": "remove_corruption",
+              "corruption_remove_value": "corruption_removal_value"
+            },
+            {
+              "operator_type": "apply_buff",
+              "buff": "sgr91_shield_linger"
+            }
+          ]
+        }
+      ]
+    },
+    "targeting_type": "unit_targeted",
+    "target_filters": [
+      "shield_restore_target_filter"
+    ],
+    "range": "range_value",
+    "auto_cast": {
+      "enabled_by_default_behavior": "always",
+      "target_definitions": [
+        {
+          "target_filter": "shield_restore_auto_cast_high_priority_target_filter",
+          "target_constraint": {
+            "constraint_type": "value_comparison",
+            "value_a": "target_missing_shield_value",
+            "comparison_type": "greater_than_equal_to",
+            "value_b": "auto_cast_shield_threshold_value"
+          }
+        },
+        {
+          "target_filter": "shield_restore_auto_cast_low_priority_target_filter",
+          "target_constraint": {
+            "constraint_type": "value_comparison",
+            "value_a": "target_missing_shield_value",
+            "comparison_type": "greater_than_equal_to",
+            "value_b": "auto_cast_shield_threshold_value"
+          }
+        }
+      ]
+    }
+  },
+  "gui": {
+    "hud_icon": "advent_colony_capital_ship_shield_regeneration_ability_hud_icon",
+    "name": "asgard_cruiser_eir_shield_restore_name",
+    "description": "asgard_cruiser_eir_shield_restore_description",
+    "targeting": {
+      "targeting_type": "range",
+      "values": {
+        "range": "range_value"
+      }
+    },
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.shield_restore",
+            "value_id": "shield_restore_value"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.shield_restore_rate",
+            "value_id": "linger_shield",
+            "value_float_format": "percentage_one_decimal_place",
+            "value_color": "positive",
+            "value_suffix": "per_second"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr90_total_shield",
+            "value_id": "linger_shield",
+            "value_float_format": "percentage_one_decimal_place",
+            "value_color": "positive",
+            "value_modifiers": [
+              {
+                "operator_type": "multiply",
+                "operand_value": "linger_duration"
+              }
+            ]
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.duration",
+            "value_id": "linger_duration",
+            "value_suffix": "seconds"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr.tooltip.ability.corruption_removed",
+            "value_id": "corruption_removal_value"
+          }
+        ]
+      }
+    ]
+  }
+}

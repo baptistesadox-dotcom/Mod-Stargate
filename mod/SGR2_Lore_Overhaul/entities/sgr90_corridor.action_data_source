@@ -1,0 +1,173 @@
+{
+  "version": 0,
+  "level_count": 2,
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          130,
+          105
+        ]
+      }
+    },
+    {
+      "action_value_id": "am",
+      "action_value": {
+        "values": [
+          125,
+          125
+        ]
+      }
+    },
+    {
+      "action_value_id": "dur_0",
+      "action_value": {
+        "values": [
+          12,
+          16
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.03,
+            0.04
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "v_m00_0",
+      "action_value": {
+        "values": [
+          -0.28,
+          -0.38
+        ]
+      }
+    },
+    {
+      "action_value_id": "v_m10_0",
+      "action_value": {
+        "values": [
+          0.15,
+          0.22
+        ]
+      }
+    },
+    {
+      "action_value_id": "radius_0",
+      "action_value": {
+        "values": [
+          5200,
+          5200
+        ]
+      }
+    },
+    {
+      "action_value_id": "dur_1",
+      "action_value": {
+        "values": [
+          12,
+          16
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.03,
+            0.04
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "v_m20_1",
+      "action_value": {
+        "values": [
+          0.2,
+          0.3
+        ]
+      }
+    },
+    {
+      "action_value_id": "radius_1",
+      "action_value": {
+        "values": [
+          4600,
+          4600
+        ]
+      }
+    },
+    {
+      "action_value_id": "need_1",
+      "action_value": {
+        "values": [
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "m00_0",
+      "buff_unit_modifier": {
+        "modifier_type": "hyperspace_charge_time",
+        "value_behavior": "scalar",
+        "value_id": "v_m00_0"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "m10_0",
+      "buff_unit_modifier": {
+        "modifier_type": "max_linear_speed",
+        "value_behavior": "scalar",
+        "value_id": "v_m10_0"
+      }
+    }
+  ],
+  "target_filters": [
+    {
+      "target_filter_id": "area_0",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "self",
+          "friendly"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "area_1",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    }
+  ],
+  "buff_weapon_modifiers": [
+    {
+      "buff_weapon_modifier_id": "m20_1",
+      "buff_weapon_modifier": {
+        "modifier_type": "cooldown_duration",
+        "value_behavior": "scalar",
+        "value_id": "v_m20_1"
+      }
+    }
+  ]
+}

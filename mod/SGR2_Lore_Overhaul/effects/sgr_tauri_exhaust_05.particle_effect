@@ -1,0 +1,538 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": 0,
+      "name": "flames",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        -1.4,
+        -1.4
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 1,
+      "name": "core",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 3,
+      "name": "whiteFlames",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        -0.4667,
+        -0.4667
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 7,
+      "name": "dust",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        -0.4667,
+        -0.4667
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 99,
+      "name": "heat refraction",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0.0156,
+        0.0156
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    }
+  ],
+  "emitters": [
+    {
+      "id": 0,
+      "name": "flames",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          3,
+          3
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          1,
+          1
+        ],
+        "external_color": "primary",
+        "color": "ff808080",
+        "fade_in_time": [
+          0.5,
+          0.5
+        ],
+        "fade_out_time": [
+          0.5,
+          0.5
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "shader_type": "uber_add_color",
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "bottom",
+          "width": [
+            1.5556,
+            1.5556
+          ],
+          "height": [
+            7.7778,
+            7.7778
+          ],
+          "texture_0": "t_edgemask_ghost_fade",
+          "gradient_texture": "t_gradient_93",
+          "erosion_texture": "t_noise_008",
+          "initial_gradient_pan_offset": [
+            0.8,
+            0.8
+          ],
+          "texture_animation_first_frame": "random",
+          "texture_animation_next_frame": "random",
+          "uber_constants": {
+            "basic_constants": {
+              "depth_fade_opacity": 3,
+              "depth_fade_distance": 2.5,
+              "alpha_ramp_curvature": 0.5,
+              "alpha_ramp_steepness": 0.1,
+              "alpha_ramp_growth_delay": 1.1,
+              "alpha_ramp_max_alpha_scalar": 2
+            },
+            "erosion_constants": {
+              "noise_constants_0": {
+                "v_pan_speed": 1,
+                "u_scale": 0.5
+              },
+              "noise_constants_1": {
+                "v_pan_speed": 1.35
+              },
+              "erosion_softness": 0
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 1,
+      "name": "core",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          3,
+          3
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          1,
+          1
+        ],
+        "external_color": "primary",
+        "color": "ffe0e0e0",
+        "fade_in_time": [
+          0.5,
+          0.5
+        ],
+        "fade_out_time": [
+          0.5,
+          0.5
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "shader_type": "uber_multiply_color",
+          "width": [
+            2.8,
+            2.8
+          ],
+          "rotation": [
+            3.141593,
+            3.141593
+          ],
+          "texture_0": "zap_clr",
+          "texture_1": "zap_clr",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2,
+              "depth_fade_opacity": 0.9,
+              "alpha_ramp_steepness": 0.1
+            }
+          }
+        },
+        "mesh": {},
+        "light": {
+          "type": "point_finite",
+          "color": "ffffffff",
+          "intensity": 1,
+          "surface_radius": 3.1111
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2,
+      "name": "dustEmit",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          2,
+          5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          3,
+          5
+        ],
+        "external_color": "primary",
+        "color": "ffe0e0e0",
+        "fade_in_time": [
+          13,
+          13
+        ],
+        "fade_out_time": [
+          3,
+          3
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "shader_type": "uber_multiply_color",
+          "width": [
+            0.0016,
+            0.0124
+          ],
+          "height": [
+            0.0016,
+            0.0124
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2.5,
+              "depth_fade_opacity": 0.75
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0.9333,
+        2.3333
+      ],
+      "angle_variance": [
+        0.05236,
+        0.05236
+      ]
+    },
+    {
+      "id": 5,
+      "name": "whiteFlameEmit",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          3,
+          3
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          3,
+          3
+        ],
+        "external_color": "primary",
+        "color": "ffffffff",
+        "fade_in_time": [
+          1,
+          1
+        ],
+        "fade_out_time": [
+          1,
+          1
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "shader_type": "uber_add_color",
+          "width": [
+            7.7778,
+            7.7778
+          ],
+          "gradient_texture": "t_gradient_93",
+          "erosion_texture": "soft_circle_large",
+          "texture_animation_first_frame": "random",
+          "texture_animation_next_frame": "random",
+          "uber_constants": {
+            "basic_constants": {
+              "depth_fade_distance": 3,
+              "alpha_ramp_growth_delay": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0.2333,
+        0.2333
+      ]
+    },
+    {
+      "id": 99,
+      "name": "heat refraction",
+      "type": "point",
+      "emit_particle_count_is_always_one": true,
+      "emit_rate": {
+        "primary_emit_rate": [
+          1,
+          1
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "camera_offset": [
+          -10,
+          -10
+        ],
+        "color": "ffffffff",
+        "fade_out_time": [
+          1,
+          1
+        ],
+        "billboard": {
+          "shader_type": "uber_multiply_color",
+          "width": [
+            4.6667,
+            4.6667
+          ],
+          "refraction_texture": "water_uv",
+          "refraction_mask_texture": "heat_refraction_falloff",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 0
+            },
+            "refraction_constants": {
+              "noise_constants_0": {
+                "u_pan_speed": 0.01,
+                "v_pan_speed": 0.1,
+                "global_scale": 3
+              },
+              "noise_constants_1": {
+                "u_pan_speed": -0.1,
+                "v_pan_speed": 0.01,
+                "global_scale": 2
+              },
+              "u_strength": 0.0051,
+              "v_strength": 0.0051
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    }
+  ],
+  "modifiers": [
+    {
+      "id": 1,
+      "name": "inflate",
+      "type": "size",
+      "width_change_rate": [
+        0,
+        0
+      ],
+      "height_change_rate": [
+        0.1556,
+        0.1556
+      ]
+    },
+    {
+      "id": 2,
+      "name": "jitterFlameMod",
+      "type": "push",
+      "force": {
+        "type": "random",
+        "range": [
+          1.1667,
+          1.1667
+        ]
+      },
+      "op": "random_jitter"
+    },
+    {
+      "id": 6,
+      "name": "whiteMod",
+      "type": "color",
+      "change_duration_context": "particle_time_elapsed",
+      "change_duration": [
+        0,
+        0
+      ],
+      "begin_color": "ffffffff",
+      "end_color": "ffffffff"
+    },
+    {
+      "id": 100,
+      "name": "Shrink",
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "linear",
+        "easing_values": [
+          1,
+          0
+        ]
+      }
+    }
+  ],
+  "emitter_to_node_attachments": [
+    {
+      "attacher_id": 0,
+      "attachee_id": 0
+    },
+    {
+      "attacher_id": 99,
+      "attachee_id": 99
+    },
+    {
+      "attacher_id": 1,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 5,
+      "attachee_id": 3
+    }
+  ],
+  "modifier_to_emitter_attachments": [
+    {
+      "attacher_id": 6,
+      "attachee_id": 2
+    },
+    {
+      "attacher_id": 100,
+      "attachee_id": 5
+    }
+  ],
+  "max_effect_radius_scalar": 2
+}

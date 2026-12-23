@@ -3,14 +3,22 @@
     "spatial": {
         "radius": 329.176178,
         "box": {
-            "center": [0.000015, 32.528679, 0.0],
-            "extents": [171.832855, 275.179779, 171.832855]
+            "center": [
+                0.000015,
+                32.528679,
+                0
+            ],
+            "extents": [
+                171.832855,
+                275.179779,
+                171.832855
+            ]
         },
         "can_be_displaced_on_collision": false
     },
     "physics": {},
     "ai_attack_target": {
-        "attack_priority": 25.0,
+        "attack_priority": 25,
         "is_always_a_threat": false,
         "attack_target_type": "civilian"
     },
@@ -39,43 +47,53 @@
         }
     },
     "spawn_debris": {
-        "spawn_debris_time": 1.0,
+        "spawn_debris_time": 1,
         "generic_group_name": "trader",
         "generic_counts": {
-            "small_debris": [14, 18],
-            "large_debris": [3, 5]
+            "small_debris": [
+                14,
+                18
+            ],
+            "large_debris": [
+                3,
+                5
+            ]
         }
     },
     "health": {
-        "release_time_after_death": 60.0,
-        "can_collide_duration_after_death": 3.80,
-        "durability": 600.0,
+        "release_time_after_death": 60,
+        "can_collide_duration_after_death": 3.8,
+        "durability": 600,
         "levels": [
             {
-                "max_hull_points": 4000.0,
-                "hull_point_restore_rate": 6.0,
-                "hull_point_restore_cooldown_duration_after_damage_taken": 60.0,
-                "max_armor_points": 1000.0,
-                "armor_point_restore_rate": 4.80,
-                "armor_point_restore_cooldown_duration_after_damage_taken": 60.0,
-                "armor_strength": 75.0,
-                "experience_given_on_death": 75.0
+                "max_hull_points": 4000,
+                "hull_point_restore_rate": 6,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "max_armor_points": 1000,
+                "armor_point_restore_rate": 4.8,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "armor_strength": 75,
+                "experience_given_on_death": 75
             }
         ]
     },
     "corruption": {
-        "max_corruption": 1000.0,
+        "max_corruption": 1000,
         "corruption_decay_rate": 12.5,
-        "corruption_decay_delay_duration_after_gain": 60.0,
-        "corruption_thresholds": [0.1, 0.5, 0.9]
+        "corruption_decay_delay_duration_after_gain": 60,
+        "corruption_thresholds": [
+            0.1,
+            0.5,
+            0.9
+        ]
     },
     "exotic_factory": {},
     "build": {
-        "build_time": 90.0,
+        "build_time": 90,
         "price": {
-            "credits": 1250.0,
-            "metal": 400.0,
-            "crystal": 250.0
+            "credits": 1250,
+            "metal": 400,
+            "crystal": 250
         },
         "prerequisites": [
             [
@@ -83,7 +101,7 @@
             ]
         ],
         "build_kind": "structure",
-        "build_radius": 243.008347
+        "build_radius": 244.01
     },
     "target_filter_unit_type": "structure",
     "tags": [

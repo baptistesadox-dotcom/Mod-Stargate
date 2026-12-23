@@ -1,0 +1,57 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "replace_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "gui": {
+    "hud_icon": "asurans_replicator_cruiser_hud_icon",
+    "name": "asurans_ability_block_reconstruct_name",
+    "visibility_scope": "positive",
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.hull_and_armor_restore_rate",
+            "value_id": "linger_hull",
+            "value_float_format": "percentage_one_decimal_place",
+            "value_color": "positive",
+            "value_suffix": "per_second"
+          }
+        ]
+      }
+    ]
+  },
+  "make_dead_on_all_finite_time_actions_done": true,
+  "time_actions": [
+    {
+      "execution_interval_value": "fixed_one",
+      "execution_interval_count_value": "linger_duration",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "repair_damage",
+                "affect_type": "hull_only",
+                "repair_value": "linger_hull"
+              },
+              {
+                "operator_type": "repair_damage",
+                "affect_type": "armor_only",
+                "repair_value": "linger_armor"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

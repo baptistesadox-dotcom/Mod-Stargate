@@ -93,7 +93,7 @@
             }
           ]
         },
-        "shield_effect": "sgr86_ori_ancients_starbase_shield",
+        "shield_effect": "sgr_eaw_ori_starbase_shield",
         "effect_alias_bindings": [
           {
             "alias_name": "ancients_drone_muzzle",
@@ -193,9 +193,8 @@
             "alias_binding": {
               "particle_effect": "ori_super_beam_muzzle",
               "sounds": [
-                "sgr893_weapon_ori_beam_heavy_muzzle",
-                "sgr893_weapon_ori_beam_heavy_muzzle_alt1",
-                "sgr893_weapon_ori_beam_heavy_muzzle_alt2"
+                "sgr_eaw_sfx_weapon_ori_superlaser",
+                "sgr_eaw_sfx_weapon_ori_superlaser_2"
               ]
             }
           },
@@ -208,10 +207,7 @@
           {
             "alias_name": "ori_adria_beam",
             "alias_binding": {
-              "beam": "ori_adria_beam",
-              "sounds": [
-                "Weapon_AncientsBeamHeavy_Travel"
-              ]
+              "beam": "ori_adria_beam"
             }
           },
           {
@@ -219,6 +215,7 @@
             "alias_binding": {
               "particle_effect": "ori_super_beam_impact",
               "sounds": [
+                "sgr_eaw_sfx_effects_missile_death_1",
                 "weapon_impact_energy_heavy_hithull",
                 "weapon_impact_energy_heavy_hithull_01"
               ]
@@ -469,6 +466,18 @@
                 "weapon_impact_tech_planetbomb"
               ]
             }
+          },
+          {
+            "alias_name": "ori_super_bolt_travel",
+            "alias_binding": {
+              "particle_effect": "ori_super_bolt_travel"
+            }
+          },
+          {
+            "alias_name": "ori_adria_bolt_travel",
+            "alias_binding": {
+              "particle_effect": "ori_adria_bolt_travel"
+            }
           }
         ],
         "flair_effects": [
@@ -484,104 +493,24 @@
         "dialogue": {
           "spawned": {
             "neutral": [
-              "advent_starbase_spawned_neutral_0"
+              "sgr_eaw_vox_priest_priest_select_1",
+              "sgr_eaw_vox_priest_priest_select_2",
+              "sgr_eaw_vox_ori_prior_ori_p_select_1",
+              "sgr_eaw_vox_ori_prior_ori_p_select_2"
             ]
           },
           "selected": {
             "neutral": [
-              "advent_starbase_selected_neutral_0",
-              "advent_starbase_selected_neutral_1",
-              "advent_starbase_selected_neutral_2"
+              "sgr_eaw_vox_priest_priest_select_1",
+              "sgr_eaw_vox_priest_priest_select_2",
+              "sgr_eaw_vox_ori_prior_ori_p_select_1",
+              "sgr_eaw_vox_ori_prior_ori_p_select_2",
+              "sgr_eaw_vox_ori_prior_ori_p_select_3"
             ],
             "scared": [
-              "advent_starbase_selected_scared_0_placeholder",
-              "advent_starbase_selected_scared_1_placeholder",
-              "advent_starbase_selected_scared_2_placeholder"
-            ]
-          },
-          "order_issued": {
-            "neutral": [
-              "advent_starbase_order_issued_neutral_0",
-              "advent_starbase_order_issued_neutral_1",
-              "advent_starbase_order_issued_neutral_2"
-            ],
-            "scared": [
-              "advent_starbase_order_issued_scared_0_placeholder",
-              "advent_starbase_order_issued_scared_1_placeholder",
-              "advent_starbase_order_issued_scared_2_placeholder"
-            ]
-          },
-          "attack_order_issued": {
-            "neutral": [
-              "advent_starbase_attack_order_issued_neutral_0",
-              "advent_starbase_attack_order_issued_neutral_1",
-              "advent_starbase_attack_order_issued_neutral_2",
-              "advent_starbase_attack_order_issued_neutral_3_placeholder"
-            ],
-            "scared": [
-              "advent_starbase_attack_order_issued_scared_0_placeholder",
-              "advent_starbase_attack_order_issued_scared_1_placeholder",
-              "advent_starbase_attack_order_issued_scared_2_placeholder",
-              "advent_starbase_attack_order_issued_scared_3_placeholder"
-            ],
-            "smug": [
-              "advent_starbase_attack_order_issued_smug_0_placeholder",
-              "advent_starbase_attack_order_issued_smug_1_placeholder",
-              "advent_starbase_attack_order_issued_smug_2_placeholder",
-              "advent_starbase_attack_order_issued_smug_3_placeholder"
-            ]
-          },
-          "shields_down": {
-            "neutral": [
-              "advent_starbase_shields_down_neutral_0"
-            ],
-            "scared": [
-              "advent_starbase_shields_down_scared_0_placeholder"
-            ]
-          },
-          "armor_down": {
-            "scared": [
-              "advent_starbase_armor_down_scared_0"
-            ]
-          },
-          "became_crippled": {
-            "neutral": [
-              "advent_starbase_became_crippled_neutral_0"
-            ],
-            "scared": [
-              "advent_starbase_became_crippled_scared_0_placeholder"
-            ]
-          },
-          "destroyed": {
-            "neutral": [
-              "advent_starbase_destroyed_neutral_0"
-            ],
-            "scared": [
-              "advent_starbase_destroyed_scared_0_placeholder"
-            ]
-          },
-          "ship_component_finished_building": {
-            "neutral": [
-              "advent_starbase_ship_component_finished_building_neutral_0"
-            ],
-            "scared": [
-              "advent_starbase_ship_component_finished_building_scared_0_placeholder"
-            ]
-          },
-          "ability_cooldown_is_not_completed": {
-            "neutral": [
-              "advent_starbase_ability_cooldown_is_not_completed_neutral_0"
-            ],
-            "scared": [
-              "advent_starbase_ability_cooldown_is_not_completed_scared_0_placeholder"
-            ]
-          },
-          "insufficient_antimatter": {
-            "neutral": [
-              "advent_starbase_insufficient_antimatter_neutral_0"
-            ],
-            "scared": [
-              "advent_starbase_insufficient_antimatter_scared_0_placeholder"
+              "sgr_eaw_vox_priest_priest_select_1",
+              "sgr_eaw_vox_priest_priest_select_2",
+              "sgr_eaw_vox_ori_prior_ori_p_select_1"
             ]
           }
         }

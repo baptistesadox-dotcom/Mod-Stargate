@@ -40,8 +40,8 @@
           "travel_effect_destabilized": "hyperspace_tech_frigate_travel_unstable",
           "exit_effect": "hyperspace_tech_frigate_exit",
           "charge_sound": "hyperspace_chargeup",
-          "enter_sound": "hyperspace_entry",
-          "exit_sound": "hyperspace_exit"
+          "enter_sound": "sgr_eaw_sfx_engine_hyperspace_enter",
+          "exit_sound": "sgr_eaw_sfx_engine_hyperspace_off"
         },
         "damage_effects": {
           "max_damage_effect_count": 3,
@@ -87,26 +87,21 @@
             "alias_binding": {
               "particle_effect": "ori_super_beam_muzzle",
               "sounds": [
-                "sgr_asgard_beam_travel_attenue"
+                "sgr_eaw_sfx_weapon_ori_superlaser",
+                "sgr_eaw_sfx_weapon_ori_superlaser_2"
               ]
             }
           },
           {
             "alias_name": "ori_super_beam",
             "alias_binding": {
-              "beam": "ori_super_beam",
-              "sounds": [
-                "Weapon_AncientsBeamHeavy_Travel"
-              ]
+              "beam": "ori_super_beam"
             }
           },
           {
             "alias_name": "ori_adria_beam",
             "alias_binding": {
-              "beam": "ori_adria_beam",
-              "sounds": [
-                "Weapon_AncientsBeamHeavy_Travel"
-              ]
+              "beam": "ori_adria_beam"
             }
           },
           {
@@ -114,6 +109,7 @@
             "alias_binding": {
               "particle_effect": "ori_super_beam_impact",
               "sounds": [
+                "sgr_eaw_sfx_effects_missile_death_1",
                 "weapon_impact_energy_heavy_hithull",
                 "weapon_impact_energy_heavy_hithull_01"
               ]
@@ -457,67 +453,225 @@
                 "weapon_impact_tech_planetbomb"
               ]
             }
+          },
+          {
+            "alias_name": "ori_super_bolt_travel",
+            "alias_binding": {
+              "particle_effect": "ori_super_bolt_travel"
+            }
+          },
+          {
+            "alias_name": "ori_adria_bolt_travel",
+            "alias_binding": {
+              "particle_effect": "ori_adria_bolt_travel"
+            }
           }
         ]
       },
       "sounds": {
         "move_sounds": {
-          "engine": "ambient_loop_psi_engine_corvette",
+          "engine": "sgr_eaw_sfx_engine_ori_engine",
           "hyperspace_travel": "hyperspace_travel"
         },
         "dialogue": {
           "spawned": {
             "neutral": [
-              "advent_scout_corvette_spawned_neutral_0"
+              "sgr_eaw_vox_ori_soldier_ori_s_select_1",
+              "sgr_eaw_vox_ori_soldier_ori_s_select_2",
+              "sgr_eaw_vox_priest_priest_select_1",
+              "sgr_eaw_vox_priest_priest_select_2"
             ]
           },
           "selected": {
             "neutral": [
-              "advent_scout_corvette_selected_neutral_0",
-              "advent_scout_corvette_selected_neutral_1",
-              "advent_scout_corvette_selected_neutral_2"
+              "sgr_eaw_vox_ori_soldier_ori_s_select_1",
+              "sgr_eaw_vox_ori_soldier_ori_s_select_2",
+              "sgr_eaw_vox_priest_priest_select_1",
+              "sgr_eaw_vox_priest_priest_select_2"
             ],
             "scared": [
-              "advent_scout_corvette_selected_scared_0_placeholder",
-              "advent_scout_corvette_selected_scared_1_placeholder",
-              "advent_scout_corvette_selected_scared_2_placeholder"
+              "sgr_eaw_vox_ori_soldier_ori_s_select_1",
+              "sgr_eaw_vox_ori_soldier_ori_s_select_2",
+              "sgr_eaw_vox_priest_priest_select_1",
+              "sgr_eaw_vox_priest_priest_select_2"
             ]
           },
           "order_issued": {
             "neutral": [
-              "advent_scout_corvette_order_issued_neutral_0",
-              "advent_scout_corvette_order_issued_neutral_1",
-              "advent_scout_corvette_order_issued_neutral_2"
+              "sgr_eaw_vox_ori_soldier_ori_s_move_1",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_2",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_3",
+              "sgr_eaw_vox_priest_priest_move_1",
+              "sgr_eaw_vox_priest_priest_move_2"
             ],
             "scared": [
-              "advent_scout_corvette_order_issued_scared_0_placeholder",
-              "advent_scout_corvette_order_issued_scared_1_placeholder",
-              "advent_scout_corvette_order_issued_scared_2_placeholder"
+              "sgr_eaw_vox_ori_soldier_ori_s_move_1",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_2",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_3",
+              "sgr_eaw_vox_priest_priest_move_1",
+              "sgr_eaw_vox_priest_priest_move_2"
+            ],
+            "smug": [
+              "sgr_eaw_vox_ori_soldier_ori_s_move_1",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_2",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_3",
+              "sgr_eaw_vox_priest_priest_move_1",
+              "sgr_eaw_vox_priest_priest_move_2"
             ]
           },
           "attack_order_issued": {
             "neutral": [
-              "advent_scout_corvette_attack_order_issued_neutral_0",
-              "advent_scout_corvette_attack_order_issued_neutral_1",
-              "advent_scout_corvette_attack_order_issued_neutral_2_placeholder",
-              "advent_scout_corvette_attack_order_issued_neutral_3_placeholder"
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_1",
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_2",
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_3",
+              "sgr_eaw_vox_priest_priest_attack_1"
             ],
             "scared": [
-              "advent_scout_corvette_attack_order_issued_scared_0_placeholder",
-              "advent_scout_corvette_attack_order_issued_scared_1_placeholder",
-              "advent_scout_corvette_attack_order_issued_scared_2_placeholder",
-              "advent_scout_corvette_attack_order_issued_scared_3_placeholder"
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_1",
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_2",
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_3",
+              "sgr_eaw_vox_priest_priest_attack_1"
             ],
             "smug": [
-              "advent_scout_corvette_attack_order_issued_smug_0_placeholder",
-              "advent_scout_corvette_attack_order_issued_smug_1_placeholder",
-              "advent_scout_corvette_attack_order_issued_smug_2_placeholder",
-              "advent_scout_corvette_attack_order_issued_smug_3_placeholder"
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_1",
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_2",
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_3",
+              "sgr_eaw_vox_priest_priest_attack_1"
             ]
           },
           "hyperspace_charge_started": {
             "neutral": [
-              "advent_scout_corvette_hyperspace_charge_started_neutral_0"
+              "sgr_eaw_vox_ori_soldier_ori_s_move_1",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_2",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_3",
+              "sgr_eaw_vox_priest_priest_move_1",
+              "sgr_eaw_vox_priest_priest_move_2"
+            ]
+          },
+          "retreat": {
+            "neutral": [
+              "sgr_eaw_vox_ori_soldier_ori_s_move_1",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_2",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_3",
+              "sgr_eaw_vox_priest_priest_move_1",
+              "sgr_eaw_vox_priest_priest_move_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_ori_soldier_ori_s_move_1",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_2",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_3",
+              "sgr_eaw_vox_priest_priest_move_1",
+              "sgr_eaw_vox_priest_priest_move_2"
+            ]
+          },
+          "shields_down": {
+            "neutral": [
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_1",
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_2",
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_3",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_1",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_2",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_3",
+              "sgr_eaw_vox_priest_priest_attack_1",
+              "sgr_eaw_vox_priest_priest_heal_1"
+            ],
+            "scared": [
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_1",
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_2",
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_3",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_1",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_2",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_3",
+              "sgr_eaw_vox_priest_priest_attack_1",
+              "sgr_eaw_vox_priest_priest_heal_1"
+            ]
+          },
+          "armor_down": {
+            "neutral": [
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_1",
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_2",
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_3",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_1",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_2",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_3",
+              "sgr_eaw_vox_priest_priest_attack_1",
+              "sgr_eaw_vox_priest_priest_heal_1"
+            ],
+            "scared": [
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_1",
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_2",
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_3",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_1",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_2",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_3",
+              "sgr_eaw_vox_priest_priest_attack_1",
+              "sgr_eaw_vox_priest_priest_heal_1"
+            ]
+          },
+          "became_crippled": {
+            "neutral": [
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_1",
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_2",
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_3",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_1",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_2",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_3",
+              "sgr_eaw_vox_priest_priest_attack_1",
+              "sgr_eaw_vox_priest_priest_heal_1"
+            ],
+            "scared": [
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_1",
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_2",
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_3",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_1",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_2",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_3",
+              "sgr_eaw_vox_priest_priest_attack_1",
+              "sgr_eaw_vox_priest_priest_heal_1"
+            ]
+          },
+          "destroyed": {
+            "neutral": [
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_1",
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_2",
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_3",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_1",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_2",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_3",
+              "sgr_eaw_vox_priest_priest_attack_1",
+              "sgr_eaw_vox_priest_priest_heal_1"
+            ],
+            "scared": [
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_1",
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_2",
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_3",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_1",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_2",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_3",
+              "sgr_eaw_vox_priest_priest_attack_1",
+              "sgr_eaw_vox_priest_priest_heal_1"
+            ]
+          },
+          "cannot_hyperspace": {
+            "neutral": [
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_1",
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_2",
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_3",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_1",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_2",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_3",
+              "sgr_eaw_vox_priest_priest_attack_1",
+              "sgr_eaw_vox_priest_priest_heal_1"
+            ],
+            "scared": [
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_1",
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_2",
+              "sgr_eaw_vox_ori_soldier_ori_s_attack_3",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_1",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_2",
+              "sgr_eaw_vox_ori_soldier_ori_s_move_3",
+              "sgr_eaw_vox_priest_priest_attack_1",
+              "sgr_eaw_vox_priest_priest_heal_1"
             ]
           }
         }

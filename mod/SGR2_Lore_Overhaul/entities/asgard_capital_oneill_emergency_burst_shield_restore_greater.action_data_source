@@ -1,0 +1,84 @@
+{
+  "version": 0,
+  "level_count": 5,
+  "action_values": [
+    {
+      "action_value_id": "antimatter_cost_value",
+      "action_value": {
+        "values": [
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      }
+    },
+    {
+      "action_value_id": "cooldown_time_value",
+      "action_value": {
+        "values": [
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      }
+    },
+    {
+      "action_value_id": "shield_restore_amount",
+      "action_value": {
+        "values": [
+          480,
+          720,
+          960,
+          1200,
+          1440
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            2.4,
+            3.6,
+            4.8,
+            6,
+            7.2
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "combat_cast_missing_shield_value",
+      "action_value": {
+        "transform_type": "per_missing_shield_points",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          0.9,
+          0.9,
+          0.9,
+          0.9,
+          0.9
+        ]
+      }
+    },
+    {
+      "action_value_id": "noncombat_cast_missing_shield_value",
+      "action_value": {
+        "transform_type": "per_missing_shield_points",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          0.2,
+          0.2,
+          0.2,
+          0.2,
+          0.2
+        ]
+      }
+    }
+  ]
+}

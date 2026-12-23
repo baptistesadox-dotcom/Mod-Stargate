@@ -186,9 +186,8 @@
             "alias_binding": {
               "particle_effect": "ori_super_beam_muzzle",
               "sounds": [
-                "sgr893_weapon_ori_beam_heavy_muzzle",
-                "sgr893_weapon_ori_beam_heavy_muzzle_alt1",
-                "sgr893_weapon_ori_beam_heavy_muzzle_alt2"
+                "sgr_eaw_sfx_weapon_ori_superlaser",
+                "sgr_eaw_sfx_weapon_ori_superlaser_2"
               ]
             }
           },
@@ -201,10 +200,7 @@
           {
             "alias_name": "ori_adria_beam",
             "alias_binding": {
-              "beam": "ori_adria_beam",
-              "sounds": [
-                "Weapon_AncientsBeamHeavy_Travel"
-              ]
+              "beam": "ori_adria_beam"
             }
           },
           {
@@ -212,6 +208,7 @@
             "alias_binding": {
               "particle_effect": "ori_super_beam_impact",
               "sounds": [
+                "sgr_eaw_sfx_effects_missile_death_1",
                 "weapon_impact_energy_heavy_hithull",
                 "weapon_impact_energy_heavy_hithull_01"
               ]
@@ -555,17 +552,43 @@
                 "weapon_impact_tech_planetbomb"
               ]
             }
+          },
+          {
+            "alias_name": "ori_super_bolt_travel",
+            "alias_binding": {
+              "particle_effect": "ori_super_bolt_travel"
+            }
+          },
+          {
+            "alias_name": "ori_adria_bolt_travel",
+            "alias_binding": {
+              "particle_effect": "ori_adria_bolt_travel"
+            }
           }
         ]
       },
       "sounds": {
         "dialogue": {
+          "spawned": {
+            "neutral": [
+              "sgr_eaw_vox_priest_priest_select_1",
+              "sgr_eaw_vox_priest_priest_select_2",
+              "sgr_eaw_vox_ori_prior_ori_p_select_1",
+              "sgr_eaw_vox_ori_prior_ori_p_select_2"
+            ]
+          },
           "selected": {
             "neutral": [
-              "planetmodule_psiorbitalfrigatefactory_onselection_0"
+              "sgr_eaw_vox_priest_priest_select_1",
+              "sgr_eaw_vox_priest_priest_select_2",
+              "sgr_eaw_vox_ori_prior_ori_p_select_1",
+              "sgr_eaw_vox_ori_prior_ori_p_select_2",
+              "sgr_eaw_vox_ori_prior_ori_p_select_3"
             ],
             "scared": [
-              "planetmodule_psiorbitalfrigatefactory_onselection_0"
+              "sgr_eaw_vox_priest_priest_select_1",
+              "sgr_eaw_vox_priest_priest_select_2",
+              "sgr_eaw_vox_ori_prior_ori_p_select_1"
             ]
           }
         }

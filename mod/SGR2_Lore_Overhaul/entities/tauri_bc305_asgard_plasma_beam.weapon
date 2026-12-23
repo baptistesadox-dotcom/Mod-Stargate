@@ -4,7 +4,7 @@
     "pitch_speed": 0,
     "yaw_speed": 0,
     "range": 8800,
-    "cooldown_duration": 6,
+    "cooldown_duration": 10,
     "uniforms_target_filter_id": "common_weapon_no_corvette_weapon",
     "attack_target_type_groups": [
         "capital_supercapital_heavy",
@@ -12,7 +12,7 @@
     ],
     "weapon_type": "normal",
     "damage_affect_type": "hull_and_armor_and_shields",
-    "damage": 656.3,
+    "damage": 1530,
     "penetration": 737,
     "tags": [
         "beam",
@@ -22,13 +22,14 @@
     "target_acquired_duration_required_to_fire": 0.5,
     "firing": {
         "firing_type": "beam",
-        "beam_duration": 2.2
+        "beam_duration": 1.4
     },
     "effects": {
         "muzzle_effect": "tauri_plasma_beam_muzzle",
         "beam_effect": "tauri_plasma_beam",
         "hit_hull_effect": "tauri_plasma_beam_hit_hull",
         "hit_shield_effect": "tauri_plasma_beam_hit_shield",
-        "hit_shield_impact_radius_t": 0.5
+        "hit_shield_impact_radius_t": 0.5,
+        "muzzle_picking_behavior": "sequential"
     }
 }

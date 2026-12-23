@@ -1,0 +1,148 @@
+{
+  "version": 0,
+  "spatial": {
+    "radius": 3778.097412,
+    "box": {
+      "center": [
+        0,
+        -721.347412,
+        0
+      ],
+      "extents": [
+        2542.516113,
+        2929.936035,
+        2542.516113
+      ]
+    },
+    "can_be_displaced_on_collision": false
+  },
+  "physics": {},
+  "ai": {
+    "attack_target_type_groups_to_ignore": [
+      "torpedo_strikecraft"
+    ]
+  },
+  "ai_attack_target": {
+    "attack_priority": 25,
+    "is_always_a_threat": false,
+    "attack_target_type": "civilian"
+  },
+  "user_interface": {
+    "pip_type": "frigate",
+    "can_ever_be_selected": true,
+    "selection_priority": 100,
+    "selection_group_unit_type": "civilian_structure"
+  },
+  "structure": {
+    "slot_type": "civilian",
+    "slots_required": 4,
+    "roles": [],
+    "build_group_id": "military"
+  },
+  "formation": {
+    "leader_priority": 3,
+    "offsets_per_formation_type": {
+      "ships_and_structures": {
+        "rank": 4,
+        "group": 5
+      }
+    }
+  },
+  "spawn_debris": {
+    "spawn_debris_time": 1,
+    "generic_group_name": "vasari",
+    "generic_counts": {
+      "small_debris": [
+        14,
+        18
+      ],
+      "large_debris": [
+        3,
+        5
+      ]
+    }
+  },
+  "health": {
+    "release_time_after_death": 60,
+    "can_collide_duration_after_death": 3.8,
+    "durability": 600,
+    "levels": [
+      {
+        "max_hull_points": 1800,
+        "hull_point_restore_rate": 4,
+        "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+        "hull_point_restore_scalar_after_damage_taken": 1,
+        "max_armor_points": 600,
+        "armor_point_restore_rate": 3.2,
+        "armor_point_restore_cooldown_duration_after_damage_taken": 30,
+        "armor_point_restore_scalar_after_damage_taken": 0.5,
+        "armor_strength": 100,
+        "experience_given_on_death": 50
+      }
+    ]
+  },
+  "corruption": {
+    "max_corruption": 6000,
+    "corruption_decay_rate": 30,
+    "corruption_decay_delay_duration_after_gain": 60,
+    "corruption_thresholds": [
+      0.1,
+      0.5,
+      0.9
+    ]
+  },
+  "build": {
+    "build_time": 240,
+    "price": {
+      "credits": 20000,
+      "metal": 32000,
+      "crystal": 48000
+    },
+    "exotic_price": [
+      {
+        "exotic_type": "offense",
+        "count": 10
+      },
+      {
+        "exotic_type": "utility",
+        "count": 10
+      },
+      {
+        "exotic_type": "defense",
+        "count": 10
+      },
+      {
+        "exotic_type": "ultimate",
+        "count": 5
+      }
+    ],
+    "prerequisites": [
+      [
+        "wraith_research_unlock_orbital_cloning"
+      ]
+    ],
+    "build_kind": "structure",
+    "build_radius": 3596.66
+  },
+  "target_filter_unit_type": "structure",
+  "tags": [
+    "structure",
+    "superweapon"
+  ],
+  "virtual_supply_cost": 10,
+  "abilities": [
+    {
+      "abilities": [
+        "wraith_orbital_cloning"
+      ]
+    }
+  ],
+  "skin_groups": [
+    {
+      "skins": [
+        "wraith_orbital_cloning"
+      ]
+    }
+  ],
+  "action_effect_size": "large_unit"
+}

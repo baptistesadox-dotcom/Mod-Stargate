@@ -63,8 +63,8 @@
           "travel_effect_destabilized": "hyperspace_tech_capital_travel_unstable",
           "exit_effect": "hyperspace_tech_capital_exit",
           "charge_sound": "hyperspace_chargeup",
-          "enter_sound": "hyperspace_entry",
-          "exit_sound": "hyperspace_exit"
+          "enter_sound": "sgr_eaw_sfx_engine_hyperspace_enter",
+          "exit_sound": "sgr_eaw_sfx_engine_hyperspace_off"
         },
         "damage_effects": {
           "max_damage_effect_count": 20,
@@ -145,8 +145,7 @@
             "alias_binding": {
               "particle_effect": "ancients_laser_medium_muzzle",
               "sounds": [
-                "weapon_psicapitallaserheavy_muzzle",
-                "weapon_psicapitallaserheavy_muzzle_alt1"
+                "sgr_eaw_sfx_weapon_ancient_anti_ship"
               ]
             }
           },
@@ -194,7 +193,10 @@
           {
             "alias_name": "ancients_beam_muzzle",
             "alias_binding": {
-              "particle_effect": "ancients_beam_muzzle"
+              "particle_effect": "ancients_beam_muzzle",
+              "sounds": [
+                "sgr_eaw_sfx_weapon_ancient_superlaser"
+              ]
             }
           },
           {
@@ -332,128 +334,202 @@
       },
       "sounds": {
         "move_sounds": {
-          "engine": "engine_techcapitalship",
+          "engine": "sgr_eaw_sfx_engine_ancient_low_engine",
           "hyperspace_travel": "hyperspace_travel"
         },
         "dialogue": {
           "spawned": {
             "neutral": [
-              "trader_battle_capital_ship_spawned_neutral_0"
+              "sgr_eaw_vox_aurora_aurora_select_1",
+              "sgr_eaw_vox_aurora_aurora_select_2",
+              "sgr_eaw_vox_aurora_aurora_select_3",
+              "sgr_eaw_vox_aurora_aurora_select_4",
+              "sgr_eaw_vox_helia_helia_select_1",
+              "sgr_eaw_vox_helia_helia_select_2",
+              "sgr_eaw_vox_helia_helia_select_3",
+              "sgr_eaw_vox_helia_helia_select_4"
             ]
           },
           "selected": {
             "neutral": [
-              "trader_battle_capital_ship_selected_neutral_0",
-              "trader_battle_capital_ship_selected_neutral_1",
-              "trader_battle_capital_ship_selected_neutral_2"
+              "sgr_eaw_vox_aurora_aurora_select_1",
+              "sgr_eaw_vox_aurora_aurora_select_2",
+              "sgr_eaw_vox_aurora_aurora_select_3",
+              "sgr_eaw_vox_aurora_aurora_select_4",
+              "sgr_eaw_vox_helia_helia_select_1",
+              "sgr_eaw_vox_helia_helia_select_2",
+              "sgr_eaw_vox_helia_helia_select_3",
+              "sgr_eaw_vox_helia_helia_select_4"
             ],
             "scared": [
-              "trader_battle_capital_ship_selected_scared_0",
-              "trader_battle_capital_ship_selected_scared_1",
-              "trader_battle_capital_ship_selected_scared_2"
+              "sgr_eaw_vox_aurora_aurora_select_1",
+              "sgr_eaw_vox_aurora_aurora_select_2",
+              "sgr_eaw_vox_aurora_aurora_select_3",
+              "sgr_eaw_vox_aurora_aurora_select_4",
+              "sgr_eaw_vox_helia_helia_select_1",
+              "sgr_eaw_vox_helia_helia_select_2",
+              "sgr_eaw_vox_helia_helia_select_3",
+              "sgr_eaw_vox_helia_helia_select_4"
             ]
           },
           "order_issued": {
             "neutral": [
-              "trader_battle_capital_ship_order_issued_neutral_0",
-              "trader_battle_capital_ship_order_issued_neutral_1",
-              "trader_battle_capital_ship_order_issued_neutral_2"
+              "sgr_eaw_vox_aurora_aurora_move_1",
+              "sgr_eaw_vox_aurora_aurora_move_2",
+              "sgr_eaw_vox_aurora_aurora_move_3",
+              "sgr_eaw_vox_aurora_aurora_move_4",
+              "sgr_eaw_vox_helia_helia_move_1",
+              "sgr_eaw_vox_helia_helia_move_2",
+              "sgr_eaw_vox_helia_helia_move_3",
+              "sgr_eaw_vox_helia_helia_move_4"
             ],
             "scared": [
-              "trader_battle_capital_ship_order_issued_scared_1",
-              "trader_battle_capital_ship_order_issued_scared_2",
-              "trader_battle_capital_ship_order_issued_scared_0_placeholder"
+              "sgr_eaw_vox_aurora_aurora_move_1",
+              "sgr_eaw_vox_aurora_aurora_move_2",
+              "sgr_eaw_vox_aurora_aurora_move_3",
+              "sgr_eaw_vox_aurora_aurora_move_4",
+              "sgr_eaw_vox_helia_helia_move_1",
+              "sgr_eaw_vox_helia_helia_move_2",
+              "sgr_eaw_vox_helia_helia_move_3",
+              "sgr_eaw_vox_helia_helia_move_4"
+            ],
+            "smug": [
+              "sgr_eaw_vox_aurora_aurora_move_1",
+              "sgr_eaw_vox_aurora_aurora_move_2",
+              "sgr_eaw_vox_aurora_aurora_move_3",
+              "sgr_eaw_vox_aurora_aurora_move_4",
+              "sgr_eaw_vox_helia_helia_move_1",
+              "sgr_eaw_vox_helia_helia_move_2",
+              "sgr_eaw_vox_helia_helia_move_3",
+              "sgr_eaw_vox_helia_helia_move_4"
             ]
           },
           "attack_order_issued": {
             "neutral": [
-              "trader_battle_capital_ship_attack_order_issued_neutral_0",
-              "trader_battle_capital_ship_attack_order_issued_neutral_1",
-              "trader_battle_capital_ship_attack_order_issued_neutral_2",
-              "trader_battle_capital_ship_attack_order_issued_neutral_3"
+              "sgr_eaw_vox_aurora_aurora_attack_1",
+              "sgr_eaw_vox_aurora_aurora_attack_2",
+              "sgr_eaw_vox_aurora_aurora_attack_3",
+              "sgr_eaw_vox_aurora_aurora_attack_4",
+              "sgr_eaw_vox_helia_helia_attack_1",
+              "sgr_eaw_vox_helia_helia_attack_2",
+              "sgr_eaw_vox_helia_helia_attack_3",
+              "sgr_eaw_vox_helia_helia_attack_4"
             ],
             "scared": [
-              "trader_battle_capital_ship_attack_order_issued_scared_0",
-              "trader_battle_capital_ship_attack_order_issued_scared_1",
-              "trader_battle_capital_ship_attack_order_issued_scared_2",
-              "trader_battle_capital_ship_attack_order_issued_scared_3"
+              "sgr_eaw_vox_aurora_aurora_attack_1",
+              "sgr_eaw_vox_aurora_aurora_attack_2",
+              "sgr_eaw_vox_aurora_aurora_attack_3",
+              "sgr_eaw_vox_aurora_aurora_attack_4",
+              "sgr_eaw_vox_helia_helia_attack_1",
+              "sgr_eaw_vox_helia_helia_attack_2",
+              "sgr_eaw_vox_helia_helia_attack_3",
+              "sgr_eaw_vox_helia_helia_attack_4"
             ],
             "smug": [
-              "trader_battle_capital_ship_attack_order_issued_smug_0",
-              "trader_battle_capital_ship_attack_order_issued_smug_1",
-              "trader_battle_capital_ship_attack_order_issued_smug_2",
-              "trader_battle_capital_ship_attack_order_issued_smug_3_placeholder"
-            ]
-          },
-          "retreat": {
-            "neutral": [
-              "trader_battle_capital_ship_retreat_neutral_0"
-            ],
-            "scared": [
-              "trader_battle_capital_ship_retreat_scared_0"
+              "sgr_eaw_vox_aurora_aurora_attack_1",
+              "sgr_eaw_vox_aurora_aurora_attack_2",
+              "sgr_eaw_vox_aurora_aurora_attack_3",
+              "sgr_eaw_vox_aurora_aurora_attack_4",
+              "sgr_eaw_vox_helia_helia_attack_1",
+              "sgr_eaw_vox_helia_helia_attack_2",
+              "sgr_eaw_vox_helia_helia_attack_3",
+              "sgr_eaw_vox_helia_helia_attack_4"
             ]
           },
           "hyperspace_charge_started": {
             "neutral": [
-              "trader_battle_capital_ship_hyperspace_charge_started_neutral_0"
+              "sgr_eaw_vox_aurora_aurora_move_1",
+              "sgr_eaw_vox_aurora_aurora_move_2",
+              "sgr_eaw_vox_aurora_aurora_move_3",
+              "sgr_eaw_vox_aurora_aurora_move_4",
+              "sgr_eaw_vox_helia_helia_move_1",
+              "sgr_eaw_vox_helia_helia_move_2",
+              "sgr_eaw_vox_helia_helia_move_3",
+              "sgr_eaw_vox_helia_helia_move_4"
             ]
           },
-          "cannot_hyperspace": {
+          "retreat": {
             "neutral": [
-              "trader_battle_capital_ship_cannot_hyperspace_neutral_0"
+              "sgr_eaw_vox_aurora_aurora_move_1",
+              "sgr_eaw_vox_aurora_aurora_move_2",
+              "sgr_eaw_vox_aurora_aurora_move_3",
+              "sgr_eaw_vox_aurora_aurora_move_4",
+              "sgr_eaw_vox_helia_helia_move_1",
+              "sgr_eaw_vox_helia_helia_move_2",
+              "sgr_eaw_vox_helia_helia_move_3",
+              "sgr_eaw_vox_helia_helia_move_4"
             ],
             "scared": [
-              "trader_battle_capital_ship_cannot_hyperspace_scared_0"
+              "sgr_eaw_vox_aurora_aurora_move_1",
+              "sgr_eaw_vox_aurora_aurora_move_2",
+              "sgr_eaw_vox_aurora_aurora_move_3",
+              "sgr_eaw_vox_aurora_aurora_move_4",
+              "sgr_eaw_vox_helia_helia_move_1",
+              "sgr_eaw_vox_helia_helia_move_2",
+              "sgr_eaw_vox_helia_helia_move_3",
+              "sgr_eaw_vox_helia_helia_move_4"
             ]
           },
           "shields_down": {
             "neutral": [
-              "trader_battle_capital_ship_shields_down_neutral_0"
+              "sgr_eaw_vox_aurora_aurora_defeat",
+              "sgr_eaw_vox_helia_helia_defeat"
             ],
             "scared": [
-              "trader_battle_capital_ship_shields_down_scared_0"
+              "sgr_eaw_vox_aurora_aurora_defeat",
+              "sgr_eaw_vox_helia_helia_defeat"
             ]
           },
           "armor_down": {
+            "neutral": [
+              "sgr_eaw_vox_aurora_aurora_defeat",
+              "sgr_eaw_vox_helia_helia_defeat"
+            ],
             "scared": [
-              "trader_battle_capital_ship_armor_down_scared_0"
+              "sgr_eaw_vox_aurora_aurora_defeat",
+              "sgr_eaw_vox_helia_helia_defeat"
             ]
           },
           "became_crippled": {
             "neutral": [
-              "trader_battle_capital_ship_became_crippled_neutral_0"
+              "sgr_eaw_vox_aurora_aurora_defeat",
+              "sgr_eaw_vox_helia_helia_defeat"
             ],
             "scared": [
-              "trader_battle_capital_ship_became_crippled_scared_0"
+              "sgr_eaw_vox_aurora_aurora_defeat",
+              "sgr_eaw_vox_helia_helia_defeat"
             ]
           },
           "destroyed": {
             "neutral": [
-              "trader_battle_capital_ship_destroyed_neutral_0"
+              "sgr_eaw_vox_aurora_aurora_defeat",
+              "sgr_eaw_vox_helia_helia_defeat"
             ],
             "scared": [
-              "trader_battle_capital_ship_destroyed_scared_0"
+              "sgr_eaw_vox_aurora_aurora_defeat",
+              "sgr_eaw_vox_helia_helia_defeat"
             ]
           },
-          "ship_component_finished_building": {
+          "cannot_hyperspace": {
             "neutral": [
-              "trader_battle_capital_ship_ship_component_finished_building_neutral_0"
-            ]
-          },
-          "ability_cooldown_is_not_completed": {
-            "neutral": [
-              "trader_battle_capital_ship_ability_cooldown_is_not_completed_neutral_0"
+              "sgr_eaw_vox_aurora_aurora_attack_1",
+              "sgr_eaw_vox_aurora_aurora_attack_2",
+              "sgr_eaw_vox_aurora_aurora_attack_3",
+              "sgr_eaw_vox_aurora_aurora_attack_4",
+              "sgr_eaw_vox_aurora_aurora_critical_hp",
+              "sgr_eaw_vox_aurora_aurora_defeat",
+              "sgr_eaw_vox_helia_helia_attack_1",
+              "sgr_eaw_vox_helia_helia_attack_2"
             ],
             "scared": [
-              "trader_battle_capital_ship_ability_cooldown_is_not_completed_scared_0"
-            ]
-          },
-          "insufficient_antimatter": {
-            "neutral": [
-              "trader_battle_capital_ship_insufficient_antimatter_neutral_0"
-            ],
-            "scared": [
-              "trader_battle_capital_ship_insufficient_antimatter_scared_0"
+              "sgr_eaw_vox_aurora_aurora_attack_1",
+              "sgr_eaw_vox_aurora_aurora_attack_2",
+              "sgr_eaw_vox_aurora_aurora_attack_3",
+              "sgr_eaw_vox_aurora_aurora_attack_4",
+              "sgr_eaw_vox_aurora_aurora_critical_hp",
+              "sgr_eaw_vox_aurora_aurora_defeat",
+              "sgr_eaw_vox_helia_helia_attack_1",
+              "sgr_eaw_vox_helia_helia_attack_2"
             ]
           }
         }

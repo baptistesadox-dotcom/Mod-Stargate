@@ -5,7 +5,15 @@
       "action_value_id": "amount",
       "action_value": {
         "values": [
-          0.1
+          0.3
+        ]
+      }
+    },
+    {
+      "action_value_id": "max_linear_speed",
+      "action_value": {
+        "values": [
+          0.12
         ]
       }
     }
@@ -17,6 +25,14 @@
         "modifier_type": "max_angular_speed",
         "value_behavior": "scalar",
         "value_id": "amount"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "max_linear_speed",
+      "buff_unit_modifier": {
+        "modifier_type": "max_linear_speed",
+        "value_behavior": "scalar",
+        "value_id": "max_linear_speed"
       }
     }
   ]

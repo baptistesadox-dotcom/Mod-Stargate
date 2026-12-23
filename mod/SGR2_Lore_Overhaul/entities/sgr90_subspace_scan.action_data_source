@@ -1,0 +1,94 @@
+{
+  "version": 0,
+  "level_count": 5,
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          54,
+          54,
+          54,
+          54,
+          54
+        ]
+      }
+    },
+    {
+      "action_value_id": "am",
+      "action_value": {
+        "values": [
+          35,
+          35,
+          35,
+          35,
+          35
+        ]
+      }
+    },
+    {
+      "action_value_id": "dur_0",
+      "action_value": {
+        "values": [
+          15,
+          17,
+          19,
+          21,
+          23
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.0375,
+            0.0425,
+            0.0475,
+            0.0525,
+            0.0575
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "v_m00_0",
+      "action_value": {
+        "values": [
+          3000,
+          3750,
+          4500,
+          5250,
+          6000
+        ]
+      }
+    },
+    {
+      "action_value_id": "v_m10_0",
+      "action_value": {
+        "values": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "m00_0",
+      "buff_unit_modifier": {
+        "modifier_type": "detection_range",
+        "value_behavior": "additive",
+        "value_id": "v_m00_0"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "m10_0",
+      "buff_unit_modifier": {
+        "modifier_type": "detection_quality",
+        "value_behavior": "additive",
+        "value_id": "v_m10_0"
+      }
+    }
+  ]
+}

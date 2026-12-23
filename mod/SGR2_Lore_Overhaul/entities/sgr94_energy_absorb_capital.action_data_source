@@ -1,0 +1,145 @@
+{
+  "version": 0,
+  "action_values": [
+    {
+      "action_value_id": "eabs_am",
+      "action_value": {
+        "values": [
+          35,
+          35,
+          35,
+          35,
+          35
+        ]
+      }
+    },
+    {
+      "action_value_id": "eabs_cd",
+      "action_value": {
+        "values": [
+          44,
+          44,
+          44,
+          44,
+          44
+        ]
+      }
+    },
+    {
+      "action_value_id": "eabs_sh",
+      "action_value": {
+        "values": [
+          950,
+          1150,
+          1350,
+          1550,
+          1750
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            4.75,
+            5.75,
+            6.75,
+            7.75,
+            8.75
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "eabs_dur",
+      "action_value": {
+        "values": [
+          10,
+          10,
+          10,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "action_value_id": "eabs_shreg",
+      "action_value": {
+        "values": [
+          0.4,
+          0.45,
+          0.5,
+          0.55,
+          0.6
+        ]
+      }
+    },
+    {
+      "action_value_id": "eabs_wcd",
+      "action_value": {
+        "values": [
+          -0.18,
+          -0.2,
+          -0.22,
+          -0.24,
+          -0.26
+        ]
+      }
+    },
+    {
+      "action_value_id": "eabs_renewal",
+      "action_value": {
+        "transform_type": "per_max_shield_points",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.01
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.00005,
+            0.00005,
+            0.00005,
+            0.00005,
+            0.00005
+          ]
+        }
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "eabs_u_shreg",
+      "buff_unit_modifier": {
+        "modifier_type": "shield_point_restore_rate",
+        "value_behavior": "scalar",
+        "value_id": "eabs_shreg"
+      }
+    }
+  ],
+  "buff_weapon_modifiers": [
+    {
+      "buff_weapon_modifier_id": "eabs_w_cd",
+      "buff_weapon_modifier": {
+        "modifier_type": "cooldown_duration",
+        "value_behavior": "scalar",
+        "value_id": "eabs_wcd"
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "eabs_vfx",
+      "alias_binding": {
+        "particle_effect": "vfx_asurans_nanite_pulse",
+        "sounds": [
+          "weapon_impact_generic_medium_hitshields"
+        ]
+      }
+    }
+  ],
+  "level_count": 5
+}

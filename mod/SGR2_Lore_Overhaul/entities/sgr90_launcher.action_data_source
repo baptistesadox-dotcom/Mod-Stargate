@@ -1,0 +1,99 @@
+{
+  "version": 0,
+  "level_count": 5,
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          58,
+          58,
+          58,
+          58,
+          58
+        ]
+      }
+    },
+    {
+      "action_value_id": "am",
+      "action_value": {
+        "values": [
+          55,
+          55,
+          55,
+          55,
+          55
+        ]
+      }
+    },
+    {
+      "action_value_id": "dur_0",
+      "action_value": {
+        "values": [
+          12,
+          13.5,
+          15,
+          16.5,
+          18
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.03,
+            0.03375,
+            0.0375,
+            0.04125,
+            0.045
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "v_m00_0",
+      "action_value": {
+        "values": [
+          -0.65,
+          -0.65,
+          -0.65,
+          -0.65,
+          -0.65
+        ]
+      }
+    },
+    {
+      "action_value_id": "v_m10_0",
+      "action_value": {
+        "values": [
+          0.22,
+          0.27,
+          0.32,
+          0.37,
+          0.42
+        ]
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "m00_0",
+      "buff_unit_modifier": {
+        "modifier_type": "max_linear_speed",
+        "value_behavior": "scalar",
+        "value_id": "v_m00_0"
+      }
+    }
+  ],
+  "buff_weapon_modifiers": [
+    {
+      "buff_weapon_modifier_id": "m10_0",
+      "buff_weapon_modifier": {
+        "modifier_type": "damage",
+        "value_behavior": "scalar",
+        "value_id": "v_m10_0",
+        "tags": [
+          "missile"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "version": 0,
+  "level_count": 5,
+  "target_filters": [
+    {
+      "target_filter_id": "ion_burst_auto_cast_high_priority_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "starbase",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_always_a_threat"
+          },
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_buff",
+              "buff": "ancients_capital_colony_precision_shot_on_target",
+              "include_pending_buffs": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "ion_burst_auto_cast_low_priority_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "cruiser",
+          "frigate",
+          "structure"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_always_a_threat"
+          },
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_buff",
+              "buff": "ancients_capital_colony_precision_shot_on_target",
+              "include_pending_buffs": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "ion_burst_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "cruiser",
+          "frigate",
+          "starbase",
+          "structure",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "antimatter_cost_value",
+      "action_value": {
+        "values": [
+          35,
+          35,
+          35,
+          35,
+          35
+        ]
+      }
+    },
+    {
+      "action_value_id": "cooldown_time_value",
+      "action_value": {
+        "values": [
+          30,
+          27,
+          24,
+          21,
+          18
+        ]
+      }
+    },
+    {
+      "action_value_id": "ion_burst_damage",
+      "action_value": {
+        "values": [
+          1150,
+          1220,
+          1270,
+          1315,
+          1340
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            5.75,
+            6.1,
+            6.35,
+            6.575,
+            6.7
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "ion_burst_penetration",
+      "action_value": {
+        "values": [
+          750,
+          750,
+          750,
+          750,
+          750
+        ]
+      }
+    },
+    {
+      "action_value_id": "ion_burst_range",
+      "action_value": {
+        "values": [
+          8000,
+          8000,
+          8000,
+          8000,
+          8000
+        ]
+      }
+    },
+    {
+      "action_value_id": "ion_burst_travel_speed",
+      "action_value": {
+        "values": [
+          2500,
+          2500,
+          2500,
+          2500,
+          2500
+        ]
+      }
+    }
+  ]
+}

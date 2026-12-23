@@ -1,0 +1,245 @@
+{
+  "version": 0,
+  "level_count": 2,
+  "target_filters": [
+    {
+      "target_filter_id": "irradiate_auto_cast_high_priority_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "starbase",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_always_a_threat"
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "irradiate_auto_cast_low_priority_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "cruiser",
+          "frigate",
+          "structure"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_always_a_threat"
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "irradiate_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "cruiser",
+          "frigate",
+          "starbase",
+          "structure",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "irradiate_aoe_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "corvette",
+          "cruiser",
+          "frigate",
+          "starbase",
+          "strikecraft",
+          "structure",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_fully_built"
+          }
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "antimatter_cost_value",
+      "action_value": {
+        "values": [
+          150,
+          150
+        ]
+      }
+    },
+    {
+      "action_value_id": "irradiate_charge_value",
+      "action_value": {
+        "values": [
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "action_value_id": "cooldown_time_value",
+      "action_value": {
+        "values": [
+          120,
+          90
+        ]
+      }
+    },
+    {
+      "action_value_id": "irradiate_execution_count_value",
+      "action_value": {
+        "values": [
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "action_value_id": "irradiate_damage_rate_value",
+      "action_value": {
+        "values": [
+          300,
+          500
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            1.5,
+            2.5
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "irradiate_penetration_value",
+      "action_value": {
+        "values": [
+          750,
+          750
+        ]
+      }
+    },
+    {
+      "action_value_id": "irradiate_range_value",
+      "action_value": {
+        "values": [
+          7200,
+          7200
+        ]
+      }
+    },
+    {
+      "action_value_id": "irradiate_aoe_range",
+      "action_value": {
+        "values": [
+          5000,
+          5000
+        ]
+      }
+    },
+    {
+      "action_value_id": "irradiate_debuff_duration",
+      "action_value": {
+        "values": [
+          40,
+          60
+        ]
+      }
+    },
+    {
+      "action_value_id": "irradiate_damage_taken_debuff",
+      "action_value": {
+        "values": [
+          0.15,
+          0.3
+        ]
+      }
+    },
+    {
+      "action_value_id": "irradiate_weapon_damage_debuff",
+      "action_value": {
+        "values": [
+          -0.15,
+          -0.3
+        ]
+      }
+    },
+    {
+      "action_value_id": "irradiate_aoe_damage_taken_debuff",
+      "action_value": {
+        "values": [
+          0.1,
+          0.15
+        ]
+      }
+    },
+    {
+      "action_value_id": "irradiate_aoe_weapon_damage_debuff",
+      "action_value": {
+        "values": [
+          -0.1,
+          -0.2
+        ]
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "damage_taken_modifier",
+      "buff_unit_modifier": {
+        "modifier_type": "damage_taken",
+        "value_behavior": "scalar",
+        "value_id": "irradiate_damage_taken_debuff"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "aoe_damage_taken_modifier",
+      "buff_unit_modifier": {
+        "modifier_type": "damage_taken",
+        "value_behavior": "scalar",
+        "value_id": "irradiate_aoe_damage_taken_debuff"
+      }
+    }
+  ],
+  "buff_weapon_modifiers": [
+    {
+      "buff_weapon_modifier_id": "weapon_damage_modifier",
+      "buff_weapon_modifier": {
+        "modifier_type": "damage",
+        "value_behavior": "scalar",
+        "value_id": "irradiate_weapon_damage_debuff"
+      }
+    },
+    {
+      "buff_weapon_modifier_id": "aoe_weapon_damage_modifier",
+      "buff_weapon_modifier": {
+        "modifier_type": "damage",
+        "value_behavior": "scalar",
+        "value_id": "irradiate_aoe_weapon_damage_debuff"
+      }
+    }
+  ]
+}

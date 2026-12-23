@@ -1,0 +1,126 @@
+{
+  "version": 0,
+  "level_count": 2,
+  "target_filters": [
+    {
+      "target_filter_id": "provoke_hysteria_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "planet"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "composite_and",
+            "constraints": [
+              {
+                "constraint_type": "composite_not",
+                "constraint": {
+                  "constraint_type": "has_buff",
+                  "buff": "wraith_cruiser_battlecruiser_provoke_hysteria_on_planet",
+                  "include_pending_buffs": true
+                }
+              },
+              {
+                "constraint_type": "composite_not",
+                "constraint": {
+                  "constraint_type": "has_mutation",
+                  "mutation": "invulnerable"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "provoke_hysteria_antimatter_cost_value",
+      "action_value": {
+        "values": [
+          100,
+          75
+        ]
+      }
+    },
+    {
+      "action_value_id": "provoke_hysteria_bombing_damage_value",
+      "action_value": {
+        "transform_type": "per_planet_max_health_points",
+        "transform_unit": {
+          "unit_type": "operand_destination"
+        },
+        "values": [
+          0.0025,
+          0.00375
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.000013,
+            0.000019
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "provoke_hysteria_bombing_population_damage_value",
+      "action_value": {
+        "transform_type": "per_planet_max_population_points",
+        "transform_unit": {
+          "unit_type": "operand_destination"
+        },
+        "values": [
+          0.00025,
+          0.000375
+        ]
+      }
+    },
+    {
+      "action_value_id": "provoke_hysteria_charge_delay_value",
+      "action_value": {
+        "values": [
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "action_value_id": "provoke_hysteria_cooldown_time_value",
+      "action_value": {
+        "values": [
+          240,
+          240
+        ]
+      }
+    },
+    {
+      "action_value_id": "provoke_hysteria_execution_count_value",
+      "action_value": {
+        "values": [
+          40,
+          40
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.2,
+            0.2
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "provoke_hysteria_range_value",
+      "action_value": {
+        "values": [
+          5000,
+          5000
+        ]
+      }
+    }
+  ]
+}

@@ -4,14 +4,14 @@
         "radius": 285.23,
         "box": {
             "center": [
-                66.98,
-                39.6,
-                142.17
+                0,
+                21.14,
+                17.99
             ],
             "extents": [
-                66.98,
-                17.68,
-                124.18
+                133.96,
+                58.05,
+                266.35
             ]
         },
         "collision_rank": 2
@@ -68,7 +68,7 @@
         "attack_target_type_groups_to_ignore": [
             "torpedo_strikecraft_corvette"
         ],
-        "attack_target_type_groups_matching_weapon": "tauri_asgard_plasma_beam",
+        "attack_target_type_groups_matching_weapon": "tauri_capital_plasma_beam",
         "auto_follow_target_priority": 5,
         "pursuit": {
             "min_distance_to_target": 5000
@@ -98,12 +98,12 @@
     "weapons": {
         "weapons": [
             {
-                "weapon": "tauri_asgard_plasma_beam",
+                "weapon": "tauri_capital_plasma_beam",
                 "mesh_point": "weapon.0.front",
                 "weapon_position": [
-                    -25.11,
-                    22.67,
-                    23.29
+                    0,
+                    -8.42,
+                    221.5
                 ],
                 "non_turret_muzzle_positions": [
                     [
@@ -112,63 +112,9 @@
                         221.74
                     ],
                     [
-                        107.07,
-                        33.04,
-                        -31.47
-                    ],
-                    [
-                        -110.1,
-                        33.04,
-                        -70.61
-                    ],
-                    [
-                        -58.48,
-                        33.04,
-                        -26.52
-                    ]
-                ],
-                "forward": [
-                    0,
-                    0,
-                    1
-                ],
-                "up": [
-                    0,
-                    1,
-                    0
-                ],
-                "yaw_arc": {
-                    "min_angle": -80,
-                    "max_angle": 80
-                },
-                "pitch_arc": {
-                    "min_angle": -55,
-                    "max_angle": 65
-                }
-            },
-            {
-                "weapon": "tauri_asgard_plasma_beam",
-                "mesh_point": "weapon.0.front",
-                "weapon_position": [
-                    -4.51,
-                    19.22,
-                    54.44
-                ],
-                "non_turret_muzzle_positions": [
-                    [
                         38.93,
                         -8.42,
                         221.32
-                    ],
-                    [
-                        -110.1,
-                        33.04,
-                        -31.47
-                    ],
-                    [
-                        57.63,
-                        33.04,
-                        -26.52
                     ]
                 ],
                 "forward": [
@@ -969,9 +915,9 @@
     "abilities": [
         {
             "abilities": [
-                "tauri_ability_bc304_ecm_jam",
-                "tauri_ability_prometheus_shields",
+                "sgr90_purge",
                 "tauri_ability_sgc_repair_bay",
+                "tauri_ability_bc304_ecm_jam",
                 "tauri_ability_scorpion_aegis_dome"
             ]
         }

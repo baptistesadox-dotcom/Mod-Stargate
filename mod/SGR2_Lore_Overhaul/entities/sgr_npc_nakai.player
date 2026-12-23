@@ -214,8 +214,8 @@
         "description": "npc_player.sgr_npc_nakai.description",
         "portrait": "sgr_npc_nakai_0",
         "icon": "sgr_npc_nakai",
-        "color_group": "sgr_npc_asurans",
-        "reputation_panel": "sgr_npc_panel_asuran"
+        "color_group": "sgr_npc_nakai",
+        "reputation_panel": "sgr_npc_panel_nakai"
       }
     ],
     "sounds": {
@@ -247,12 +247,12 @@
           120
         ],
         "standard_cooldown": [
-          300,
-          600
+          480,
+          720
         ],
         "initial_delay_from_game_start": [
-          300,
-          600
+          900,
+          1200
         ],
         "max_jump_distance": 1,
         "dormant_target_search_interval": 10,
@@ -269,37 +269,18 @@
                   "unit": "npc_nakai_mothership",
                   "count": [
                     1,
-                    2
-                  ]
-                },
-                {
-                  "unit": "npc_berserker_command",
-                  "count": [
-                    1,
-                    2
+                    1
                   ]
                 }
               ],
               "random_units": [
                 {
                   "unit": "npc_mercenary_assassin",
-                  "weight": 4
-                },
-                {
-                  "unit": "npc_berserker_command",
-                  "weight": 5
-                },
-                {
-                  "unit": "npc_nakai_mothership",
-                  "weight": 4
-                },
-                {
-                  "unit": "npc_grace_mothership",
                   "weight": 1
                 }
               ]
             },
-            "supply_cap": 250,
+            "supply_cap": 100,
             "threat_level": "low"
           },
           {
@@ -313,37 +294,25 @@
                   "unit": "npc_nakai_mothership",
                   "count": [
                     1,
-                    2
+                    1
                   ]
                 },
                 {
                   "unit": "npc_berserker_command",
                   "count": [
                     1,
-                    2
+                    1
                   ]
                 }
               ],
               "random_units": [
                 {
                   "unit": "npc_mercenary_assassin",
-                  "weight": 4
-                },
-                {
-                  "unit": "npc_berserker_command",
-                  "weight": 5
-                },
-                {
-                  "unit": "npc_nakai_mothership",
-                  "weight": 4
-                },
-                {
-                  "unit": "npc_grace_mothership",
                   "weight": 1
                 }
               ]
             },
-            "supply_cap": 400,
+            "supply_cap": 180,
             "threat_level": "moderate"
           },
           {
@@ -357,14 +326,14 @@
                   "unit": "npc_nakai_mothership",
                   "count": [
                     1,
-                    2
+                    1
                   ]
                 },
                 {
                   "unit": "npc_berserker_command",
                   "count": [
                     1,
-                    2
+                    1
                   ]
                 }
               ],
@@ -387,7 +356,7 @@
                 }
               ]
             },
-            "supply_cap": 600,
+            "supply_cap": 330,
             "threat_level": "medium"
           },
           {
@@ -431,7 +400,7 @@
                 }
               ]
             },
-            "supply_cap": 1000,
+            "supply_cap": 620,
             "threat_level": "high"
           },
           {
@@ -444,7 +413,7 @@
                 {
                   "unit": "npc_nakai_mothership",
                   "count": [
-                    1,
+                    2,
                     2
                   ]
                 },
@@ -475,7 +444,7 @@
                 }
               ]
             },
-            "supply_cap": 1500,
+            "supply_cap": 1000,
             "threat_level": "extreme"
           }
         ]

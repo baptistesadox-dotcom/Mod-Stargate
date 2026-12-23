@@ -146,7 +146,14 @@
               "particle_effect": "asgard_pulse_pd_muzzle",
               "sounds": [
                 "weapon_muzzle_phase_light_wavecannon",
-                "weapon_muzzle_phase_light_wavecannon_01"
+                "weapon_muzzle_phase_light_wavecannon_01",
+                "sgr_eaw_sfx_weapon_railgun",
+                "sgr_eaw_sfx_weapon_railgun_min",
+                "sgr_eaw_sfx_weapon_railgun_v2_1",
+                "sgr_eaw_sfx_weapon_railgun_v2_2",
+                "sgr_eaw_sfx_weapon_railgun_v3_1",
+                "sgr_eaw_sfx_weapon_railgun_v3_2",
+                "sgr_eaw_sfx_weapon_railgun_v3_3"
               ]
             }
           },
@@ -184,16 +191,16 @@
           {
             "alias_name": "tauri_plasma_beam_muzzle",
             "alias_binding": {
-              "particle_effect": "tauri_plasma_beam_muzzle"
+              "particle_effect": "tauri_plasma_beam_muzzle",
+              "sounds": [
+                "sgr_eaw_sfx_weapon_asgard_plasma_beam"
+              ]
             }
           },
           {
             "alias_name": "tauri_plasma_beam",
             "alias_binding": {
-              "beam": "tauri_plasma_beam",
-              "sounds": [
-                "sgr_asgard_beam_travel_attenue"
-              ]
+              "beam": "tauri_plasma_beam"
             }
           },
           {
@@ -221,12 +228,8 @@
             "alias_binding": {
               "particle_effect": "tauri_railgun_muzzle",
               "sounds": [
-                "sgr_tauri_railgun_heavy_fire",
-                "sgr_tauri_railgun_heavy_fire_alt1",
-                "sgr_tauri_railgun_heavy_fire_alt2",
-                "sgr_tauri_railgun_heavy_fire_alt3",
-                "sgr_tauri_railgun_heavy_fire_alt4",
-                "sgr_tauri_railgun_heavy_fire_alt5"
+                "sgr_eaw_sfx_weapon_railgun_v2_1",
+                "sgr_eaw_sfx_weapon_railgun_v2_2"
               ]
             }
           },
@@ -261,10 +264,9 @@
             "alias_binding": {
               "particle_effect": "tauri_railgun_muzzle",
               "sounds": [
-                "sgr_tauri_railgun_pd_fire",
-                "sgr_tauri_railgun_pd_fire_alt1",
-                "sgr_tauri_railgun_pd_fire_alt2",
-                "sgr_tauri_railgun_pd_fire_alt3"
+                "sgr_eaw_sfx_weapon_railgun_v3_1",
+                "sgr_eaw_sfx_weapon_railgun_v3_2",
+                "sgr_eaw_sfx_weapon_railgun_v3_3"
               ]
             }
           },
@@ -299,8 +301,7 @@
             "alias_binding": {
               "particle_effect": "tauri_nuke_muzzle",
               "sounds": [
-                "weapon_muzzle_phase_medium_missile",
-                "weapon_muzzle_phase_medium_missile_01"
+                "sgr_eaw_sfx_weapon_tauri_missile_medium"
               ]
             }
           },
@@ -309,7 +310,7 @@
             "alias_binding": {
               "particle_effect": "tauri_nuke_impact",
               "sounds": [
-                "weapon_impact_tech_planetbomb"
+                "sgr_eaw_sfx_effects_missile_death_3"
               ]
             }
           },
@@ -318,8 +319,7 @@
             "alias_binding": {
               "particle_effect": "tauri_nuke_impact",
               "sounds": [
-                "weapon_impact_generic_heavy_hitshields",
-                "weapon_impact_generic_heavy_hitshields_01"
+                "sgr_eaw_sfx_effects_missile_death_3"
               ]
             }
           },
@@ -328,9 +328,8 @@
             "alias_binding": {
               "particle_effect": "tech_capital_gauss_cannon_muzzleflash",
               "sounds": [
-                "weapon_muzzle_tech_gausscannon",
-                "weapon_muzzle_tech_gausscannon_01",
-                "weapon_muzzle_tech_gausscannon_02"
+                "sgr_eaw_sfx_weapon_railgun_v2_1",
+                "sgr_eaw_sfx_weapon_railgun_v2_2"
               ]
             }
           },
@@ -365,8 +364,9 @@
             "alias_binding": {
               "particle_effect": "trader_point_defense_autocannon_weapon_muzzle",
               "sounds": [
-                "weapon_muzzle_tech_pointdefense_autocannon",
-                "weapon_muzzle_tech_pointdefense_autocannon_01"
+                "sgr_eaw_sfx_weapon_railgun_v3_1",
+                "sgr_eaw_sfx_weapon_railgun_v3_2",
+                "sgr_eaw_sfx_weapon_railgun_v3_3"
               ]
             }
           },
@@ -401,8 +401,7 @@
             "alias_binding": {
               "particle_effect": "bomber_torpedo_muzzle",
               "sounds": [
-                "weapon_techsupportmissilelight_muzzle",
-                "weapon_techsupportmissilelight_muzzle_alt1"
+                "sgr_eaw_sfx_weapon_tauri_missile_small"
               ]
             }
           },
@@ -649,17 +648,77 @@
                 "weapon_muzzle_tech_novalith"
               ]
             }
+          },
+          {
+            "alias_name": "tauri_nuke_heavy_muzzle",
+            "alias_binding": {
+              "particle_effect": "tauri_nuke_muzzle",
+              "sounds": [
+                "sgr_eaw_sfx_weapon_tauri_missile_heavy"
+              ]
+            }
+          },
+          {
+            "alias_name": "tauri_missile_light_muzzle",
+            "alias_binding": {
+              "particle_effect": "tauri_nuke_muzzle",
+              "sounds": [
+                "sgr_eaw_sfx_weapon_tauri_missile_small"
+              ]
+            }
+          },
+          {
+            "alias_name": "tauri_planet_bombing_muzzle",
+            "alias_binding": {
+              "particle_effect": "tec_battle_capital_bombing_muzzle",
+              "sounds": [
+                "sgr_eaw_sfx_weapon_tauri_b302_bomb_drop",
+                "sgr_eaw_sfx_weapon_tauri_missile_heavy"
+              ]
+            }
+          },
+          {
+            "alias_name": "tauri_planet_bombing_hit_hull",
+            "alias_binding": {
+              "particle_effect": "nuke",
+              "sounds": [
+                "sgr_eaw_sfx_explosions_explosion_vbig"
+              ]
+            }
+          },
+          {
+            "alias_name": "tauri_planet_bombing_hit_shield",
+            "alias_binding": {
+              "particle_effect": "nuke",
+              "sounds": [
+                "sgr_eaw_sfx_explosions_explosion_vbig"
+              ]
+            }
           }
         ]
       },
       "sounds": {
         "dialogue": {
+          "spawned": {
+            "neutral": [
+              "sgr_eaw_vox_marine_marine_select_10",
+              "sgr_eaw_vox_marine_marine_select_1",
+              "sgr_eaw_vox_paul_davis_pdavis_spawn",
+              "sgr_eaw_vox_kawalsky_kawalsky_select_1"
+            ]
+          },
           "selected": {
             "neutral": [
-              "planetmodule_techorbitalfrigatefactory_onselection"
+              "sgr_eaw_vox_marine_marine_select_10",
+              "sgr_eaw_vox_marine_marine_select_1",
+              "sgr_eaw_vox_marine_marine_select_2",
+              "sgr_eaw_vox_paul_davis_pdavis_select_1",
+              "sgr_eaw_vox_paul_davis_pdavis_select_2"
             ],
             "scared": [
-              "planetmodule_techorbitalfrigatefactory_onselection"
+              "sgr_eaw_vox_marine_marine_select_10",
+              "sgr_eaw_vox_marine_marine_select_1",
+              "sgr_eaw_vox_marine_marine_select_2"
             ]
           }
         }

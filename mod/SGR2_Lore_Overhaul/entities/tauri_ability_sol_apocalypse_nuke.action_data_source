@@ -1,0 +1,106 @@
+{
+  "version": 0,
+  "target_filters": [
+    {
+      "target_filter_id": "apoc_enemy_filter",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan",
+          "starbase"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "apoc_am",
+      "action_value": {
+        "values": [
+          180,
+          210
+        ]
+      }
+    },
+    {
+      "action_value_id": "apoc_cd",
+      "action_value": {
+        "values": [
+          78,
+          64
+        ]
+      }
+    },
+    {
+      "action_value_id": "apoc_range",
+      "action_value": {
+        "values": [
+          10800,
+          11800
+        ]
+      }
+    },
+    {
+      "action_value_id": "apoc_radius",
+      "action_value": {
+        "values": [
+          6500,
+          7800
+        ]
+      }
+    },
+    {
+      "action_value_id": "apoc_dmg",
+      "action_value": {
+        "values": [
+          2400,
+          3800
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            12,
+            19
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "apoc_pen",
+      "action_value": {
+        "values": [
+          1600,
+          1850
+        ]
+      }
+    },
+    {
+      "action_value_id": "apoc_speed",
+      "action_value": {
+        "values": [
+          3800,
+          4200
+        ]
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "apoc_blast_vfx",
+      "alias_binding": {
+        "particle_effect": "vfx_tauri_sol_apocalypse_blast",
+        "sounds": [
+          "sgr_eaw_sfx_explosions_explosion_vbig"
+        ]
+      }
+    }
+  ],
+  "level_count": 2
+}

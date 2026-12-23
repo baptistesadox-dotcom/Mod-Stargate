@@ -1,123 +1,334 @@
 {
-    "version": 0,
-    "skin_stages": [
-        {
-            "is_main_view_icon_visible_camera_distance": 28000,
-            "min_camera_distance": 28.987115,
-            "gui": {
-                "hud_icon": "goauld_interceptor_deathglider_hud_icon",
-                "hud_monochrome_icon": "goauld_interceptor_deathglider_main_view_icon",
-                "hud_picture": "goauld_interceptor_deathglider_hud_picture",
-                "tooltip_picture": "goauld_interceptor_deathglider_tooltip_picture",
-                "name": "goauld_interceptor_deathglider_name",
-                "description": "goauld_interceptor_deathglider_description"
-            },
-            "unit_mesh": {
-                "mesh": "goauld_interceptor_deathglider",
-                "shader": "ship",
-                "is_shadow_blocker": true
-            },
-            "main_view_icon": {
-                "group": "ship",
-                "icon": "goauld_interceptor_deathglider_main_view_icon",
-                "selected_icon": "goauld_interceptor_deathglider_main_view_icon_selected",
-                "sub_selected_icon": "goauld_interceptor_deathglider_main_view_icon_sub_selected"
-            },
-            "effects": {
-                "exhaust_effects": {
-                    "particle_effects": [
-                        {
-                            "particle_effect": "exhaust_tech_tiny_01"
-                        }
-                    ],
-                    "trail_effects": [
-                        {
-                            "trail_effect": "fightertechcombat"
-                        }
-                    ]
-                },
-                "effect_alias_bindings": [
-                    {
-                        "alias_name": "goauld_plasma_pd_muzzle",
-                        "alias_binding": {
-                            "particle_effect": "goauld_plasma_pd_muzzle",
-                            "sounds": [
-                                "sgr893_weapon_goauld_plasma_staff_muzzle",
-                                "sgr893_weapon_goauld_plasma_staff_muzzle_alt1",
-                                "sgr893_weapon_goauld_plasma_staff_muzzle_alt2"
-                            ]
-                        }
-                    },
-                    {
-                        "alias_name": "goauld_plasma_pd_travel",
-                        "alias_binding": {
-                            "particle_effect": "goauld_plasma_pd"
-                        }
-                    },
-                    {
-                        "alias_name": "goauld_plasma_pd_hit_hull",
-                        "alias_binding": {
-                            "particle_effect": "goauld_plasma_pd_impact",
-                            "sounds": [
-                                "weapon_impact_energy_medium_hithull",
-                                "weapon_impact_energy_medium_hithull_01",
-                                "weapon_impact_energy_medium_hithull_02"
-                            ]
-                        }
-                    },
-                    {
-                        "alias_name": "goauld_plasma_pd_hit_shield",
-                        "alias_binding": {
-                            "particle_effect": "goauld_plasma_pd_impact",
-                            "sounds": [
-                                "weapon_impact_generic_medium_hitshields",
-                                "weapon_impact_generic_medium_hitshields_01",
-                                "weapon_impact_generic_medium_hitshields_02",
-                                "weapon_impact_generic_medium_hitshields_03"
-                            ]
-                        }
-                    }
-                ]
-            },
-            "sounds": {
-                "move_sounds": {
-                    "engine": "engine_techstrikecraft"
-                },
-                "dialogue": {
-                    "selected": {
-                        "neutral": [
-                            "goauld_jaffa5_select1",
-                            "goauld_jaffa6_select1"
-                        ],
-                        "scared": [
-                            "goauld_jaffa5_select1",
-                            "goauld_jaffa6_select1"
-                        ]
-                    },
-                    "order_issued": {
-                        "neutral": [
-                            "goauld_jaffa6_order1",
-                            "goauld_jaffa2_order1"
-                        ],
-                        "scared": [
-                            "goauld_jaffa6_order1",
-                            "goauld_jaffa2_order1"
-                        ]
-                    },
-                    "attack_order_issued": {
-                        "neutral": [
-                            "goauld_jaffa1_attack1"
-                        ],
-                        "scared": [
-                            "goauld_jaffa1_attack1"
-                        ],
-                        "smug": [
-                            "goauld_jaffa1_attack1"
-                        ]
-                    }
-                }
-            },
-            "death_sequence_group": "strikecraft0"
+  "version": 0,
+  "skin_stages": [
+    {
+      "is_main_view_icon_visible_camera_distance": 28000,
+      "min_camera_distance": 28.987115,
+      "gui": {
+        "hud_icon": "goauld_interceptor_deathglider_hud_icon",
+        "hud_monochrome_icon": "goauld_interceptor_deathglider_main_view_icon",
+        "hud_picture": "goauld_interceptor_deathglider_hud_picture",
+        "tooltip_picture": "goauld_interceptor_deathglider_tooltip_picture",
+        "name": "goauld_interceptor_deathglider_name",
+        "description": "goauld_interceptor_deathglider_description"
+      },
+      "unit_mesh": {
+        "mesh": "goauld_interceptor_deathglider",
+        "shader": "ship",
+        "is_shadow_blocker": true
+      },
+      "main_view_icon": {
+        "group": "ship",
+        "icon": "goauld_interceptor_deathglider_main_view_icon",
+        "selected_icon": "goauld_interceptor_deathglider_main_view_icon_selected",
+        "sub_selected_icon": "goauld_interceptor_deathglider_main_view_icon_sub_selected"
+      },
+      "effects": {
+        "exhaust_effects": {
+          "particle_effects": [
+            {
+              "particle_effect": "exhaust_tech_tiny_01"
+            }
+          ],
+          "trail_effects": [
+            {
+              "trail_effect": "fightertechcombat"
+            }
+          ]
+        },
+        "effect_alias_bindings": [
+          {
+            "alias_name": "goauld_plasma_pd_muzzle",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_pd_muzzle",
+              "sounds": [
+                "sgr893_weapon_goauld_plasma_staff_muzzle",
+                "sgr893_weapon_goauld_plasma_staff_muzzle_alt1",
+                "sgr893_weapon_goauld_plasma_staff_muzzle_alt2"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_pd_travel",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_pd"
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_pd_hit_hull",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_pd_impact",
+              "sounds": [
+                "weapon_impact_energy_medium_hithull",
+                "weapon_impact_energy_medium_hithull_01",
+                "weapon_impact_energy_medium_hithull_02"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_plasma_pd_hit_shield",
+            "alias_binding": {
+              "particle_effect": "goauld_plasma_pd_impact",
+              "sounds": [
+                "weapon_impact_generic_medium_hitshields",
+                "weapon_impact_generic_medium_hitshields_01",
+                "weapon_impact_generic_medium_hitshields_02",
+                "weapon_impact_generic_medium_hitshields_03"
+              ]
+            }
+          }
+        ]
+      },
+      "sounds": {
+        "move_sounds": {
+          "engine": "sgr_eaw_sfx_engine_goauld_deathglider_engine"
+        },
+        "dialogue": {
+          "spawned": {
+            "neutral": [
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_select_1",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_select_2",
+              "sgr_eaw_vox_horus_horus_select_1",
+              "sgr_eaw_vox_horus_horus_select_2",
+              "sgr_eaw_vox_horus_horus_select_3",
+              "sgr_eaw_vox_jaffa_jaffa_select_1",
+              "sgr_eaw_vox_jaffa_jaffa_select_2",
+              "sgr_eaw_vox_jaffa_jaffa_select_3"
+            ]
+          },
+          "selected": {
+            "neutral": [
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_select_1",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_select_2",
+              "sgr_eaw_vox_horus_horus_select_1",
+              "sgr_eaw_vox_horus_horus_select_2",
+              "sgr_eaw_vox_horus_horus_select_3",
+              "sgr_eaw_vox_jaffa_jaffa_select_1",
+              "sgr_eaw_vox_jaffa_jaffa_select_2",
+              "sgr_eaw_vox_jaffa_jaffa_select_3"
+            ],
+            "scared": [
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_select_1",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_select_2",
+              "sgr_eaw_vox_horus_horus_select_1",
+              "sgr_eaw_vox_horus_horus_select_2",
+              "sgr_eaw_vox_horus_horus_select_3",
+              "sgr_eaw_vox_jaffa_jaffa_select_1",
+              "sgr_eaw_vox_jaffa_jaffa_select_2",
+              "sgr_eaw_vox_jaffa_jaffa_select_3"
+            ]
+          },
+          "order_issued": {
+            "neutral": [
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_move_1",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_move_2",
+              "sgr_eaw_vox_horus_horus_move_1",
+              "sgr_eaw_vox_horus_horus_move_2",
+              "sgr_eaw_vox_horus_horus_move_3",
+              "sgr_eaw_vox_jaffa_jaffa_move_1",
+              "sgr_eaw_vox_jaffa_jaffa_move_2",
+              "sgr_eaw_vox_jaffa_jaffa_move_3"
+            ],
+            "scared": [
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_move_1",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_move_2",
+              "sgr_eaw_vox_horus_horus_move_1",
+              "sgr_eaw_vox_horus_horus_move_2",
+              "sgr_eaw_vox_horus_horus_move_3",
+              "sgr_eaw_vox_jaffa_jaffa_move_1",
+              "sgr_eaw_vox_jaffa_jaffa_move_2",
+              "sgr_eaw_vox_jaffa_jaffa_move_3"
+            ],
+            "smug": [
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_move_1",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_move_2",
+              "sgr_eaw_vox_horus_horus_move_1",
+              "sgr_eaw_vox_horus_horus_move_2",
+              "sgr_eaw_vox_horus_horus_move_3",
+              "sgr_eaw_vox_jaffa_jaffa_move_1",
+              "sgr_eaw_vox_jaffa_jaffa_move_2",
+              "sgr_eaw_vox_jaffa_jaffa_move_3"
+            ]
+          },
+          "attack_order_issued": {
+            "neutral": [
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_2",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_3",
+              "sgr_eaw_vox_horus_horus_attack_1",
+              "sgr_eaw_vox_horus_horus_attack_2",
+              "sgr_eaw_vox_horus_horus_attack_3",
+              "sgr_eaw_vox_jaffa_jaffa_attack_1",
+              "sgr_eaw_vox_jaffa_jaffa_attack_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_2",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_3",
+              "sgr_eaw_vox_horus_horus_attack_1",
+              "sgr_eaw_vox_horus_horus_attack_2",
+              "sgr_eaw_vox_horus_horus_attack_3",
+              "sgr_eaw_vox_jaffa_jaffa_attack_1",
+              "sgr_eaw_vox_jaffa_jaffa_attack_2"
+            ],
+            "smug": [
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_2",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_3",
+              "sgr_eaw_vox_horus_horus_attack_1",
+              "sgr_eaw_vox_horus_horus_attack_2",
+              "sgr_eaw_vox_horus_horus_attack_3",
+              "sgr_eaw_vox_jaffa_jaffa_attack_1",
+              "sgr_eaw_vox_jaffa_jaffa_attack_2"
+            ]
+          },
+          "hyperspace_charge_started": {
+            "neutral": [
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_move_1",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_move_2",
+              "sgr_eaw_vox_horus_horus_move_1",
+              "sgr_eaw_vox_horus_horus_move_2",
+              "sgr_eaw_vox_horus_horus_move_3",
+              "sgr_eaw_vox_jaffa_jaffa_move_1",
+              "sgr_eaw_vox_jaffa_jaffa_move_2",
+              "sgr_eaw_vox_jaffa_jaffa_move_3"
+            ]
+          },
+          "retreat": {
+            "neutral": [
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_move_1",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_move_2",
+              "sgr_eaw_vox_horus_horus_move_1",
+              "sgr_eaw_vox_horus_horus_move_2",
+              "sgr_eaw_vox_horus_horus_move_3",
+              "sgr_eaw_vox_jaffa_jaffa_move_1",
+              "sgr_eaw_vox_jaffa_jaffa_move_2",
+              "sgr_eaw_vox_jaffa_jaffa_move_3"
+            ],
+            "scared": [
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_move_1",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_move_2",
+              "sgr_eaw_vox_horus_horus_move_1",
+              "sgr_eaw_vox_horus_horus_move_2",
+              "sgr_eaw_vox_horus_horus_move_3",
+              "sgr_eaw_vox_jaffa_jaffa_move_1",
+              "sgr_eaw_vox_jaffa_jaffa_move_2",
+              "sgr_eaw_vox_jaffa_jaffa_move_3"
+            ]
+          },
+          "shields_down": {
+            "neutral": [
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_2",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_3",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_move_1",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_move_2",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_select_1",
+              "sgr_eaw_vox_horus_horus_attack_1",
+              "sgr_eaw_vox_horus_horus_attack_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_2",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_3",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_move_1",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_move_2",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_select_1",
+              "sgr_eaw_vox_horus_horus_attack_1",
+              "sgr_eaw_vox_horus_horus_attack_2"
+            ]
+          },
+          "armor_down": {
+            "neutral": [
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_2",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_3",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_move_1",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_move_2",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_select_1",
+              "sgr_eaw_vox_horus_horus_attack_1",
+              "sgr_eaw_vox_horus_horus_attack_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_2",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_3",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_move_1",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_move_2",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_select_1",
+              "sgr_eaw_vox_horus_horus_attack_1",
+              "sgr_eaw_vox_horus_horus_attack_2"
+            ]
+          },
+          "became_crippled": {
+            "neutral": [
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_2",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_3",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_move_1",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_move_2",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_select_1",
+              "sgr_eaw_vox_horus_horus_attack_1",
+              "sgr_eaw_vox_horus_horus_attack_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_2",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_3",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_move_1",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_move_2",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_select_1",
+              "sgr_eaw_vox_horus_horus_attack_1",
+              "sgr_eaw_vox_horus_horus_attack_2"
+            ]
+          },
+          "destroyed": {
+            "neutral": [
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_2",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_3",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_move_1",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_move_2",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_select_1",
+              "sgr_eaw_vox_horus_horus_attack_1",
+              "sgr_eaw_vox_horus_horus_attack_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_2",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_3",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_move_1",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_move_2",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_select_1",
+              "sgr_eaw_vox_horus_horus_attack_1",
+              "sgr_eaw_vox_horus_horus_attack_2"
+            ]
+          },
+          "cannot_hyperspace": {
+            "neutral": [
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_2",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_3",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_move_1",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_move_2",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_select_1",
+              "sgr_eaw_vox_horus_horus_attack_1",
+              "sgr_eaw_vox_horus_horus_attack_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_2",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_attack_3",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_move_1",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_move_2",
+              "sgr_eaw_vox_goauld_fighter_bomber_fb_select_1",
+              "sgr_eaw_vox_horus_horus_attack_1",
+              "sgr_eaw_vox_horus_horus_attack_2"
+            ]
+          }
         }
-    ]
+      },
+      "death_sequence_group": "strikecraft0"
+    }
+  ]
 }

@@ -40,8 +40,8 @@
           "travel_effect_destabilized": "hyperspace_tech_frigate_travel_unstable",
           "exit_effect": "hyperspace_tech_frigate_exit",
           "charge_sound": "hyperspace_chargeup",
-          "enter_sound": "hyperspace_entry",
-          "exit_sound": "hyperspace_exit"
+          "enter_sound": "sgr_eaw_sfx_engine_hyperspace_enter",
+          "exit_sound": "sgr_eaw_sfx_engine_hyperspace_off"
         },
         "damage_effects": {
           "max_damage_effect_count": 8,
@@ -213,57 +213,236 @@
       },
       "sounds": {
         "move_sounds": {
-          "engine": "engine_phasesupportship",
+          "engine": "sgr_eaw_sfx_engine_wraith_cruiser_engine_loud",
           "hyperspace_travel": "hyperspace_travel"
         },
         "dialogue": {
           "spawned": {
             "neutral": [
-              "sgr893_wraith_steve_spawn1"
+              "sgr893_wraith_steve_spawn1",
+              "sgr_eaw_vox_wraith_kreuzer_wkreuzer_spawn",
+              "sgr_eaw_vox_general_wraith_general_spawn",
+              "sgr_eaw_vox_wraith_officer_wofficer_select_1",
+              "sgr_eaw_vox_wraith_officer_wofficer_select_2",
+              "sgr_eaw_vox_wraith_officer_wofficer_select_3"
             ]
           },
           "selected": {
             "neutral": [
               "sgr893_wraith_steve_select1",
-              "sgr893_wraith_steve_select2"
+              "sgr893_wraith_steve_select2",
+              "sgr_eaw_vox_wraith_kreuzer_wkreuzer_select_1",
+              "sgr_eaw_vox_wraith_kreuzer_wkreuzer_select_2",
+              "sgr_eaw_vox_general_wraith_general_select_1",
+              "sgr_eaw_vox_general_wraith_general_select_2",
+              "sgr_eaw_vox_wraith_officer_wofficer_select_1",
+              "sgr_eaw_vox_wraith_officer_wofficer_select_2"
             ],
             "scared": [
               "sgr893_wraith_steve_select1",
-              "sgr893_wraith_steve_select2"
+              "sgr893_wraith_steve_select2",
+              "sgr_eaw_vox_wraith_kreuzer_wkreuzer_select_1",
+              "sgr_eaw_vox_wraith_kreuzer_wkreuzer_select_2",
+              "sgr_eaw_vox_general_wraith_general_select_1",
+              "sgr_eaw_vox_general_wraith_general_select_2",
+              "sgr_eaw_vox_wraith_officer_wofficer_select_1",
+              "sgr_eaw_vox_wraith_officer_wofficer_select_2"
             ]
           },
           "order_issued": {
             "neutral": [
               "sgr893_wraith_steve_order1",
               "sgr893_wraith_steve_order2",
-              "sgr893_wraith_steve_order3"
+              "sgr893_wraith_steve_order3",
+              "sgr_eaw_vox_wraith_kreuzer_wkreuzer_move",
+              "sgr_eaw_vox_general_wraith_general_move",
+              "sgr_eaw_vox_wraith_officer_wofficer_move_1",
+              "sgr_eaw_vox_wraith_officer_wofficer_move_2",
+              "sgr_eaw_vox_wraith_officer_wofficer_move_3"
             ],
             "scared": [
               "sgr893_wraith_steve_order3",
               "sgr893_wraith_steve_order1",
-              "sgr893_wraith_steve_order2"
+              "sgr893_wraith_steve_order2",
+              "sgr_eaw_vox_wraith_kreuzer_wkreuzer_move",
+              "sgr_eaw_vox_general_wraith_general_move",
+              "sgr_eaw_vox_wraith_officer_wofficer_move_1",
+              "sgr_eaw_vox_wraith_officer_wofficer_move_2",
+              "sgr_eaw_vox_wraith_officer_wofficer_move_3"
+            ],
+            "smug": [
+              "sgr_eaw_vox_wraith_kreuzer_wkreuzer_move",
+              "sgr_eaw_vox_general_wraith_general_move",
+              "sgr_eaw_vox_wraith_officer_wofficer_move_1",
+              "sgr_eaw_vox_wraith_officer_wofficer_move_2",
+              "sgr_eaw_vox_wraith_officer_wofficer_move_3"
             ]
           },
           "attack_order_issued": {
             "neutral": [
               "sgr893_wraith_steve_attack1",
               "sgr893_wraith_steve_attack2",
-              "sgr893_wraith_steve_attack3"
+              "sgr893_wraith_steve_attack3",
+              "sgr_eaw_vox_wraith_kreuzer_wkreuzer_attack_1",
+              "sgr_eaw_vox_wraith_kreuzer_wkreuzer_attack_2",
+              "sgr_eaw_vox_wraith_kreuzer_wkreuzer_attack_3",
+              "sgr_eaw_vox_general_wraith_general_attack_1",
+              "sgr_eaw_vox_general_wraith_general_attack_2"
             ],
             "scared": [
               "sgr893_wraith_steve_attack3",
               "sgr893_wraith_steve_attack1",
-              "sgr893_wraith_steve_attack2"
+              "sgr893_wraith_steve_attack2",
+              "sgr_eaw_vox_wraith_kreuzer_wkreuzer_attack_1",
+              "sgr_eaw_vox_wraith_kreuzer_wkreuzer_attack_2",
+              "sgr_eaw_vox_wraith_kreuzer_wkreuzer_attack_3",
+              "sgr_eaw_vox_general_wraith_general_attack_1",
+              "sgr_eaw_vox_general_wraith_general_attack_2"
             ],
             "smug": [
               "sgr893_wraith_steve_attack1",
               "sgr893_wraith_steve_attack2",
-              "sgr893_wraith_steve_attack3"
+              "sgr893_wraith_steve_attack3",
+              "sgr_eaw_vox_wraith_kreuzer_wkreuzer_attack_1",
+              "sgr_eaw_vox_wraith_kreuzer_wkreuzer_attack_2",
+              "sgr_eaw_vox_wraith_kreuzer_wkreuzer_attack_3",
+              "sgr_eaw_vox_general_wraith_general_attack_1",
+              "sgr_eaw_vox_general_wraith_general_attack_2"
             ]
           },
           "hyperspace_charge_started": {
             "neutral": [
-              "wraith_firstofficertodd_enteringhyperspace"
+              "sgr_eaw_vox_wraith_kreuzer_wkreuzer_move",
+              "sgr_eaw_vox_general_wraith_general_move",
+              "sgr_eaw_vox_wraith_officer_wofficer_move_1",
+              "sgr_eaw_vox_wraith_officer_wofficer_move_2",
+              "sgr_eaw_vox_wraith_officer_wofficer_move_3"
+            ]
+          },
+          "retreat": {
+            "neutral": [
+              "sgr_eaw_vox_wraith_kreuzer_wkreuzer_guard",
+              "sgr_eaw_vox_general_wraith_general_move",
+              "sgr_eaw_vox_wraith_officer_wofficer_move_1",
+              "sgr_eaw_vox_wraith_officer_wofficer_move_2",
+              "sgr_eaw_vox_wraith_officer_wofficer_move_3"
+            ],
+            "scared": [
+              "sgr_eaw_vox_wraith_kreuzer_wkreuzer_guard",
+              "sgr_eaw_vox_general_wraith_general_move",
+              "sgr_eaw_vox_wraith_officer_wofficer_move_1",
+              "sgr_eaw_vox_wraith_officer_wofficer_move_2",
+              "sgr_eaw_vox_wraith_officer_wofficer_move_3"
+            ]
+          },
+          "shields_down": {
+            "neutral": [
+              "sgr_eaw_vox_wraith_kreuzer_wkreuzer_defeat",
+              "sgr_eaw_vox_general_wraith_general_defeat",
+              "sgr_eaw_vox_wraith_officer_wofficer_attack_1",
+              "sgr_eaw_vox_wraith_officer_wofficer_attack_2",
+              "sgr_eaw_vox_wraith_officer_wofficer_attack_3",
+              "sgr_eaw_vox_wraith_officer_wofficer_device",
+              "sgr_eaw_vox_wraith_officer_wofficer_move_1",
+              "sgr_eaw_vox_wraith_officer_wofficer_move_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_wraith_kreuzer_wkreuzer_defeat",
+              "sgr_eaw_vox_general_wraith_general_defeat",
+              "sgr_eaw_vox_wraith_officer_wofficer_attack_1",
+              "sgr_eaw_vox_wraith_officer_wofficer_attack_2",
+              "sgr_eaw_vox_wraith_officer_wofficer_attack_3",
+              "sgr_eaw_vox_wraith_officer_wofficer_device",
+              "sgr_eaw_vox_wraith_officer_wofficer_move_1",
+              "sgr_eaw_vox_wraith_officer_wofficer_move_2"
+            ]
+          },
+          "armor_down": {
+            "neutral": [
+              "sgr_eaw_vox_wraith_kreuzer_wkreuzer_defeat",
+              "sgr_eaw_vox_general_wraith_general_defeat",
+              "sgr_eaw_vox_wraith_officer_wofficer_attack_1",
+              "sgr_eaw_vox_wraith_officer_wofficer_attack_2",
+              "sgr_eaw_vox_wraith_officer_wofficer_attack_3",
+              "sgr_eaw_vox_wraith_officer_wofficer_device",
+              "sgr_eaw_vox_wraith_officer_wofficer_move_1",
+              "sgr_eaw_vox_wraith_officer_wofficer_move_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_wraith_kreuzer_wkreuzer_defeat",
+              "sgr_eaw_vox_general_wraith_general_defeat",
+              "sgr_eaw_vox_wraith_officer_wofficer_attack_1",
+              "sgr_eaw_vox_wraith_officer_wofficer_attack_2",
+              "sgr_eaw_vox_wraith_officer_wofficer_attack_3",
+              "sgr_eaw_vox_wraith_officer_wofficer_device",
+              "sgr_eaw_vox_wraith_officer_wofficer_move_1",
+              "sgr_eaw_vox_wraith_officer_wofficer_move_2"
+            ]
+          },
+          "became_crippled": {
+            "neutral": [
+              "sgr_eaw_vox_wraith_kreuzer_wkreuzer_defeat",
+              "sgr_eaw_vox_general_wraith_general_defeat",
+              "sgr_eaw_vox_wraith_officer_wofficer_attack_1",
+              "sgr_eaw_vox_wraith_officer_wofficer_attack_2",
+              "sgr_eaw_vox_wraith_officer_wofficer_attack_3",
+              "sgr_eaw_vox_wraith_officer_wofficer_device",
+              "sgr_eaw_vox_wraith_officer_wofficer_move_1",
+              "sgr_eaw_vox_wraith_officer_wofficer_move_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_wraith_kreuzer_wkreuzer_defeat",
+              "sgr_eaw_vox_general_wraith_general_defeat",
+              "sgr_eaw_vox_wraith_officer_wofficer_attack_1",
+              "sgr_eaw_vox_wraith_officer_wofficer_attack_2",
+              "sgr_eaw_vox_wraith_officer_wofficer_attack_3",
+              "sgr_eaw_vox_wraith_officer_wofficer_device",
+              "sgr_eaw_vox_wraith_officer_wofficer_move_1",
+              "sgr_eaw_vox_wraith_officer_wofficer_move_2"
+            ]
+          },
+          "destroyed": {
+            "neutral": [
+              "sgr_eaw_vox_wraith_kreuzer_wkreuzer_defeat",
+              "sgr_eaw_vox_general_wraith_general_defeat",
+              "sgr_eaw_vox_wraith_officer_wofficer_attack_1",
+              "sgr_eaw_vox_wraith_officer_wofficer_attack_2",
+              "sgr_eaw_vox_wraith_officer_wofficer_attack_3",
+              "sgr_eaw_vox_wraith_officer_wofficer_device",
+              "sgr_eaw_vox_wraith_officer_wofficer_move_1",
+              "sgr_eaw_vox_wraith_officer_wofficer_move_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_wraith_kreuzer_wkreuzer_defeat",
+              "sgr_eaw_vox_general_wraith_general_defeat",
+              "sgr_eaw_vox_wraith_officer_wofficer_attack_1",
+              "sgr_eaw_vox_wraith_officer_wofficer_attack_2",
+              "sgr_eaw_vox_wraith_officer_wofficer_attack_3",
+              "sgr_eaw_vox_wraith_officer_wofficer_device",
+              "sgr_eaw_vox_wraith_officer_wofficer_move_1",
+              "sgr_eaw_vox_wraith_officer_wofficer_move_2"
+            ]
+          },
+          "cannot_hyperspace": {
+            "neutral": [
+              "sgr_eaw_vox_wraith_kreuzer_wkreuzer_guard",
+              "sgr_eaw_vox_general_wraith_general_attack_1",
+              "sgr_eaw_vox_general_wraith_general_attack_2",
+              "sgr_eaw_vox_general_wraith_general_attack_3",
+              "sgr_eaw_vox_general_wraith_general_critical_hp",
+              "sgr_eaw_vox_general_wraith_general_defeat",
+              "sgr_eaw_vox_general_wraith_general_low_hp",
+              "sgr_eaw_vox_wraith_officer_wofficer_attack_1"
+            ],
+            "scared": [
+              "sgr_eaw_vox_wraith_kreuzer_wkreuzer_guard",
+              "sgr_eaw_vox_general_wraith_general_attack_1",
+              "sgr_eaw_vox_general_wraith_general_attack_2",
+              "sgr_eaw_vox_general_wraith_general_attack_3",
+              "sgr_eaw_vox_general_wraith_general_critical_hp",
+              "sgr_eaw_vox_general_wraith_general_defeat",
+              "sgr_eaw_vox_general_wraith_general_low_hp",
+              "sgr_eaw_vox_wraith_officer_wofficer_attack_1"
             ]
           }
         }

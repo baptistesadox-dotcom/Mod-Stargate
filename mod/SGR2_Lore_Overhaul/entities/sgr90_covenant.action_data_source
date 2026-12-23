@@ -1,0 +1,140 @@
+{
+  "version": 0,
+  "level_count": 2,
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          142,
+          120
+        ]
+      }
+    },
+    {
+      "action_value_id": "am",
+      "action_value": {
+        "values": [
+          180,
+          180
+        ]
+      }
+    },
+    {
+      "action_value_id": "dur_0",
+      "action_value": {
+        "values": [
+          10,
+          14
+        ]
+      }
+    },
+    {
+      "action_value_id": "regen_shield_0",
+      "action_value": {
+        "transform_type": "per_max_shield_points",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          0.016,
+          0.022
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.00008,
+            0.00011
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "v_m00_0",
+      "action_value": {
+        "values": [
+          -0.12,
+          -0.18
+        ]
+      }
+    },
+    {
+      "action_value_id": "radius_0",
+      "action_value": {
+        "values": [
+          5700,
+          5700
+        ]
+      }
+    },
+    {
+      "action_value_id": "need_0",
+      "action_value": {
+        "values": [
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "cast",
+      "alias_binding": {
+        "particle_effect": "vfx_ori_holy_aura"
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "m00_0",
+      "buff_unit_modifier": {
+        "modifier_type": "damage_taken",
+        "value_behavior": "scalar",
+        "value_id": "v_m00_0"
+      }
+    }
+  ],
+  "target_filters": [
+    {
+      "target_filter_id": "area_0",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "self",
+          "friendly"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "injured_0",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "self",
+          "friendly"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "has_missing_shields",
+            "percentage_missing_threshold": 0.25
+          }
+        ]
+      }
+    }
+  ]
+}

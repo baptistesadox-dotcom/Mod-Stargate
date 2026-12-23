@@ -1,0 +1,39 @@
+{
+  "version": 0,
+  "item_type": "ship_component",
+  "hud_icon": "wraith_orbital_cloning_hud_icon",
+  "tooltip_picture": "wraith_orbital_cloning_tooltip_picture",
+  "name": "wraith_orbital_cloning_name",
+  "description": "wraith_orbital_cloning_description",
+  "build_time": 180,
+  "price": {
+    "credits": 20000,
+    "metal": 32000,
+    "crystal": 48000
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "offense",
+      "count": 10
+    },
+    {
+      "exotic_type": "utility",
+      "count": 10
+    },
+    {
+      "exotic_type": "ultimate",
+      "count": 10
+    }
+  ],
+  "required_unit_tags": [
+    "superweapon"
+  ],
+  "max_count_on_unit": 1,
+  "build_prerequisites": [
+    [
+      "wraith_research_unlock_orbital_cloning"
+    ]
+  ],
+  "build_group_id": "utility",
+  "is_factional_victory_item": true
+}

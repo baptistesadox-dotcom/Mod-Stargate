@@ -4,14 +4,14 @@
         "radius": 328.58,
         "box": {
             "center": [
-                65.09,
-                26.3,
-                163.94
+                0,
+                1.58,
+                41.53
             ],
             "extents": [
-                65.09,
-                24.71,
-                122.42
+                130.17,
+                51.01,
+                286.36
             ]
         },
         "collision_rank": 2
@@ -62,13 +62,13 @@
     },
     "ai": {
         "attack_target_type_groups": [
-            "capital_supercapital_heavy",
+            "heavy_capital",
             "defense"
         ],
         "attack_target_type_groups_to_ignore": [
             "torpedo_strikecraft_corvette"
         ],
-        "attack_target_type_groups_matching_weapon": "tauri_asgard_plasma_beam",
+        "attack_target_type_groups_matching_weapon": "tauri_siege_nuke",
         "auto_follow_target_priority": 5,
         "pursuit": {
             "min_distance_to_target": 5000
@@ -268,65 +268,6 @@
                 "yaw_arc": {
                     "min_angle": -50,
                     "max_angle": 50
-                },
-                "pitch_arc": {
-                    "min_angle": -35,
-                    "max_angle": 35
-                }
-            },
-            {
-                "weapon": "tauri_asgard_plasma_beam",
-                "mesh_point": "weapon.1.front",
-                "weapon_position": [
-                    -0.72,
-                    11.22,
-                    99.88
-                ],
-                "non_turret_muzzle_positions": [
-                    [
-                        35.61,
-                        11.27,
-                        121.52
-                    ],
-                    [
-                        -37.06,
-                        11.28,
-                        121.53
-                    ],
-                    [
-                        -37.03,
-                        11.13,
-                        101.03
-                    ],
-                    [
-                        35.61,
-                        11.2,
-                        101.09
-                    ],
-                    [
-                        -37.03,
-                        11.23,
-                        77.08
-                    ],
-                    [
-                        35.61,
-                        11.22,
-                        77.02
-                    ]
-                ],
-                "forward": [
-                    0,
-                    0,
-                    1
-                ],
-                "up": [
-                    0,
-                    1,
-                    0
-                ],
-                "yaw_arc": {
-                    "min_angle": -45,
-                    "max_angle": 45
                 },
                 "pitch_arc": {
                     "min_angle": -35,
@@ -834,7 +775,7 @@
                 }
             }
         ],
-        "max_range_weapon_index": 3
+        "max_range_weapon_index": 0
     },
     "formation": {
         "leader_priority": 2,
@@ -1343,9 +1284,9 @@
     "abilities": [
         {
             "abilities": [
-                "tauri_ability_nuke_teleport",
-                "tauri_ability_achilles_plasma_overload",
-                "tauri_ability_asgard_shield_burst",
+                "sgr90_spotter",
+                "sgr90_breach",
+                "sgr90_battery",
                 "tauri_ability_excalibur_siege_protocol"
             ]
         }

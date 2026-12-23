@@ -23,7 +23,8 @@
     "required_unit_tags": [
         "capital_ship",
         "mem_supercapital",
-        "titan"
+        "titan",
+        "mem_superheavy_cruiser"
     ],
     "build_prerequisites": [
         [
@@ -51,5 +52,9 @@
                 "mem_drone"
             ]
         }
-    ]
+    ],
+    "owner_constraint": {
+        "constraint_type": "has_weapon",
+        "weapon_tag": "mem_drone"
+    }
 }

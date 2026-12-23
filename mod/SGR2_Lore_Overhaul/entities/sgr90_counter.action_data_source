@@ -1,0 +1,138 @@
+{
+  "version": 0,
+  "level_count": 5,
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          68,
+          68,
+          68,
+          68,
+          68
+        ]
+      }
+    },
+    {
+      "action_value_id": "am",
+      "action_value": {
+        "values": [
+          85,
+          85,
+          85,
+          85,
+          85
+        ]
+      }
+    },
+    {
+      "action_value_id": "dur_0",
+      "action_value": {
+        "values": [
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.02,
+            0.0225,
+            0.025,
+            0.0275,
+            0.03
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "v_m00_0",
+      "action_value": {
+        "values": [
+          -0.12,
+          -0.15,
+          -0.18,
+          -0.21,
+          -0.24
+        ]
+      }
+    },
+    {
+      "action_value_id": "v_m10_0",
+      "action_value": {
+        "values": [
+          -0.18,
+          -0.22,
+          -0.26,
+          -0.3,
+          -0.34
+        ]
+      }
+    },
+    {
+      "action_value_id": "radius_0",
+      "action_value": {
+        "values": [
+          4400,
+          4400,
+          4400,
+          4400,
+          4400
+        ]
+      }
+    },
+    {
+      "action_value_id": "need_0",
+      "action_value": {
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "m00_0",
+      "buff_unit_modifier": {
+        "modifier_type": "max_linear_speed",
+        "value_behavior": "scalar",
+        "value_id": "v_m00_0"
+      }
+    }
+  ],
+  "buff_weapon_modifiers": [
+    {
+      "buff_weapon_modifier_id": "m10_0",
+      "buff_weapon_modifier": {
+        "modifier_type": "tracking_speed",
+        "value_behavior": "scalar",
+        "value_id": "v_m10_0"
+      }
+    }
+  ],
+  "target_filters": [
+    {
+      "target_filter_id": "area_0",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    }
+  ]
+}

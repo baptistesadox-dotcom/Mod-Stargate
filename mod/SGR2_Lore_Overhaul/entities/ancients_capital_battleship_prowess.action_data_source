@@ -1,0 +1,134 @@
+{
+  "version": 0,
+  "level_count": 2,
+  "target_filters": [
+    {
+      "target_filter_id": "aura_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "corvette",
+          "cruiser",
+          "frigate",
+          "starbase",
+          "structure",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "self"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "splash_damage_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "corvette",
+          "cruiser",
+          "frigate",
+          "starbase",
+          "structure",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "antimatter_cost_value",
+      "action_value": {
+        "values": [
+          150,
+          200
+        ]
+      }
+    },
+    {
+      "action_value_id": "antimatter_restore_rate_bonus_value",
+      "action_value": {
+        "values": [
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "action_value_id": "cooldown_time_value",
+      "action_value": {
+        "values": [
+          180,
+          180
+        ]
+      }
+    },
+    {
+      "action_value_id": "aura_radius_value",
+      "action_value": {
+        "values": [
+          7500,
+          10000
+        ]
+      }
+    },
+    {
+      "action_value_id": "execution_interval_count_value",
+      "action_value": {
+        "values": [
+          60,
+          60
+        ]
+      }
+    },
+    {
+      "action_value_id": "hull_point_restore_rate_value",
+      "action_value": {
+        "values": [
+          20,
+          30
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.1,
+            0.15
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "splash_damage_radius_value",
+      "action_value": {
+        "values": [
+          1000,
+          1500
+        ]
+      }
+    },
+    {
+      "action_value_id": "splash_damage_value",
+      "action_value": {
+        "transform_type": "per_raw_damage_dealt",
+        "values": [
+          0.65,
+          0.65
+        ]
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "antimatter_restore_rate",
+      "buff_unit_modifier": {
+        "modifier_type": "antimatter_restore_rate",
+        "value_behavior": "additive",
+        "value_id": "antimatter_restore_rate_bonus_value"
+      }
+    }
+  ]
+}

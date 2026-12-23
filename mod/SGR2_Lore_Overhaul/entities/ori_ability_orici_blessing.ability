@@ -41,6 +41,17 @@
                             "operator_type": "repair_damage",
                             "affect_type": "shields_only",
                             "repair_value": "orici_restore"
+                        },
+                        {
+                            "constraint": {
+                                "constraint_type": "unit_passes_target_filter",
+                                "unit": {
+                                    "unit_type": "operand_destination"
+                                },
+                                "target_filter_id": "orici_ally_filter"
+                            },
+                            "operator_type": "apply_buff",
+                            "buff": "sgr91_orici_linger"
                         }
                     ]
                 }
@@ -78,6 +89,33 @@
                         "label_text": "tooltip.ability.shield_restore",
                         "value_id": "orici_restore",
                         "value_color": "positive"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.shield_restore_rate",
+                        "value_id": "linger_shield",
+                        "value_float_format": "percentage_one_decimal_place",
+                        "value_color": "positive",
+                        "value_suffix": "per_second"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "sgr90_total_shield",
+                        "value_id": "linger_shield",
+                        "value_float_format": "percentage_one_decimal_place",
+                        "value_color": "positive",
+                        "value_modifiers": [
+                            {
+                                "operator_type": "multiply",
+                                "operand_value": "linger_duration"
+                            }
+                        ]
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.duration",
+                        "value_id": "linger_duration",
+                        "value_suffix": "seconds"
                     }
                 ]
             }

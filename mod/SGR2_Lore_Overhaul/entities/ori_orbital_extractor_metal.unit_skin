@@ -5,10 +5,10 @@
       "is_main_view_icon_visible_camera_distance": 50000,
       "min_camera_distance": 628.525502,
       "gui": {
-        "hud_icon": "sgr_ori_orbital_extractor_hud_icon",
+        "hud_icon": "ori_orbital_extractor_metal_hud_icon",
         "hud_monochrome_icon": "advent_extractor_structure_main_view_icon",
-        "hud_picture": "sgr_ori_orbital_extractor_hud_picture",
-        "tooltip_picture": "sgr_ori_orbital_extractor_tooltip_picture",
+        "hud_picture": "ori_orbital_extractor_metal_hud_picture",
+        "tooltip_picture": "ori_orbital_extractor_metal_tooltip_picture",
         "name": "ori_orbital_extractor_metal_name",
         "description": "ori_orbital_extractor_metal_description"
       },
@@ -19,9 +19,9 @@
       },
       "main_view_icon": {
         "group": "structure",
-        "icon": "advent_extractor_structure_main_view_icon",
-        "selected_icon": "advent_extractor_structure_main_view_icon_selected",
-        "sub_selected_icon": "advent_extractor_structure_main_view_icon_sub_selected",
+        "icon": "ori_orbital_extractor_metal_main_view_icon",
+        "selected_icon": "ori_orbital_extractor_metal_main_view_icon_selected",
+        "sub_selected_icon": "ori_orbital_extractor_metal_main_view_icon_sub_selected",
         "has_rotation": false
       },
       "effects": {
@@ -110,12 +110,26 @@
       },
       "sounds": {
         "dialogue": {
+          "spawned": {
+            "neutral": [
+              "sgr_eaw_vox_priest_priest_select_1",
+              "sgr_eaw_vox_priest_priest_select_2",
+              "sgr_eaw_vox_ori_prior_ori_p_select_1",
+              "sgr_eaw_vox_ori_prior_ori_p_select_2"
+            ]
+          },
           "selected": {
             "neutral": [
-              "planetmodule_psiorbitalextractor_onselection_0"
+              "sgr_eaw_vox_priest_priest_select_1",
+              "sgr_eaw_vox_priest_priest_select_2",
+              "sgr_eaw_vox_ori_prior_ori_p_select_1",
+              "sgr_eaw_vox_ori_prior_ori_p_select_2",
+              "sgr_eaw_vox_ori_prior_ori_p_select_3"
             ],
             "scared": [
-              "planetmodule_psiorbitalextractor_onselection_0"
+              "sgr_eaw_vox_priest_priest_select_1",
+              "sgr_eaw_vox_priest_priest_select_2",
+              "sgr_eaw_vox_ori_prior_ori_p_select_1"
             ]
           }
         }

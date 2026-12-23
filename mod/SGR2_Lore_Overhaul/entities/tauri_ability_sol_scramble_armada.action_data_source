@@ -1,0 +1,105 @@
+{
+  "version": 0,
+  "action_values": [
+    {
+      "action_value_id": "am",
+      "action_value": {
+        "values": [
+          110,
+          125,
+          140
+        ]
+      }
+    },
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          70,
+          62,
+          54
+        ]
+      }
+    },
+    {
+      "action_value_id": "dur",
+      "action_value": {
+        "values": [
+          30,
+          36,
+          42
+        ]
+      }
+    },
+    {
+      "action_value_id": "v_sq",
+      "action_value": {
+        "values": [
+          4,
+          6,
+          8
+        ]
+      }
+    },
+    {
+      "action_value_id": "v_bt",
+      "action_value": {
+        "values": [
+          -0.55,
+          -0.65,
+          -0.75
+        ]
+      }
+    },
+    {
+      "action_value_id": "v_wd",
+      "action_value": {
+        "values": [
+          0.25,
+          0.35,
+          0.5
+        ]
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "cast_vfx",
+      "alias_binding": {
+        "particle_effect": "vfx_tauri_ecm_pulse",
+        "sounds": [
+          "sgr_eaw_sfx_effects_engine_boost_tauri"
+        ]
+      }
+    }
+  ],
+  "buff_weapon_modifiers": [
+    {
+      "buff_weapon_modifier_id": "sol_wd",
+      "buff_weapon_modifier": {
+        "modifier_type": "damage",
+        "value_behavior": "scalar",
+        "value_id": "v_wd"
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "sol_sq",
+      "buff_unit_modifier": {
+        "modifier_type": "max_squadron_capacity",
+        "value_behavior": "additive",
+        "value_id": "v_sq"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "sol_bt",
+      "buff_unit_modifier": {
+        "modifier_type": "strikecraft_build_time",
+        "value_behavior": "scalar",
+        "value_id": "v_bt"
+      }
+    }
+  ],
+  "level_count": 3
+}

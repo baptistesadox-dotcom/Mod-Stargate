@@ -5,7 +5,7 @@
     "field": "military_development",
     "field_coord": [
         6,
-        0
+        2
     ],
     "research_time": 307,
     "price": {
@@ -64,7 +64,16 @@
                 ]
             },
             "action_data_source": "goauld_anubis_shields_mitigation",
-            "buff": "goauld_anubis_shields_mitigation"
+            "buff": "goauld_anubis_shields_mitigation",
+            "tooltip_lines": [
+                {
+                    "rendering_type": "single_value",
+                    "label_text": "sgr.tooltip.ability.energy_resistance",
+                    "value_id": "anubis_shield_mitigation_value",
+                    "value_color": "positive",
+                    "value_float_format": "percentage_one_decimal_place"
+                }
+            ]
         }
     ],
     "name": "goauld_research_anubis_shields_name",

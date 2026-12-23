@@ -75,7 +75,8 @@
         ]
     },
     "buildable_units": [
-        "goauld_cruiser_hatak"
+        "goauld_cruiser_hatak",
+        "goauld_corvette_alkesh"
     ],
     "structure_builder": {
         "ship": "trader_constructor_ship",
@@ -179,7 +180,7 @@
                 "portrait": "sgr_npc_free_jaffa_0",
                 "icon": "sgr_npc_free_jaffa",
                 "color_group": "sgr_npc_free_jaffa",
-                "reputation_panel": "sgr_npc_panel_aschen"
+                "reputation_panel": "sgr_npc_panel_free_jaffa"
             }
         ],
         "sounds": {
@@ -232,15 +233,23 @@
                                 {
                                     "unit": "sgr87_aux_goauld_cruiser_hatak",
                                     "count": [
-                                        2,
-                                        3
+                                        1,
+                                        2
                                     ]
                                 }
                             ],
                             "random_units": [
                                 {
+                                    "unit": "goauld_corvette_alkesh",
+                                    "weight": 4
+                                },
+                                {
+                                    "unit": "goauld_corvette_teltak",
+                                    "weight": 3
+                                },
+                                {
                                     "unit": "sgr87_aux_goauld_cruiser_hatak",
-                                    "weight": 5
+                                    "weight": 2
                                 }
                             ]
                         },
@@ -264,8 +273,16 @@
                             ],
                             "random_units": [
                                 {
+                                    "unit": "goauld_corvette_alkesh",
+                                    "weight": 4
+                                },
+                                {
+                                    "unit": "goauld_corvette_teltak",
+                                    "weight": 3
+                                },
+                                {
                                     "unit": "sgr87_aux_goauld_cruiser_hatak",
-                                    "weight": 5
+                                    "weight": 3
                                 }
                             ]
                         },
@@ -282,15 +299,23 @@
                                 {
                                     "unit": "sgr87_aux_goauld_cruiser_hatak",
                                     "count": [
-                                        2,
-                                        3
+                                        3,
+                                        4
                                     ]
                                 }
                             ],
                             "random_units": [
                                 {
+                                    "unit": "goauld_corvette_alkesh",
+                                    "weight": 4
+                                },
+                                {
+                                    "unit": "goauld_corvette_teltak",
+                                    "weight": 2
+                                },
+                                {
                                     "unit": "sgr87_aux_goauld_cruiser_hatak",
-                                    "weight": 5
+                                    "weight": 4
                                 }
                             ]
                         },
@@ -307,12 +332,20 @@
                                 {
                                     "unit": "sgr87_aux_goauld_cruiser_hatak",
                                     "count": [
-                                        2,
-                                        3
+                                        4,
+                                        5
                                     ]
                                 }
                             ],
                             "random_units": [
+                                {
+                                    "unit": "goauld_corvette_alkesh",
+                                    "weight": 4
+                                },
+                                {
+                                    "unit": "goauld_corvette_teltak",
+                                    "weight": 2
+                                },
                                 {
                                     "unit": "sgr87_aux_goauld_cruiser_hatak",
                                     "weight": 5
@@ -332,15 +365,23 @@
                                 {
                                     "unit": "sgr87_aux_goauld_cruiser_hatak",
                                     "count": [
-                                        2,
-                                        3
+                                        5,
+                                        7
                                     ]
                                 }
                             ],
                             "random_units": [
                                 {
+                                    "unit": "goauld_corvette_alkesh",
+                                    "weight": 3
+                                },
+                                {
+                                    "unit": "goauld_corvette_teltak",
+                                    "weight": 1
+                                },
+                                {
                                     "unit": "sgr87_aux_goauld_cruiser_hatak",
-                                    "weight": 5
+                                    "weight": 6
                                 }
                             ]
                         },
@@ -464,7 +505,7 @@
                     "cooldown_duration": 900
                 },
                 {
-                    "reward": "sgr_npc_free_jaffa_dakara_council",
+                    "reward": "sgr_npc_free_jaffa_dakara_veterans_reward",
                     "required_reputation_level": 3,
                     "influence_point_cost": 8,
                     "cooldown_duration": 1200
@@ -611,5 +652,8 @@
         "car_basic_constants": {
             "emissive_factor": 0.1
         }
-    }
+    },
+    "buildable_strikecraft": [
+        "goauld_interceptor_deathglider"
+    ]
 }

@@ -1,0 +1,239 @@
+{
+  "version": 0,
+  "level_count": 5,
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          75,
+          75,
+          75,
+          75,
+          75
+        ]
+      }
+    },
+    {
+      "action_value_id": "am",
+      "action_value": {
+        "values": [
+          55,
+          55,
+          55,
+          55,
+          55
+        ]
+      }
+    },
+    {
+      "action_value_id": "dur_0",
+      "action_value": {
+        "values": [
+          9,
+          11,
+          13,
+          15,
+          17
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.0225,
+            0.0275,
+            0.0325,
+            0.0375,
+            0.0425
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "v_m00_0",
+      "action_value": {
+        "values": [
+          -0.14,
+          -0.165,
+          -0.19,
+          -0.215,
+          -0.24
+        ]
+      }
+    },
+    {
+      "action_value_id": "v_m10_0",
+      "action_value": {
+        "values": [
+          0.15,
+          0.15,
+          0.15,
+          0.15,
+          0.15
+        ]
+      }
+    },
+    {
+      "action_value_id": "cloak_alpha_value",
+      "action_value": {
+        "values": [
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3
+        ]
+      }
+    },
+    {
+      "action_value_id": "cloak_fade_duration_value",
+      "action_value": {
+        "values": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "action_value_id": "cloak_quality_value",
+      "action_value": {
+        "values": [
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "action_value_id": "cloak_quality_from_memory_value",
+      "action_value": {
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "transform_type": "current_buff_memory_value",
+        "memory_float_variable_id": "cloak_quality_memory"
+      }
+    },
+    {
+      "action_value_id": "offensive_action_cloak_quality_degrade_modifier_value",
+      "action_value": {
+        "values": [
+          -4,
+          -4,
+          -4,
+          -4,
+          -4
+        ]
+      }
+    },
+    {
+      "action_value_id": "offensive_action_cloak_quality_degrade_duration_value",
+      "action_value": {
+        "values": [
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      }
+    },
+    {
+      "action_value_id": "damage_taken_cloak_quality_degrade_modifier_value",
+      "action_value": {
+        "values": [
+          -2,
+          -2,
+          -2,
+          -2,
+          -2
+        ]
+      }
+    },
+    {
+      "action_value_id": "damage_taken_cloak_quality_degrade_duration_value",
+      "action_value": {
+        "values": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "action_value_id": "hyperspace_cloak_quality_degrade_modifier_value",
+      "action_value": {
+        "values": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ]
+      }
+    },
+    {
+      "action_value_id": "hyperspace_cloak_quality_degrade_duration_value",
+      "action_value": {
+        "values": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ]
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "m00_0",
+      "buff_unit_modifier": {
+        "modifier_type": "damage_taken",
+        "value_behavior": "scalar",
+        "value_id": "v_m00_0"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "m10_0",
+      "buff_unit_modifier": {
+        "modifier_type": "max_linear_speed",
+        "value_behavior": "scalar",
+        "value_id": "v_m10_0"
+      }
+    }
+  ],
+  "target_filters": [
+    {
+      "target_filter_id": "threat",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    }
+  ],
+  "per_buff_memory_declaration": {
+    "float_variable_ids": [
+      "cloak_quality_memory"
+    ]
+  }
+}

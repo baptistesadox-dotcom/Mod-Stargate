@@ -1,0 +1,93 @@
+{
+  "version": 0,
+  "make_dead_on_all_finite_time_actions_done": true,
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "time_actions": [
+    {
+      "execution_interval_value": "ancients_drone_swarm_execution_interval_value",
+      "execution_interval_count_value": "ancients_drone_swarm_execution_count_value",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "change_buff_memory_float_value",
+            "float_variable": "shield_bypass",
+            "math_operators": [
+              {
+                "operator_type": "assign",
+                "operand_value": "ancients_drone_swarm_bypass_shields_chance_value"
+              }
+            ]
+          },
+          {
+            "constraint": {
+              "constraint_type": "unit_passes_unit_constraint",
+              "unit": {
+                "unit_type": "previous_spawner"
+              },
+              "unit_constraint": {
+                "constraint_type": "has_mutation",
+                "mutation": "sgr_has_transphasic_charger"
+              }
+            },
+            "action_type": "change_buff_memory_float_value",
+            "float_variable": "shield_bypass",
+            "math_operators": [
+              {
+                "operator_type": "add",
+                "operand_value": "transphasic_bypass_increase"
+              }
+            ]
+          },
+          {
+            "action_type": "use_position_operators_on_single_position",
+            "position": {
+              "position_type": "ability_position",
+              "ability": {
+                "ability_type": "source_ability"
+              },
+              "ability_position_picking_type": "next_sequential"
+            },
+            "position_operators": [
+              {
+                "operator_type": "create_torpedo",
+                "torpedo_to_create": "ancients_drone",
+                "torpedo_forward": {
+                  "direction_type": "operand_position_forward"
+                },
+                "torpedo_source_unit": {
+                  "unit_type": "first_spawner"
+                },
+                "torpedo_enable_steering_distance_as_radius_scalar_value": "ancients_drone_swarm_torpedo_steering_distance_radius_scalar_value",
+                "torpedo_target_unit": {
+                  "unit_type": "current_spawner"
+                },
+                "damage_affect_type": "hull_and_armor_and_shields",
+                "damage_value": "ancients_drone_swarm_damage_value",
+                "penetration_value": "ancients_drone_swarm_penetration_value",
+                "bypass_shields_chance_value": "final_shield_bypass",
+                "duration_value": "ancients_drone_swarm_torpedo_lifetime_value"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_current_spawner_current_gravity_well_changed",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "make_buff_dead"
+          }
+        ]
+      }
+    }
+  ],
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "replace_existing_buff"
+  }
+}
