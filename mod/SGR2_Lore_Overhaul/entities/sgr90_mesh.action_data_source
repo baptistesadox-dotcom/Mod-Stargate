@@ -1,0 +1,158 @@
+{
+  "version": 0,
+  "level_count": 5,
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          62,
+          62,
+          62,
+          62,
+          62
+        ]
+      }
+    },
+    {
+      "action_value_id": "am",
+      "action_value": {
+        "values": [
+          85,
+          85,
+          85,
+          85,
+          85
+        ]
+      }
+    },
+    {
+      "action_value_id": "range",
+      "action_value": {
+        "values": [
+          6500,
+          6500,
+          6500,
+          6500,
+          6500
+        ]
+      }
+    },
+    {
+      "action_value_id": "dur_0",
+      "action_value": {
+        "values": [
+          12,
+          14,
+          16,
+          18,
+          20
+        ]
+      }
+    },
+    {
+      "action_value_id": "regen_hull_0",
+      "action_value": {
+        "transform_type": "per_max_hull_points",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          0.012,
+          0.0128,
+          0.0135,
+          0.0142,
+          0.015
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.00006,
+            0.000064,
+            0.000068,
+            0.000071,
+            0.000075
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "regen_armor_0",
+      "action_value": {
+        "transform_type": "per_max_armor_points",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          0.012,
+          0.0128,
+          0.0135,
+          0.0142,
+          0.015
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.00006,
+            0.000064,
+            0.000068,
+            0.000071,
+            0.000075
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "v_m00_0",
+      "action_value": {
+        "values": [
+          -0.08,
+          -0.1,
+          -0.12,
+          -0.14,
+          -0.16
+        ]
+      }
+    }
+  ],
+  "target_filters": [
+    {
+      "target_filter_id": "target",
+      "target_filter": {
+        "unit_types": [
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "self",
+          "friendly"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "not_self"
+          }
+        ]
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "cast",
+      "alias_binding": {
+        "particle_effect": "vfx_asurans_nanite_pulse"
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "m00_0",
+      "buff_unit_modifier": {
+        "modifier_type": "damage_taken",
+        "value_behavior": "scalar",
+        "value_id": "v_m00_0"
+      }
+    }
+  ]
+}

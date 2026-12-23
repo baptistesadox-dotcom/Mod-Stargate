@@ -4,14 +4,14 @@
         "radius": 430.78,
         "box": {
             "center": [
-                70.41,
-                34.15,
-                215.1
+                0,
+                5.46,
+                82.89
             ],
             "extents": [
-                70.41,
-                28.69,
-                132.21
+                140.82,
+                62.84,
+                347.32
             ]
         },
         "collision_rank": 2
@@ -68,7 +68,7 @@
         "attack_target_type_groups_to_ignore": [
             "torpedo_strikecraft_corvette"
         ],
-        "attack_target_type_groups_matching_weapon": "tauri_asgard_plasma_beam",
+        "attack_target_type_groups_matching_weapon": "tauri_capital_plasma_beam",
         "auto_follow_target_priority": 5,
         "pursuit": {
             "min_distance_to_target": 5000
@@ -98,7 +98,7 @@
     "weapons": {
         "weapons": [
             {
-                "weapon": "tauri_asgard_plasma_beam",
+                "weapon": "tauri_capital_plasma_beam",
                 "mesh_point": "weapon.0.front",
                 "weapon_position": [
                     -2.26,
@@ -132,7 +132,7 @@
                 }
             },
             {
-                "weapon": "tauri_asgard_plasma_beam",
+                "weapon": "tauri_capital_plasma_beam",
                 "mesh_point": "weapon.0.front",
                 "weapon_position": [
                     2.26,
@@ -144,74 +144,6 @@
                         2.26,
                         -56.12,
                         104.52
-                    ]
-                ],
-                "forward": [
-                    0,
-                    0,
-                    1
-                ],
-                "up": [
-                    0,
-                    1,
-                    0
-                ],
-                "yaw_arc": {
-                    "min_angle": -45,
-                    "max_angle": 45
-                },
-                "pitch_arc": {
-                    "min_angle": -35,
-                    "max_angle": 35
-                }
-            },
-            {
-                "weapon": "tauri_asgard_plasma_beam",
-                "mesh_point": "weapon.0.front",
-                "weapon_position": [
-                    2.05,
-                    35.08,
-                    221.76
-                ],
-                "non_turret_muzzle_positions": [
-                    [
-                        2.05,
-                        35.08,
-                        221.76
-                    ]
-                ],
-                "forward": [
-                    0,
-                    0,
-                    1
-                ],
-                "up": [
-                    0,
-                    1,
-                    0
-                ],
-                "yaw_arc": {
-                    "min_angle": -45,
-                    "max_angle": 45
-                },
-                "pitch_arc": {
-                    "min_angle": -35,
-                    "max_angle": 35
-                }
-            },
-            {
-                "weapon": "tauri_asgard_plasma_beam",
-                "mesh_point": "weapon.0.front",
-                "weapon_position": [
-                    -2.05,
-                    35.08,
-                    221.76
-                ],
-                "non_turret_muzzle_positions": [
-                    [
-                        -2.05,
-                        35.08,
-                        221.76
                     ]
                 ],
                 "forward": [
@@ -1279,16 +1211,17 @@
     "target_filter_unit_type": "capital_ship",
     "tags": [
         "capital_ship",
-        "mem_supercapital"
+        "mem_supercapital",
+        "mem_limited1"
     ],
     "is_loot_collector": true,
     "capture_points": 12,
     "abilities": [
         {
             "abilities": [
-                "tauri_ability_achilles_plasma_overload",
+                "sgr90_reactive",
+                "sgr90_gauss",
                 "tauri_ability_asgard_shield_burst",
-                "tauri_ability_mark9_salvo",
                 "tauri_ability_heracles_juggernaut_overcharge"
             ]
         }

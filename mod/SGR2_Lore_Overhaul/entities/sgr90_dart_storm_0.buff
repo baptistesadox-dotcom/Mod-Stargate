@@ -1,0 +1,39 @@
+{
+  "version": 0,
+  "active_duration": "dur_0",
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "replace_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "gui": {
+    "hud_icon": "trader_carrier_capital_ship_rapid_manufacturing_ability_hud_icon",
+    "name": "sgr90_dart_storm_name",
+    "visibility_scope": "positive",
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "m00_0"
+          },
+          {
+            "rendering_type": "buff_weapon_modifier",
+            "weapon_modifier_id": "m10_0"
+          }
+        ]
+      }
+    ]
+  },
+  "unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "m00_0"
+    }
+  ],
+  "weapon_modifiers": [
+    {
+      "buff_weapon_modifier_id": "m10_0"
+    }
+  ]
+}

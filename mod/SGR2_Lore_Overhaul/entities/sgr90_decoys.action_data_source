@@ -1,0 +1,140 @@
+{
+  "version": 0,
+  "level_count": 5,
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          45,
+          45,
+          45,
+          45,
+          45
+        ]
+      }
+    },
+    {
+      "action_value_id": "am",
+      "action_value": {
+        "values": [
+          42,
+          42,
+          42,
+          42,
+          42
+        ]
+      }
+    },
+    {
+      "action_value_id": "range",
+      "action_value": {
+        "values": [
+          8400,
+          8400,
+          8400,
+          8400,
+          8400
+        ]
+      }
+    },
+    {
+      "action_value_id": "dur_0",
+      "action_value": {
+        "values": [
+          9,
+          10.5,
+          12,
+          13.5,
+          15
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.0225,
+            0.02625,
+            0.03,
+            0.03375,
+            0.0375
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "v_m00_0",
+      "action_value": {
+        "values": [
+          -0.18,
+          -0.22,
+          -0.26,
+          -0.3,
+          -0.34
+        ]
+      }
+    },
+    {
+      "action_value_id": "v_m01_0",
+      "action_value": {
+        "values": [
+          0.18,
+          0.22,
+          0.26,
+          0.3,
+          0.34
+        ]
+      }
+    }
+  ],
+  "target_filters": [
+    {
+      "target_filter_id": "target",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan",
+          "structure",
+          "starbase"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "cast",
+      "alias_binding": {
+        "particle_effect": "vfx_tauri_ecm_pulse"
+      }
+    }
+  ],
+  "buff_weapon_modifiers": [
+    {
+      "buff_weapon_modifier_id": "m00_0",
+      "buff_weapon_modifier": {
+        "modifier_type": "tracking_speed",
+        "value_behavior": "scalar",
+        "value_id": "v_m00_0",
+        "tags": [
+          "point_defense"
+        ]
+      }
+    },
+    {
+      "buff_weapon_modifier_id": "m01_0",
+      "buff_weapon_modifier": {
+        "modifier_type": "cooldown_duration",
+        "value_behavior": "scalar",
+        "value_id": "v_m01_0",
+        "tags": [
+          "point_defense"
+        ]
+      }
+    }
+  ]
+}

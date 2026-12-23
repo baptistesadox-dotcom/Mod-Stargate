@@ -1,0 +1,150 @@
+{
+  "version": 0,
+  "level_count": 2,
+  "target_filters": [
+    {
+      "target_filter_id": "rejuvenation_auto_cast_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "cruiser",
+          "starbase",
+          "structure",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "self"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_fully_built"
+          },
+          {
+            "constraint_type": "has_antimatter"
+          },
+          {
+            "constraint_type": "not_self"
+          },
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_buff",
+              "buff": "wraith_cruiser_support_marshal_rejuventation",
+              "include_pending_buffs": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "rejuvenation_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "corvette",
+          "cruiser",
+          "frigate",
+          "starbase",
+          "structure",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "self"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_fully_built"
+          },
+          {
+            "constraint_type": "has_antimatter"
+          },
+          {
+            "constraint_type": "not_self"
+          }
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "antimatter_cost_value",
+      "action_value": {
+        "values": [
+          20,
+          15
+        ]
+      }
+    },
+    {
+      "action_value_id": "rejuventation_auto_cast_target_count_value",
+      "action_value": {
+        "values": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "action_value_id": "cooldown_time_value",
+      "action_value": {
+        "values": [
+          60,
+          45
+        ]
+      }
+    },
+    {
+      "action_value_id": "rejuventation_duration",
+      "action_value": {
+        "values": [
+          30,
+          30
+        ]
+      }
+    },
+    {
+      "action_value_id": "rejuventation_antimatter_rate_value",
+      "action_value": {
+        "values": [
+          0.5,
+          0.8
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.005,
+            0.008
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "rejuventation_radius_value",
+      "action_value": {
+        "values": [
+          4000,
+          5000
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            10,
+            15
+          ]
+        }
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "antimatter_restore_rate_bonus",
+      "buff_unit_modifier": {
+        "modifier_type": "antimatter_restore_rate",
+        "value_behavior": "additive",
+        "value_id": "rejuventation_antimatter_rate_value"
+      }
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "version": 0,
+  "level_count": 2,
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          150,
+          125
+        ]
+      }
+    },
+    {
+      "action_value_id": "am",
+      "action_value": {
+        "values": [
+          190,
+          190
+        ]
+      }
+    },
+    {
+      "action_value_id": "dur_0",
+      "action_value": {
+        "values": [
+          8,
+          12
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.02,
+            0.03
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "v_m00_0",
+      "action_value": {
+        "values": [
+          0.24,
+          0.36
+        ]
+      }
+    },
+    {
+      "action_value_id": "radius_0",
+      "action_value": {
+        "values": [
+          5300,
+          5300
+        ]
+      }
+    },
+    {
+      "action_value_id": "need_0",
+      "action_value": {
+        "values": [
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "cast",
+      "alias_binding": {
+        "particle_effect": "vfx_ori_psychic_wave"
+      }
+    }
+  ],
+  "buff_weapon_modifiers": [
+    {
+      "buff_weapon_modifier_id": "m00_0",
+      "buff_weapon_modifier": {
+        "modifier_type": "cooldown_duration",
+        "value_behavior": "scalar",
+        "value_id": "v_m00_0"
+      }
+    }
+  ],
+  "target_filters": [
+    {
+      "target_filter_id": "area_0",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    }
+  ]
+}

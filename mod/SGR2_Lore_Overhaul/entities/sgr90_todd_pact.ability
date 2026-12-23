@@ -1,0 +1,117 @@
+{
+  "version": 0,
+  "action_data_source": "sgr90_todd_pact",
+  "level_source": "internal_level",
+  "min_required_unit_levels": [
+    5,
+    9
+  ],
+  "is_ultimate_ability": true,
+  "active_actions": {
+    "cooldown_time": "cd",
+    "actions": {
+      "actions": [
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "target"
+          },
+          "operators": [
+            {
+              "operator_type": "play_point_effect",
+              "effect_definition": {
+                "binding": "action_data_source",
+                "mesh_point": "center",
+                "effect": "cast"
+              }
+            }
+          ]
+        },
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "target"
+          },
+          "operators": [
+            {
+              "operator_type": "remove_antimatter",
+              "antimatter_remove_value": "drain_0"
+            }
+          ]
+        },
+        {
+          "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+          "radius_origin_unit": {
+            "unit_type": "current_spawner"
+          },
+          "radius_value": "radius_1",
+          "operators": [
+            {
+              "operator_type": "restore_antimatter",
+              "antimatter_restore_value": "give_1",
+              "constraint": {
+                "constraint_type": "unit_passes_target_filter",
+                "unit": {
+                  "unit_type": "operand_destination"
+                },
+                "target_filter_id": "area_1"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "auto_cast": {
+      "enabled_by_default_behavior": "always",
+      "target_definitions": [
+        {
+          "target_filter": "target"
+        }
+      ]
+    },
+    "antimatter_cost": "am",
+    "targeting_type": "unit_targeted",
+    "target_filters": [
+      "target"
+    ],
+    "range": "range"
+  },
+  "gui": {
+    "hud_icon": "trader_robotics_cruiser_antimatter_droids_ability_hud_icon",
+    "name": "sgr90_todd_pact_name",
+    "description": "sgr90_todd_pact_description",
+    "targeting": {
+      "targeting_type": "range",
+      "values": {
+        "range": "range"
+      }
+    },
+    "tooltip_line_groups": [
+      {
+        "header_text": "sgr90_target_enemy_heavy",
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.antimatter_removed",
+            "value_id": "drain_0"
+          }
+        ]
+      },
+      {
+        "header_text": "sgr90_in_range_ally_line",
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.antimatter_restore",
+            "value_id": "give_1"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.radius",
+            "value_id": "radius_1"
+          }
+        ]
+      }
+    ]
+  }
+}

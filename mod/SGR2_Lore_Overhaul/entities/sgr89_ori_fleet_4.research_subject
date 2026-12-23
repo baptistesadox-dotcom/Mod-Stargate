@@ -4,8 +4,8 @@
     "tier": 4,
     "field": "military_energy",
     "field_coord": [
-        9,
-        0
+        8,
+        1
     ],
     "research_time": 556,
     "price": {
@@ -22,8 +22,8 @@
     "name": "sgr89_ori_fleet_4_name",
     "name_uppercase": "sgr89_ori_fleet_4_uppercase",
     "description": "sgr89_ori_fleet_4_description",
-    "hud_icon": "ori_adria_titan_hud_icon",
-    "tooltip_picture": "ori_adria_titan_tooltip_picture",
+    "hud_icon": "sgr93_ori_mandat_hud_icon",
+    "tooltip_picture": "sgr93_ori_mandat_tooltip_picture",
     "exotic_price": [
         {
             "exotic_type": "utility",
@@ -58,7 +58,14 @@
                 ]
             },
             "action_data_source": "sgr89_ori_fleet_4_effect",
-            "buff": "sgr89_ori_fleet_4_effect"
+            "buff": "sgr89_ori_fleet_4_effect",
+            "tooltip_sub_header_label": "sgr89_ori_fleet_4_beneficiaries",
+            "tooltip_lines": [
+                {
+                    "rendering_type": "buff_unit_modifier",
+                    "unit_modifier_id": "legacy"
+                }
+            ]
         }
     ]
 }

@@ -1,0 +1,69 @@
+{
+  "version": 0,
+  "skin_stages": [
+    {
+      "is_main_view_icon_visible_camera_distance": 20000,
+      "min_camera_distance": 400,
+      "gui": {
+        "hud_icon": "asgard_orbital_jump_inhibitor_hud_icon",
+        "hud_monochrome_icon": "asgard_orbital_jump_inhibitor_main_view_icon",
+        "hud_picture": "asgard_orbital_jump_inhibitor_hud_picture",
+        "tooltip_picture": "asgard_orbital_jump_inhibitor_tooltip_picture",
+        "name": "asgard_orbital_jump_inhibitor_name",
+        "description": "asgard_orbital_jump_inhibitor_description"
+      },
+      "unit_mesh": {
+        "mesh": "asgard_orbital_jump_inhibitor",
+        "shader": "ship",
+        "is_shadow_blocker": true
+      },
+      "main_view_icon": {
+        "group": "structure",
+        "icon": "asgard_orbital_jump_inhibitor_main_view_icon",
+        "selected_icon": "asgard_orbital_jump_inhibitor_main_view_icon_selected",
+        "sub_selected_icon": "asgard_orbital_jump_inhibitor_main_view_icon_sub_selected",
+        "has_rotation": false
+      },
+      "effects": {
+        "damage_effects": {
+          "max_damage_effect_count": 3,
+          "damage_effects": [
+            {
+              "max_count": 5,
+              "weight": 2,
+              "hull_percentage_threshold": 0.9,
+              "particle_effect": "jump_inhibitor_damage"
+            }
+          ]
+        },
+        "shield_effect": "asgard_orbital_jump_inhibitor_shield"
+      },
+      "sounds": {
+        "dialogue": {
+          "spawned": {
+            "neutral": [
+              "sgr_eaw_vox_asgard_beliskner_asgard_spawn",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_spawn",
+              "sgr_eaw_vox_thor_thor_spawn"
+            ]
+          },
+          "selected": {
+            "neutral": [
+              "sgr_eaw_vox_asgard_beliskner_asgard_select_1",
+              "sgr_eaw_vox_asgard_beliskner_asgard_select_2",
+              "sgr_eaw_vox_asgard_beliskner_asgard_select_3",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_select_1",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_select_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_asgard_beliskner_asgard_select_1",
+              "sgr_eaw_vox_asgard_beliskner_asgard_select_2",
+              "sgr_eaw_vox_asgard_beliskner_asgard_select_3"
+            ]
+          }
+        }
+      },
+      "death_sequence_group": "jump_inhibitor_death"
+    }
+  ]
+}

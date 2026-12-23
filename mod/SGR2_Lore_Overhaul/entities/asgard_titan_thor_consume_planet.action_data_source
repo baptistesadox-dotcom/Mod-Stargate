@@ -1,0 +1,135 @@
+{
+  "version": 0,
+  "level_count": 5,
+  "target_filters": [
+    {
+      "target_filter_id": "consume_planet_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "planet"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "antimatter_cost_value",
+      "action_value": {
+        "values": [
+          150,
+          150,
+          150,
+          150,
+          150
+        ]
+      }
+    },
+    {
+      "action_value_id": "cooldown_time_value",
+      "action_value": {
+        "values": [
+          180,
+          180,
+          180,
+          180,
+          180
+        ]
+      }
+    },
+    {
+      "action_value_id": "planet_bombing_damage_value",
+      "action_value": {
+        "values": [
+          100,
+          150,
+          200,
+          250,
+          300
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.5,
+            0.75,
+            1,
+            1.25,
+            1.5
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "planet_bombing_population_damage_value",
+      "action_value": {
+        "values": [
+          1,
+          1.5,
+          2,
+          2.5,
+          3
+        ]
+      }
+    },
+    {
+      "action_value_id": "consume_planet_charge_time_value",
+      "action_value": {
+        "values": [
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "action_value_id": "consume_planet_execution_interval_count_value",
+      "action_value": {
+        "values": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ]
+      }
+    },
+    {
+      "action_value_id": "consume_planet_heal_rate",
+      "action_value": {
+        "values": [
+          100,
+          150,
+          200,
+          250,
+          300
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.5,
+            0.75,
+            1,
+            1.25,
+            1.5
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "consume_planet_range_value",
+      "action_value": {
+        "values": [
+          4000,
+          4000,
+          4000,
+          4000,
+          4000
+        ]
+      }
+    }
+  ]
+}

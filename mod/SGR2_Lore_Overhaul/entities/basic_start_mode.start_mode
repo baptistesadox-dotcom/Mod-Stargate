@@ -203,9 +203,9 @@
         {
             "player_definition_id": "sgr_wraith",
             "starting_assets": {
-                "credits": 1200,
-                "metal": 400,
-                "crystal": 250
+                "credits": 100,
+                "metal": 50,
+                "crystal": 25
             },
             "home_planet": {
                 "starting_units_in_gravity_well": {
@@ -255,19 +255,19 @@
             "starting_exotics": [
                 {
                     "exotic_type": "offense",
-                    "count": 2
+                    "count": 1
                 },
                 {
                     "exotic_type": "defense",
-                    "count": 2
+                    "count": 1
                 },
                 {
                     "exotic_type": "utility",
-                    "count": 2
+                    "count": 1
                 },
                 {
                     "exotic_type": "economic",
-                    "count": 2
+                    "count": 1
                 }
             ]
         },
@@ -349,45 +349,35 @@
                 "crystal": 250
             },
             "home_planet": {
-                "starting_units_in_gravity_well": {},
-                "starting_units_in_formations": [
-                    {
-                        "required_units": [
-                            {
-                                "unit": "tauri_orbital_factory_capital",
-                                "count": [
-                                    1,
-                                    1
-                                ]
-                            },
-                            {
-                                "unit": "tauri_orbital_factory_frigate",
-                                "count": [
-                                    1,
-                                    1
-                                ]
-                            },
-                            {
-                                "unit": "tauri_x303_prometheus",
-                                "count": [
-                                    1,
-                                    1
-                                ]
-                            },
-                            {
-                                "unit": "tauri_scout",
-                                "count": [
-                                    2,
-                                    2
-                                ]
-                            }
-                        ]
-                    }
-                ],
+                "starting_units_in_gravity_well": {
+                    "required_units": [
+                        {
+                            "unit": "tauri_orbital_factory_frigate",
+                            "count": [
+                                1,
+                                1
+                            ]
+                        }
+                    ]
+                },
+                "home_planet_track_levels": {
+                    "logistics": 1,
+                    "defense": 0,
+                    "commerce": 1,
+                    "mining": 1,
+                    "research": 0,
+                    "focus": 0,
+                    "corruption": 0,
+                    "industry": 0,
+                    "influence": 0,
+                    "culture": 0,
+                    "population": 0,
+                    "surveying": 0
+                },
                 "starting_units_in_hyperspace": {},
                 "home_planet_starting_population": [
-                    240,
-                    240
+                    400,
+                    400
                 ]
             },
             "starting_research": {
@@ -433,18 +423,17 @@
                 "starting_units_in_hyperspace": {
                     "required_units": [
                         {
-                            "unit": "asurans_capital_colony",
+                            "unit": "asurans_frigate_colony",
                             "options": {
-                                "is_temporary_ruler_ship": true,
-                                "forced_leveled_up_ability": "ancients_capital_colonize"
+                                "is_temporary_ruler_ship": true
                             }
                         }
                     ]
                 },
                 "starting_units_in_hyperspace_duration": 6,
                 "home_planet_starting_population": [
-                    240,
-                    240
+                    180,
+                    180
                 ]
             },
             "starting_research": {
@@ -490,22 +479,17 @@
                 "starting_units_in_hyperspace": {
                     "required_units": [
                         {
-                            "unit": "ori_prior_ship",
+                            "unit": "ori_prior_mission",
                             "options": {
-                                "is_temporary_ruler_ship": true,
-                                "forced_leveled_up_ability": "ancients_capital_colonize"
+                                "is_temporary_ruler_ship": true
                             }
-                        },
-                        {
-                            "unit": "ori_scout",
-                            "options": {}
                         }
                     ]
                 },
                 "starting_units_in_hyperspace_duration": 6,
                 "home_planet_starting_population": [
-                    240,
-                    240
+                    180,
+                    180
                 ]
             },
             "starting_research": {

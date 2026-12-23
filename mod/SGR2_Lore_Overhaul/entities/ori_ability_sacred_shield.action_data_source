@@ -1,0 +1,55 @@
+{
+  "version": 0,
+  "action_values": [
+    {
+      "action_value_id": "energy_absorptive_shield_max_stack_count_value",
+      "action_value": {
+        "values": [
+          15,
+          15,
+          15,
+          15,
+          15
+        ]
+      }
+    },
+    {
+      "action_value_id": "energy_absorptive_shield_stack_buff_value",
+      "action_value": {
+        "values": [
+          0.01,
+          0.0115,
+          0.013,
+          0.0145,
+          0.016
+        ]
+      }
+    },
+    {
+      "action_value_id": "energy_absorptive_shield_stack_duration_value",
+      "action_value": {
+        "values": [
+          20,
+          20,
+          20,
+          20,
+          20
+        ]
+      }
+    }
+  ],
+  "buff_weapon_modifiers": [
+    {
+      "buff_weapon_modifier_id": "energy_absorptive_shield_weapon_damage",
+      "buff_weapon_modifier": {
+        "modifier_type": "damage",
+        "value_behavior": "scalar",
+        "value_id": "energy_absorptive_shield_stack_buff_value",
+        "tags": [
+          "energy"
+        ]
+      }
+    }
+  ],
+  "level_count": 5
+}

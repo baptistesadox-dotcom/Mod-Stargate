@@ -1,0 +1,4 @@
+// Vaisseaux qui ont des emplacements mais trop peu d'objets, tous peuples et PNJ ; et objets de l'IA incompatibles
+const {E,PJ,COURT,T,nom,list}=require('./lib.cjs');
+const R=[];for(const p of PJ){const j=E(p,'player');const it=[...new Set([...(j.ship_components||[]),...(j.faction_ship_components||[])])].filter(x=>!/^dlc_ancient/.test(x));for(const u of [...new Set([...(j.buildable_units||[]),...(j.faction_buildable_units||[]),...(j.structures||[]),...(j.ability_created_units||[])])]){const U=E(u,'unit');const n=Math.max(0,...(U?.items?.levels||[]).map(l=>l.max_ship_component_count||0));if(!n)continue;const t=new Set(U.tags||[]);const ok=it.filter(x=>{const I=E(x,'unit_item');return I&&(!I.required_unit_tags||I.required_unit_tags.some(q=>t.has(q)))});if(ok.length<=n)R.push([COURT[p],u,nom(u),n,ok.length,ok.join(', '),[...t].join(',')])}}
+for(const r of R)console.log(r.join(' | '));

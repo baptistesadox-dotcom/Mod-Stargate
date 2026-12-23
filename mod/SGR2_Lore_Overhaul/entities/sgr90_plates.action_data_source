@@ -1,0 +1,84 @@
+{
+  "version": 0,
+  "level_count": 1,
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          55
+        ]
+      }
+    },
+    {
+      "action_value_id": "am",
+      "action_value": {
+        "values": [
+          55
+        ]
+      }
+    },
+    {
+      "action_value_id": "range",
+      "action_value": {
+        "values": [
+          6500
+        ]
+      }
+    },
+    {
+      "action_value_id": "dur_0",
+      "action_value": {
+        "values": [
+          15
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.0375
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "v_m00_0",
+      "action_value": {
+        "values": [
+          22
+        ]
+      }
+    }
+  ],
+  "target_filters": [
+    {
+      "target_filter_id": "target",
+      "target_filter": {
+        "unit_types": [
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "self",
+          "friendly"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "not_self"
+          }
+        ]
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "m00_0",
+      "buff_unit_modifier": {
+        "modifier_type": "armor_strength",
+        "value_behavior": "additive",
+        "value_id": "v_m00_0"
+      }
+    }
+  ]
+}

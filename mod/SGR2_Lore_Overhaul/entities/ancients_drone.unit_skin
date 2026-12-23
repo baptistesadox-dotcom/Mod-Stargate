@@ -1,40 +1,281 @@
 {
-    "version": 0,
-    "skin_stages": [
-        {
-            "is_main_view_icon_visible_camera_distance": 86911.688245,
-            "min_camera_distance": 4,
-            "gui": {
-                "hud_icon": "ancients_drone_hud_icon",
-                "hud_monochrome_icon": "ancients_drone_main_view_icon",
-                "name": "ancients_drone_name",
-                "description": "ancients_drone_description"
-            },
-            "unit_mesh": {
-                "mesh": "ancients_drone",
-                "shader": "ship",
-                "is_shadow_blocker": true
-            },
-            "main_view_icon": {
-                "group": "strikecraft",
-                "icon": "ancients_drone_main_view_icon",
-                "selected_icon": "ancients_drone_main_view_icon_selected",
-                "sub_selected_icon": "ancients_drone_main_view_icon_sub_selected"
-            },
-            "effects": {
-                "flair_effects": [
-                    {
-                        "mesh_point_name": "center",
-                        "particle_effect": "ancients_drone_glow"
-                    }
-                ]
-            },
-            "sounds": {
-                "move_sounds": {
-                    "engine": "engine_techsupportship"
-                }
-            },
-            "death_sequence_group": "torpedo0_1"
+  "version": 0,
+  "skin_stages": [
+    {
+      "is_main_view_icon_visible_camera_distance": 86911.688245,
+      "min_camera_distance": 4,
+      "gui": {
+        "hud_icon": "ancients_drone_hud_icon",
+        "hud_monochrome_icon": "ancients_drone_main_view_icon",
+        "name": "ancients_drone_name",
+        "description": "ancients_drone_description"
+      },
+      "unit_mesh": {
+        "mesh": "ancients_drone",
+        "shader": "ship",
+        "is_shadow_blocker": true
+      },
+      "main_view_icon": {
+        "group": "strikecraft",
+        "icon": "ancients_drone_main_view_icon",
+        "selected_icon": "ancients_drone_main_view_icon_selected",
+        "sub_selected_icon": "ancients_drone_main_view_icon_sub_selected"
+      },
+      "effects": {
+        "flair_effects": [
+          {
+            "mesh_point_name": "center",
+            "particle_effect": "ancients_drone_glow"
+          }
+        ]
+      },
+      "sounds": {
+        "move_sounds": {
+          "engine": "sgr_eaw_sfx_engine_ancient_puddlejumper_engine"
+        },
+        "dialogue": {
+          "spawned": {
+            "neutral": [
+              "sgr_eaw_vox_janus_janus_select_1",
+              "sgr_eaw_vox_janus_janus_select_2",
+              "sgr_eaw_vox_janus_janus_select_3",
+              "sgr_eaw_vox_janus_janus_select_4",
+              "sgr_eaw_vox_janus_janus_select_5",
+              "sgr_eaw_vox_janus_janus_select_6",
+              "sgr_eaw_vox_atlantis_woolsey_select_1",
+              "sgr_eaw_vox_atlantis_woolsey_select_2"
+            ]
+          },
+          "selected": {
+            "neutral": [
+              "sgr_eaw_vox_janus_janus_select_1",
+              "sgr_eaw_vox_janus_janus_select_2",
+              "sgr_eaw_vox_janus_janus_select_3",
+              "sgr_eaw_vox_janus_janus_select_4",
+              "sgr_eaw_vox_janus_janus_select_5",
+              "sgr_eaw_vox_janus_janus_select_6",
+              "sgr_eaw_vox_atlantis_woolsey_select_1",
+              "sgr_eaw_vox_atlantis_woolsey_select_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_janus_janus_select_1",
+              "sgr_eaw_vox_janus_janus_select_2",
+              "sgr_eaw_vox_janus_janus_select_3",
+              "sgr_eaw_vox_janus_janus_select_4",
+              "sgr_eaw_vox_janus_janus_select_5",
+              "sgr_eaw_vox_janus_janus_select_6",
+              "sgr_eaw_vox_atlantis_woolsey_select_1",
+              "sgr_eaw_vox_atlantis_woolsey_select_2"
+            ]
+          },
+          "order_issued": {
+            "neutral": [
+              "sgr_eaw_vox_janus_janus_move_1",
+              "sgr_eaw_vox_janus_janus_move_2",
+              "sgr_eaw_vox_janus_janus_move_3",
+              "sgr_eaw_vox_janus_janus_move_4",
+              "sgr_eaw_vox_janus_janus_move_5",
+              "sgr_eaw_vox_atlantis_woolsey_move_1",
+              "sgr_eaw_vox_atlantis_woolsey_move_2",
+              "sgr_eaw_vox_moros_moros_move_1"
+            ],
+            "scared": [
+              "sgr_eaw_vox_janus_janus_move_1",
+              "sgr_eaw_vox_janus_janus_move_2",
+              "sgr_eaw_vox_janus_janus_move_3",
+              "sgr_eaw_vox_janus_janus_move_4",
+              "sgr_eaw_vox_janus_janus_move_5",
+              "sgr_eaw_vox_atlantis_woolsey_move_1",
+              "sgr_eaw_vox_atlantis_woolsey_move_2",
+              "sgr_eaw_vox_moros_moros_move_1"
+            ],
+            "smug": [
+              "sgr_eaw_vox_janus_janus_move_1",
+              "sgr_eaw_vox_janus_janus_move_2",
+              "sgr_eaw_vox_janus_janus_move_3",
+              "sgr_eaw_vox_janus_janus_move_4",
+              "sgr_eaw_vox_janus_janus_move_5",
+              "sgr_eaw_vox_atlantis_woolsey_move_1",
+              "sgr_eaw_vox_atlantis_woolsey_move_2",
+              "sgr_eaw_vox_moros_moros_move_1"
+            ]
+          },
+          "attack_order_issued": {
+            "neutral": [
+              "sgr_eaw_vox_janus_janus_attack_1",
+              "sgr_eaw_vox_janus_janus_attack_2",
+              "sgr_eaw_vox_janus_janus_attack_3",
+              "sgr_eaw_vox_atlantis_woolsey_attack_1",
+              "sgr_eaw_vox_atlantis_woolsey_attack_2",
+              "sgr_eaw_vox_atlantis_woolsey_attack_3",
+              "sgr_eaw_vox_moros_moros_attack_1"
+            ],
+            "scared": [
+              "sgr_eaw_vox_janus_janus_attack_1",
+              "sgr_eaw_vox_janus_janus_attack_2",
+              "sgr_eaw_vox_janus_janus_attack_3",
+              "sgr_eaw_vox_atlantis_woolsey_attack_1",
+              "sgr_eaw_vox_atlantis_woolsey_attack_2",
+              "sgr_eaw_vox_atlantis_woolsey_attack_3",
+              "sgr_eaw_vox_moros_moros_attack_1"
+            ],
+            "smug": [
+              "sgr_eaw_vox_janus_janus_attack_1",
+              "sgr_eaw_vox_janus_janus_attack_2",
+              "sgr_eaw_vox_janus_janus_attack_3",
+              "sgr_eaw_vox_atlantis_woolsey_attack_1",
+              "sgr_eaw_vox_atlantis_woolsey_attack_2",
+              "sgr_eaw_vox_atlantis_woolsey_attack_3",
+              "sgr_eaw_vox_moros_moros_attack_1"
+            ]
+          },
+          "hyperspace_charge_started": {
+            "neutral": [
+              "sgr_eaw_vox_janus_janus_move_1",
+              "sgr_eaw_vox_janus_janus_move_2",
+              "sgr_eaw_vox_janus_janus_move_3",
+              "sgr_eaw_vox_janus_janus_move_4",
+              "sgr_eaw_vox_janus_janus_move_5",
+              "sgr_eaw_vox_atlantis_woolsey_move_1",
+              "sgr_eaw_vox_atlantis_woolsey_move_2",
+              "sgr_eaw_vox_moros_moros_move_1"
+            ]
+          },
+          "retreat": {
+            "neutral": [
+              "sgr_eaw_vox_janus_janus_move_1",
+              "sgr_eaw_vox_janus_janus_move_2",
+              "sgr_eaw_vox_janus_janus_move_3",
+              "sgr_eaw_vox_janus_janus_move_4",
+              "sgr_eaw_vox_janus_janus_move_5",
+              "sgr_eaw_vox_atlantis_woolsey_move_1",
+              "sgr_eaw_vox_atlantis_woolsey_move_2",
+              "sgr_eaw_vox_moros_moros_move_1"
+            ],
+            "scared": [
+              "sgr_eaw_vox_janus_janus_move_1",
+              "sgr_eaw_vox_janus_janus_move_2",
+              "sgr_eaw_vox_janus_janus_move_3",
+              "sgr_eaw_vox_janus_janus_move_4",
+              "sgr_eaw_vox_janus_janus_move_5",
+              "sgr_eaw_vox_atlantis_woolsey_move_1",
+              "sgr_eaw_vox_atlantis_woolsey_move_2",
+              "sgr_eaw_vox_moros_moros_move_1"
+            ]
+          },
+          "shields_down": {
+            "neutral": [
+              "sgr_eaw_vox_janus_janus_defeat",
+              "sgr_eaw_vox_atlantis_woolsey_attack_1",
+              "sgr_eaw_vox_atlantis_woolsey_attack_2",
+              "sgr_eaw_vox_atlantis_woolsey_attack_3",
+              "sgr_eaw_vox_atlantis_woolsey_lost_weapon",
+              "sgr_eaw_vox_atlantis_woolsey_move_1",
+              "sgr_eaw_vox_atlantis_woolsey_move_2",
+              "sgr_eaw_vox_moros_moros_defeat"
+            ],
+            "scared": [
+              "sgr_eaw_vox_janus_janus_defeat",
+              "sgr_eaw_vox_atlantis_woolsey_attack_1",
+              "sgr_eaw_vox_atlantis_woolsey_attack_2",
+              "sgr_eaw_vox_atlantis_woolsey_attack_3",
+              "sgr_eaw_vox_atlantis_woolsey_lost_weapon",
+              "sgr_eaw_vox_atlantis_woolsey_move_1",
+              "sgr_eaw_vox_atlantis_woolsey_move_2",
+              "sgr_eaw_vox_moros_moros_defeat"
+            ]
+          },
+          "armor_down": {
+            "neutral": [
+              "sgr_eaw_vox_janus_janus_defeat",
+              "sgr_eaw_vox_atlantis_woolsey_attack_1",
+              "sgr_eaw_vox_atlantis_woolsey_attack_2",
+              "sgr_eaw_vox_atlantis_woolsey_attack_3",
+              "sgr_eaw_vox_atlantis_woolsey_lost_weapon",
+              "sgr_eaw_vox_atlantis_woolsey_move_1",
+              "sgr_eaw_vox_atlantis_woolsey_move_2",
+              "sgr_eaw_vox_moros_moros_defeat"
+            ],
+            "scared": [
+              "sgr_eaw_vox_janus_janus_defeat",
+              "sgr_eaw_vox_atlantis_woolsey_attack_1",
+              "sgr_eaw_vox_atlantis_woolsey_attack_2",
+              "sgr_eaw_vox_atlantis_woolsey_attack_3",
+              "sgr_eaw_vox_atlantis_woolsey_lost_weapon",
+              "sgr_eaw_vox_atlantis_woolsey_move_1",
+              "sgr_eaw_vox_atlantis_woolsey_move_2",
+              "sgr_eaw_vox_moros_moros_defeat"
+            ]
+          },
+          "became_crippled": {
+            "neutral": [
+              "sgr_eaw_vox_janus_janus_defeat",
+              "sgr_eaw_vox_atlantis_woolsey_attack_1",
+              "sgr_eaw_vox_atlantis_woolsey_attack_2",
+              "sgr_eaw_vox_atlantis_woolsey_attack_3",
+              "sgr_eaw_vox_atlantis_woolsey_lost_weapon",
+              "sgr_eaw_vox_atlantis_woolsey_move_1",
+              "sgr_eaw_vox_atlantis_woolsey_move_2",
+              "sgr_eaw_vox_moros_moros_defeat"
+            ],
+            "scared": [
+              "sgr_eaw_vox_janus_janus_defeat",
+              "sgr_eaw_vox_atlantis_woolsey_attack_1",
+              "sgr_eaw_vox_atlantis_woolsey_attack_2",
+              "sgr_eaw_vox_atlantis_woolsey_attack_3",
+              "sgr_eaw_vox_atlantis_woolsey_lost_weapon",
+              "sgr_eaw_vox_atlantis_woolsey_move_1",
+              "sgr_eaw_vox_atlantis_woolsey_move_2",
+              "sgr_eaw_vox_moros_moros_defeat"
+            ]
+          },
+          "destroyed": {
+            "neutral": [
+              "sgr_eaw_vox_janus_janus_defeat",
+              "sgr_eaw_vox_atlantis_woolsey_attack_1",
+              "sgr_eaw_vox_atlantis_woolsey_attack_2",
+              "sgr_eaw_vox_atlantis_woolsey_attack_3",
+              "sgr_eaw_vox_atlantis_woolsey_lost_weapon",
+              "sgr_eaw_vox_atlantis_woolsey_move_1",
+              "sgr_eaw_vox_atlantis_woolsey_move_2",
+              "sgr_eaw_vox_moros_moros_defeat"
+            ],
+            "scared": [
+              "sgr_eaw_vox_janus_janus_defeat",
+              "sgr_eaw_vox_atlantis_woolsey_attack_1",
+              "sgr_eaw_vox_atlantis_woolsey_attack_2",
+              "sgr_eaw_vox_atlantis_woolsey_attack_3",
+              "sgr_eaw_vox_atlantis_woolsey_lost_weapon",
+              "sgr_eaw_vox_atlantis_woolsey_move_1",
+              "sgr_eaw_vox_atlantis_woolsey_move_2",
+              "sgr_eaw_vox_moros_moros_defeat"
+            ]
+          },
+          "cannot_hyperspace": {
+            "neutral": [
+              "sgr_eaw_vox_janus_janus_attack_1",
+              "sgr_eaw_vox_janus_janus_attack_2",
+              "sgr_eaw_vox_janus_janus_attack_3",
+              "sgr_eaw_vox_janus_janus_critical_hp",
+              "sgr_eaw_vox_janus_janus_defeat",
+              "sgr_eaw_vox_janus_janus_low_hp",
+              "sgr_eaw_vox_atlantis_woolsey_attack_1",
+              "sgr_eaw_vox_atlantis_woolsey_attack_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_janus_janus_attack_1",
+              "sgr_eaw_vox_janus_janus_attack_2",
+              "sgr_eaw_vox_janus_janus_attack_3",
+              "sgr_eaw_vox_janus_janus_critical_hp",
+              "sgr_eaw_vox_janus_janus_defeat",
+              "sgr_eaw_vox_janus_janus_low_hp",
+              "sgr_eaw_vox_atlantis_woolsey_attack_1",
+              "sgr_eaw_vox_atlantis_woolsey_attack_2"
+            ]
+          }
         }
-    ]
+      },
+      "death_sequence_group": "torpedo0_1"
+    }
+  ]
 }

@@ -22,6 +22,56 @@
             "action_value": {
                 "values": [
                     1450
+                ],
+                "ratio": {
+                    "ratio_type": "per_spell_power",
+                    "ratio_values": [
+                        7.25
+                    ]
+                }
+            }
+        },
+        {
+            "action_value_id": "linger_hull",
+            "action_value": {
+                "transform_type": "per_max_hull_points",
+                "transform_unit": {
+                    "unit_type": "current_spawner"
+                },
+                "values": [
+                    0.01
+                ],
+                "ratio": {
+                    "ratio_type": "per_spell_power",
+                    "ratio_values": [
+                        0.00005
+                    ]
+                }
+            }
+        },
+        {
+            "action_value_id": "linger_armor",
+            "action_value": {
+                "transform_type": "per_max_armor_points",
+                "transform_unit": {
+                    "unit_type": "current_spawner"
+                },
+                "values": [
+                    0.01
+                ],
+                "ratio": {
+                    "ratio_type": "per_spell_power",
+                    "ratio_values": [
+                        0.00005
+                    ]
+                }
+            }
+        },
+        {
+            "action_value_id": "linger_duration",
+            "action_value": {
+                "values": [
+                    10
                 ]
             }
         }

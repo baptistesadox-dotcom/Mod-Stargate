@@ -1,0 +1,4 @@
+// Tous les chemins de champs par type d'entite, avec compte par couche et exemple de valeur
+const o=require('./lib.cjs');const {index,read,walk}=o;const R={};
+for(const [k,v] of index('entities')){const ext=k.slice(k.lastIndexOf('.')+1);if(ext==='entity_manifest')continue;for(const x of v){const j=read(x.p);if(!j)continue;const seen=new Set();for(const [p,val] of walk(j)){const key=ext+p;if(seen.has(key))continue;seen.add(key);const r=(R[key]??={n:[0,0,0,0],ex:null,t:new Set()});r.n[x.l]++;r.t.add(Array.isArray(val)?'array':val===null?'null':typeof val);if(r.ex===null&&typeof val!=='object')r.ex=val}}}
+const out={};for(const k in R)out[k]={n:R[k].n,ex:R[k].ex,t:[...R[k].t]};o.fs.writeFileSync(o.DATA+'/chemins.json',JSON.stringify(out));console.log(Object.keys(out).length,'chemins');console.log('erreurs JSON',o.erreurs.map(e=>e.p.split(/[\\/]/).slice(-3).join('/')+' '+(e.tolere?'(tolere) ':'ILLISIBLE ')+e.e.slice(0,90)).join('\n'));

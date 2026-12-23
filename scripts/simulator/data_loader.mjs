@@ -69,6 +69,9 @@ function getActionValueNum(actionValues, id, levelIdx = 0) {
   return vals[Math.min(levelIdx, vals.length - 1)] || 0;
 }
 
+// Healing written as a share of the recipient's maximum, restored every second ("1.2 %/s for 12 s").
+const SHARE_OF_MAXIMUM = { per_max_hull_points: 'hull', per_max_armor_points: 'armor', per_max_shield_points: 'shield' };
+
 function parseAbility(abId) {
   const ab = readLayerJson(`entities/${abId}.ability`);
   if (!ab || !ab.active_actions) return null;
@@ -90,6 +93,7 @@ function parseAbility(abId) {
   // Extract representative damage/heal/buff/debuff values from action_values (strictly excluding range/radius/speed/cost/cd/bombing!)
   let dmgVal = 0, shotCount = 1, execCount = 1, healVal = 0, shieldVal = 0, radiusVal = 0, durVal = 0;
   let buffVal = 0, debuffVal = 0;
+  const share = { hull: 0, armor: 0, shield: 0 };
   const abLow = abId.toLowerCase();
   if (/raze_planet|cull_planet|drain_planet|bomb_planet|orbital_bombard|planet_bomb/.test(abLow)) return null;
 
@@ -98,6 +102,12 @@ function parseAbility(abId) {
     const vals = (v.action_value && v.action_value.values) || [];
     const val = vals[Math.min(1, vals.length - 1)] || 0;
     if (typeof val !== 'number' || !Number.isFinite(val)) continue;
+
+    const pool = SHARE_OF_MAXIMUM[v.action_value.transform_type];
+    if (pool) {
+      if (/rate|regen|linger|renewal/.test(id) && !/damage|dmg|bombing/.test(id)) share[pool] = Math.max(share[pool], val);
+      continue;
+    }
 
     if (/shot_count|missile_count|wave_count|salvo_count/.test(id) && val >= 2 && val <= 12) {
       shotCount = Math.max(shotCount, val);
@@ -151,6 +161,23 @@ function parseAbility(abId) {
     }
   }
 
+  const renewal = share.hull || share.armor || share.shield
+    ? { ...share, seconds: Math.round(Math.max(execCount > 1 ? execCount : 0, durVal) || 10), initial: [] } : null;
+  // Mixed repairs apply the initial burst and subsequent ticks to the same unit.
+  if (renewal) for (const action of aa.actions?.actions || []) for (const op of action.operators || []) {
+    if (op.operator_type !== 'repair_damage') continue;
+    const points = getActionValueNum(avs, op.repair_value, 1);
+    if (points > 0) renewal.initial.push({ type: op.affect_type, points });
+  }
+  const healedTypes = ((ads && ads.target_filters) || [])
+    .filter(t => (t.target_filter.ownerships || []).some(o => o !== 'enemy')).flatMap(t => t.target_filter.unit_types || []);
+  const renewalScope = {
+    area: /units_in_radius/.test(rawStr),
+    targeted: Boolean(aa.targeting_type),
+    types: [...new Set(healedTypes)],
+    range: typeof aa.range === 'number' ? aa.range : getActionValueNum(avs, aa.range, 1)
+  };
+
   let kind = 'utility';
   let power = 0;
   if (dmgVal > 0) {
@@ -158,6 +185,8 @@ function parseAbility(abId) {
     kind = isAoe ? 'aoe_damage' : 'single_damage';
     // For multi-shot barrages hitting multiple targets, keep per-target damage bounded realistically
     power = isAoe ? Math.min(2200, dmgVal * (shotCount >= 3 ? Math.min(2.2, shotCount * 0.35) : 1)) : Math.min(2500, dmgVal);
+  } else if (renewal) {
+    kind = 'renewal';
   } else if (shieldVal > 0 || /shield_restore|shield_burst|shield_support|prometheus_shields|aegis|bolster_shields|expand_shield|powersurge/.test(abLow)) {
     kind = 'shield_restore';
     power = shieldVal > 0 ? shieldVal : 650;
@@ -188,6 +217,8 @@ function parseAbility(abId) {
     antimatter: Math.max(0, am || 45),
     radius: radiusVal || (kind === 'aoe_damage' ? 2000 : 0),
     duration: durVal || 15,
+    renewal,
+    renewalScope,
     minimum,
     levelPrereqs
   };
@@ -389,6 +420,7 @@ function parseUnit(uid) {
 
   return {
     id: uid,
+    targetType: u.target_filter_unit_type,
     tags,
     role,
     kind,
@@ -442,6 +474,18 @@ function parseResearch(rId) {
     exotics[e.exotic_type] = (exotics[e.exotic_type] || 0) + (e.count || 0);
   }
   const prereqs = (rs.prerequisites || []).map(g => Array.isArray(g) ? g : [g]);
+  // Fleet doctrines are permanent buffs restricted to named hulls. Do not treat
+  // other providers (temporary, conditional or level dependent) as permanent.
+  const fleetMods = [];
+  for (const b of rs.buff_providers || []) {
+    if (!/^sgr89_.*_fleet_.*_effect$/.test(b.buff)) continue;
+    const filter = b.all_owned_units_target_filter;
+    const ships = filter.constraints.flatMap(c => c.constraints || [c]).map(c => c.unit_definition);
+    const data = readLayerJson(`entities/${b.action_data_source}.action_data_source`);
+    for (const { buff_unit_modifier: m } of data.buff_unit_modifiers) {
+      fleetMods.push({ ...m, ships, value: getActionValueNum(data.action_values, m.value_id) });
+    }
+  }
   return {
     id: rId,
     domain: rs.domain || 'military',
@@ -452,6 +496,9 @@ function parseResearch(rId) {
     prereqs,
     weaponMods: rs.weapon_modifiers || [],
     unitMods: rs.unit_modifiers || [],
+    fleetMods,
+    burstTypes: (rs.buff_providers || []).filter(b => b.buff === 'sgr_ability_unlock_shield_burst_restore')
+      .flatMap(b => b.all_owned_units_target_filter.unit_types),
     empireMods: rs.empire_modifiers || [],
     planetMods: rs.planet_modifiers || []
   };

@@ -1,0 +1,140 @@
+{
+  "version": 0,
+  "level_count": 5,
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          48,
+          48,
+          48,
+          48,
+          48
+        ]
+      }
+    },
+    {
+      "action_value_id": "am",
+      "action_value": {
+        "values": [
+          45,
+          45,
+          45,
+          45,
+          45
+        ]
+      }
+    },
+    {
+      "action_value_id": "range",
+      "action_value": {
+        "values": [
+          6500,
+          6500,
+          6500,
+          6500,
+          6500
+        ]
+      }
+    },
+    {
+      "action_value_id": "purge_0",
+      "action_value": {
+        "values": [
+          200,
+          275,
+          350,
+          425,
+          500
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            1,
+            1.375,
+            1.75,
+            2.125,
+            2.5
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "dur_0",
+      "action_value": {
+        "values": [
+          10,
+          12,
+          14,
+          16,
+          18
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.025,
+            0.03,
+            0.035,
+            0.04,
+            0.045
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "v_m00_0",
+      "action_value": {
+        "values": [
+          10,
+          13,
+          16,
+          19,
+          22
+        ]
+      }
+    }
+  ],
+  "target_filters": [
+    {
+      "target_filter_id": "target",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "self",
+          "friendly"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "not_self"
+          }
+        ]
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "cast",
+      "alias_binding": {
+        "particle_effect": "sgr85_aegis"
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "m00_0",
+      "buff_unit_modifier": {
+        "modifier_type": "armor_strength",
+        "value_behavior": "additive",
+        "value_id": "v_m00_0"
+      }
+    }
+  ]
+}

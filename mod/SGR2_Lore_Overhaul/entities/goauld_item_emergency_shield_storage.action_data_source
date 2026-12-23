@@ -1,0 +1,60 @@
+{
+  "version": 0,
+  "level_count": 2,
+  "action_values": [
+    {
+      "action_value_id": "cooldown_time",
+      "action_value": {
+        "values": [
+          300,
+          240
+        ]
+      }
+    },
+    {
+      "action_value_id": "duration",
+      "action_value": {
+        "values": [
+          60,
+          90
+        ]
+      }
+    },
+    {
+      "action_value_id": "shield_restore_value",
+      "action_value": {
+        "transform_type": "per_max_shield_points",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          0.5,
+          0.75
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.0025,
+            0.00375
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "shield_restore_rate_value",
+      "action_value": {
+        "values": [
+          10,
+          15
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.05,
+            0.075
+          ]
+        }
+      }
+    }
+  ]
+}

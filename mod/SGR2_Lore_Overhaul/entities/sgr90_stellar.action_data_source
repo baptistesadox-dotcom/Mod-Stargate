@@ -1,0 +1,118 @@
+{
+  "version": 0,
+  "level_count": 2,
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          125,
+          100
+        ]
+      }
+    },
+    {
+      "action_value_id": "am",
+      "action_value": {
+        "values": [
+          185,
+          185
+        ]
+      }
+    },
+    {
+      "action_value_id": "range",
+      "action_value": {
+        "values": [
+          8800,
+          8800
+        ]
+      }
+    },
+    {
+      "action_value_id": "damage_0",
+      "action_value": {
+        "values": [
+          2400,
+          3600
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            12,
+            18
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "pen_0",
+      "action_value": {
+        "values": [
+          950,
+          950
+        ]
+      }
+    },
+    {
+      "action_value_id": "dur_1",
+      "action_value": {
+        "values": [
+          14,
+          14
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.035,
+            0.035
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "v_m00_1",
+      "action_value": {
+        "values": [
+          -0.6,
+          -0.6
+        ]
+      }
+    }
+  ],
+  "target_filters": [
+    {
+      "target_filter_id": "target",
+      "target_filter": {
+        "unit_types": [
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan",
+          "starbase"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "cast",
+      "alias_binding": {
+        "particle_effect": "sgr85_solar"
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "m00_1",
+      "buff_unit_modifier": {
+        "modifier_type": "shield_point_restore_rate",
+        "value_behavior": "scalar",
+        "value_id": "v_m00_1"
+      }
+    }
+  ]
+}

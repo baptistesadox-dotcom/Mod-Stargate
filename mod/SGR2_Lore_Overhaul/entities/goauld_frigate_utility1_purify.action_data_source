@@ -1,0 +1,151 @@
+{
+  "version": 0,
+  "per_buff_memory_declaration": {
+    "float_variable_ids": [
+      "purged_corruption"
+    ]
+  },
+  "target_filters": [
+    {
+      "target_filter_id": "auto_cast_high_priority_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "starbase",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "self"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_fully_built"
+          },
+          {
+            "constraint_type": "has_missing_shields",
+            "amount_missing_threshold": 200
+          },
+          {
+            "constraint_type": "can_purge_corruption",
+            "minimum_purge_amount": 100
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "auto_cast_low_priority_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "cruiser",
+          "frigate",
+          "structure"
+        ],
+        "ownerships": [
+          "self"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_fully_built"
+          },
+          {
+            "constraint_type": "has_missing_shields",
+            "amount_missing_threshold": 200
+          },
+          {
+            "constraint_type": "can_purge_corruption",
+            "minimum_purge_amount": 200
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "ability_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "cruiser",
+          "frigate",
+          "starbase",
+          "structure",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "self"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_fully_built"
+          },
+          {
+            "constraint_type": "can_purge_corruption",
+            "minimum_purge_amount": 200
+          }
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "antimatter_cost_value",
+      "action_value": {
+        "values": [
+          50
+        ]
+      }
+    },
+    {
+      "action_value_id": "cooldown_time_value",
+      "action_value": {
+        "values": [
+          20
+        ]
+      }
+    },
+    {
+      "action_value_id": "corruption_max_purged",
+      "action_value": {
+        "values": [
+          200
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "target_corruption_available",
+      "action_value": {
+        "transform_type": "per_current_corruption",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          1
+        ]
+      }
+    },
+    {
+      "action_value_id": "shield_restore_amount",
+      "action_value": {
+        "transform_type": "current_buff_memory_value",
+        "memory_float_variable_id": "purged_corruption",
+        "values": [
+          1
+        ]
+      }
+    },
+    {
+      "action_value_id": "range_value",
+      "action_value": {
+        "values": [
+          6000
+        ]
+      }
+    }
+  ]
+}

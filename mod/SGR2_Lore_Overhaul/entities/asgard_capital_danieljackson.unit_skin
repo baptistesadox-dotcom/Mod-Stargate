@@ -36,8 +36,8 @@
           "travel_effect_destabilized": "hyperspace_asgard_capital_travel_unstable",
           "exit_effect": "hyperspace_asgard_capital_exit",
           "charge_sound": "hyperspace_chargeup",
-          "enter_sound": "hyperspace_entry",
-          "exit_sound": "hyperspace_exit"
+          "enter_sound": "sgr_eaw_sfx_engine_hyperspace_enter",
+          "exit_sound": "sgr_eaw_sfx_engine_hyperspace_off"
         },
         "damage_effects": {
           "max_damage_effect_count": 20,
@@ -284,13 +284,15 @@
       },
       "sounds": {
         "move_sounds": {
-          "engine": "ambient_loop_psi_engine_capship",
+          "engine": "sgr_eaw_sfx_engine_asgard_heavy_engine",
           "hyperspace_travel": "hyperspace_travel"
         },
         "dialogue": {
           "spawned": {
             "neutral": [
-              "sgr893_asgard_kvasir_spawn1"
+              "sgr893_asgard_kvasir_spawn1",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_spawn",
+              "sgr_eaw_vox_thor_thor_spawn"
             ]
           },
           "selected": {
@@ -298,13 +300,21 @@
               "sgr893_asgard_kvasir_select1",
               "sgr893_asgard_kvasir_select2",
               "sgr893_asgard_kvasir_select3",
-              "sgr893_asgard_kvasir_select4"
+              "sgr893_asgard_kvasir_select4",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_select_1",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_select_2",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_select_3",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_select_4"
             ],
             "scared": [
               "sgr893_asgard_kvasir_select3",
               "sgr893_asgard_kvasir_select4",
               "sgr893_asgard_kvasir_select1",
-              "sgr893_asgard_kvasir_select2"
+              "sgr893_asgard_kvasir_select2",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_select_1",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_select_2",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_select_3",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_select_4"
             ]
           },
           "order_issued": {
@@ -312,13 +322,30 @@
               "sgr893_asgard_kvasir_order1",
               "sgr893_asgard_kvasir_order2",
               "sgr893_asgard_kvasir_order3",
-              "sgr893_asgard_kvasir_order4"
+              "sgr893_asgard_kvasir_order4",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_move_1",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_move_2",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_move_3",
+              "sgr_eaw_vox_thor_thor_move_1"
             ],
             "scared": [
               "sgr893_asgard_kvasir_order3",
               "sgr893_asgard_kvasir_order4",
               "sgr893_asgard_kvasir_order5",
-              "sgr893_asgard_kvasir_order6"
+              "sgr893_asgard_kvasir_order6",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_move_1",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_move_2",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_move_3",
+              "sgr_eaw_vox_thor_thor_move_1"
+            ],
+            "smug": [
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_move_1",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_move_2",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_move_3",
+              "sgr_eaw_vox_thor_thor_move_1",
+              "sgr_eaw_vox_thor_thor_move_2",
+              "sgr_eaw_vox_thor_thor_move_3",
+              "sgr_eaw_vox_thor_thor_move_4"
             ]
           },
           "attack_order_issued": {
@@ -326,90 +353,164 @@
               "sgr893_asgard_kvasir_attack4",
               "sgr893_asgard_kvasir_attack5",
               "sgr893_asgard_kvasir_attack1",
-              "sgr893_asgard_kvasir_attack2"
+              "sgr893_asgard_kvasir_attack2",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_attack_1",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_attack_2",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_attack_3",
+              "sgr_eaw_vox_thor_thor_attack_1"
             ],
             "scared": [
               "sgr893_asgard_kvasir_attack1",
               "sgr893_asgard_kvasir_attack2",
               "sgr893_asgard_kvasir_attack3",
-              "sgr893_asgard_kvasir_attack4"
+              "sgr893_asgard_kvasir_attack4",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_attack_1",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_attack_2",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_attack_3",
+              "sgr_eaw_vox_thor_thor_attack_1"
             ],
             "smug": [
               "sgr893_asgard_kvasir_attack4",
               "sgr893_asgard_kvasir_attack5",
               "sgr893_asgard_kvasir_attack1",
-              "sgr893_asgard_kvasir_attack2"
-            ]
-          },
-          "retreat": {
-            "neutral": [
-              "asgard_kvasir_retreat"
-            ],
-            "scared": [
-              "asgard_kvasir_retreat"
+              "sgr893_asgard_kvasir_attack2",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_attack_1",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_attack_2",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_attack_3",
+              "sgr_eaw_vox_thor_thor_attack_1"
             ]
           },
           "hyperspace_charge_started": {
             "neutral": [
-              "asgard_kvasir_enteringhyperspace"
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_move_1",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_move_2",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_move_3",
+              "sgr_eaw_vox_thor_thor_move_1",
+              "sgr_eaw_vox_thor_thor_move_2",
+              "sgr_eaw_vox_thor_thor_move_3",
+              "sgr_eaw_vox_thor_thor_move_4"
             ]
           },
-          "cannot_hyperspace": {
+          "retreat": {
             "neutral": [
-              "asgard_kvasir_hyperdriveoffline"
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_move_1",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_move_2",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_move_3",
+              "sgr_eaw_vox_thor_thor_move_1",
+              "sgr_eaw_vox_thor_thor_move_2",
+              "sgr_eaw_vox_thor_thor_move_3",
+              "sgr_eaw_vox_thor_thor_move_4"
             ],
             "scared": [
-              "asgard_kvasir_hyperdriveoffline"
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_move_1",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_move_2",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_move_3",
+              "sgr_eaw_vox_thor_thor_move_1",
+              "sgr_eaw_vox_thor_thor_move_2",
+              "sgr_eaw_vox_thor_thor_move_3",
+              "sgr_eaw_vox_thor_thor_move_4"
             ]
           },
           "shields_down": {
             "neutral": [
-              "asgard_kvasir_shipshieldsfailed"
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_defeat",
+              "sgr_eaw_vox_thor_thor_attack_1",
+              "sgr_eaw_vox_thor_thor_attack_2",
+              "sgr_eaw_vox_thor_thor_attack_3",
+              "sgr_eaw_vox_thor_thor_attack_4",
+              "sgr_eaw_vox_thor_thor_attack_5",
+              "sgr_eaw_vox_thor_thor_critical_hp"
             ],
             "scared": [
-              "asgard_kvasir_shipshieldsfailed"
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_defeat",
+              "sgr_eaw_vox_thor_thor_attack_1",
+              "sgr_eaw_vox_thor_thor_attack_2",
+              "sgr_eaw_vox_thor_thor_attack_3",
+              "sgr_eaw_vox_thor_thor_attack_4",
+              "sgr_eaw_vox_thor_thor_attack_5",
+              "sgr_eaw_vox_thor_thor_critical_hp"
             ]
           },
           "armor_down": {
+            "neutral": [
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_defeat",
+              "sgr_eaw_vox_thor_thor_attack_1",
+              "sgr_eaw_vox_thor_thor_attack_2",
+              "sgr_eaw_vox_thor_thor_attack_3",
+              "sgr_eaw_vox_thor_thor_attack_4",
+              "sgr_eaw_vox_thor_thor_attack_5",
+              "sgr_eaw_vox_thor_thor_critical_hp"
+            ],
             "scared": [
-              "asgard_kvasir_hullbreached"
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_defeat",
+              "sgr_eaw_vox_thor_thor_attack_1",
+              "sgr_eaw_vox_thor_thor_attack_2",
+              "sgr_eaw_vox_thor_thor_attack_3",
+              "sgr_eaw_vox_thor_thor_attack_4",
+              "sgr_eaw_vox_thor_thor_attack_5",
+              "sgr_eaw_vox_thor_thor_critical_hp"
             ]
           },
           "became_crippled": {
             "neutral": [
-              "asgard_kvasir_shipcrippled"
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_defeat",
+              "sgr_eaw_vox_thor_thor_attack_1",
+              "sgr_eaw_vox_thor_thor_attack_2",
+              "sgr_eaw_vox_thor_thor_attack_3",
+              "sgr_eaw_vox_thor_thor_attack_4",
+              "sgr_eaw_vox_thor_thor_attack_5",
+              "sgr_eaw_vox_thor_thor_critical_hp"
             ],
             "scared": [
-              "asgard_kvasir_shipcrippled"
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_defeat",
+              "sgr_eaw_vox_thor_thor_attack_1",
+              "sgr_eaw_vox_thor_thor_attack_2",
+              "sgr_eaw_vox_thor_thor_attack_3",
+              "sgr_eaw_vox_thor_thor_attack_4",
+              "sgr_eaw_vox_thor_thor_attack_5",
+              "sgr_eaw_vox_thor_thor_critical_hp"
             ]
           },
           "destroyed": {
             "neutral": [
-              "asgard_thor_lostcontact"
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_defeat",
+              "sgr_eaw_vox_thor_thor_attack_1",
+              "sgr_eaw_vox_thor_thor_attack_2",
+              "sgr_eaw_vox_thor_thor_attack_3",
+              "sgr_eaw_vox_thor_thor_attack_4",
+              "sgr_eaw_vox_thor_thor_attack_5",
+              "sgr_eaw_vox_thor_thor_critical_hp"
             ],
             "scared": [
-              "asgard_thor_lostcontact"
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_defeat",
+              "sgr_eaw_vox_thor_thor_attack_1",
+              "sgr_eaw_vox_thor_thor_attack_2",
+              "sgr_eaw_vox_thor_thor_attack_3",
+              "sgr_eaw_vox_thor_thor_attack_4",
+              "sgr_eaw_vox_thor_thor_attack_5",
+              "sgr_eaw_vox_thor_thor_critical_hp"
             ]
           },
-          "ship_component_finished_building": {
+          "cannot_hyperspace": {
             "neutral": [
-              "asgard_kvasir_newsystemsonline"
-            ]
-          },
-          "ability_cooldown_is_not_completed": {
-            "neutral": [
-              "asgard_kvasir_functionnotavailable"
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_attack_1",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_attack_2",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_attack_3",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_critical_hp",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_defeat",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_low_hp",
+              "sgr_eaw_vox_thor_thor_attack_1",
+              "sgr_eaw_vox_thor_thor_attack_2"
             ],
             "scared": [
-              "asgard_kvasir_functionnotavailable"
-            ]
-          },
-          "insufficient_antimatter": {
-            "neutral": [
-              "asgard_kvasir_functionnotavailable"
-            ],
-            "scared": [
-              "asgard_kvasir_functionnotavailable"
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_attack_1",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_attack_2",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_attack_3",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_critical_hp",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_defeat",
+              "sgr_eaw_vox_asgard_daniel_jackson_asgard_low_hp",
+              "sgr_eaw_vox_thor_thor_attack_1",
+              "sgr_eaw_vox_thor_thor_attack_2"
             ]
           }
         }

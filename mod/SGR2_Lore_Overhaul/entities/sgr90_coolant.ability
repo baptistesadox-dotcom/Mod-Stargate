@@ -1,0 +1,78 @@
+{
+  "version": 0,
+  "action_data_source": "sgr90_coolant",
+  "level_source": "internal_level",
+  "min_required_unit_levels": [
+    0,
+    2,
+    4,
+    6,
+    8
+  ],
+  "active_actions": {
+    "cooldown_time": "cd",
+    "actions": {
+      "actions": [
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "current_spawner"
+          },
+          "operators": [
+            {
+              "operator_type": "restore_antimatter",
+              "antimatter_restore_value": "give_0"
+            },
+            {
+              "operator_type": "apply_buff",
+              "buff": "sgr90_coolant_0"
+            }
+          ]
+        }
+      ]
+    },
+    "auto_cast": {
+      "enabled_by_default_behavior": "always",
+      "caster_constraint": {
+        "constraint_type": "unit_passes_unit_constraint",
+        "unit": {
+          "unit_type": "current_spawner"
+        },
+        "unit_constraint": {
+          "constraint_type": "has_missing_antimatter",
+          "amount_missing_threshold": 65
+        }
+      }
+    }
+  },
+  "gui": {
+    "hud_icon": "trader_robotics_cruiser_antimatter_droids_ability_hud_icon",
+    "name": "sgr90_coolant_name",
+    "description": "sgr90_coolant_description",
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.antimatter_restore",
+            "value_id": "give_0"
+          },
+          {
+            "rendering_type": "buff_weapon_modifier",
+            "weapon_modifier_id": "m00_0"
+          },
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "m01_0"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.duration",
+            "value_id": "dur_0",
+            "value_suffix": "seconds"
+          }
+        ]
+      }
+    ]
+  }
+}

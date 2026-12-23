@@ -74,3 +74,34 @@ Si tu veux, j'en ajoute : par exemple le trinium pour les blindages, le bouclier
 2. **Recadrage :** au format du jeu, pour l'infobulle (459 × 216, 689 × 324 et 918 × 432) et l'icône de l'arbre (85 × 40, 128 × 60 et 170 × 80).
 3. **Paquet :** 8.9.13, après la 8.9.12. Il ne touche que les champs d'image de ces 46 fiches.
 4. **Planche à valider** avant toute installation.
+
+
+## Ajout du 22/12/2026 : images empruntées à une autre faction
+
+Validées une à une, puis installées. Même règle que plus haut : à garder pour le mod local.
+
+| Recherche | Fiche Stargate Fusion |
+|---|---|
+| Interface humaine de la matrice | https://www.stargate-fusion.com/fiches/141-ordinateur-du-biliskner-de-thor.html |
+| Synchronisation des convois intergalactiques | https://www.stargate-fusion.com/fiches/3421-bc-304.html |
+| Branchements souterrains de secours | https://www.stargate-fusion.com/fiches/626-reseau-dalimentation-asuran.html |
+| Pourparlers avec les dissidents de Niam | https://www.stargate-fusion.com/fiches/2520-groupe-de-niam.html |
+| Plateformes de lancement au sol | https://www.stargate-fusion.com/fiches/2861-asuras-m7r-227.html |
+| Anneau extérieur de la métropole | https://www.stargate-fusion.com/fiches/3302-cite-dasuras.html |
+| Route clandestine de Weir | https://www.stargate-fusion.com/fiches/3375-croiseur-de-classe-aurore-de-weir.html |
+| Itinéraires des prédicateurs | https://www.stargate-fusion.com/fiches/2786-kallana.html |
+| Première lecture publique | https://www.stargate-fusion.com/fiches/2779-celestis.html |
+| Enveloppe de Kallana | https://www.stargate-fusion.com/fiches/2786-kallana.html |
+| Calcul des trajectoires de Tegalus | https://www.stargate-fusion.com/fiches/466-satellite-ori.html |
+| Terrasses fortifiées de Kallana | https://www.stargate-fusion.com/fiches/2786-kallana.html |
+| Contre-lecture de l'Arche | https://www.stargate-fusion.com/fiches/353-arche-de-verite.html |
+| Quartiers du pèlerinage de Celestis | https://www.stargate-fusion.com/fiches/2779-celestis.html |
+
+## Ajouts du 22/12/2026 (soir)
+
+| Recherche | Image | Source |
+|---|---|---|
+| Vaisseau d'Adria — Titan de la Croisade | `sgr93_ori_adria` | [adria](https://www.stargate-fusion.com/fiches/encyclopedie/12-personnages/1458-adria.html) |
+| Croiseur de Bataille Asuran | `sgr93_asu_bataille` | [croiseur asuran](https://www.stargate-fusion.com/fiches/encyclopedie/16-vaisseaux/3323-croiseur-asuran.html) |
+| Cuirassés du Collectif | `sgr93_asu_cuirasses` | rendu des modèles du mod |
+| Mandat de l'Orici | `sgr93_ori_mandat` | rendu des modèles du mod |

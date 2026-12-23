@@ -307,12 +307,12 @@
           120
         ],
         "standard_cooldown": [
-          300,
-          600
+          480,
+          720
         ],
         "initial_delay_from_game_start": [
-          300,
-          600
+          900,
+          1200
         ],
         "max_jump_distance": 1,
         "dormant_target_search_interval": 10,
@@ -326,45 +326,29 @@
             "units": {
               "required_units": [
                 {
-                  "unit": "sgr_npc_asuran_battlecruiser",
+                  "unit": "sgr87_aux_ancients_frigate_light",
                   "count": [
-                    1,
-                    1
+                    2,
+                    3
                   ]
                 }
               ],
               "random_units": [
                 {
-                  "unit": "sgr_npc_asuran_battlecruiser",
-                  "weight": 6
-                },
-                {
                   "unit": "sgr87_aux_ancients_frigate_light",
-                  "weight": 4
-                },
-                {
-                  "unit": "sgr_npc_asuran_aurora",
-                  "weight": 3
-                },
-                {
-                  "unit": "sgr87_aux_ancients_frigate_destroyer",
-                  "weight": 1
+                  "weight": 5
                 },
                 {
                   "unit": "sgr87_aux_asurans_replicator_corvette",
                   "weight": 4
                 },
                 {
-                  "unit": "sgr87_aux_asurans_replicator_hatak",
-                  "weight": 3
-                },
-                {
-                  "unit": "sgr87_aux_asurans_replicator_beliskner",
+                  "unit": "sgr87_aux_ancients_frigate_destroyer",
                   "weight": 2
                 }
               ]
             },
-            "supply_cap": 250,
+            "supply_cap": 100,
             "threat_level": "low"
           },
           {
@@ -375,13 +359,6 @@
             "units": {
               "required_units": [
                 {
-                  "unit": "sgr_npc_asuran_aurora",
-                  "count": [
-                    1,
-                    1
-                  ]
-                },
-                {
                   "unit": "sgr_npc_asuran_battlecruiser",
                   "count": [
                     1,
@@ -391,36 +368,20 @@
               ],
               "random_units": [
                 {
-                  "unit": "sgr_npc_asuran_battlecruiser",
-                  "weight": 5
-                },
-                {
                   "unit": "sgr87_aux_ancients_frigate_light",
-                  "weight": 3
-                },
-                {
-                  "unit": "sgr_npc_asuran_aurora",
-                  "weight": 6
-                },
-                {
-                  "unit": "sgr87_aux_ancients_frigate_destroyer",
-                  "weight": 1
+                  "weight": 5
                 },
                 {
                   "unit": "sgr87_aux_asurans_replicator_corvette",
                   "weight": 4
                 },
                 {
-                  "unit": "sgr87_aux_asurans_replicator_hatak",
-                  "weight": 3
-                },
-                {
-                  "unit": "sgr87_aux_asurans_replicator_beliskner",
+                  "unit": "sgr87_aux_ancients_frigate_destroyer",
                   "weight": 2
                 }
               ]
             },
-            "supply_cap": 400,
+            "supply_cap": 180,
             "threat_level": "moderate"
           },
           {
@@ -431,40 +392,32 @@
             "units": {
               "required_units": [
                 {
-                  "unit": "sgr_npc_asuran_aurora",
-                  "count": [
-                    1,
-                    2
-                  ]
-                },
-                {
                   "unit": "sgr_npc_asuran_battlecruiser",
                   "count": [
                     1,
+                    1
+                  ]
+                },
+                {
+                  "unit": "sgr87_aux_ancients_frigate_light",
+                  "count": [
+                    2,
                     2
                   ]
                 }
               ],
               "random_units": [
                 {
-                  "unit": "sgr_npc_asuran_battlecruiser",
-                  "weight": 5
-                },
-                {
                   "unit": "sgr87_aux_ancients_frigate_light",
-                  "weight": 3
-                },
-                {
-                  "unit": "sgr_npc_asuran_aurora",
-                  "weight": 6
-                },
-                {
-                  "unit": "sgr87_aux_ancients_frigate_destroyer",
-                  "weight": 1
+                  "weight": 4
                 },
                 {
                   "unit": "sgr87_aux_asurans_replicator_corvette",
                   "weight": 4
+                },
+                {
+                  "unit": "sgr87_aux_ancients_frigate_destroyer",
+                  "weight": 2
                 },
                 {
                   "unit": "sgr87_aux_asurans_replicator_hatak",
@@ -476,7 +429,7 @@
                 }
               ]
             },
-            "supply_cap": 600,
+            "supply_cap": 330,
             "threat_level": "medium"
           },
           {
@@ -489,15 +442,15 @@
                 {
                   "unit": "sgr_npc_asuran_aurora",
                   "count": [
-                    2,
-                    4
+                    1,
+                    1
                   ]
                 },
                 {
                   "unit": "sgr_npc_asuran_battlecruiser",
                   "count": [
                     1,
-                    3
+                    1
                   ]
                 }
               ],
@@ -512,6 +465,62 @@
                 },
                 {
                   "unit": "sgr_npc_asuran_aurora",
+                  "weight": 5
+                },
+                {
+                  "unit": "sgr87_aux_ancients_frigate_destroyer",
+                  "weight": 1
+                },
+                {
+                  "unit": "sgr87_aux_asurans_replicator_corvette",
+                  "weight": 4
+                },
+                {
+                  "unit": "sgr87_aux_asurans_replicator_hatak",
+                  "weight": 3
+                },
+                {
+                  "unit": "sgr87_aux_asurans_replicator_beliskner",
+                  "weight": 2
+                }
+              ]
+            },
+            "supply_cap": 620,
+            "threat_level": "high"
+          },
+          {
+            "value_threshold": [
+              500,
+              10000
+            ],
+            "units": {
+              "required_units": [
+                {
+                  "unit": "sgr_npc_asuran_aurora",
+                  "count": [
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "unit": "sgr_npc_asuran_battlecruiser",
+                  "count": [
+                    1,
+                    2
+                  ]
+                }
+              ],
+              "random_units": [
+                {
+                  "unit": "sgr_npc_asuran_battlecruiser",
+                  "weight": 5
+                },
+                {
+                  "unit": "sgr87_aux_ancients_frigate_light",
+                  "weight": 1
+                },
+                {
+                  "unit": "sgr_npc_asuran_aurora",
                   "weight": 8
                 },
                 {
@@ -520,7 +529,7 @@
                 },
                 {
                   "unit": "sgr_npc_asuran_adamas",
-                  "weight": 1
+                  "weight": 2
                 },
                 {
                   "unit": "sgr87_aux_asurans_replicator_corvette",
@@ -537,66 +546,6 @@
               ]
             },
             "supply_cap": 1000,
-            "threat_level": "high"
-          },
-          {
-            "value_threshold": [
-              500,
-              10000
-            ],
-            "units": {
-              "required_units": [
-                {
-                  "unit": "sgr_npc_asuran_aurora",
-                  "count": [
-                    3,
-                    5
-                  ]
-                },
-                {
-                  "unit": "sgr_npc_asuran_battlecruiser",
-                  "count": [
-                    2,
-                    4
-                  ]
-                }
-              ],
-              "random_units": [
-                {
-                  "unit": "sgr_npc_asuran_battlecruiser",
-                  "weight": 5
-                },
-                {
-                  "unit": "sgr87_aux_ancients_frigate_light",
-                  "weight": 1
-                },
-                {
-                  "unit": "sgr_npc_asuran_aurora",
-                  "weight": 8
-                },
-                {
-                  "unit": "sgr87_aux_ancients_frigate_destroyer",
-                  "weight": 1
-                },
-                {
-                  "unit": "sgr_npc_asuran_adamas",
-                  "weight": 3
-                },
-                {
-                  "unit": "sgr87_aux_asurans_replicator_corvette",
-                  "weight": 4
-                },
-                {
-                  "unit": "sgr87_aux_asurans_replicator_hatak",
-                  "weight": 3
-                },
-                {
-                  "unit": "sgr87_aux_asurans_replicator_beliskner",
-                  "weight": 2
-                }
-              ]
-            },
-            "supply_cap": 1500,
             "threat_level": "extreme"
           }
         ]

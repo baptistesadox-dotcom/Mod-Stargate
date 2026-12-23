@@ -1,0 +1,7 @@
+// Victoire de faction : l'objectif peut-il etre atteint ?
+const {E,PJ,COURT,list,couche,T,index,read,fs,L}=require('./lib.cjs');
+const tous=[...index('entities')].filter(([k])=>!/entity_manifest$/.test(k));
+const cite=id=>tous.filter(([k,v])=>!k.startsWith(id+'.')&&fs.readFileSync(v[0].p,'utf8').includes('"'+id+'"')).map(([k,v])=>k+'(L'+(v[0].l+1)+')');
+const joueurs=[...PJ,...list('player',3).filter(p=>!PJ.includes(p))];
+for(const p of joueurs){const j=E(p,'player');const f=j?.factional_victory;if(!f)continue;const it=E(f.objective_unit_item,'unit_item');const bu=f.objective_item_buildable_unit;const U=E(bu,'unit');console.log('\n'+(COURT[p]||p),'(L'+(couche(p,'player')+1)+') objectifs',f.objectives_required,'| objet',f.objective_unit_item,'"'+T(it?.name)+'"','| type',it?.item_type,'| tags',JSON.stringify(it?.required_unit_tags),'| prereq',JSON.stringify(it?.build_prerequisites),'| max',it?.max_count_on_unit,'\n   unite',bu,U?'existe tags '+JSON.stringify(U.tags):'ABSENTE','| dans la liste constructible du joueur',JSON.stringify(j).split('"'+bu+'"').length-1,'fois','| objet cite dans la fiche du joueur',JSON.stringify(j).split('"'+f.objective_unit_item+'"').length-1,'fois\n   cite par',cite(f.objective_unit_item).join(', ').slice(0,420));
+ if(it){const t=it.required_unit_tags||[];const blds=[...(j.buildable_units||[]),...(j.faction_buildable_units||[])];const h=blds.filter(u=>t.some(x=>(E(u,'unit')?.tags||[]).includes(x)));console.log('   supports construisibles',h.join(', ')||'aucun')}}

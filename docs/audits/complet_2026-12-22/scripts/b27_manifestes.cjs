@@ -1,0 +1,12 @@
+// Manifestes : chaque entite du mod est-elle declaree, une seule fois, avec un fichier ? + entites jamais atteintes
+const {L,fs,path,index,read,E,PJ,PNJ,csv,DATA}=require('./lib.cjs');
+const dir=path.join(L[0],'entities');const F={};for(const f of fs.readdirSync(dir)){const k=f.lastIndexOf('.');const ext=f.slice(k+1);if(ext==='entity_manifest')continue;(F[ext]??=[]).push(f.slice(0,k))}
+const M={};for(let l=0;l<4;l++){const d=path.join(L[l],'entities');for(const f of fs.readdirSync(d))if(f.endsWith('.entity_manifest')){const j=read(path.join(d,f));const e=f.replace('.entity_manifest','');for(const id of j.ids||[])((M[e]??={})[id]??=[]).push(l)}}
+let pb=0;for(const e in F){for(const id of F[e])if(!M[e]?.[id]){pb++;console.log('NON DECLARE',id+'.'+e)}}for(const e in M)for(const id in M[e]){const a=M[e][id];if(a.includes(0)){if(!index('entities').has((id+'.'+e).toLowerCase())){pb++;console.log('DECLARE SANS FICHIER',id+'.'+e)}if(a.filter(x=>x===0).length>1){pb++;console.log('DECLARE DEUX FOIS',id+'.'+e)}}}
+console.log('entites L1',Object.values(F).flat().length,'| anomalies de manifeste',pb);
+// atteignabilite
+const tous=index('entities');const parNom=new Map();for(const [k,v] of tous){if(/entity_manifest$/.test(k))continue;const i=k.lastIndexOf('.');const n=k.slice(0,i);if(!parNom.has(n))parNom.set(n,[]);parNom.get(n).push([k,v[0]])}
+const vus=new Set();const file=[];const pousse=n=>{n=n.toLowerCase();if(vus.has(n)||!parNom.has(n))return;vus.add(n);file.push(n)};
+for(const p of [...PJ,...PNJ,'militia','guardian_npc','pirate_npc'])pousse(p);for(const [k] of tous)if(/start_mode$/.test(k))pousse(k.replace(/\.start_mode$/,''));for(const d of ['uniforms','player_ai_personalities'])for(const [k,v] of index(d))for(const x of v)for(const m of fs.readFileSync(x.p,'utf8').matchAll(/"([A-Za-z0-9_]+)"/g))pousse(m[1]);
+while(file.length){const n=file.pop();for(const [k,x] of parNom.get(n))for(const m of fs.readFileSync(x.p,'utf8').matchAll(/"([A-Za-z0-9_]+)"/g))pousse(m[1])}
+const morts=[];for(const e in F)for(const id of F[e])if(!vus.has(id.toLowerCase()))morts.push([e,id]);const c={};for(const [e] of morts)c[e]=(c[e]||0)+1;console.log('entites du mod jamais atteintes',morts.length,JSON.stringify(c));csv(DATA+'/entites_inutilisees.csv',morts,['type','entite']);for(const e of ['unit','weapon','ability','unit_item','research_subject','buff','npc_reward'])console.log(' ',e,morts.filter(m=>m[0]===e).map(m=>m[1]).join(', ').slice(0,900));

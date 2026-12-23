@@ -1,0 +1,63 @@
+{
+  "version": 0,
+  "item_type": "planet_component",
+  "hud_icon": "sgr_sgf_tauri_research_jaffa_alliance_hud_icon",
+  "tooltip_picture": "sgr_sgf_tauri_research_jaffa_alliance_tooltip_picture",
+  "name": "sgr_item_free_jaffa_dakara_veterans_name",
+  "description": "sgr_item_free_jaffa_dakara_veterans_description",
+  "always_show_in_shop": true,
+  "is_finite": true,
+  "max_count_on_unit": 1,
+  "build_group_id": "utility",
+  "item_ai_valuation": 550,
+  "planet_type_groups": [
+    {
+      "planet_types": [
+        "asteroid",
+        "barren",
+        "city",
+        "crystalline",
+        "desert",
+        "ferrous",
+        "gas_giant",
+        "hive_asteroid",
+        "ice_asteroid",
+        "ice",
+        "ice_moon",
+        "irradiated",
+        "magnetic",
+        "moon",
+        "oceanic",
+        "pirate_base",
+        "ship_graveyard",
+        "swamp",
+        "terran",
+        "volcanic_moon",
+        "volcanic"
+      ]
+    }
+  ],
+  "planet_modifiers": [
+    {
+      "modifier_type": "max_garrison_supply",
+      "value_behavior": "additive",
+      "values": [
+        150
+      ]
+    },
+    {
+      "modifier_type": "bombing_population_damage_taken",
+      "value_behavior": "scalar",
+      "values": [
+        -0.3
+      ]
+    },
+    {
+      "modifier_type": "factory_unit_build_time",
+      "value_behavior": "scalar",
+      "values": [
+        -0.1
+      ]
+    }
+  ]
+}

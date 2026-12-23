@@ -5,7 +5,15 @@
       "action_value_id": "amount",
       "action_value": {
         "values": [
-          0.12
+          0.5
+        ]
+      }
+    },
+    {
+      "action_value_id": "max_antimatter",
+      "action_value": {
+        "values": [
+          0.25
         ]
       }
     }
@@ -17,6 +25,14 @@
         "modifier_type": "shield_point_restore_rate",
         "value_behavior": "scalar",
         "value_id": "amount"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "max_antimatter",
+      "buff_unit_modifier": {
+        "modifier_type": "max_antimatter",
+        "value_behavior": "scalar",
+        "value_id": "max_antimatter"
       }
     }
   ]

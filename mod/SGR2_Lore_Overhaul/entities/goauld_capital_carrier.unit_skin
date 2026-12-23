@@ -88,8 +88,8 @@
           "travel_effect_destabilized": "hyperspace_tech_capital_travel_unstable",
           "exit_effect": "hyperspace_tech_capital_exit",
           "charge_sound": "hyperspace_chargeup",
-          "enter_sound": "hyperspace_entry",
-          "exit_sound": "hyperspace_exit"
+          "enter_sound": "sgr_eaw_sfx_engine_hyperspace_enter",
+          "exit_sound": "sgr_eaw_sfx_engine_hyperspace_off"
         },
         "damage_effects": {
           "max_damage_effect_count": 20,
@@ -286,7 +286,8 @@
             "alias_binding": {
               "particle_effect": "goauld_planet_bombing_muzzle",
               "sounds": [
-                "sgr893_weapon_goauld_plasma_heavybomb_muzzle"
+                "sgr893_weapon_goauld_plasma_heavybomb_muzzle",
+                "sgr_eaw_sfx_weapon_goauld_orbital_strike"
               ]
             }
           },
@@ -348,25 +349,42 @@
       },
       "sounds": {
         "move_sounds": {
-          "engine": "engine_techcapitalship",
+          "engine": "sgr_eaw_sfx_engine_goauld_hatak_engine",
           "hyperspace_travel": "hyperspace_travel"
         },
         "dialogue": {
           "spawned": {
             "neutral": [
-              "sgr893_goauld_osiris_spawn1"
+              "sgr893_goauld_osiris_spawn1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_spawn",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_spawn",
+              "sgr_eaw_vox_goauld_artilleryhatak_artilleryhatak_select_1",
+              "sgr_eaw_vox_goauld_artilleryhatak_artilleryhatak_select_2",
+              "sgr_eaw_vox_cronus_cronus_select_1",
+              "sgr_eaw_vox_cronus_cronus_select_2",
+              "sgr_eaw_vox_cronus_cronus_select_3"
             ]
           },
           "selected": {
             "neutral": [
               "sgr893_goauld_osiris_select1",
               "sgr893_goauld_osiris_select2",
-              "sgr893_goauld_osiris_select3"
+              "sgr893_goauld_osiris_select3",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_select_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_select_2",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_select_1",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_select_2",
+              "sgr_eaw_vox_goauld_artilleryhatak_artilleryhatak_select_1"
             ],
             "scared": [
               "sgr893_goauld_osiris_select3",
               "sgr893_goauld_osiris_select1",
-              "sgr893_goauld_osiris_select2"
+              "sgr893_goauld_osiris_select2",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_select_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_select_2",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_select_1",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_select_2",
+              "sgr_eaw_vox_goauld_artilleryhatak_artilleryhatak_select_1"
             ]
           },
           "order_issued": {
@@ -374,107 +392,207 @@
               "sgr893_goauld_osiris_order1",
               "sgr893_goauld_osiris_order2",
               "sgr893_goauld_osiris_order3",
-              "sgr893_goauld_osiris_order4"
+              "sgr893_goauld_osiris_order4",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_2",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_move_1",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_move_2"
             ],
             "scared": [
               "sgr893_goauld_osiris_order3",
               "sgr893_goauld_osiris_order4",
               "sgr893_goauld_osiris_order1",
-              "sgr893_goauld_osiris_order2"
+              "sgr893_goauld_osiris_order2",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_2",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_move_1",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_move_2"
+            ],
+            "smug": [
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_2",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_move_1",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_move_2",
+              "sgr_eaw_vox_goauld_artilleryhatak_artilleryhatak_move_1",
+              "sgr_eaw_vox_cronus_cronus_move_1",
+              "sgr_eaw_vox_cronus_cronus_move_2",
+              "sgr_eaw_vox_cronus_cronus_move_3"
             ]
           },
           "attack_order_issued": {
             "neutral": [
               "sgr893_goauld_osiris_attack1",
-              "sgr893_goauld_osiris_attack2"
+              "sgr893_goauld_osiris_attack2",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_2",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_attack_1",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_attack_2",
+              "sgr_eaw_vox_goauld_artilleryhatak_artilleryhatak_attack_1",
+              "sgr_eaw_vox_goauld_artilleryhatak_artilleryhatak_attack_2"
             ],
             "scared": [
               "sgr893_goauld_osiris_attack1",
-              "sgr893_goauld_osiris_attack2"
+              "sgr893_goauld_osiris_attack2",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_2",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_attack_1",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_attack_2",
+              "sgr_eaw_vox_goauld_artilleryhatak_artilleryhatak_attack_1",
+              "sgr_eaw_vox_goauld_artilleryhatak_artilleryhatak_attack_2"
             ],
             "smug": [
               "sgr893_goauld_osiris_attack1",
-              "sgr893_goauld_osiris_attack2"
-            ]
-          },
-          "retreat": {
-            "neutral": [
-              "goauld_osiris_order1",
-              "goauld_osiris_order2",
-              "goauld_osiris_order3",
-              "goauld_osiris_order4"
-            ],
-            "scared": [
-              "goauld_osiris_order1",
-              "goauld_osiris_order2",
-              "goauld_osiris_order3",
-              "goauld_osiris_order4"
+              "sgr893_goauld_osiris_attack2",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_2",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_attack_1",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_attack_2",
+              "sgr_eaw_vox_goauld_artilleryhatak_artilleryhatak_attack_1",
+              "sgr_eaw_vox_goauld_artilleryhatak_artilleryhatak_attack_2"
             ]
           },
           "hyperspace_charge_started": {
             "neutral": [
-              "goauld_heruur_statement"
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_2",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_move_1",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_move_2",
+              "sgr_eaw_vox_goauld_artilleryhatak_artilleryhatak_move_1",
+              "sgr_eaw_vox_cronus_cronus_move_1",
+              "sgr_eaw_vox_cronus_cronus_move_2",
+              "sgr_eaw_vox_cronus_cronus_move_3"
             ]
           },
-          "cannot_hyperspace": {
+          "retreat": {
             "neutral": [
-              "goauld_cronus_notpossible"
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_2",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_move_1",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_move_2",
+              "sgr_eaw_vox_goauld_artilleryhatak_artilleryhatak_move_1",
+              "sgr_eaw_vox_cronus_cronus_move_1",
+              "sgr_eaw_vox_cronus_cronus_move_2",
+              "sgr_eaw_vox_cronus_cronus_move_3"
             ],
             "scared": [
-              "goauld_cronus_notpossible"
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_2",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_move_1",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_move_2",
+              "sgr_eaw_vox_goauld_artilleryhatak_artilleryhatak_move_1",
+              "sgr_eaw_vox_cronus_cronus_move_1",
+              "sgr_eaw_vox_cronus_cronus_move_2",
+              "sgr_eaw_vox_cronus_cronus_move_3"
             ]
           },
           "shields_down": {
             "neutral": [
-              "goauld_jaffa8_shieldsdown"
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_2",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_critical_hp",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_low_hp",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_2",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_attack_1",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_attack_2"
             ],
             "scared": [
-              "goauld_jaffa8_shieldsdown"
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_2",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_critical_hp",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_low_hp",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_2",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_attack_1",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_attack_2"
             ]
           },
           "armor_down": {
             "neutral": [
-              "goauld_heruur_warning"
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_2",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_critical_hp",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_low_hp",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_2",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_attack_1",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_attack_2"
             ],
             "scared": [
-              "goauld_heruur_warning"
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_2",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_critical_hp",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_low_hp",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_2",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_attack_1",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_attack_2"
             ]
           },
           "became_crippled": {
             "neutral": [
-              "goauld_jaffa8_controlsoffline"
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_2",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_critical_hp",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_low_hp",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_2",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_attack_1",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_attack_2"
             ],
             "scared": [
-              "goauld_jaffa8_controlsoffline"
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_2",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_critical_hp",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_low_hp",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_2",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_attack_1",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_attack_2"
             ]
           },
           "destroyed": {
             "neutral": [
-              "goauld_sokar_roar"
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_2",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_critical_hp",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_low_hp",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_2",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_attack_1",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_attack_2"
             ],
             "scared": [
-              "goauld_sokar_roar"
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_2",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_critical_hp",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_low_hp",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_2",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_attack_1",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_attack_2"
             ]
           },
-          "ship_component_finished_building": {
+          "cannot_hyperspace": {
             "neutral": [
-              "goauld_apophis_donewell"
-            ]
-          },
-          "ability_cooldown_is_not_completed": {
-            "neutral": [
-              "goauld_cronus_notpossible"
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_2",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_critical_hp",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_low_hp",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_2",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_attack_1",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_attack_2"
             ],
             "scared": [
-              "goauld_cronus_notpossible"
-            ]
-          },
-          "insufficient_antimatter": {
-            "neutral": [
-              "goauld_cronus_notpossible"
-            ],
-            "scared": [
-              "goauld_cronus_notpossible"
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_attack_2",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_critical_hp",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_low_hp",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_1",
+              "sgr_eaw_vox_goauld_newhatak_newhatak_move_2",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_attack_1",
+              "sgr_eaw_vox_goauld_oldhatak_oldhatak_attack_2"
             ]
           }
         }

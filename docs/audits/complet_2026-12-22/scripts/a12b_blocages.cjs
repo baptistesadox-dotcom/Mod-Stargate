@@ -1,0 +1,8 @@
+// Pourquoi les IA stagnent : lecture des lignes AI STALL (details JSON)
+const fs=require('fs'),path=require('path');const D=process.env.LOCALAPPDATA+'/sins2/logs';const [f,nPartie,joueur]=process.argv.slice(2);
+const L=fs.readFileSync(path.join(D,f),'utf8').split(/\r?\n/);let g=0;const R=[];
+for(const l of L){if(/Setup simulation\. random_seed/.test(l))g++;if(+nPartie&&g!==+nPartie)continue;const m=l.match(/AI STALL (CLEARED )?player="(.*?)" kind=(\w+) duration=([\d.]+) details=(\{.*\})\s*$/);if(!m)continue;let j;try{j=JSON.parse(m[5])}catch(e){R.push({err:1,l:l.slice(0,120)});continue}R.push({c:!!m[1],p:m[2],k:m[3],d:+m[4],j})}
+console.log('lignes',R.length,'illisibles',R.filter(r=>r.err).length);
+const ok=R.filter(r=>!r.err);if(!joueur){const c={};for(const r of ok){c[r.j.player_index]??={nom:r.p,n:0,k:{},exp:{},bl:{},miss:{}};const o=c[r.j.player_index];o.n++;o.k[r.k]=(o.k[r.k]||0)+1;const w=r.j.why;const e=w.expansion?.result?.reason;o.exp[e]=(o.exp[e]||0)+1;for(const b of w.blocked_tasks||[]){const k=b.task+':'+(b.candidate?.item||'')+':'+(b.candidate?.native_status||b.candidate?.result?.reason);o.bl[k]=(o.bl[k]||0)+1}for(const fl of w.fleets||[]){const k=[fl.mission,fl.behavior,fl.mission_status].join('/');o.miss[k]=(o.miss[k]||0)+1}}
+for(const i in c){const o=c[i];const top=(x,n)=>Object.entries(x).sort((a,b)=>b[1]-a[1]).slice(0,n).map(([k,v])=>k+' x'+v).join(' | ');console.log('\n#'+i,o.nom,o.n,'|',top(o.k,5),'\n   expansion:',top(o.exp,5),'\n   bloque:',top(o.bl,7),'\n   flottes:',top(o.miss,6))}}
+else{const s=ok.filter(r=>r.j.player_index==joueur);console.log(JSON.stringify(s[Math.floor(s.length*0.6)],null,1).slice(0,7000))}

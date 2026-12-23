@@ -1,0 +1,76 @@
+{
+  "version": 0,
+  "level_count": 1,
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          50
+        ]
+      }
+    },
+    {
+      "action_value_id": "dur_0",
+      "action_value": {
+        "values": [
+          8
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.02
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "v_m00_0",
+      "action_value": {
+        "values": [
+          -0.2
+        ]
+      }
+    },
+    {
+      "action_value_id": "dur_0_reload",
+      "action_value": {
+        "values": [
+          12
+        ]
+      }
+    },
+    {
+      "action_value_id": "v_m01_0_reload",
+      "action_value": {
+        "values": [
+          0.2
+        ]
+      }
+    }
+  ],
+  "buff_weapon_modifiers": [
+    {
+      "buff_weapon_modifier_id": "m00_0",
+      "buff_weapon_modifier": {
+        "modifier_type": "cooldown_duration",
+        "value_behavior": "scalar",
+        "value_id": "v_m00_0",
+        "tags": [
+          "missile"
+        ]
+      }
+    },
+    {
+      "buff_weapon_modifier_id": "m01_0_reload",
+      "buff_weapon_modifier": {
+        "modifier_type": "cooldown_duration",
+        "value_behavior": "scalar",
+        "value_id": "v_m01_0_reload",
+        "tags": [
+          "missile"
+        ]
+      }
+    }
+  ]
+}

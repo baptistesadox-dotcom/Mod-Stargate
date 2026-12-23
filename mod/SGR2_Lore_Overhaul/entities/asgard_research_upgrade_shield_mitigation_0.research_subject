@@ -4,7 +4,7 @@
     "tier": 0,
     "field": "military_energy",
     "field_coord": [
-        1,
+        0,
         0
     ],
     "research_time": 48,
@@ -53,7 +53,16 @@
                 ]
             ],
             "action_data_source": "asgard_ability_shield_mitigation",
-            "buff": "asgard_ability_shield_mitigation"
+            "buff": "asgard_ability_shield_mitigation",
+            "tooltip_lines": [
+                {
+                    "rendering_type": "single_value",
+                    "label_text": "sgr.tooltip.ability.shield_mitigation",
+                    "value_id": "shield_mitigation_damage_prevented_value",
+                    "value_color": "positive",
+                    "value_float_format": "percentage_one_decimal_place"
+                }
+            ]
         }
     ],
     "name": "asgard_research_upgrade_shield_mitigation_0_name",

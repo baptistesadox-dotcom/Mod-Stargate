@@ -1,0 +1,134 @@
+{
+  "version": 0,
+  "level_count": 5,
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          55,
+          55,
+          55,
+          55,
+          55
+        ]
+      }
+    },
+    {
+      "action_value_id": "am",
+      "action_value": {
+        "values": [
+          70,
+          70,
+          70,
+          70,
+          70
+        ]
+      }
+    },
+    {
+      "action_value_id": "range",
+      "action_value": {
+        "values": [
+          6500,
+          6500,
+          6500,
+          6500,
+          6500
+        ]
+      }
+    },
+    {
+      "action_value_id": "dur_0",
+      "action_value": {
+        "values": [
+          10,
+          10,
+          10,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "action_value_id": "regen_hull_0",
+      "action_value": {
+        "transform_type": "per_max_hull_points",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          0.02,
+          0.0238,
+          0.0275,
+          0.0313,
+          0.035
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.0001,
+            0.000119,
+            0.000138,
+            0.000157,
+            0.000175
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "regen_armor_0",
+      "action_value": {
+        "transform_type": "per_max_armor_points",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          0.02,
+          0.0238,
+          0.0275,
+          0.0313,
+          0.035
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.0001,
+            0.000119,
+            0.000138,
+            0.000157,
+            0.000175
+          ]
+        }
+      }
+    }
+  ],
+  "target_filters": [
+    {
+      "target_filter_id": "target",
+      "target_filter": {
+        "unit_types": [
+          "structure",
+          "starbase"
+        ],
+        "ownerships": [
+          "self",
+          "friendly"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "not_self"
+          }
+        ]
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "cast",
+      "alias_binding": {
+        "particle_effect": "vfx_asurans_nanite_pulse"
+      }
+    }
+  ]
+}

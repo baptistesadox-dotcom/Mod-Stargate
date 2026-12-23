@@ -83,7 +83,8 @@
     },
     "buildable_units": [
         "goauld_cruiser_hatak",
-        "goauld_corvette_alkesh"
+        "goauld_corvette_alkesh",
+        "goauld_corvette_teltak"
     ],
     "structure_builder": {
         "ship": "trader_constructor_ship",
@@ -187,7 +188,7 @@
                 "portrait": "sgr_npc_tokra_0",
                 "icon": "sgr_npc_tokra",
                 "color_group": "sgr_npc_tokra",
-                "reputation_panel": "sgr_npc_panel_aschen"
+                "reputation_panel": "sgr_npc_panel_tokra"
             }
         ],
         "sounds": {
@@ -238,7 +239,7 @@
                         "units": {
                             "required_units": [
                                 {
-                                    "unit": "sgr87_aux_goauld_cruiser_hatak",
+                                    "unit": "goauld_corvette_alkesh",
                                     "count": [
                                         2,
                                         3
@@ -247,8 +248,12 @@
                             ],
                             "random_units": [
                                 {
-                                    "unit": "sgr87_aux_goauld_cruiser_hatak",
+                                    "unit": "goauld_corvette_teltak",
                                     "weight": 5
+                                },
+                                {
+                                    "unit": "goauld_corvette_alkesh",
+                                    "weight": 4
                                 }
                             ]
                         },
@@ -263,17 +268,25 @@
                         "units": {
                             "required_units": [
                                 {
-                                    "unit": "sgr87_aux_goauld_cruiser_hatak",
+                                    "unit": "goauld_corvette_alkesh",
                                     "count": [
-                                        2,
-                                        3
+                                        3,
+                                        4
                                     ]
                                 }
                             ],
                             "random_units": [
                                 {
-                                    "unit": "sgr87_aux_goauld_cruiser_hatak",
+                                    "unit": "goauld_corvette_teltak",
                                     "weight": 5
+                                },
+                                {
+                                    "unit": "goauld_corvette_alkesh",
+                                    "weight": 4
+                                },
+                                {
+                                    "unit": "sgr87_aux_goauld_cruiser_hatak",
+                                    "weight": 1
                                 }
                             ]
                         },
@@ -288,17 +301,25 @@
                         "units": {
                             "required_units": [
                                 {
-                                    "unit": "sgr87_aux_goauld_cruiser_hatak",
+                                    "unit": "goauld_corvette_alkesh",
                                     "count": [
-                                        2,
-                                        3
+                                        4,
+                                        6
                                     ]
                                 }
                             ],
                             "random_units": [
                                 {
-                                    "unit": "sgr87_aux_goauld_cruiser_hatak",
+                                    "unit": "goauld_corvette_teltak",
+                                    "weight": 4
+                                },
+                                {
+                                    "unit": "goauld_corvette_alkesh",
                                     "weight": 5
+                                },
+                                {
+                                    "unit": "sgr87_aux_goauld_cruiser_hatak",
+                                    "weight": 1
                                 }
                             ]
                         },
@@ -313,17 +334,32 @@
                         "units": {
                             "required_units": [
                                 {
+                                    "unit": "goauld_corvette_alkesh",
+                                    "count": [
+                                        6,
+                                        8
+                                    ]
+                                },
+                                {
                                     "unit": "sgr87_aux_goauld_cruiser_hatak",
                                     "count": [
-                                        2,
-                                        3
+                                        1,
+                                        1
                                     ]
                                 }
                             ],
                             "random_units": [
                                 {
-                                    "unit": "sgr87_aux_goauld_cruiser_hatak",
+                                    "unit": "goauld_corvette_teltak",
+                                    "weight": 4
+                                },
+                                {
+                                    "unit": "goauld_corvette_alkesh",
                                     "weight": 5
+                                },
+                                {
+                                    "unit": "sgr87_aux_goauld_cruiser_hatak",
+                                    "weight": 2
                                 }
                             ]
                         },
@@ -338,17 +374,32 @@
                         "units": {
                             "required_units": [
                                 {
+                                    "unit": "goauld_corvette_alkesh",
+                                    "count": [
+                                        8,
+                                        10
+                                    ]
+                                },
+                                {
                                     "unit": "sgr87_aux_goauld_cruiser_hatak",
                                     "count": [
                                         2,
-                                        3
+                                        2
                                     ]
                                 }
                             ],
                             "random_units": [
                                 {
-                                    "unit": "sgr87_aux_goauld_cruiser_hatak",
+                                    "unit": "goauld_corvette_teltak",
+                                    "weight": 3
+                                },
+                                {
+                                    "unit": "goauld_corvette_alkesh",
                                     "weight": 5
+                                },
+                                {
+                                    "unit": "sgr87_aux_goauld_cruiser_hatak",
+                                    "weight": 3
                                 }
                             ]
                         },
@@ -472,7 +523,7 @@
                     "cooldown_duration": 900
                 },
                 {
-                    "reward": "sgr_npc_tokra_intel_grant",
+                    "reward": "sgr_npc_tokra_infiltrated_cell_reward",
                     "required_reputation_level": 3,
                     "influence_point_cost": 8,
                     "cooldown_duration": 1200
@@ -619,5 +670,8 @@
         "car_basic_constants": {
             "emissive_factor": 0.1
         }
-    }
+    },
+    "buildable_strikecraft": [
+        "goauld_interceptor_deathglider"
+    ]
 }

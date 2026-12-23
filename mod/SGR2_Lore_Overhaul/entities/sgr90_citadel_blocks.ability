@@ -1,0 +1,105 @@
+{
+  "version": 0,
+  "action_data_source": "sgr90_citadel_blocks",
+  "level_source": "internal_level",
+  "min_required_unit_levels": [
+    5,
+    9
+  ],
+  "is_ultimate_ability": true,
+  "active_actions": {
+    "cooldown_time": "cd",
+    "actions": {
+      "actions": [
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "current_spawner"
+          },
+          "operators": [
+            {
+              "operator_type": "play_point_effect",
+              "effect_definition": {
+                "binding": "action_data_source",
+                "mesh_point": "center",
+                "effect": "cast"
+              }
+            }
+          ]
+        },
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "current_spawner"
+          },
+          "operators": [
+            {
+              "operator_type": "apply_buff",
+              "buff": "sgr90_citadel_blocks_0"
+            }
+          ]
+        }
+      ]
+    },
+    "auto_cast": {
+      "enabled_by_default_behavior": "always",
+      "caster_constraint": {
+        "constraint_type": "unit_passes_unit_constraint",
+        "unit": {
+          "unit_type": "current_spawner"
+        },
+        "unit_constraint": {
+          "constraint_type": "has_missing_hull",
+          "percentage_missing_threshold": 0.35
+        }
+      }
+    },
+    "antimatter_cost": "am"
+  },
+  "gui": {
+    "hud_icon": "trader_loyalist_titan_furious_defense_ability_hud_icon",
+    "name": "sgr90_citadel_blocks_name",
+    "description": "sgr90_citadel_blocks_description",
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.hull_and_armor_restore_rate",
+            "value_id": "regen_hull_0",
+            "value_float_format": "percentage_one_decimal_place",
+            "value_color": "positive",
+            "value_suffix": "per_second"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr90_total_repair",
+            "value_id": "regen_hull_0",
+            "value_float_format": "percentage_one_decimal_place",
+            "value_color": "positive",
+            "value_modifiers": [
+              {
+                "operator_type": "multiply",
+                "operand_value": "dur_0"
+              }
+            ]
+          },
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "m00_0"
+          },
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "m10_0"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.duration",
+            "value_id": "dur_0",
+            "value_suffix": "seconds"
+          }
+        ]
+      }
+    ]
+  }
+}

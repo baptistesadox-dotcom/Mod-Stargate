@@ -10,7 +10,7 @@
       "gui": {
         "hud_icon": "npc_aschen_station_hud_icon",
         "hud_monochrome_icon": "trader_starbase_main_view_icon",
-        "hud_picture": "npc_aschen_station_hud_icon",
+        "hud_picture": "npc_aschen_station_hud_picture",
         "tooltip_picture": "npc_aschen_station_tooltip_picture",
         "name": "npc_aschen_station_name",
         "description": "npc_aschen_station_description"
@@ -22,9 +22,9 @@
       },
       "main_view_icon": {
         "group": "starbase",
-        "icon": "trader_starbase_main_view_icon",
-        "selected_icon": "trader_starbase_main_view_icon_selected",
-        "sub_selected_icon": "trader_starbase_main_view_icon_sub_selected"
+        "icon": "npc_aschen_station_main_view_icon",
+        "selected_icon": "npc_aschen_station_main_view_icon_selected",
+        "sub_selected_icon": "npc_aschen_station_main_view_icon_sub_selected"
       },
       "effects": {
         "damage_effects": {
@@ -113,8 +113,7 @@
             "alias_binding": {
               "particle_effect": "advent_plasma_bolt_muzzle",
               "sounds": [
-                "weapon_psicapitallaserheavy_muzzle",
-                "weapon_psicapitallaserheavy_muzzle_alt1"
+                "sgr_eaw_sfx_weapon_aschen_heavy_laser"
               ]
             }
           },
@@ -152,10 +151,7 @@
             "alias_binding": {
               "particle_effect": "asgard_laser_large_muzzle",
               "sounds": [
-                "weapon_muzzle_psi_energy_pd",
-                "weapon_muzzle_psi_energy_pd_01",
-                "weapon_muzzle_psi_energy_pd_02",
-                "weapon_muzzle_psi_energy_pd_03"
+                "sgr_eaw_sfx_weapon_aschen_light_laser"
               ]
             }
           },
@@ -193,8 +189,7 @@
             "alias_binding": {
               "particle_effect": "asgard_pulse_pd_muzzle",
               "sounds": [
-                "weapon_muzzle_phase_light_wavecannon",
-                "weapon_muzzle_phase_light_wavecannon_01"
+                "sgr_eaw_sfx_weapon_aschen_small_laser"
               ]
             }
           },
@@ -234,10 +229,7 @@
             "alias_binding": {
               "particle_effect": "asgard_laser_medium_muzzle",
               "sounds": [
-                "weapon_muzzle_psi_energy_pd",
-                "weapon_muzzle_psi_energy_pd_01",
-                "weapon_muzzle_psi_energy_pd_02",
-                "weapon_muzzle_psi_energy_pd_03"
+                "sgr_eaw_sfx_weapon_aschen_light_laser"
               ]
             }
           },
@@ -275,7 +267,7 @@
             "alias_binding": {
               "particle_effect": "weapon_techcapitalplanetbombing_muzzle",
               "sounds": [
-                "ability_muzzle_tech_empcharge"
+                "sgr_eaw_sfx_weapon_aschen_heavy_laser"
               ]
             }
           },
@@ -308,9 +300,7 @@
             "alias_binding": {
               "particle_effect": "advent_plasma_bolt_heavy_muzzle",
               "sounds": [
-                "Weapon_Wraith_Plasma_Heavy_Muzzle",
-                "Weapon_Wraith_Plasma_Heavy_Muzzle_alt1",
-                "Weapon_Wraith_Plasma_Heavy_Muzzle_alt2"
+                "sgr_eaw_sfx_weapon_aschen_heavy_laser"
               ]
             }
           },
@@ -348,9 +338,7 @@
             "alias_binding": {
               "particle_effect": "advent_plasma_bolt_antiarmor_muzzle",
               "sounds": [
-                "Weapon_Wraith_Plasma_Heavy_Muzzle",
-                "Weapon_Wraith_Plasma_Heavy_Muzzle_alt1",
-                "Weapon_Wraith_Plasma_Heavy_Muzzle_alt2"
+                "sgr_eaw_sfx_weapon_aschen_heavy_laser"
               ]
             }
           },
@@ -388,9 +376,7 @@
             "alias_binding": {
               "particle_effect": "advent_plasma_bolt_muzzle",
               "sounds": [
-                "Weapon_Wraith_Plasma_Heavy_Muzzle",
-                "Weapon_Wraith_Plasma_Heavy_Muzzle_alt1",
-                "Weapon_Wraith_Plasma_Heavy_Muzzle_alt2"
+                "sgr_eaw_sfx_weapon_aschen_heavy_laser"
               ]
             }
           },
@@ -428,8 +414,7 @@
             "alias_binding": {
               "particle_effect": "advent_laser_bolt_pd_muzzle",
               "sounds": [
-                "Weapon_Wraith_Plasma_Light_Muzzle",
-                "Weapon_Wraith_Plasma_Light_Muzzle_alt1"
+                "sgr_eaw_sfx_weapon_aschen_small_laser"
               ]
             }
           },
@@ -528,8 +513,7 @@
             "alias_binding": {
               "particle_effect": "advent_plasma_bolt_muzzle",
               "sounds": [
-                "weapon_psicapitallaserheavy_muzzle",
-                "weapon_psicapitallaserheavy_muzzle_alt1"
+                "sgr_eaw_sfx_weapon_aschen_heavy_laser"
               ]
             }
           },
@@ -572,122 +556,24 @@
         "dialogue": {
           "spawned": {
             "neutral": [
-              "vasari_battle_capital_ship_spawned_neutral_0"
+              "sgr_eaw_vox_aris_boch_aboch_select_1",
+              "sgr_eaw_vox_aris_boch_aboch_select_2",
+              "sgr_eaw_vox_atavus_atavus_select_1",
+              "sgr_eaw_vox_atavus_atavus_select_2"
             ]
           },
           "selected": {
             "neutral": [
-              "vasari_battle_capital_ship_selected_neutral_0",
-              "vasari_battle_capital_ship_selected_neutral_1",
-              "vasari_battle_capital_ship_selected_neutral_2"
+              "sgr_eaw_vox_aris_boch_aboch_select_1",
+              "sgr_eaw_vox_aris_boch_aboch_select_2",
+              "sgr_eaw_vox_aris_boch_aboch_select_3",
+              "sgr_eaw_vox_atavus_atavus_select_1",
+              "sgr_eaw_vox_atavus_atavus_select_2"
             ],
             "scared": [
-              "vasari_battle_capital_ship_selected_scared_0",
-              "vasari_battle_capital_ship_selected_scared_1",
-              "vasari_battle_capital_ship_selected_scared_2"
-            ]
-          },
-          "order_issued": {
-            "neutral": [
-              "vasari_battle_capital_ship_order_issued_neutral_0",
-              "vasari_battle_capital_ship_order_issued_neutral_1",
-              "vasari_battle_capital_ship_order_issued_neutral_2"
-            ],
-            "scared": [
-              "vasari_battle_capital_ship_order_issued_scared_0",
-              "vasari_battle_capital_ship_order_issued_scared_1",
-              "vasari_battle_capital_ship_order_issued_scared_2"
-            ]
-          },
-          "attack_order_issued": {
-            "neutral": [
-              "vasari_battle_capital_ship_attack_order_issued_neutral_0",
-              "vasari_battle_capital_ship_attack_order_issued_neutral_2",
-              "vasari_battle_capital_ship_attack_order_issued_neutral_3",
-              "vasari_battle_capital_ship_attack_order_issued_neutral_1_placeholder"
-            ],
-            "scared": [
-              "vasari_battle_capital_ship_attack_order_issued_scared_0",
-              "vasari_battle_capital_ship_attack_order_issued_scared_1",
-              "vasari_battle_capital_ship_attack_order_issued_scared_2",
-              "vasari_battle_capital_ship_attack_order_issued_scared_3"
-            ],
-            "smug": [
-              "vasari_battle_capital_ship_attack_order_issued_smug_0",
-              "vasari_battle_capital_ship_attack_order_issued_smug_1",
-              "vasari_battle_capital_ship_attack_order_issued_smug_2",
-              "vasari_battle_capital_ship_attack_order_issued_smug_3"
-            ]
-          },
-          "retreat": {
-            "neutral": [
-              "vasari_battle_capital_ship_retreat_neutral_0"
-            ],
-            "scared": [
-              "vasari_battle_capital_ship_retreat_scared_0"
-            ]
-          },
-          "hyperspace_charge_started": {
-            "neutral": [
-              "vasari_battle_capital_ship_hyperspace_charge_started_neutral_0"
-            ]
-          },
-          "cannot_hyperspace": {
-            "neutral": [
-              "vasari_battle_capital_ship_cannot_hyperspace_neutral_0"
-            ],
-            "scared": [
-              "vasari_battle_capital_ship_cannot_hyperspace_scared_0"
-            ]
-          },
-          "shields_down": {
-            "neutral": [
-              "vasari_battle_capital_ship_shields_down_neutral_0"
-            ],
-            "scared": [
-              "vasari_battle_capital_ship_shields_down_scared_0"
-            ]
-          },
-          "armor_down": {
-            "scared": [
-              "vasari_battle_capital_ship_armor_down_scared_0"
-            ]
-          },
-          "became_crippled": {
-            "neutral": [
-              "vasari_battle_capital_ship_became_crippled_neutral_0"
-            ],
-            "scared": [
-              "vasari_battle_capital_ship_became_crippled_scared_0"
-            ]
-          },
-          "destroyed": {
-            "neutral": [
-              "vasari_battle_capital_ship_destroyed_neutral_0"
-            ],
-            "scared": [
-              "vasari_battle_capital_ship_destroyed_scared_0"
-            ]
-          },
-          "ship_component_finished_building": {
-            "neutral": [
-              "vasari_battle_capital_ship_ship_component_finished_building_neutral_0"
-            ]
-          },
-          "ability_cooldown_is_not_completed": {
-            "neutral": [
-              "vasari_battle_capital_ship_ability_cooldown_is_not_completed_neutral_0"
-            ],
-            "scared": [
-              "vasari_battle_capital_ship_ability_cooldown_is_not_completed_scared_0"
-            ]
-          },
-          "insufficient_antimatter": {
-            "neutral": [
-              "vasari_battle_capital_ship_insufficient_antimatter_neutral_0"
-            ],
-            "scared": [
-              "vasari_battle_capital_ship_insufficient_antimatter_scared_0"
+              "sgr_eaw_vox_aris_boch_aboch_select_1",
+              "sgr_eaw_vox_aris_boch_aboch_select_2",
+              "sgr_eaw_vox_aris_boch_aboch_select_3"
             ]
           }
         }

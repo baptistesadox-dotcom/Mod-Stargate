@@ -1,0 +1,14 @@
+const o=require('./lib.cjs');const {fs,index,read,E,walk,csv}=o;let S=[];for(let k=0;k<4;k++)S.push(...JSON.parse(fs.readFileSync(o.DATA+'/sons_'+k+'.json','utf8')));
+const err=S.filter(x=>x[2]==='ERREUR');console.log('illisibles',err.length,err.slice(0,5));S=S.filter(x=>x[2]!=='ERREUR');const db=x=>x>0?20*Math.log10(x):-99;
+const q=(a,p)=>a.slice().sort((x,y)=>x-y)[Math.floor(p*(a.length-1))];for(const l of [0,1,3]){const a=S.filter(x=>x[0]===l);if(!a.length)continue;console.log('L'+(l+1),a.length,'crete p50',db(q(a.map(x=>x[5]),.5)).toFixed(1),'dB | niveau fort p5/p50/p95',[.05,.5,.95].map(p=>db(q(a.map(x=>x[7]),p)).toFixed(1)).join(' / '),'| satures >0,1 %',a.filter(x=>x[8]>.001).length,'| stereo',a.filter(x=>x[3]>1).length,'| frequences',JSON.stringify(a.reduce((c,x)=>(c[x[2]]=(c[x[2]]||0)+1,c),{})))}
+// definition .sound
+const def=n=>{const x=index('sounds').get(n.toLowerCase()+'.sound');return x?read(x[0].p):null};
+const L1=S.filter(x=>x[0]===0);const pr=(t,a,n=25)=>{console.log(t,a.length);for(const x of a.slice(0,n))console.log('    ',x[1],x[4]+'s','crete',db(x[5]).toFixed(1),'fort',db(x[7]).toFixed(1),'sature',(x[8]*100).toFixed(2)+'%','canaux',x[3])};
+pr('muets ou presque (< -45 dB)',L1.filter(x=>db(x[7])<-45));pr('satures (>0,5 % ecrete)',L1.filter(x=>x[8]>.005).sort((a,b)=>b[8]-a[8]));pr('blanc au debut > 0,4 s',L1.filter(x=>x[9]>.4).sort((a,b)=>b[9]-a[9]));pr('blanc a la fin > 1,5 s',L1.filter(x=>x[10]>1.5).sort((a,b)=>b[10]-a[10]),12);pr('decalage continu',L1.filter(x=>Math.abs(x[11])>.03));
+// boucles : raccord
+const bouc=L1.filter(x=>def(x[1].replace(/\.ogg$/,''))?.is_looping);pr('boucles avec claquement au raccord',bouc.filter(x=>x[12]>.12).sort((a,b)=>b[12]-a[12]));
+// positionnel stereo : FMOD 3D
+pr('sons 3D en stereo',L1.filter(x=>x[3]>1&&def(x[1].replace(/\.ogg$/,''))?.is_positionable),15);pr('longs (>12 s) non streaming',L1.filter(x=>x[4]>12&&!def(x[1].replace(/\.ogg$/,''))?.is_streaming),12);
+// .sound sans audio et inverse
+const au=new Set([...index('sounds').keys()].filter(k=>k.endsWith('.ogg')).map(k=>k.slice(0,-4)));const sd=[...index('sounds')].filter(([k,v])=>k.endsWith('.sound')&&v[0].l===0);const sans=sd.filter(([k,v])=>{const j=read(v[0].p);const d=j.data;if(d)return ![].concat(d).every(z=>{const n=typeof z==='string'?z:z.sound||z.file||z.name;return !n||au.has(n.toLowerCase().replace(/\.ogg$/,''))});return !au.has(k.slice(0,-6))});console.log('.sound L1 sans audio',sans.length,sans.slice(0,12).map(x=>x[0]));const ds=[...index('sounds')].filter(([k,v])=>k.endsWith('.ogg')&&v[0].l===0&&!index('sounds').has(k.slice(0,-4)+'.sound'));console.log('audio L1 sans .sound',ds.length,ds.slice(0,8).map(x=>x[0]));const dd=sd.filter(([k,v])=>read(v[0].p).data).slice(0,3).map(([k,v])=>k+' '+JSON.stringify(read(v[0].p)));console.log(dd.join('\n'));
+fs.writeFileSync(o.DATA+'/sons.json',JSON.stringify(S));

@@ -22,7 +22,13 @@
             "action_value": {
                 "values": [
                     950
-                ]
+                ],
+                "ratio": {
+                    "ratio_type": "per_spell_power",
+                    "ratio_values": [
+                        4.75
+                    ]
+                }
             }
         },
         {
@@ -47,6 +53,24 @@
                 "values": [
                     -0.18
                 ]
+            }
+        },
+        {
+            "action_value_id": "eabs_renewal",
+            "action_value": {
+                "transform_type": "per_max_shield_points",
+                "transform_unit": {
+                    "unit_type": "current_spawner"
+                },
+                "values": [
+                    0.01
+                ],
+                "ratio": {
+                    "ratio_type": "per_spell_power",
+                    "ratio_values": [
+                        0.00005
+                    ]
+                }
             }
         }
     ],

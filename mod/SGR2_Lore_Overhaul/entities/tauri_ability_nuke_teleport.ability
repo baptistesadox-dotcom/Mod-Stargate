@@ -1,14 +1,7 @@
 {
     "version": 0,
     "action_data_source": "tauri_ability_nuke_teleport",
-    "level_source": "research_prerequisites_per_level",
-    "level_prerequisites": [
-        [
-            [
-                "tauri_research_asgard_beaming"
-            ]
-        ]
-    ],
+    "level_source": "internal_level",
     "active_actions": {
         "cooldown_time": "nuke_tp_cd",
         "antimatter_cost": "nuke_tp_am",
@@ -81,5 +74,12 @@
                 ]
             }
         ]
-    }
+    },
+    "min_required_unit_levels": [
+        0,
+        2,
+        4,
+        6,
+        8
+    ]
 }

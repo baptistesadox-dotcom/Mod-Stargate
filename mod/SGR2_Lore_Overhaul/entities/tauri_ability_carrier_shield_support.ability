@@ -41,6 +41,10 @@
                         {
                             "operator_type": "remove_corruption",
                             "corruption_remove_value": "corruption_removal_value"
+                        },
+                        {
+                            "operator_type": "apply_buff",
+                            "buff": "sgr91_shield_linger"
                         }
                     ]
                 }
@@ -92,6 +96,33 @@
                         "rendering_type": "single_value",
                         "label_text": "tooltip.ability.shield_restore",
                         "value_id": "shield_restore_value"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.shield_restore_rate",
+                        "value_id": "linger_shield",
+                        "value_float_format": "percentage_one_decimal_place",
+                        "value_color": "positive",
+                        "value_suffix": "per_second"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "sgr90_total_shield",
+                        "value_id": "linger_shield",
+                        "value_float_format": "percentage_one_decimal_place",
+                        "value_color": "positive",
+                        "value_modifiers": [
+                            {
+                                "operator_type": "multiply",
+                                "operand_value": "linger_duration"
+                            }
+                        ]
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.duration",
+                        "value_id": "linger_duration",
+                        "value_suffix": "seconds"
                     },
                     {
                         "rendering_type": "single_value",

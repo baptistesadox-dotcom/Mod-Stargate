@@ -4,14 +4,14 @@
         "radius": 297.61,
         "box": {
             "center": [
-                121.25,
-                148.75,
-                121.25
+                0,
+                10,
+                0
             ],
             "extents": [
-                121.25,
-                138.75,
-                121.25
+                242.5,
+                287.5,
+                242.5
             ]
         },
         "can_be_displaced_on_collision": false
@@ -31,14 +31,13 @@
     },
     "ai": {
         "attack_target_type_groups": [
-            "capital_supercapital_heavy",
-            "defense",
-            "lrm_flak"
+            "torpedo_strikecraft",
+            "corvette"
         ],
         "attack_target_type_groups_to_ignore": [
             "torpedo_strikecraft_corvette"
         ],
-        "attack_target_type_groups_matching_weapon": "ori_beam_main",
+        "attack_target_type_groups_matching_weapon": "ori_pulse_pd",
         "auto_follow_target_priority": 1
     },
     "ai_attack_target": {
@@ -67,33 +66,18 @@
     "weapons": {
         "weapons": [
             {
-                "weapon": "ori_beam_main",
-                "mesh_point": "weapon.0.front",
+                "weapon": "ori_pulse_pd",
+                "mesh_point": "weapon.1.front",
                 "weapon_position": [
-                    121.25,
-                    148.75,
-                    121.25
+                    0,
+                    0,
+                    200
                 ],
                 "non_turret_muzzle_positions": [
                     [
                         0,
                         0,
                         200
-                    ],
-                    [
-                        200,
-                        0,
-                        0
-                    ],
-                    [
-                        -200,
-                        0,
-                        0
-                    ],
-                    [
-                        0,
-                        0,
-                        -200
                     ]
                 ],
                 "forward": [
@@ -116,33 +100,18 @@
                 }
             },
             {
-                "weapon": "ori_pulse_heavy",
-                "mesh_point": "weapon.0.left",
+                "weapon": "ori_pulse_pd",
+                "mesh_point": "weapon.1.front",
                 "weapon_position": [
-                    121.25,
-                    148.75,
-                    121.25
+                    200,
+                    0,
+                    0
                 ],
                 "non_turret_muzzle_positions": [
-                    [
-                        0,
-                        0,
-                        200
-                    ],
                     [
                         200,
                         0,
                         0
-                    ],
-                    [
-                        -200,
-                        0,
-                        0
-                    ],
-                    [
-                        0,
-                        0,
-                        -200
                     ]
                 ],
                 "forward": [
@@ -165,29 +134,48 @@
                 }
             },
             {
-                "weapon": "ori_pulse_heavy",
-                "mesh_point": "weapon.0.right",
+                "weapon": "ori_pulse_pd",
+                "mesh_point": "weapon.1.front",
                 "weapon_position": [
-                    121.25,
-                    148.75,
-                    121.25
+                    -200,
+                    0,
+                    0
                 ],
                 "non_turret_muzzle_positions": [
-                    [
-                        0,
-                        0,
-                        200
-                    ],
-                    [
-                        200,
-                        0,
-                        0
-                    ],
                     [
                         -200,
                         0,
                         0
-                    ],
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -85,
+                    "max_angle": 85
+                }
+            },
+            {
+                "weapon": "ori_pulse_pd",
+                "mesh_point": "weapon.1.front",
+                "weapon_position": [
+                    0,
+                    0,
+                    -200
+                ],
+                "non_turret_muzzle_positions": [
                     [
                         0,
                         0,
@@ -219,28 +207,13 @@
                 "weapon_position": [
                     0,
                     110,
-                    0
+                    140
                 ],
                 "non_turret_muzzle_positions": [
                     [
                         0,
                         110,
                         140
-                    ],
-                    [
-                        140,
-                        110,
-                        0
-                    ],
-                    [
-                        -140,
-                        110,
-                        0
-                    ],
-                    [
-                        0,
-                        110,
-                        -140
                     ]
                 ],
                 "forward": [
@@ -264,28 +237,81 @@
             },
             {
                 "weapon": "ori_pulse_pd",
-                "mesh_point": "weapon.1.left",
+                "mesh_point": "weapon.1.front",
                 "weapon_position": [
-                    0,
+                    140,
                     110,
                     0
                 ],
                 "non_turret_muzzle_positions": [
                     [
-                        0,
-                        110,
-                        140
-                    ],
-                    [
                         140,
                         110,
                         0
-                    ],
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -85,
+                    "max_angle": 85
+                }
+            },
+            {
+                "weapon": "ori_pulse_pd",
+                "mesh_point": "weapon.1.front",
+                "weapon_position": [
+                    -140,
+                    110,
+                    0
+                ],
+                "non_turret_muzzle_positions": [
                     [
                         -140,
                         110,
                         0
-                    ],
+                    ]
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -85,
+                    "max_angle": 85
+                }
+            },
+            {
+                "weapon": "ori_pulse_pd",
+                "mesh_point": "weapon.1.front",
+                "weapon_position": [
+                    0,
+                    110,
+                    -140
+                ],
+                "non_turret_muzzle_positions": [
                     [
                         0,
                         110,
@@ -375,12 +401,12 @@
     "build": {
         "build_time": 44,
         "price": {
-            "credits": 780,
-            "metal": 180,
-            "crystal": 245
+            "credits": 600,
+            "metal": 140,
+            "crystal": 190
         },
         "build_kind": "structure",
-        "build_radius": 312,
+        "build_radius": 343.95,
         "build_group_id": "structure",
         "prerequisites": [
             [

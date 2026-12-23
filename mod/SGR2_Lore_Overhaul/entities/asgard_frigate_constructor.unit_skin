@@ -5,23 +5,23 @@
       "is_main_view_icon_visible_camera_distance": 28000,
       "min_camera_distance": 237.745389,
       "gui": {
-        "hud_icon": "advent_constructor_ship_hud_icon",
-        "hud_monochrome_icon": "advent_constructor_ship_main_view_icon",
-        "hud_picture": "advent_constructor_ship_hud_picture",
-        "tooltip_picture": "advent_constructor_ship_tooltip_icon",
+        "hud_icon": "asgard_frigate_constructor_hud_icon",
+        "hud_monochrome_icon": "asgard_frigate_constructor_main_view_icon",
+        "hud_picture": "asgard_frigate_constructor_hud_picture",
+        "tooltip_picture": "asgard_frigate_constructor_tooltip_picture",
         "name": "advent_constructor_ship_name",
         "description": "advent_constructor_ship_description"
       },
       "unit_mesh": {
-        "mesh": "advent_constructor_ship",
+        "mesh": "sgr_eaw_asgard_constructor",
         "shader": "ship",
         "is_shadow_blocker": true
       },
       "main_view_icon": {
         "group": "ship",
-        "icon": "advent_constructor_ship_main_view_icon",
-        "selected_icon": "advent_constructor_ship_main_view_icon_selected",
-        "sub_selected_icon": "advent_constructor_ship_main_view_icon_sub_selected"
+        "icon": "asgard_frigate_constructor_main_view_icon",
+        "selected_icon": "asgard_frigate_constructor_main_view_icon_selected",
+        "sub_selected_icon": "asgard_frigate_constructor_main_view_icon_sub_selected"
       },
       "effects": {
         "exhaust_effects": {
@@ -89,33 +89,132 @@
       },
       "sounds": {
         "move_sounds": {
-          "engine": "ambient_loop_psi_engine_support",
+          "engine": "sgr_eaw_sfx_engine_asgard_low_engine",
           "hyperspace_travel": "hyperspace_travel"
         },
         "dialogue": {
+          "spawned": {
+            "neutral": [
+              "sgr_eaw_vox_asgard_beliskner_asgard_spawn"
+            ]
+          },
           "selected": {
             "neutral": [
               "sgr893_asgard_aegir_select1",
-              "sgr893_asgard_aegir_select2"
+              "sgr893_asgard_aegir_select2",
+              "sgr_eaw_vox_asgard_beliskner_asgard_select_1",
+              "sgr_eaw_vox_asgard_beliskner_asgard_select_2",
+              "sgr_eaw_vox_asgard_beliskner_asgard_select_3"
             ],
             "scared": [
               "sgr893_asgard_aegir_select1",
-              "sgr893_asgard_aegir_select2"
-            ],
-            "smug": [
-              "sgr893_asgard_aegir_select1",
-              "sgr893_asgard_aegir_select2"
+              "sgr893_asgard_aegir_select2",
+              "sgr_eaw_vox_asgard_beliskner_asgard_select_1",
+              "sgr_eaw_vox_asgard_beliskner_asgard_select_2",
+              "sgr_eaw_vox_asgard_beliskner_asgard_select_3"
             ]
           },
           "order_issued": {
             "neutral": [
-              "sgr893_asgard_aegir_order1"
+              "sgr893_asgard_aegir_order1",
+              "sgr_eaw_vox_asgard_beliskner_asgard_move_1",
+              "sgr_eaw_vox_asgard_beliskner_asgard_move_2"
             ],
             "scared": [
-              "sgr893_asgard_aegir_order1"
+              "sgr893_asgard_aegir_order1",
+              "sgr_eaw_vox_asgard_beliskner_asgard_move_1",
+              "sgr_eaw_vox_asgard_beliskner_asgard_move_2"
             ],
             "smug": [
-              "sgr893_asgard_aegir_order1"
+              "sgr893_asgard_aegir_order1",
+              "sgr_eaw_vox_asgard_beliskner_asgard_move_1",
+              "sgr_eaw_vox_asgard_beliskner_asgard_move_2"
+            ]
+          },
+          "attack_order_issued": {
+            "neutral": [
+              "sgr_eaw_vox_asgard_beliskner_asgard_attack_1",
+              "sgr_eaw_vox_asgard_beliskner_asgard_attack_2",
+              "sgr_eaw_vox_asgard_beliskner_asgard_attack_3",
+              "sgr_eaw_vox_asgard_beliskner_asgard_attack_4"
+            ],
+            "scared": [
+              "sgr_eaw_vox_asgard_beliskner_asgard_attack_1",
+              "sgr_eaw_vox_asgard_beliskner_asgard_attack_2",
+              "sgr_eaw_vox_asgard_beliskner_asgard_attack_3",
+              "sgr_eaw_vox_asgard_beliskner_asgard_attack_4"
+            ],
+            "smug": [
+              "sgr_eaw_vox_asgard_beliskner_asgard_attack_1",
+              "sgr_eaw_vox_asgard_beliskner_asgard_attack_2",
+              "sgr_eaw_vox_asgard_beliskner_asgard_attack_3",
+              "sgr_eaw_vox_asgard_beliskner_asgard_attack_4"
+            ]
+          },
+          "hyperspace_charge_started": {
+            "neutral": [
+              "sgr_eaw_vox_asgard_beliskner_asgard_move_1",
+              "sgr_eaw_vox_asgard_beliskner_asgard_move_2"
+            ]
+          },
+          "retreat": {
+            "neutral": [
+              "sgr_eaw_vox_asgard_beliskner_asgard_move_1",
+              "sgr_eaw_vox_asgard_beliskner_asgard_move_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_asgard_beliskner_asgard_move_1",
+              "sgr_eaw_vox_asgard_beliskner_asgard_move_2"
+            ]
+          },
+          "shields_down": {
+            "neutral": [
+              "sgr_eaw_vox_asgard_beliskner_asgard_defeat"
+            ],
+            "scared": [
+              "sgr_eaw_vox_asgard_beliskner_asgard_defeat"
+            ]
+          },
+          "armor_down": {
+            "neutral": [
+              "sgr_eaw_vox_asgard_beliskner_asgard_defeat"
+            ],
+            "scared": [
+              "sgr_eaw_vox_asgard_beliskner_asgard_defeat"
+            ]
+          },
+          "became_crippled": {
+            "neutral": [
+              "sgr_eaw_vox_asgard_beliskner_asgard_defeat"
+            ],
+            "scared": [
+              "sgr_eaw_vox_asgard_beliskner_asgard_defeat"
+            ]
+          },
+          "destroyed": {
+            "neutral": [
+              "sgr_eaw_vox_asgard_beliskner_asgard_defeat"
+            ],
+            "scared": [
+              "sgr_eaw_vox_asgard_beliskner_asgard_defeat"
+            ]
+          },
+          "cannot_hyperspace": {
+            "neutral": [
+              "sgr_eaw_vox_asgard_beliskner_asgard_attack_1",
+              "sgr_eaw_vox_asgard_beliskner_asgard_attack_2",
+              "sgr_eaw_vox_asgard_beliskner_asgard_attack_3",
+              "sgr_eaw_vox_asgard_beliskner_asgard_attack_4",
+              "sgr_eaw_vox_asgard_beliskner_asgard_critical_hp",
+              "sgr_eaw_vox_asgard_beliskner_asgard_defeat"
+            ],
+            "scared": [
+              "sgr_eaw_vox_asgard_beliskner_asgard_attack_1",
+              "sgr_eaw_vox_asgard_beliskner_asgard_attack_2",
+              "sgr_eaw_vox_asgard_beliskner_asgard_attack_3",
+              "sgr_eaw_vox_asgard_beliskner_asgard_attack_4",
+              "sgr_eaw_vox_asgard_beliskner_asgard_critical_hp",
+              "sgr_eaw_vox_asgard_beliskner_asgard_defeat"
             ]
           }
         }

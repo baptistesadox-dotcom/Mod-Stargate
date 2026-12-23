@@ -1,0 +1,149 @@
+{
+  "version": 0,
+  "target_filters": [
+    {
+      "target_filter_id": "plasma_burst_auto_cast_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "corvette",
+          "cruiser",
+          "frigate",
+          "starbase",
+          "structure",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "plasma_burst_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "corvette",
+          "cruiser",
+          "frigate",
+          "starbase",
+          "structure",
+          "strikecraft",
+          "super_capital_ship",
+          "titan",
+          "torpedo"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    }
+  ],
+  "per_buff_memory_declaration": {
+    "float_variable_ids": [
+      "final_radius",
+      "final_penetration"
+    ]
+  },
+  "action_values": [
+    {
+      "action_value_id": "cooldown_time",
+      "action_value": {
+        "values": [
+          60
+        ]
+      }
+    },
+    {
+      "action_value_id": "antimatter_cost",
+      "action_value": {
+        "values": [
+          50
+        ]
+      }
+    },
+    {
+      "action_value_id": "plasma_burst_auto_cast_target_count_value",
+      "action_value": {
+        "values": [
+          5
+        ]
+      }
+    },
+    {
+      "action_value_id": "plasma_burst_radius_value",
+      "action_value": {
+        "values": [
+          6000
+        ]
+      }
+    },
+    {
+      "action_value_id": "plasma_burst_radius_per_level_increase",
+      "action_value": {
+        "transform_type": "per_unit_level",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          300
+        ]
+      }
+    },
+    {
+      "action_value_id": "plasma_burst_damage_value",
+      "action_value": {
+        "values": [
+          1000
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            5
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "plasma_burst_penetration_value",
+      "action_value": {
+        "values": [
+          300
+        ]
+      }
+    },
+    {
+      "action_value_id": "plasma_burst_penetration_per_level_increase",
+      "action_value": {
+        "transform_type": "per_unit_level",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          50
+        ]
+      }
+    },
+    {
+      "action_value_id": "final_aoe_radius",
+      "action_value": {
+        "transform_type": "current_buff_memory_value",
+        "memory_float_variable_id": "final_radius",
+        "values": [
+          1
+        ]
+      }
+    },
+    {
+      "action_value_id": "final_damage_penetration",
+      "action_value": {
+        "transform_type": "current_buff_memory_value",
+        "memory_float_variable_id": "final_penetration",
+        "values": [
+          1
+        ]
+      }
+    }
+  ]
+}

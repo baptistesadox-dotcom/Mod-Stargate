@@ -1,113 +1,97 @@
 {
-    "version": 2,
-    "nodes": [
-        {
-            "id": 1,
-            "name": "Root",
-            "x": [
-                0,
-                0
-            ],
-            "y": [
-                0,
-                0
-            ],
-            "z": [
-                0,
-                0
-            ],
-            "yaw": [
-                0,
-                0
-            ],
-            "pitch": [
-                0,
-                0
-            ],
-            "roll": [
-                0,
-                0
-            ]
+  "version": 2,
+  "nodes": [
+    {
+      "id": 1,
+      "name": "Root",
+      "x": [0, 0],
+      "y": [0, 0],
+      "z": [0, 0],
+      "yaw": [0, 0],
+      "pitch": [0, 0],
+      "roll": [0, 0]
+    }
+  ],
+  "emitters": [
+    {
+      "id": 2,
+      "name": "BeamPlasmaNodes",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [7, 11]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [0.2, 0.38],
+        "color": "ffffc848",
+        "fade_in_time": [0.03, 0.05],
+        "fade_out_time": [0.85, 1.0],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [26, 48],
+          "rotation": [0, 6.283185],
+          "texture_0": "sgr_eaw_ori_corona",
+          "initial_erosion_noise_offset_u": [0, 0],
+          "initial_erosion_noise_offset_v": [0, 0],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.8,
+              "depth_fade_opacity": 0.25
+            }
+          }
+        },
+        "mesh": {},
+        "light": {
+          "type": "point_finite",
+          "color": "ffffbe42",
+          "intensity": 160,
+          "surface_radius": 1
         }
-    ],
-    "emitters": [
-        {
-            "id": 2,
-            "name": "BeamSparks",
-            "type": "point",
-            "emit_rate": {
-                "primary_emit_rate": [
-                    8,
-                    12
-                ]
-            },
-            "particle": {
-                "type": "billboard",
-                "render_layer": 0,
-                "max_duration": [
-                    0.25,
-                    0.45
-                ],
-                "color": "ffff9620",
-                "fade_in_time": [
-                    0.05,
-                    0.05
-                ],
-                "fade_out_time": [
-                    0.85,
-                    1
-                ],
-                "billboard": {
-                    "render_with_additive_blending": true,
-                    "width": [
-                        18,
-                        34
-                    ],
-                    "rotation": [
-                        0,
-                        6.283185
-                    ],
-                    "texture_0": "radial_glow",
-                    "initial_erosion_noise_offset_u": [
-                        0,
-                        0
-                    ],
-                    "initial_erosion_noise_offset_v": [
-                        0,
-                        0
-                    ],
-                    "uber_constants": {
-                        "basic_constants": {
-                            "emissive_factor": 1.4,
-                            "depth_fade_opacity": 0.25
-                        }
-                    }
-                },
-                "mesh": {},
-                "light": {
-                    "type": "point_finite",
-                    "color": "ffffaa33",
-                    "intensity": 140,
-                    "surface_radius": 1
-                }
-            },
-            "forward_velocity": [
-                10,
-                35
-            ],
-            "angle_variance": [
-                0,
-                3.141593
-            ]
-        }
-    ],
-    "modifiers": [],
-    "emitter_to_node_attachments": [
-        {
-            "attacher_id": 2,
-            "attachee_id": 1
-        }
-    ],
-    "modifier_to_emitter_attachments": [],
-    "max_effect_radius_scalar": 1
+      },
+      "forward_velocity": [8, 28],
+      "angle_variance": [0, 3.141593]
+    },
+    {
+      "id": 3,
+      "name": "BeamLightningArcs",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [5, 8]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [0.09, 0.17],
+        "color": "fffff2b8",
+        "fade_in_time": [0, 0],
+        "fade_out_time": [0.8, 1.0],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [18, 34],
+          "height": [38, 72],
+          "rotation": [0, 6.283185],
+          "texture_0": "sgr_eaw_ori_lightning",
+          "initial_erosion_noise_offset_u": [0, 0],
+          "initial_erosion_noise_offset_v": [0, 0],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2.4,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [12, 42],
+      "angle_variance": [0, 3.141593]
+    }
+  ],
+  "modifiers": [],
+  "emitter_to_node_attachments": [
+    { "attacher_id": 2, "attachee_id": 1 },
+    { "attacher_id": 3, "attachee_id": 1 }
+  ],
+  "modifier_to_emitter_attachments": [],
+  "max_effect_radius_scalar": 1.2
 }

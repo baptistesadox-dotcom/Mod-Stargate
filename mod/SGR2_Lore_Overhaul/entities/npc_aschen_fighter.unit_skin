@@ -7,7 +7,7 @@
       "gui": {
         "hud_icon": "npc_aschen_fighter_hud_icon",
         "hud_monochrome_icon": "trader_interceptor_strikecraft_main_view_icon",
-        "hud_picture": "npc_aschen_fighter_hud_icon",
+        "hud_picture": "npc_aschen_fighter_hud_picture",
         "tooltip_picture": "npc_aschen_fighter_tooltip_picture",
         "name": "npc_aschen_fighter_name",
         "description": "npc_aschen_fighter_description"
@@ -19,9 +19,9 @@
       },
       "main_view_icon": {
         "group": "strikecraft",
-        "icon": "trader_interceptor_strikecraft_main_view_icon",
-        "selected_icon": "trader_interceptor_strikecraft_main_view_icon_selected",
-        "sub_selected_icon": "trader_interceptor_strikecraft_main_view_icon_sub_selected"
+        "icon": "npc_aschen_fighter_main_view_icon",
+        "selected_icon": "npc_aschen_fighter_main_view_icon_selected",
+        "sub_selected_icon": "npc_aschen_fighter_main_view_icon_sub_selected"
       },
       "effects": {
         "exhaust_effects": {
@@ -42,8 +42,7 @@
             "alias_binding": {
               "particle_effect": "advent_laser_bolt_pd_muzzle",
               "sounds": [
-                "sgr893_weapon_wraith_plasma_light_muzzle",
-                "sgr893_weapon_wraith_plasma_light_muzzle_alt1"
+                "sgr_eaw_sfx_weapon_aschen_small_laser"
               ]
             }
           },
@@ -81,9 +80,7 @@
             "alias_binding": {
               "particle_effect": "advent_plasma_bolt_heavy_muzzle",
               "sounds": [
-                "Weapon_Wraith_Plasma_Heavy_Muzzle",
-                "Weapon_Wraith_Plasma_Heavy_Muzzle_alt1",
-                "Weapon_Wraith_Plasma_Heavy_Muzzle_alt2"
+                "sgr_eaw_sfx_weapon_aschen_small_laser"
               ]
             }
           },
@@ -121,9 +118,7 @@
             "alias_binding": {
               "particle_effect": "advent_plasma_bolt_antiarmor_muzzle",
               "sounds": [
-                "Weapon_Wraith_Plasma_Heavy_Muzzle",
-                "Weapon_Wraith_Plasma_Heavy_Muzzle_alt1",
-                "Weapon_Wraith_Plasma_Heavy_Muzzle_alt2"
+                "sgr_eaw_sfx_weapon_aschen_small_laser"
               ]
             }
           },
@@ -161,9 +156,7 @@
             "alias_binding": {
               "particle_effect": "advent_plasma_bolt_muzzle",
               "sounds": [
-                "Weapon_Wraith_Plasma_Heavy_Muzzle",
-                "Weapon_Wraith_Plasma_Heavy_Muzzle_alt1",
-                "Weapon_Wraith_Plasma_Heavy_Muzzle_alt2"
+                "sgr_eaw_sfx_weapon_aschen_small_laser"
               ]
             }
           },
@@ -201,8 +194,7 @@
             "alias_binding": {
               "particle_effect": "advent_laser_bolt_pd_muzzle",
               "sounds": [
-                "Weapon_Wraith_Plasma_Light_Muzzle",
-                "Weapon_Wraith_Plasma_Light_Muzzle_alt1"
+                "sgr_eaw_sfx_weapon_aschen_small_laser"
               ]
             }
           },
@@ -300,48 +292,249 @@
       },
       "sounds": {
         "move_sounds": {
-          "engine": "engine_phasestrikecraft"
+          "engine": "sgr_eaw_sfx_engine_default_low_engine"
         },
         "dialogue": {
+          "spawned": {
+            "neutral": [
+              "sgr_eaw_vox_aris_boch_aboch_select_1",
+              "sgr_eaw_vox_aris_boch_aboch_select_2",
+              "sgr_eaw_vox_aris_boch_aboch_select_3",
+              "sgr_eaw_vox_aris_boch_aboch_select_4",
+              "sgr_eaw_vox_aris_boch_aboch_select_5",
+              "sgr_eaw_vox_aris_boch_aboch_select_6",
+              "sgr_eaw_vox_atavus_atavus_select_1",
+              "sgr_eaw_vox_atavus_atavus_select_2"
+            ]
+          },
           "selected": {
             "neutral": [
-              "vasari_interceptor_strikecraft_selected_neutral_0",
-              "vasari_interceptor_strikecraft_selected_neutral_1",
-              "vasari_interceptor_strikecraft_selected_neutral_2"
+              "sgr_eaw_vox_aris_boch_aboch_select_1",
+              "sgr_eaw_vox_aris_boch_aboch_select_2",
+              "sgr_eaw_vox_aris_boch_aboch_select_3",
+              "sgr_eaw_vox_aris_boch_aboch_select_4",
+              "sgr_eaw_vox_aris_boch_aboch_select_5",
+              "sgr_eaw_vox_aris_boch_aboch_select_6",
+              "sgr_eaw_vox_atavus_atavus_select_1",
+              "sgr_eaw_vox_atavus_atavus_select_2"
             ],
             "scared": [
-              "vasari_interceptor_strikecraft_selected_scared_0",
-              "vasari_interceptor_strikecraft_selected_scared_1",
-              "vasari_interceptor_strikecraft_selected_scared_2"
+              "sgr_eaw_vox_aris_boch_aboch_select_1",
+              "sgr_eaw_vox_aris_boch_aboch_select_2",
+              "sgr_eaw_vox_aris_boch_aboch_select_3",
+              "sgr_eaw_vox_aris_boch_aboch_select_4",
+              "sgr_eaw_vox_aris_boch_aboch_select_5",
+              "sgr_eaw_vox_aris_boch_aboch_select_6",
+              "sgr_eaw_vox_atavus_atavus_select_1",
+              "sgr_eaw_vox_atavus_atavus_select_2"
             ]
           },
           "order_issued": {
             "neutral": [
-              "vasari_interceptor_strikecraft_order_issued_neutral_0",
-              "vasari_interceptor_strikecraft_order_issued_neutral_1",
-              "vasari_interceptor_strikecraft_order_issued_neutral_2"
+              "sgr_eaw_vox_aris_boch_aboch_move_1",
+              "sgr_eaw_vox_aris_boch_aboch_move_2",
+              "sgr_eaw_vox_aris_boch_aboch_move_3",
+              "sgr_eaw_vox_aris_boch_aboch_move_4",
+              "sgr_eaw_vox_aris_boch_aboch_move_5",
+              "sgr_eaw_vox_aris_boch_aboch_move_6",
+              "sgr_eaw_vox_atavus_atavus_move_1",
+              "sgr_eaw_vox_atavus_atavus_move_2"
             ],
             "scared": [
-              "vasari_interceptor_strikecraft_order_issued_scared_0",
-              "vasari_interceptor_strikecraft_order_issued_scared_1",
-              "vasari_interceptor_strikecraft_order_issued_scared_2"
+              "sgr_eaw_vox_aris_boch_aboch_move_1",
+              "sgr_eaw_vox_aris_boch_aboch_move_2",
+              "sgr_eaw_vox_aris_boch_aboch_move_3",
+              "sgr_eaw_vox_aris_boch_aboch_move_4",
+              "sgr_eaw_vox_aris_boch_aboch_move_5",
+              "sgr_eaw_vox_aris_boch_aboch_move_6",
+              "sgr_eaw_vox_atavus_atavus_move_1",
+              "sgr_eaw_vox_atavus_atavus_move_2"
+            ],
+            "smug": [
+              "sgr_eaw_vox_aris_boch_aboch_move_1",
+              "sgr_eaw_vox_aris_boch_aboch_move_2",
+              "sgr_eaw_vox_aris_boch_aboch_move_3",
+              "sgr_eaw_vox_aris_boch_aboch_move_4",
+              "sgr_eaw_vox_aris_boch_aboch_move_5",
+              "sgr_eaw_vox_aris_boch_aboch_move_6",
+              "sgr_eaw_vox_atavus_atavus_move_1",
+              "sgr_eaw_vox_atavus_atavus_move_2"
             ]
           },
           "attack_order_issued": {
             "neutral": [
-              "vasari_interceptor_strikecraft_attack_order_issued_neutral_0",
-              "vasari_interceptor_strikecraft_attack_order_issued_neutral_1",
-              "vasari_interceptor_strikecraft_attack_order_issued_neutral_2"
+              "sgr_eaw_vox_aris_boch_aboch_attack_1",
+              "sgr_eaw_vox_aris_boch_aboch_attack_2",
+              "sgr_eaw_vox_aris_boch_aboch_attack_3",
+              "sgr_eaw_vox_aris_boch_aboch_attack_4",
+              "sgr_eaw_vox_aris_boch_aboch_attack_5",
+              "sgr_eaw_vox_aris_boch_aboch_attack_6",
+              "sgr_eaw_vox_atavus_atavus_attack_1",
+              "sgr_eaw_vox_atavus_atavus_attack_2"
             ],
             "scared": [
-              "vasari_interceptor_strikecraft_attack_order_issued_scared_0",
-              "vasari_interceptor_strikecraft_attack_order_issued_scared_1",
-              "vasari_interceptor_strikecraft_attack_order_issued_scared_2"
+              "sgr_eaw_vox_aris_boch_aboch_attack_1",
+              "sgr_eaw_vox_aris_boch_aboch_attack_2",
+              "sgr_eaw_vox_aris_boch_aboch_attack_3",
+              "sgr_eaw_vox_aris_boch_aboch_attack_4",
+              "sgr_eaw_vox_aris_boch_aboch_attack_5",
+              "sgr_eaw_vox_aris_boch_aboch_attack_6",
+              "sgr_eaw_vox_atavus_atavus_attack_1",
+              "sgr_eaw_vox_atavus_atavus_attack_2"
             ],
             "smug": [
-              "vasari_interceptor_strikecraft_attack_order_issued_smug_0",
-              "vasari_interceptor_strikecraft_attack_order_issued_smug_1",
-              "vasari_interceptor_strikecraft_attack_order_issued_smug_2"
+              "sgr_eaw_vox_aris_boch_aboch_attack_1",
+              "sgr_eaw_vox_aris_boch_aboch_attack_2",
+              "sgr_eaw_vox_aris_boch_aboch_attack_3",
+              "sgr_eaw_vox_aris_boch_aboch_attack_4",
+              "sgr_eaw_vox_aris_boch_aboch_attack_5",
+              "sgr_eaw_vox_aris_boch_aboch_attack_6",
+              "sgr_eaw_vox_atavus_atavus_attack_1",
+              "sgr_eaw_vox_atavus_atavus_attack_2"
+            ]
+          },
+          "hyperspace_charge_started": {
+            "neutral": [
+              "sgr_eaw_vox_aris_boch_aboch_move_1",
+              "sgr_eaw_vox_aris_boch_aboch_move_2",
+              "sgr_eaw_vox_aris_boch_aboch_move_3",
+              "sgr_eaw_vox_aris_boch_aboch_move_4",
+              "sgr_eaw_vox_aris_boch_aboch_move_5",
+              "sgr_eaw_vox_aris_boch_aboch_move_6",
+              "sgr_eaw_vox_atavus_atavus_move_1",
+              "sgr_eaw_vox_atavus_atavus_move_2"
+            ]
+          },
+          "retreat": {
+            "neutral": [
+              "sgr_eaw_vox_aris_boch_aboch_move_1",
+              "sgr_eaw_vox_aris_boch_aboch_move_2",
+              "sgr_eaw_vox_aris_boch_aboch_move_3",
+              "sgr_eaw_vox_aris_boch_aboch_move_4",
+              "sgr_eaw_vox_aris_boch_aboch_move_5",
+              "sgr_eaw_vox_aris_boch_aboch_move_6",
+              "sgr_eaw_vox_atavus_atavus_move_1",
+              "sgr_eaw_vox_atavus_atavus_move_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_aris_boch_aboch_move_1",
+              "sgr_eaw_vox_aris_boch_aboch_move_2",
+              "sgr_eaw_vox_aris_boch_aboch_move_3",
+              "sgr_eaw_vox_aris_boch_aboch_move_4",
+              "sgr_eaw_vox_aris_boch_aboch_move_5",
+              "sgr_eaw_vox_aris_boch_aboch_move_6",
+              "sgr_eaw_vox_atavus_atavus_move_1",
+              "sgr_eaw_vox_atavus_atavus_move_2"
+            ]
+          },
+          "shields_down": {
+            "neutral": [
+              "sgr_eaw_vox_aris_boch_aboch_attack_1",
+              "sgr_eaw_vox_aris_boch_aboch_attack_2",
+              "sgr_eaw_vox_aris_boch_aboch_attack_3",
+              "sgr_eaw_vox_aris_boch_aboch_attack_4",
+              "sgr_eaw_vox_aris_boch_aboch_attack_5",
+              "sgr_eaw_vox_aris_boch_aboch_attack_6",
+              "sgr_eaw_vox_atavus_atavus_attack_1",
+              "sgr_eaw_vox_atavus_atavus_attack_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_aris_boch_aboch_attack_1",
+              "sgr_eaw_vox_aris_boch_aboch_attack_2",
+              "sgr_eaw_vox_aris_boch_aboch_attack_3",
+              "sgr_eaw_vox_aris_boch_aboch_attack_4",
+              "sgr_eaw_vox_aris_boch_aboch_attack_5",
+              "sgr_eaw_vox_aris_boch_aboch_attack_6",
+              "sgr_eaw_vox_atavus_atavus_attack_1",
+              "sgr_eaw_vox_atavus_atavus_attack_2"
+            ]
+          },
+          "armor_down": {
+            "neutral": [
+              "sgr_eaw_vox_aris_boch_aboch_attack_1",
+              "sgr_eaw_vox_aris_boch_aboch_attack_2",
+              "sgr_eaw_vox_aris_boch_aboch_attack_3",
+              "sgr_eaw_vox_aris_boch_aboch_attack_4",
+              "sgr_eaw_vox_aris_boch_aboch_attack_5",
+              "sgr_eaw_vox_aris_boch_aboch_attack_6",
+              "sgr_eaw_vox_atavus_atavus_attack_1",
+              "sgr_eaw_vox_atavus_atavus_attack_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_aris_boch_aboch_attack_1",
+              "sgr_eaw_vox_aris_boch_aboch_attack_2",
+              "sgr_eaw_vox_aris_boch_aboch_attack_3",
+              "sgr_eaw_vox_aris_boch_aboch_attack_4",
+              "sgr_eaw_vox_aris_boch_aboch_attack_5",
+              "sgr_eaw_vox_aris_boch_aboch_attack_6",
+              "sgr_eaw_vox_atavus_atavus_attack_1",
+              "sgr_eaw_vox_atavus_atavus_attack_2"
+            ]
+          },
+          "became_crippled": {
+            "neutral": [
+              "sgr_eaw_vox_aris_boch_aboch_attack_1",
+              "sgr_eaw_vox_aris_boch_aboch_attack_2",
+              "sgr_eaw_vox_aris_boch_aboch_attack_3",
+              "sgr_eaw_vox_aris_boch_aboch_attack_4",
+              "sgr_eaw_vox_aris_boch_aboch_attack_5",
+              "sgr_eaw_vox_aris_boch_aboch_attack_6",
+              "sgr_eaw_vox_atavus_atavus_attack_1",
+              "sgr_eaw_vox_atavus_atavus_attack_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_aris_boch_aboch_attack_1",
+              "sgr_eaw_vox_aris_boch_aboch_attack_2",
+              "sgr_eaw_vox_aris_boch_aboch_attack_3",
+              "sgr_eaw_vox_aris_boch_aboch_attack_4",
+              "sgr_eaw_vox_aris_boch_aboch_attack_5",
+              "sgr_eaw_vox_aris_boch_aboch_attack_6",
+              "sgr_eaw_vox_atavus_atavus_attack_1",
+              "sgr_eaw_vox_atavus_atavus_attack_2"
+            ]
+          },
+          "destroyed": {
+            "neutral": [
+              "sgr_eaw_vox_aris_boch_aboch_attack_1",
+              "sgr_eaw_vox_aris_boch_aboch_attack_2",
+              "sgr_eaw_vox_aris_boch_aboch_attack_3",
+              "sgr_eaw_vox_aris_boch_aboch_attack_4",
+              "sgr_eaw_vox_aris_boch_aboch_attack_5",
+              "sgr_eaw_vox_aris_boch_aboch_attack_6",
+              "sgr_eaw_vox_atavus_atavus_attack_1",
+              "sgr_eaw_vox_atavus_atavus_attack_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_aris_boch_aboch_attack_1",
+              "sgr_eaw_vox_aris_boch_aboch_attack_2",
+              "sgr_eaw_vox_aris_boch_aboch_attack_3",
+              "sgr_eaw_vox_aris_boch_aboch_attack_4",
+              "sgr_eaw_vox_aris_boch_aboch_attack_5",
+              "sgr_eaw_vox_aris_boch_aboch_attack_6",
+              "sgr_eaw_vox_atavus_atavus_attack_1",
+              "sgr_eaw_vox_atavus_atavus_attack_2"
+            ]
+          },
+          "cannot_hyperspace": {
+            "neutral": [
+              "sgr_eaw_vox_aris_boch_aboch_attack_1",
+              "sgr_eaw_vox_aris_boch_aboch_attack_2",
+              "sgr_eaw_vox_aris_boch_aboch_attack_3",
+              "sgr_eaw_vox_aris_boch_aboch_attack_4",
+              "sgr_eaw_vox_aris_boch_aboch_attack_5",
+              "sgr_eaw_vox_aris_boch_aboch_attack_6",
+              "sgr_eaw_vox_atavus_atavus_attack_1",
+              "sgr_eaw_vox_atavus_atavus_attack_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_aris_boch_aboch_attack_1",
+              "sgr_eaw_vox_aris_boch_aboch_attack_2",
+              "sgr_eaw_vox_aris_boch_aboch_attack_3",
+              "sgr_eaw_vox_aris_boch_aboch_attack_4",
+              "sgr_eaw_vox_aris_boch_aboch_attack_5",
+              "sgr_eaw_vox_aris_boch_aboch_attack_6",
+              "sgr_eaw_vox_atavus_atavus_attack_1",
+              "sgr_eaw_vox_atavus_atavus_attack_2"
             ]
           }
         }

@@ -1,0 +1,59 @@
+{
+  "version": 0,
+  "level_count": 2,
+  "action_values": [
+    {
+      "action_value_id": "antimatter_cost_value",
+      "action_value": {
+        "values": [
+          100,
+          100
+        ]
+      }
+    },
+    {
+      "action_value_id": "cooldown_time_value",
+      "action_value": {
+        "values": [
+          120,
+          120
+        ]
+      }
+    },
+    {
+      "action_value_id": "ability_duration",
+      "action_value": {
+        "values": [
+          60,
+          75
+        ]
+      }
+    },
+    {
+      "action_value_id": "shield_restore_rate",
+      "action_value": {
+        "values": [
+          25,
+          40
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.125,
+            0.2
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "shield_mitigation_damage_prevented_value",
+      "action_value": {
+        "transform_type": "per_raw_damage_dealt",
+        "values": [
+          0.2,
+          0.3
+        ]
+      }
+    }
+  ]
+}

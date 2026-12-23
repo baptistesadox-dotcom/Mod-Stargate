@@ -1,0 +1,117 @@
+{
+  "version": 0,
+  "level_count": 2,
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          142,
+          112
+        ]
+      }
+    },
+    {
+      "action_value_id": "am",
+      "action_value": {
+        "values": [
+          175,
+          175
+        ]
+      }
+    },
+    {
+      "action_value_id": "dur_0",
+      "action_value": {
+        "values": [
+          12,
+          16
+        ]
+      }
+    },
+    {
+      "action_value_id": "regen_hull_0",
+      "action_value": {
+        "transform_type": "per_max_hull_points",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          0.018,
+          0.024
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.00009,
+            0.00012
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "regen_armor_0",
+      "action_value": {
+        "transform_type": "per_max_armor_points",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          0.018,
+          0.024
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.00009,
+            0.00012
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "v_m00_0",
+      "action_value": {
+        "values": [
+          -0.22,
+          -0.32
+        ]
+      }
+    },
+    {
+      "action_value_id": "v_m10_0",
+      "action_value": {
+        "values": [
+          -0.72,
+          -0.72
+        ]
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "cast",
+      "alias_binding": {
+        "particle_effect": "vfx_asurans_nanite_pulse"
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "m00_0",
+      "buff_unit_modifier": {
+        "modifier_type": "damage_taken",
+        "value_behavior": "scalar",
+        "value_id": "v_m00_0"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "m10_0",
+      "buff_unit_modifier": {
+        "modifier_type": "max_linear_speed",
+        "value_behavior": "scalar",
+        "value_id": "v_m10_0"
+      }
+    }
+  ]
+}

@@ -49,6 +49,38 @@
             "action_value": {
                 "values": [
                     1100
+                ],
+                "ratio": {
+                    "ratio_type": "per_spell_power",
+                    "ratio_values": [
+                        5.5
+                    ]
+                }
+            }
+        },
+        {
+            "action_value_id": "linger_shield",
+            "action_value": {
+                "transform_type": "per_max_shield_points",
+                "transform_unit": {
+                    "unit_type": "current_spawner"
+                },
+                "values": [
+                    0.008
+                ],
+                "ratio": {
+                    "ratio_type": "per_spell_power",
+                    "ratio_values": [
+                        0.00004
+                    ]
+                }
+            }
+        },
+        {
+            "action_value_id": "linger_duration",
+            "action_value": {
+                "values": [
+                    10
                 ]
             }
         }

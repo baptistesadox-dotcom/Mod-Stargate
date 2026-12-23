@@ -1,0 +1,269 @@
+{
+  "version": 0,
+  "level_count": 5,
+  "target_filters": [
+    {
+      "target_filter_id": "auto_cast_high_priority_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "starbase",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_always_a_threat"
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "auto_cast_low_priority_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "cruiser",
+          "frigate",
+          "structure"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_always_a_threat"
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "primary_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "cruiser",
+          "frigate",
+          "starbase",
+          "structure",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "aoe_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "corvette",
+          "cruiser",
+          "frigate",
+          "starbase",
+          "strikecraft",
+          "structure",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "antimatter_cost_value",
+      "action_value": {
+        "values": [
+          50,
+          50,
+          50,
+          50,
+          50
+        ]
+      }
+    },
+    {
+      "action_value_id": "cooldown_time_value",
+      "action_value": {
+        "values": [
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      }
+    },
+    {
+      "action_value_id": "bombard_interval_count",
+      "action_value": {
+        "values": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "action_value_id": "ability_arc_radius",
+      "action_value": {
+        "values": [
+          25,
+          25,
+          25,
+          25,
+          25
+        ]
+      }
+    },
+    {
+      "action_value_id": "ability_arc_half_angle",
+      "action_value": {
+        "values": [
+          25,
+          25,
+          25,
+          25,
+          25
+        ]
+      }
+    },
+    {
+      "action_value_id": "primary_max_targets",
+      "action_value": {
+        "values": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "action_value_id": "primary_total_max_targets",
+      "action_value": {
+        "values": [
+          4,
+          6,
+          8,
+          10,
+          12
+        ]
+      }
+    },
+    {
+      "action_value_id": "primary_damage_value",
+      "action_value": {
+        "values": [
+          120,
+          240,
+          360,
+          480,
+          600
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.6,
+            1.2,
+            1.8,
+            2.4,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "aoe_damage_value",
+      "action_value": {
+        "values": [
+          60,
+          120,
+          180,
+          240,
+          300
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.3,
+            0.6,
+            0.9,
+            1.2,
+            1.5
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "primary_penetration_value",
+      "action_value": {
+        "values": [
+          400,
+          400,
+          400,
+          500,
+          600
+        ]
+      }
+    },
+    {
+      "action_value_id": "aoe_penetration_value",
+      "action_value": {
+        "values": [
+          200,
+          200,
+          200,
+          250,
+          300
+        ]
+      }
+    },
+    {
+      "action_value_id": "primary_range",
+      "action_value": {
+        "values": [
+          8000,
+          8000,
+          8000,
+          8000,
+          8000
+        ]
+      }
+    },
+    {
+      "action_value_id": "aoe_radius",
+      "action_value": {
+        "values": [
+          1200,
+          1400,
+          1600,
+          1800,
+          2000
+        ]
+      }
+    },
+    {
+      "action_value_id": "primary_travel_speed_value",
+      "action_value": {
+        "values": [
+          5000,
+          5000,
+          5000,
+          5000,
+          5000
+        ]
+      }
+    }
+  ]
+}

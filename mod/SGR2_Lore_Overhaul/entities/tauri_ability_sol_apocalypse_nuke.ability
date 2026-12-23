@@ -1,0 +1,138 @@
+{
+  "version": 0,
+  "action_data_source": "tauri_ability_sol_apocalypse_nuke",
+  "is_ultimate_ability": true,
+  "level_source": "internal_level",
+  "min_required_unit_levels": [
+    5,
+    9
+  ],
+  "active_actions": {
+    "cooldown_time": "apoc_cd",
+    "antimatter_cost": "apoc_am",
+    "targeting_type": "unit_targeted",
+    "target_filters": [
+      "apoc_enemy_filter"
+    ],
+    "range": "apoc_range",
+    "actions": {
+      "actions": [
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "target"
+          },
+          "travel_time": {
+            "travel_time_source": "speed_and_distance",
+            "travel_speed_value": "apoc_speed"
+          },
+          "operators": [
+            {
+              "operator_type": "play_weapon_effects",
+              "effect_alias_binding": "unit_skin",
+              "mesh_point": "ability.0",
+              "effects": {
+                "muzzle_effect": "tauri_sol_apoc_muzzle",
+                "projectile_travel_effect": "tauri_sol_apoc_travel",
+                "hit_hull_effect": "tauri_sol_apoc_impact",
+                "hit_shield_effect": "tauri_sol_apoc_impact",
+                "hit_shield_impact_radius_t": 1.0
+              }
+            }
+          ]
+        },
+        {
+          "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+          "radius_origin_unit": {
+            "unit_type": "target"
+          },
+          "radius_value": "apoc_radius",
+          "travel_time": {
+            "travel_time_source": "speed_and_distance",
+            "travel_speed_value": "apoc_speed"
+          },
+          "operators": [
+            {
+              "constraint": {
+                "constraint_type": "unit_passes_target_filter",
+                "unit": {
+                  "unit_type": "operand_destination"
+                },
+                "target_filter_id": "apoc_enemy_filter"
+              },
+              "operator_type": "apply_damage",
+              "damage_source": "ability",
+              "damage_affect_type": "hull_and_armor_and_shields",
+              "damage_value": "apoc_dmg",
+              "penetration_value": "apoc_pen"
+            }
+          ]
+        }
+      ]
+    },
+    "auto_cast": {
+      "enabled_by_default_behavior": "always",
+      "target_definitions": [
+        {
+          "target_filter": "apoc_enemy_filter"
+        }
+      ]
+    }
+  },
+  "gui": {
+    "hud_icon": "tauri_titan_sol_hud_icon",
+    "tooltip_picture": "tauri_titan_sol_tooltip_picture",
+    "name": "tauri_ability_sol_apocalypse_nuke_name",
+    "description": "tauri_ability_sol_apocalypse_nuke_description",
+    "targeting": {
+      "targeting_type": "range_and_radius",
+      "values": {
+        "range": "apoc_range",
+        "radius": "apoc_radius"
+      }
+    },
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.damage",
+            "value_id": "apoc_dmg",
+            "value_color": "negative"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.armor_penetration",
+            "value_id": "apoc_pen",
+            "value_color": "negative"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.radius",
+            "value_id": "apoc_radius"
+          }
+        ]
+      },
+      {
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.range",
+            "value_id": "apoc_range"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.antimatter_cost",
+            "value_id": "apoc_am"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.cooldown",
+            "value_id": "apoc_cd",
+            "value_suffix": "seconds"
+          }
+        ]
+      }
+    ]
+  }
+}

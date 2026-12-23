@@ -4,14 +4,14 @@
         "radius": 133.91,
         "box": {
             "center": [
-                25.41,
-                7.33,
-                60.14
+                0,
+                -13.05,
+                -1.36
             ],
             "extents": [
-                25.41,
-                20.16,
-                61.5
+                50.82,
+                27.7,
+                121.63
             ]
         },
         "collision_rank": 2
@@ -68,7 +68,7 @@
         "attack_target_type_groups_to_ignore": [
             "torpedo_strikecraft_corvette"
         ],
-        "attack_target_type_groups_matching_weapon": "tauri_siege_nuke",
+        "attack_target_type_groups_matching_weapon": "tauri_siege_nuke__tauri_frigate_zephyr",
         "auto_follow_target_priority": 5,
         "pursuit": {
             "min_distance_to_target": 5000
@@ -530,5 +530,12 @@
                 }
             }
         ]
-    }
+    },
+    "abilities": [
+        {
+            "abilities": [
+                "sgr90_orbital"
+            ]
+        }
+    ]
 }

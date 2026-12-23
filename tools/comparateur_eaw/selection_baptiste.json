@@ -1,0 +1,2242 @@
+{
+  "savedAt": "2026-12-21T11:15:31.013Z",
+  "totals": {
+    "models": 19,
+    "modelsReplace": 14,
+    "modelsAdd": 5,
+    "music": 72,
+    "voices": 96,
+    "sfx": 61,
+    "skydomes": 0
+  },
+  "models": [
+    {
+      "id": "m_supergate_space",
+      "faction": "Ori",
+      "mode": "replace",
+      "modeLabel": "Remplacer",
+      "label": "Superporte Ori (modèle spatial complet)",
+      "targetUnit": "ori_orbital_supergate",
+      "inspiredByUnit": "ori_orbital_supergate",
+      "customNote": null,
+      "alo": "Map_Space_Building_SuperGate.ALO",
+      "wave": 3
+    },
+    {
+      "id": "m_ori_mothership",
+      "faction": "Ori",
+      "mode": "replace",
+      "modeLabel": "Remplacer",
+      "label": "Vaisseau-Mère Ori (croiseur de guerre)",
+      "targetUnit": "ori_mothership",
+      "inspiredByUnit": "ori_mothership",
+      "customNote": null,
+      "alo": "Ori_Space_Unit_MotherShip.ALO",
+      "wave": 3
+    },
+    {
+      "id": "m_ori_adria",
+      "faction": "Ori",
+      "mode": "add",
+      "modeLabel": "Ajouter en plus",
+      "label": "Titan Super-Vaisseau d'Adria",
+      "targetUnit": null,
+      "inspiredByUnit": "ori_adria_titan",
+      "customNote": "Nouveau titan",
+      "alo": "Ori_Space_Hero_Adria_Super_MotherShip.ALO",
+      "wave": 3
+    },
+    {
+      "id": "m_ori_station",
+      "faction": "Ori",
+      "mode": "replace",
+      "modeLabel": "Remplacer",
+      "label": "Base stellaire Ori",
+      "targetUnit": "ori_starbase",
+      "inspiredByUnit": "ori_starbase",
+      "customNote": null,
+      "alo": "Ori_Space_Building_Station.ALO",
+      "wave": 3
+    },
+    {
+      "id": "m_ori_satellite",
+      "faction": "Ori",
+      "mode": "replace",
+      "modeLabel": "Remplacer",
+      "label": "Satellite de défense Ori",
+      "targetUnit": "ori_defense_satellite",
+      "inspiredByUnit": "ori_defense_satellite",
+      "customNote": null,
+      "alo": "Ori_Space_Building_Satellite.ALO",
+      "wave": 3
+    },
+    {
+      "id": "m_ori_sensor",
+      "faction": "Ori",
+      "mode": "replace",
+      "modeLabel": "Remplacer",
+      "label": "Relais culturel / Capteur Ori",
+      "targetUnit": "ori_orbital_culture",
+      "inspiredByUnit": "ori_orbital_culture",
+      "customNote": null,
+      "alo": "Map_Space_Building_ORI_WM_Sensor.ALO",
+      "wave": 3
+    },
+    {
+      "id": "m_ori_cruiser",
+      "faction": "Ori",
+      "mode": "add",
+      "modeLabel": "Ajouter en plus",
+      "label": "Croiseur Ori (Croisé / Champion)",
+      "targetUnit": null,
+      "inspiredByUnit": "ori_cruiser_crusader",
+      "customNote": null,
+      "alo": "Ori_Space_Unit_Cruiser.ALO",
+      "wave": 3
+    },
+    {
+      "id": "m_tauri_starbase5",
+      "faction": "Tau'ri",
+      "mode": "replace",
+      "modeLabel": "Remplacer",
+      "label": "Base stellaire Tau'ri Hadès (Station Niv. 5)",
+      "targetUnit": "tauri_starbase_hades",
+      "inspiredByUnit": "tauri_starbase_hades",
+      "customNote": null,
+      "alo": "Tauri_Space_Building_StationTech5.ALO",
+      "wave": 3
+    },
+    {
+      "id": "m_tauri_f302",
+      "faction": "Tau'ri",
+      "mode": "replace",
+      "modeLabel": "Remplacer",
+      "label": "Chasseur F-302",
+      "targetUnit": "tauri_f302",
+      "inspiredByUnit": "tauri_f302",
+      "customNote": null,
+      "alo": "Tauri_Space_Unit_F-302.ALO",
+      "wave": 3
+    },
+    {
+      "id": "m_tauri_mine",
+      "faction": "Tau'ri",
+      "mode": "replace",
+      "modeLabel": "Remplacer",
+      "label": "Extracteur orbital Tau'ri (Mine spatiale)",
+      "targetUnit": "tauri_orbital_extractor_metal",
+      "inspiredByUnit": "tauri_orbital_extractor_metal",
+      "customNote": null,
+      "alo": "Tauri_Space_Building_Mine.ALO",
+      "wave": 3
+    },
+    {
+      "id": "m_tauri_sol",
+      "faction": "Tau'ri",
+      "mode": "add",
+      "modeLabel": "Ajouter en plus",
+      "label": "Super-cuirassé SOL (option Titan Héphaïstos)",
+      "targetUnit": null,
+      "inspiredByUnit": "tauri_titan_hephestus",
+      "customNote": "titan en plus orienté porte chasseur lourd et guerre nucléaire ",
+      "alo": "Tauri_Space_Hero_SOL.ALO",
+      "wave": 4
+    },
+    {
+      "id": "m_asu_dread",
+      "faction": "Asurans",
+      "mode": "replace",
+      "modeLabel": "Remplacer",
+      "label": "Dreadnought Asuran",
+      "targetUnit": "asurans_capital_antaeus",
+      "inspiredByUnit": "asurans_capital_antaeus",
+      "customNote": null,
+      "alo": "Asuran_Space_Unit_Dreadnought.ALO",
+      "wave": 4
+    },
+    {
+      "id": "m_rep_carter",
+      "faction": "Asurans",
+      "mode": "replace",
+      "modeLabel": "Remplacer",
+      "label": "Vaisseau amiral RépliCarter",
+      "targetUnit": "asurans_replicator_battlecruiser",
+      "inspiredByUnit": "asurans_replicator_battlecruiser",
+      "customNote": null,
+      "alo": "Replicator_Space_Hero_RepliCarter.ALO",
+      "wave": 4
+    },
+    {
+      "id": "m_rep_fifth",
+      "faction": "Asurans",
+      "mode": "replace",
+      "modeLabel": "Remplacer",
+      "label": "Vaisseau araignée de Numéro Cinq",
+      "targetUnit": "asurans_replicator_battleship",
+      "inspiredByUnit": "asurans_replicator_battleship",
+      "customNote": null,
+      "alo": "Replicator_Space_Hero_Fifth.ALO",
+      "wave": 4
+    },
+    {
+      "id": "m_asg_carrier",
+      "faction": "Asgard",
+      "mode": "replace",
+      "modeLabel": "Remplacer",
+      "label": "Porte-vaisseaux / Constructeur Asgard",
+      "targetUnit": "asgard_frigate_constructor",
+      "inspiredByUnit": "asgard_frigate_constructor",
+      "customNote": null,
+      "alo": "Asgard_Space_Unit_Carrier.ALO",
+      "wave": 3
+    },
+    {
+      "id": "m_asg_furnace",
+      "faction": "Asgard",
+      "mode": "replace",
+      "modeLabel": "Remplacer",
+      "label": "Fournaise / Extracteur orbital Asgard",
+      "targetUnit": "asgard_orbital_extractor_metal",
+      "inspiredByUnit": "asgard_orbital_extractor_metal",
+      "customNote": null,
+      "alo": "Map_Space_Building_AsgardFurnace.ALO",
+      "wave": 4
+    },
+    {
+      "id": "m_anc_mine",
+      "faction": "Anciens",
+      "mode": "replace",
+      "modeLabel": "Remplacer",
+      "label": "Station minière Ancienne",
+      "targetUnit": "ancients_orbital_extractor_metal",
+      "inspiredByUnit": "ancients_orbital_extractor_metal",
+      "customNote": null,
+      "alo": "Ancient_Space_Building_Mine.ALO",
+      "wave": 4
+    },
+    {
+      "id": "m_npc_tollan",
+      "faction": "PNJ / Mineures",
+      "mode": "add",
+      "modeLabel": "Ajouter en plus",
+      "label": "Canon ionique Tollan",
+      "targetUnit": null,
+      "inspiredByUnit": null,
+      "customNote": null,
+      "alo": "Tollan_Ion_Cannon.ALO",
+      "wave": 4
+    },
+    {
+      "id": "m_npc_cyborg",
+      "faction": "PNJ / Mineures",
+      "mode": "add",
+      "modeLabel": "Ajouter en plus",
+      "label": "Vaisseau-mère Cyborg de Pégase",
+      "targetUnit": null,
+      "inspiredByUnit": null,
+      "customNote": null,
+      "alo": "Pegasus_Cyborg_Mothership.ALO",
+      "wave": 4
+    }
+  ],
+  "music": [
+    {
+      "id": "mus_1945_sgc_theme1",
+      "file": "1945_SGC_Theme1.mp3",
+      "targetFaction": "Tau'ri",
+      "tag": "Tau'ri / SG-1"
+    },
+    {
+      "id": "mus_1945_sgc_theme5",
+      "file": "1945_SGC_Theme5.mp3",
+      "targetFaction": "Tau'ri",
+      "tag": "Tau'ri / SG-1"
+    },
+    {
+      "id": "mus_a_new_adventure",
+      "file": "A_New_Adventure.mp3",
+      "targetFaction": "Tau'ri",
+      "tag": "Tau'ri / SG-1"
+    },
+    {
+      "id": "mus_abydos_goauld_battle",
+      "file": "Abydos-Goauld_Battle.mp3",
+      "targetFaction": "Goa'uld / Ba'al",
+      "tag": "Goa'uld / Jaffa"
+    },
+    {
+      "id": "mus_abydos_sg1",
+      "file": "Abydos-SG1.mp3",
+      "targetFaction": "Tau'ri",
+      "tag": "Tau'ri / SG-1"
+    },
+    {
+      "id": "mus_alkesh_invasion",
+      "file": "Alkesh_Invasion.mp3",
+      "targetFaction": "Goa'uld / Ba'al",
+      "tag": "Goa'uld / Jaffa"
+    },
+    {
+      "id": "mus_ancient_chant",
+      "file": "Ancient_Chant.mp3",
+      "targetFaction": "Ori",
+      "tag": "Ori / Superporte"
+    },
+    {
+      "id": "mus_angry_goauld_nox",
+      "file": "Angry_Goauld-Nox.mp3",
+      "targetFaction": "Goa'uld / Ba'al",
+      "tag": "Goa'uld / Jaffa"
+    },
+    {
+      "id": "mus_atlantistakesflight",
+      "file": "AtlantisTakesFlight.mp3",
+      "targetFaction": "Anciens",
+      "tag": "Anciens / Atlantis"
+    },
+    {
+      "id": "mus_atlantis_battle",
+      "file": "Atlantis_Battle.mp3",
+      "targetFaction": "Anciens",
+      "tag": "Anciens / Atlantis"
+    },
+    {
+      "id": "mus_baal_divided",
+      "file": "Baal_Divided.mp3",
+      "targetFaction": "Goa'uld / Ba'al",
+      "tag": "Spécial Ba'al"
+    },
+    {
+      "id": "mus_baals_move",
+      "file": "Baals_move.mp3",
+      "targetFaction": "Goa'uld / Ba'al",
+      "tag": "Spécial Ba'al"
+    },
+    {
+      "id": "mus_battle_of_the_supergate",
+      "file": "Battle_Of_The_Supergate.mp3",
+      "targetFaction": "Ori",
+      "tag": "Ori / Superporte"
+    },
+    {
+      "id": "mus_battle_over_the_ocean",
+      "file": "Battle_Over_The_Ocean.mp3",
+      "targetFaction": "Général / Ambiance",
+      "tag": "Ambiance"
+    },
+    {
+      "id": "mus_chosen_for_life_or_death",
+      "file": "Chosen_For_Life_Or_Death.mp3",
+      "targetFaction": "Ori",
+      "tag": "Ori / Superporte"
+    },
+    {
+      "id": "mus_dart_battle",
+      "file": "Dart_Battle.mp3",
+      "targetFaction": "Wraith",
+      "tag": "Wraith"
+    },
+    {
+      "id": "mus_desert_tokra",
+      "file": "Desert_Tokra.mp3",
+      "targetFaction": "Goa'uld / Ba'al",
+      "tag": "Goa'uld / Jaffa"
+    },
+    {
+      "id": "mus_final_battle",
+      "file": "Final_Battle.mp3",
+      "targetFaction": "Tau'ri",
+      "tag": "Tau'ri / SG-1"
+    },
+    {
+      "id": "mus_forest_land",
+      "file": "Forest_land.mp3",
+      "targetFaction": "Général / Ambiance",
+      "tag": "Ambiance"
+    },
+    {
+      "id": "mus_forest_land1",
+      "file": "Forest_land1.mp3",
+      "targetFaction": "Général / Ambiance",
+      "tag": "Ambiance"
+    },
+    {
+      "id": "mus_gate_to_atlantis",
+      "file": "Gate_To_Atlantis.mp3",
+      "targetFaction": "Anciens",
+      "tag": "Anciens / Atlantis"
+    },
+    {
+      "id": "mus_goauld_lose",
+      "file": "Goauld_Lose.mp3",
+      "targetFaction": "Goa'uld / Ba'al",
+      "tag": "Goa'uld / Jaffa"
+    },
+    {
+      "id": "mus_hathor",
+      "file": "Hathor.mp3",
+      "targetFaction": "Goa'uld / Ba'al",
+      "tag": "Goa'uld / Jaffa"
+    },
+    {
+      "id": "mus_jaffa_ambience_land",
+      "file": "Jaffa_Ambience_land.mp3",
+      "targetFaction": "Goa'uld / Ba'al",
+      "tag": "Goa'uld / Jaffa"
+    },
+    {
+      "id": "mus_jaffa_battle",
+      "file": "Jaffa_Battle.mp3",
+      "targetFaction": "Goa'uld / Ba'al",
+      "tag": "Goa'uld / Jaffa"
+    },
+    {
+      "id": "mus_jaffa_battle1",
+      "file": "Jaffa_Battle1.mp3",
+      "targetFaction": "Goa'uld / Ba'al",
+      "tag": "Goa'uld / Jaffa"
+    },
+    {
+      "id": "mus_journey_to_celestis",
+      "file": "Journey_To_Celestis.mp3",
+      "targetFaction": "Ori",
+      "tag": "Ori / Superporte"
+    },
+    {
+      "id": "mus_kull_warrior",
+      "file": "Kull_Warrior.mp3",
+      "targetFaction": "Goa'uld / Ba'al",
+      "tag": "Goa'uld / Jaffa"
+    },
+    {
+      "id": "mus_last_of_the_system_lords",
+      "file": "Last_Of_The_System_Lords.mp3",
+      "targetFaction": "Goa'uld / Ba'al",
+      "tag": "Goa'uld / Jaffa"
+    },
+    {
+      "id": "mus_lazarus_battle",
+      "file": "Lazarus_Battle.mp3",
+      "targetFaction": "Asurans",
+      "tag": "Asurans / Sombre"
+    },
+    {
+      "id": "mus_map_loading",
+      "file": "Map-Loading.mp3",
+      "targetFaction": "Asurans",
+      "tag": "Asurans / Sombre"
+    },
+    {
+      "id": "mus_medical_time_ambience",
+      "file": "Medical_Time_Ambience.mp3",
+      "targetFaction": "Tau'ri",
+      "tag": "Tau'ri / SG-1"
+    },
+    {
+      "id": "mus_stargate_origins",
+      "file": "STARGATE_ORIGINS.mp3",
+      "targetFaction": "Ori",
+      "tag": "Ori / Superporte"
+    },
+    {
+      "id": "mus_teyla_village",
+      "file": "Teyla_Village.mp3",
+      "targetFaction": "Anciens",
+      "tag": "Anciens / Atlantis"
+    },
+    {
+      "id": "mus_the_decision_main_title",
+      "file": "The_Decision_Main_Title.mp3",
+      "targetFaction": "Tau'ri",
+      "tag": "Tau'ri / SG-1"
+    },
+    {
+      "id": "mus_the_rising",
+      "file": "The_Rising.mp3",
+      "targetFaction": "Anciens",
+      "tag": "Anciens / Atlantis"
+    },
+    {
+      "id": "mus_merlin",
+      "file": "Merlin.mp3",
+      "targetFaction": "Anciens",
+      "tag": "Anciens / Atlantis"
+    },
+    {
+      "id": "mus_messages",
+      "file": "Messages.mp3",
+      "targetFaction": "Anciens",
+      "tag": "Anciens / Atlantis"
+    },
+    {
+      "id": "mus_morgan_le_fay",
+      "file": "Morgan_Le_Fay.mp3",
+      "targetFaction": "Anciens",
+      "tag": "Anciens / Atlantis"
+    },
+    {
+      "id": "mus_murderer_of_untold_millions",
+      "file": "Murderer_Of_Untold_Millions.mp3",
+      "targetFaction": "Asurans",
+      "tag": "Asurans / Sombre"
+    },
+    {
+      "id": "mus_nox_theme1",
+      "file": "Nox_Theme1.mp3",
+      "targetFaction": "Asgard",
+      "tag": "Asgard / Nox"
+    },
+    {
+      "id": "mus_o_neillinbound",
+      "file": "O_NeillInbound.mp3",
+      "targetFaction": "Tau'ri",
+      "tag": "Tau'ri / SG-1"
+    },
+    {
+      "id": "mus_ori_ark_battle",
+      "file": "Ori_Ark_Battle.mp3",
+      "targetFaction": "Ori",
+      "tag": "Ori / Superporte"
+    },
+    {
+      "id": "mus_quetesh_takes_over",
+      "file": "Quetesh_Takes_Over.mp3",
+      "targetFaction": "Goa'uld / Ba'al",
+      "tag": "Goa'uld / Jaffa"
+    },
+    {
+      "id": "mus_replicator",
+      "file": "Replicator.mp3",
+      "targetFaction": "Asurans",
+      "tag": "Asurans / Sombre"
+    },
+    {
+      "id": "mus_resistance",
+      "file": "Resistance.mp3",
+      "targetFaction": "Tau'ri",
+      "tag": "Tau'ri / SG-1"
+    },
+    {
+      "id": "mus_return_to_active_duty",
+      "file": "Return_To_Active_Duty.mp3",
+      "targetFaction": "Tau'ri",
+      "tag": "Tau'ri / SG-1"
+    },
+    {
+      "id": "mus_sg1_vs_the_aliens",
+      "file": "SG1_Vs_The_Aliens.mp3",
+      "targetFaction": "Tau'ri",
+      "tag": "Tau'ri / SG-1"
+    },
+    {
+      "id": "mus_sgc_battle1",
+      "file": "SGC_Battle1.mp3",
+      "targetFaction": "Tau'ri",
+      "tag": "Tau'ri / SG-1"
+    },
+    {
+      "id": "mus_sgc_battle_preparation",
+      "file": "SGC_Battle_Preparation.mp3",
+      "targetFaction": "Tau'ri",
+      "tag": "Tau'ri / SG-1"
+    },
+    {
+      "id": "mus_serpent",
+      "file": "Serpent.mp3",
+      "targetFaction": "Goa'uld / Ba'al",
+      "tag": "Goa'uld / Jaffa"
+    },
+    {
+      "id": "mus_stargate_advice",
+      "file": "Stargate_Advice.mp3",
+      "targetFaction": "Tau'ri",
+      "tag": "Tau'ri / SG-1"
+    },
+    {
+      "id": "mus_stargate_tense_theme",
+      "file": "Stargate_Tense_theme.mp3",
+      "targetFaction": "Asurans",
+      "tag": "Asurans / Sombre"
+    },
+    {
+      "id": "mus_supergate",
+      "file": "Supergate.mp3",
+      "targetFaction": "Ori",
+      "tag": "Ori / Superporte"
+    },
+    {
+      "id": "mus_tauri_lose",
+      "file": "Tauri_Lose.mp3",
+      "targetFaction": "Tau'ri",
+      "tag": "Tau'ri / SG-1"
+    },
+    {
+      "id": "mus_tauri_lose1",
+      "file": "Tauri_Lose1.mp3",
+      "targetFaction": "Tau'ri",
+      "tag": "Tau'ri / SG-1"
+    },
+    {
+      "id": "mus_the_armada",
+      "file": "The_Armada.mp3",
+      "targetFaction": "Tau'ri",
+      "tag": "Tau'ri / SG-1"
+    },
+    {
+      "id": "mus_the_bomb",
+      "file": "The_Bomb.mp3",
+      "targetFaction": "Tau'ri",
+      "tag": "Tau'ri / SG-1"
+    },
+    {
+      "id": "mus_the_cure",
+      "file": "The_Cure.mp3",
+      "targetFaction": "Asurans",
+      "tag": "Asurans / Sombre"
+    },
+    {
+      "id": "mus_the_doci",
+      "file": "The_Doci.mp3",
+      "targetFaction": "Ori",
+      "tag": "Ori / Superporte"
+    },
+    {
+      "id": "mus_the_hologram",
+      "file": "The_Hologram.mp3",
+      "targetFaction": "Anciens",
+      "tag": "Anciens / Atlantis"
+    },
+    {
+      "id": "mus_the_ori_fleet",
+      "file": "The_Ori_Fleet.mp3",
+      "targetFaction": "Ori",
+      "tag": "Ori / Superporte"
+    },
+    {
+      "id": "mus_thors_arrival",
+      "file": "Thors_Arrival.mp3",
+      "targetFaction": "Asgard",
+      "tag": "Asgard / Nox"
+    },
+    {
+      "id": "mus_urgo_ambience",
+      "file": "Urgo_Ambience.mp3",
+      "targetFaction": "Général / Ambiance",
+      "tag": "Ambiance"
+    },
+    {
+      "id": "mus_wraith_seeing_the_dead",
+      "file": "Wraith-Seeing_The_Dead.mp3",
+      "targetFaction": "Wraith",
+      "tag": "Wraith"
+    },
+    {
+      "id": "mus_wraith_abductions",
+      "file": "Wraith_Abductions.mp3",
+      "targetFaction": "Wraith",
+      "tag": "Wraith"
+    },
+    {
+      "id": "mus_wraith_lair",
+      "file": "Wraith_Lair.mp3",
+      "targetFaction": "Wraith",
+      "tag": "Wraith"
+    },
+    {
+      "id": "mus_wraith_lose",
+      "file": "Wraith_Lose.mp3",
+      "targetFaction": "Wraith",
+      "tag": "Wraith"
+    },
+    {
+      "id": "mus_wraith_lose1",
+      "file": "Wraith_Lose1.mp3",
+      "targetFaction": "Wraith",
+      "tag": "Wraith"
+    },
+    {
+      "id": "mus_wraith_howl",
+      "file": "Wraith_howl.mp3",
+      "targetFaction": "Wraith",
+      "tag": "Wraith"
+    },
+    {
+      "id": "mus_indeterminable_situation_nox",
+      "file": "indeterminable_situation-Nox.mp3",
+      "targetFaction": "Asgard",
+      "tag": "Asgard / Nox"
+    },
+    {
+      "id": "mus_space_ambient1",
+      "file": "space_ambient1.mp3",
+      "targetFaction": "Asurans",
+      "tag": "Asurans / Sombre"
+    }
+  ],
+  "voices": [
+    {
+      "id": "vox_adria",
+      "speaker": "Adria",
+      "folder": "Adria",
+      "faction": "Ori",
+      "mode": "add",
+      "engClips": 27
+    },
+    {
+      "id": "vox_anubis",
+      "speaker": "Anubis",
+      "folder": "Anubis",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add",
+      "engClips": 16
+    },
+    {
+      "id": "vox_apollo",
+      "speaker": "Apollo",
+      "folder": "Apollo",
+      "faction": "Tau'ri",
+      "mode": "add",
+      "engClips": 12
+    },
+    {
+      "id": "vox_apophis",
+      "speaker": "Apophis",
+      "folder": "Apophis",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add",
+      "engClips": 14
+    },
+    {
+      "id": "vox_aris_boch",
+      "speaker": "Aris Boch",
+      "folder": "Aris_Boch",
+      "faction": "PNJ / Mineures",
+      "mode": "add",
+      "engClips": 20
+    },
+    {
+      "id": "vox_artemis",
+      "speaker": "Artemis",
+      "folder": "Artemis",
+      "faction": "Tau'ri",
+      "mode": "add",
+      "engClips": 14
+    },
+    {
+      "id": "vox_asgard_beliskner",
+      "speaker": "Asgard Beliskner",
+      "folder": "Asgard_Beliskner",
+      "faction": "Asgard",
+      "mode": "add",
+      "engClips": 13
+    },
+    {
+      "id": "vox_asgard_daniel_jackson",
+      "speaker": "Asgard Daniel Jackson",
+      "folder": "Asgard_Daniel_Jackson",
+      "faction": "Asgard",
+      "mode": "add",
+      "engClips": 14
+    },
+    {
+      "id": "vox_asgard_oneill",
+      "speaker": "Asgard ONeill",
+      "folder": "Asgard_ONeill",
+      "faction": "Asgard",
+      "mode": "add",
+      "engClips": 12
+    },
+    {
+      "id": "vox_ashrak",
+      "speaker": "Ashrak",
+      "folder": "Ashrak",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add",
+      "engClips": 9
+    },
+    {
+      "id": "vox_atavus",
+      "speaker": "Atavus",
+      "folder": "Atavus",
+      "faction": "Asurans",
+      "mode": "add",
+      "engClips": 13
+    },
+    {
+      "id": "vox_atlantis",
+      "speaker": "Atlantis",
+      "folder": "Atlantis",
+      "faction": "Anciens",
+      "mode": "add",
+      "engClips": 10
+    },
+    {
+      "id": "vox_aurora",
+      "speaker": "Aurora",
+      "folder": "Aurora",
+      "faction": "Anciens",
+      "mode": "add",
+      "engClips": 16
+    },
+    {
+      "id": "vox_baal",
+      "speaker": "Baal",
+      "folder": "Baal",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add",
+      "engClips": 14
+    },
+    {
+      "id": "vox_bill_lee",
+      "speaker": "Bill Lee",
+      "folder": "Bill_Lee",
+      "faction": "Tau'ri",
+      "mode": "add",
+      "engClips": 9
+    },
+    {
+      "id": "vox_bratac",
+      "speaker": "Bratac",
+      "folder": "Bratac",
+      "faction": "PNJ / Mineures",
+      "mode": "add",
+      "engClips": 16
+    },
+    {
+      "id": "vox_carter",
+      "speaker": "Carter",
+      "folder": "Carter",
+      "faction": "Tau'ri",
+      "mode": "add",
+      "engClips": 14
+    },
+    {
+      "id": "vox_cetus",
+      "speaker": "Cetus",
+      "folder": "Cetus",
+      "faction": "Asurans",
+      "mode": "add",
+      "engClips": 7
+    },
+    {
+      "id": "vox_cronus",
+      "speaker": "Cronus",
+      "folder": "Cronus",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add",
+      "engClips": 12
+    },
+    {
+      "id": "vox_daedalus",
+      "speaker": "Daedalus",
+      "folder": "Daedalus",
+      "faction": "Tau'ri",
+      "mode": "add",
+      "engClips": 23
+    },
+    {
+      "id": "vox_emmerson",
+      "speaker": "Emmerson",
+      "folder": "Emmerson",
+      "faction": "Tau'ri",
+      "mode": "add",
+      "engClips": 17
+    },
+    {
+      "id": "vox_general_wraith",
+      "speaker": "General Wraith",
+      "folder": "General_Wraith",
+      "faction": "Wraith",
+      "mode": "add",
+      "engClips": 10
+    },
+    {
+      "id": "vox_goauld_anubis_super_hatak",
+      "speaker": "Goauld Anubis Super Hatak",
+      "folder": "Goauld_Anubis_Super_Hatak",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add",
+      "engClips": 9
+    },
+    {
+      "id": "vox_goauld_artilleryhatak",
+      "speaker": "Goauld ArtilleryHatak",
+      "folder": "Goauld_ArtilleryHatak",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add",
+      "engClips": 5
+    },
+    {
+      "id": "vox_goauld_field_commander",
+      "speaker": "Goauld Field Commander",
+      "folder": "Goauld_Field_Commander",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add",
+      "engClips": 12
+    },
+    {
+      "id": "vox_goauld_fighter_bomber",
+      "speaker": "Goauld Fighter Bomber",
+      "folder": "Goauld_Fighter_Bomber",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add",
+      "engClips": 7
+    },
+    {
+      "id": "vox_goauld_newhatak",
+      "speaker": "Goauld NewHatak",
+      "folder": "Goauld_NewHatak",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add",
+      "engClips": 9
+    },
+    {
+      "id": "vox_goauld_oldhatak",
+      "speaker": "Goauld OldHatak",
+      "folder": "Goauld_OldHatak",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add",
+      "engClips": 8
+    },
+    {
+      "id": "vox_goauld_pyramid",
+      "speaker": "Goauld Pyramid",
+      "folder": "Goauld_Pyramid",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add",
+      "engClips": 8
+    },
+    {
+      "id": "vox_goauld_space_station",
+      "speaker": "Goauld Space Station",
+      "folder": "Goauld_Space_Station",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add",
+      "engClips": 1
+    },
+    {
+      "id": "vox_goauld_system_flag_ship",
+      "speaker": "Goauld System Flag Ship",
+      "folder": "Goauld_System_Flag_Ship",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add",
+      "engClips": 7
+    },
+    {
+      "id": "vox_hammond",
+      "speaker": "Hammond",
+      "folder": "Hammond",
+      "faction": "Tau'ri",
+      "mode": "add",
+      "engClips": 11
+    },
+    {
+      "id": "vox_harper",
+      "speaker": "Harper",
+      "folder": "Harper",
+      "faction": "Tau'ri",
+      "mode": "add",
+      "engClips": 2
+    },
+    {
+      "id": "vox_helia",
+      "speaker": "Helia",
+      "folder": "Helia",
+      "faction": "Anciens",
+      "mode": "add",
+      "engClips": 16
+    },
+    {
+      "id": "vox_herak",
+      "speaker": "Herak",
+      "folder": "Herak",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add",
+      "engClips": 12
+    },
+    {
+      "id": "vox_heruur",
+      "speaker": "HeruUr",
+      "folder": "HeruUr",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add",
+      "engClips": 12
+    },
+    {
+      "id": "vox_horus",
+      "speaker": "Horus",
+      "folder": "Horus",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add",
+      "engClips": 9
+    },
+    {
+      "id": "vox_jackson",
+      "speaker": "Jackson",
+      "folder": "Jackson",
+      "faction": "Tau'ri",
+      "mode": "add",
+      "engClips": 18
+    },
+    {
+      "id": "vox_jaffa",
+      "speaker": "Jaffa",
+      "folder": "Jaffa",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add",
+      "engClips": 13
+    },
+    {
+      "id": "vox_jaffa_female",
+      "speaker": "Jaffa Female",
+      "folder": "Jaffa_Female",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add",
+      "engClips": 15
+    },
+    {
+      "id": "vox_jaffa_guard",
+      "speaker": "Jaffa Guard",
+      "folder": "Jaffa_Guard",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add",
+      "engClips": 13
+    },
+    {
+      "id": "vox_jaffa_rebel",
+      "speaker": "Jaffa Rebel",
+      "folder": "Jaffa_Rebel",
+      "faction": "PNJ / Mineures",
+      "mode": "add",
+      "engClips": 7
+    },
+    {
+      "id": "vox_janus",
+      "speaker": "Janus",
+      "folder": "Janus",
+      "faction": "Anciens",
+      "mode": "add",
+      "engClips": 20
+    },
+    {
+      "id": "vox_kawalsky",
+      "speaker": "Kawalsky",
+      "folder": "Kawalsky",
+      "faction": "Tau'ri",
+      "mode": "add",
+      "engClips": 1
+    },
+    {
+      "id": "vox_korolev",
+      "speaker": "Korolev",
+      "folder": "Korolev",
+      "faction": "Tau'ri",
+      "mode": "add",
+      "engClips": 12
+    },
+    {
+      "id": "vox_lorne",
+      "speaker": "Lorne",
+      "folder": "Lorne",
+      "faction": "Tau'ri",
+      "mode": "add",
+      "engClips": 13
+    },
+    {
+      "id": "vox_marine",
+      "speaker": "Marine",
+      "folder": "Marine",
+      "faction": "Tau'ri",
+      "mode": "add",
+      "engClips": 31
+    },
+    {
+      "id": "vox_melia",
+      "speaker": "Melia",
+      "folder": "Melia",
+      "faction": "Anciens",
+      "mode": "add",
+      "engClips": 7
+    },
+    {
+      "id": "vox_michael",
+      "speaker": "Michael",
+      "folder": "Michael",
+      "faction": "Wraith",
+      "mode": "add",
+      "engClips": 13
+    },
+    {
+      "id": "vox_mitchell",
+      "speaker": "Mitchell",
+      "folder": "Mitchell",
+      "faction": "Tau'ri",
+      "mode": "add",
+      "engClips": 12
+    },
+    {
+      "id": "vox_moros",
+      "speaker": "Moros",
+      "folder": "Moros",
+      "faction": "Anciens",
+      "mode": "add",
+      "engClips": 5
+    },
+    {
+      "id": "vox_niam",
+      "speaker": "Niam",
+      "folder": "Niam",
+      "faction": "Asurans",
+      "mode": "add",
+      "engClips": 16
+    },
+    {
+      "id": "vox_oberoth",
+      "speaker": "Oberoth",
+      "folder": "Oberoth",
+      "faction": "Asurans",
+      "mode": "add",
+      "engClips": 16
+    },
+    {
+      "id": "vox_oneill",
+      "speaker": "ONeill",
+      "folder": "ONeill",
+      "faction": "Tau'ri",
+      "mode": "add",
+      "engClips": 16
+    },
+    {
+      "id": "vox_ori_prior",
+      "speaker": "Ori Prior",
+      "folder": "Ori_Prior",
+      "faction": "Ori",
+      "mode": "add",
+      "engClips": 15
+    },
+    {
+      "id": "vox_ori_soldier",
+      "speaker": "Ori Soldier",
+      "folder": "Ori_Soldier",
+      "faction": "Ori",
+      "mode": "add",
+      "engClips": 8
+    },
+    {
+      "id": "vox_osiris",
+      "speaker": "Osiris",
+      "folder": "Osiris",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add",
+      "engClips": 17
+    },
+    {
+      "id": "vox_paul_davis",
+      "speaker": "Paul Davis",
+      "folder": "Paul_Davis",
+      "faction": "Tau'ri",
+      "mode": "add",
+      "engClips": 11
+    },
+    {
+      "id": "vox_priest",
+      "speaker": "Priest",
+      "folder": "Priest",
+      "faction": "Ori",
+      "mode": "add",
+      "engClips": 6
+    },
+    {
+      "id": "vox_prometheus",
+      "speaker": "Prometheus",
+      "folder": "Prometheus",
+      "faction": "Tau'ri",
+      "mode": "add",
+      "engClips": 19
+    },
+    {
+      "id": "vox_queen",
+      "speaker": "Queen",
+      "folder": "Queen",
+      "faction": "Wraith",
+      "mode": "add",
+      "engClips": 13
+    },
+    {
+      "id": "vox_quetesh",
+      "speaker": "Quetesh",
+      "folder": "Quetesh",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add",
+      "engClips": 13
+    },
+    {
+      "id": "vox_ra",
+      "speaker": "Ra",
+      "folder": "Ra",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add",
+      "engClips": 13
+    },
+    {
+      "id": "vox_reynolds",
+      "speaker": "Reynolds",
+      "folder": "Reynolds",
+      "faction": "Tau'ri",
+      "mode": "add",
+      "engClips": 4
+    },
+    {
+      "id": "vox_selmak",
+      "speaker": "Selmak",
+      "folder": "Selmak",
+      "faction": "PNJ / Mineures",
+      "mode": "add",
+      "engClips": 18
+    },
+    {
+      "id": "vox_seth",
+      "speaker": "Seth",
+      "folder": "Seth",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add",
+      "engClips": 15
+    },
+    {
+      "id": "vox_sga",
+      "speaker": "SGA",
+      "folder": "SGA",
+      "faction": "Tau'ri",
+      "mode": "add",
+      "engClips": 15
+    },
+    {
+      "id": "vox_sokar",
+      "speaker": "Sokar",
+      "folder": "Sokar",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add",
+      "engClips": 14
+    },
+    {
+      "id": "vox_steve",
+      "speaker": "Steve",
+      "folder": "Steve",
+      "faction": "Wraith",
+      "mode": "add",
+      "engClips": 15
+    },
+    {
+      "id": "vox_sun_tzu",
+      "speaker": "Sun Tzu",
+      "folder": "Sun_Tzu",
+      "faction": "Tau'ri",
+      "mode": "add",
+      "engClips": 12
+    },
+    {
+      "id": "vox_talus",
+      "speaker": "Talus",
+      "folder": "Talus",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add",
+      "engClips": 13
+    },
+    {
+      "id": "vox_tanith",
+      "speaker": "Tanith",
+      "folder": "Tanith",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add",
+      "engClips": 7
+    },
+    {
+      "id": "vox_tauri_fighter_bomber",
+      "speaker": "Tauri Fighter Bomber",
+      "folder": "Tauri_Fighter_Bomber",
+      "faction": "Tau'ri",
+      "mode": "add",
+      "engClips": 10
+    },
+    {
+      "id": "vox_tealc",
+      "speaker": "Tealc",
+      "folder": "Tealc",
+      "faction": "Tau'ri",
+      "mode": "add",
+      "engClips": 23
+    },
+    {
+      "id": "vox_thor",
+      "speaker": "Thor",
+      "folder": "Thor",
+      "faction": "Asgard",
+      "mode": "add",
+      "engClips": 16
+    },
+    {
+      "id": "vox_todd",
+      "speaker": "Todd",
+      "folder": "Todd",
+      "faction": "Wraith",
+      "mode": "add",
+      "engClips": 19
+    },
+    {
+      "id": "vox_tokra",
+      "speaker": "Tokra",
+      "folder": "Tokra",
+      "faction": "PNJ / Mineures",
+      "mode": "add",
+      "engClips": 9
+    },
+    {
+      "id": "vox_trebal",
+      "speaker": "Trebal",
+      "folder": "Trebal",
+      "faction": "Asurans",
+      "mode": "add",
+      "engClips": 7
+    },
+    {
+      "id": "vox_warren",
+      "speaker": "Warren",
+      "folder": "Warren",
+      "faction": "Tau'ri",
+      "mode": "add",
+      "engClips": 2
+    },
+    {
+      "id": "vox_wraith_artillerie",
+      "speaker": "Wraith Artillerie",
+      "folder": "Wraith_Artillerie",
+      "faction": "Wraith",
+      "mode": "add",
+      "engClips": 10
+    },
+    {
+      "id": "vox_wraith_brute",
+      "speaker": "Wraith Brute",
+      "folder": "Wraith_Brute",
+      "faction": "Wraith",
+      "mode": "add",
+      "engClips": 6
+    },
+    {
+      "id": "vox_wraith_fighter_bomber",
+      "speaker": "Wraith Fighter Bomber",
+      "folder": "Wraith_Fighter_Bomber",
+      "faction": "Wraith",
+      "mode": "add",
+      "engClips": 5
+    },
+    {
+      "id": "vox_wraith_harvester",
+      "speaker": "Wraith Harvester",
+      "folder": "Wraith_Harvester",
+      "faction": "Wraith",
+      "mode": "add",
+      "engClips": 10
+    },
+    {
+      "id": "vox_wraith_hive",
+      "speaker": "Wraith Hive",
+      "folder": "Wraith_Hive",
+      "faction": "Wraith",
+      "mode": "add",
+      "engClips": 10
+    },
+    {
+      "id": "vox_wraith_hunter",
+      "speaker": "Wraith Hunter",
+      "folder": "Wraith_Hunter",
+      "faction": "Wraith",
+      "mode": "add",
+      "engClips": 9
+    },
+    {
+      "id": "vox_wraith_korvette",
+      "speaker": "Wraith Korvette",
+      "folder": "Wraith_Korvette",
+      "faction": "Wraith",
+      "mode": "add",
+      "engClips": 11
+    },
+    {
+      "id": "vox_wraith_kreuzer",
+      "speaker": "Wraith Kreuzer",
+      "folder": "Wraith_Kreuzer",
+      "faction": "Wraith",
+      "mode": "add",
+      "engClips": 11
+    },
+    {
+      "id": "vox_wraith_officer",
+      "speaker": "Wraith Officer",
+      "folder": "Wraith_Officer",
+      "faction": "Wraith",
+      "mode": "add",
+      "engClips": 10
+    },
+    {
+      "id": "vox_wraith_schlachtkreuzer",
+      "speaker": "Wraith SchlachtKreuzer",
+      "folder": "Wraith_SchlachtKreuzer",
+      "faction": "Wraith",
+      "mode": "add",
+      "engClips": 10
+    },
+    {
+      "id": "vox_wraith_station",
+      "speaker": "Wraith Station",
+      "folder": "Wraith_Station",
+      "faction": "Wraith",
+      "mode": "add",
+      "engClips": 6
+    },
+    {
+      "id": "vox_wraith_superhive",
+      "speaker": "Wraith SuperHive",
+      "folder": "Wraith_SuperHive",
+      "faction": "Wraith",
+      "mode": "add",
+      "engClips": 11
+    },
+    {
+      "id": "vox_wraith_zerstoerer",
+      "speaker": "Wraith Zerstoerer",
+      "folder": "Wraith_Zerstoerer",
+      "faction": "Wraith",
+      "mode": "add",
+      "engClips": 10
+    },
+    {
+      "id": "vox_x303",
+      "speaker": "X303",
+      "folder": "X303",
+      "faction": "Tau'ri",
+      "mode": "add",
+      "engClips": 10
+    },
+    {
+      "id": "vox_x304",
+      "speaker": "X304",
+      "folder": "X304",
+      "faction": "Tau'ri",
+      "mode": "add",
+      "engClips": 8
+    },
+    {
+      "id": "vox_yu",
+      "speaker": "Yu",
+      "folder": "Yu",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add",
+      "engClips": 11
+    },
+    {
+      "id": "vox_zelenka",
+      "speaker": "Zelenka",
+      "folder": "Zelenka",
+      "faction": "Tau'ri",
+      "mode": "add",
+      "engClips": 11
+    }
+  ],
+  "sfx": [
+    {
+      "id": "sfx_effects_engine_boost_tauri",
+      "folder": "Effects",
+      "file": "Engine_Boost_Tauri.wav",
+      "group": "Boucliers & Effets",
+      "faction": "Toutes",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_effects_supergate_close",
+      "folder": "Effects",
+      "file": "Supergate_Close.wav",
+      "group": "Superporte & Portes",
+      "faction": "Ori",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_effects_supergate_dial",
+      "folder": "Effects",
+      "file": "Supergate_Dial.wav",
+      "group": "Superporte & Portes",
+      "faction": "Ori",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_effects_supergate_horizon",
+      "folder": "Effects",
+      "file": "Supergate_Horizon.wav",
+      "group": "Superporte & Portes",
+      "faction": "Ori",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_effects_supergate_open",
+      "folder": "Effects",
+      "file": "Supergate_Open.wav",
+      "group": "Superporte & Portes",
+      "faction": "Ori",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_weapon_ancient_anti_ship",
+      "folder": "Weapon",
+      "file": "Ancient_Anti_Ship.wav",
+      "group": "Armes spatiales",
+      "faction": "Anciens",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_weapon_ancient_superlaser",
+      "folder": "Weapon",
+      "file": "Ancient_Superlaser.wav",
+      "group": "Armes spatiales",
+      "faction": "Anciens",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_weapon_anti_replicator_weapon",
+      "folder": "Weapon",
+      "file": "Anti_Replicator_Weapon.wav",
+      "group": "Armes spatiales",
+      "faction": "Asurans",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_weapon_asuran_gate_sat_laser",
+      "folder": "Weapon",
+      "file": "Asuran_Gate_Sat_Laser.wav",
+      "group": "Armes spatiales",
+      "faction": "Asurans",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_weapon_goauld_orbital_strike",
+      "folder": "Weapon",
+      "file": "Goauld_Orbital_Strike.wav",
+      "group": "Armes spatiales",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_weapon_grace_heavy_energy",
+      "folder": "Weapon",
+      "file": "Grace_Heavy_Energy.wav",
+      "group": "Armes spatiales",
+      "faction": "PNJ / Mineures",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_weapon_grace_small_energy",
+      "folder": "Weapon",
+      "file": "Grace_Small_Energy.wav",
+      "group": "Armes spatiales",
+      "faction": "PNJ / Mineures",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_weapon_ori_superlaser",
+      "folder": "Weapon",
+      "file": "Ori_Superlaser.wav",
+      "group": "Armes spatiales",
+      "faction": "Ori",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_weapon_ori_superlaser_2",
+      "folder": "Weapon",
+      "file": "Ori_Superlaser_2.wav",
+      "group": "Armes spatiales",
+      "faction": "Ori",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_weapon_railgun",
+      "folder": "Weapon",
+      "file": "Railgun.wav",
+      "group": "Armes spatiales",
+      "faction": "Tau'ri",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_weapon_railgun_min",
+      "folder": "Weapon",
+      "file": "Railgun_Min.wav",
+      "group": "Armes spatiales",
+      "faction": "Tau'ri",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_weapon_railgun_v2_1",
+      "folder": "Weapon",
+      "file": "Railgun_v2.1.wav",
+      "group": "Armes spatiales",
+      "faction": "Tau'ri",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_weapon_railgun_v2_2",
+      "folder": "Weapon",
+      "file": "Railgun_v2.2.wav",
+      "group": "Armes spatiales",
+      "faction": "Tau'ri",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_weapon_railgun_v3_1",
+      "folder": "Weapon",
+      "file": "Railgun_v3.1.wav",
+      "group": "Armes spatiales",
+      "faction": "Tau'ri",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_weapon_railgun_v3_2",
+      "folder": "Weapon",
+      "file": "Railgun_v3.2.wav",
+      "group": "Armes spatiales",
+      "faction": "Tau'ri",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_weapon_railgun_v3_3",
+      "folder": "Weapon",
+      "file": "Railgun_v3.3.wav",
+      "group": "Armes spatiales",
+      "faction": "Tau'ri",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_weapon_replicator_heavy_impulse",
+      "folder": "Weapon",
+      "file": "Replicator_Heavy_Impulse.wav",
+      "group": "Armes spatiales",
+      "faction": "Asurans",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_weapon_replicator_medium_impulse",
+      "folder": "Weapon",
+      "file": "Replicator_Medium_Impulse.wav",
+      "group": "Armes spatiales",
+      "faction": "Asurans",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_weapon_replicator_small_impulse",
+      "folder": "Weapon",
+      "file": "Replicator_Small_Impulse.wav",
+      "group": "Armes spatiales",
+      "faction": "Asurans",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_engine_ancient_cityship",
+      "folder": "Engine",
+      "file": "Ancient_Cityship.wav",
+      "group": "Moteurs & Hyperespace",
+      "faction": "Anciens",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_engine_ancient_heavy_engine",
+      "folder": "Engine",
+      "file": "Ancient_Heavy_Engine.wav",
+      "group": "Moteurs & Hyperespace",
+      "faction": "Anciens",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_engine_ancient_low_engine",
+      "folder": "Engine",
+      "file": "Ancient_Low_Engine.wav",
+      "group": "Moteurs & Hyperespace",
+      "faction": "Anciens",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_engine_ancient_puddlejumper_engine",
+      "folder": "Engine",
+      "file": "Ancient_Puddlejumper_Engine.wav",
+      "group": "Moteurs & Hyperespace",
+      "faction": "Anciens",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_engine_asgard_heavy_engine",
+      "folder": "Engine",
+      "file": "Asgard_Heavy_Engine.wav",
+      "group": "Moteurs & Hyperespace",
+      "faction": "Asgard",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_engine_asgard_low_engine",
+      "folder": "Engine",
+      "file": "Asgard_Low_Engine.wav",
+      "group": "Moteurs & Hyperespace",
+      "faction": "Asgard",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_engine_asgard_medium_engine",
+      "folder": "Engine",
+      "file": "Asgard_Medium_Engine.wav",
+      "group": "Moteurs & Hyperespace",
+      "faction": "Asgard",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_engine_default_heavy_engine",
+      "folder": "Engine",
+      "file": "Default_Heavy_Engine.wav",
+      "group": "Moteurs & Hyperespace",
+      "faction": "Toutes",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_engine_default_low_engine",
+      "folder": "Engine",
+      "file": "Default_Low_Engine.wav",
+      "group": "Moteurs & Hyperespace",
+      "faction": "Toutes",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_engine_goauld_alkesh_engine",
+      "folder": "Engine",
+      "file": "Goauld_Alkesh_Engine.wav",
+      "group": "Moteurs & Hyperespace",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_engine_goauld_deathglider_engine",
+      "folder": "Engine",
+      "file": "Goauld_Deathglider_Engine.wav",
+      "group": "Moteurs & Hyperespace",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_engine_goauld_deathglider_engine_2",
+      "folder": "Engine",
+      "file": "Goauld_Deathglider_Engine_2.wav",
+      "group": "Moteurs & Hyperespace",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_engine_goauld_hatak_engine",
+      "folder": "Engine",
+      "file": "Goauld_Hatak_Engine.wav",
+      "group": "Moteurs & Hyperespace",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_engine_goauld_heavy_engine",
+      "folder": "Engine",
+      "file": "Goauld_Heavy_Engine.wav",
+      "group": "Moteurs & Hyperespace",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_engine_goauld_low_engine",
+      "folder": "Engine",
+      "file": "Goauld_Low_Engine.wav",
+      "group": "Moteurs & Hyperespace",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_engine_goauld_probe_engine",
+      "folder": "Engine",
+      "file": "Goauld_Probe_Engine.wav",
+      "group": "Moteurs & Hyperespace",
+      "faction": "Goa'uld / Ba'al",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_engine_hyperspace_off",
+      "folder": "Engine",
+      "file": "Hyperspace_Off.wav",
+      "group": "Moteurs & Hyperespace",
+      "faction": "Toutes",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_engine_ori_engine",
+      "folder": "Engine",
+      "file": "Ori_Engine.wav",
+      "group": "Moteurs & Hyperespace",
+      "faction": "Ori",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_engine_tauri_bc304_engine",
+      "folder": "Engine",
+      "file": "Tauri_BC304_Engine.wav",
+      "group": "Moteurs & Hyperespace",
+      "faction": "Tau'ri",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_engine_tauri_f302_engine",
+      "folder": "Engine",
+      "file": "Tauri_F302_Engine.wav",
+      "group": "Moteurs & Hyperespace",
+      "faction": "Tau'ri",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_engine_tauri_uav_engine",
+      "folder": "Engine",
+      "file": "Tauri_UAV_Engine.wav",
+      "group": "Moteurs & Hyperespace",
+      "faction": "Tau'ri",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_engine_tauri_x303_engine",
+      "folder": "Engine",
+      "file": "Tauri_X303_Engine.wav",
+      "group": "Moteurs & Hyperespace",
+      "faction": "Tau'ri",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_engine_wraith_cruiser_engine_loud",
+      "folder": "Engine",
+      "file": "Wraith_Cruiser_Engine_Loud.wav",
+      "group": "Moteurs & Hyperespace",
+      "faction": "Wraith",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_engine_wraith_dart_engine",
+      "folder": "Engine",
+      "file": "Wraith_Dart_Engine.wav",
+      "group": "Moteurs & Hyperespace",
+      "faction": "Wraith",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_engine_wraith_heavy_engine",
+      "folder": "Engine",
+      "file": "Wraith_Heavy_Engine.wav",
+      "group": "Moteurs & Hyperespace",
+      "faction": "Wraith",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_engine_wraith_hive_engine",
+      "folder": "Engine",
+      "file": "Wraith_Hive_Engine.wav",
+      "group": "Moteurs & Hyperespace",
+      "faction": "Wraith",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_engine_wraith_hive_engine_2",
+      "folder": "Engine",
+      "file": "Wraith_Hive_Engine_2.wav",
+      "group": "Moteurs & Hyperespace",
+      "faction": "Wraith",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_engine_wraith_low_engine",
+      "folder": "Engine",
+      "file": "Wraith_Low_Engine.wav",
+      "group": "Moteurs & Hyperespace",
+      "faction": "Wraith",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_explosions_explosion_aurora_class",
+      "folder": "Explosions",
+      "file": "Explosion_Aurora_Class.wav",
+      "group": "Explosions spatiales",
+      "faction": "Toutes",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_explosions_explosion_corvette_death_1",
+      "folder": "Explosions",
+      "file": "Explosion_Corvette_Death_1.wav",
+      "group": "Explosions spatiales",
+      "faction": "Toutes",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_gui_button_error",
+      "folder": "GUI",
+      "file": "Button_Error.wav",
+      "group": "Interface & Alertes",
+      "faction": "Toutes",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_gui_button_go_in",
+      "folder": "GUI",
+      "file": "Button_Go_In.wav",
+      "group": "Interface & Alertes",
+      "faction": "Toutes",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_gui_button_go_out",
+      "folder": "GUI",
+      "file": "Button_Go_Out.wav",
+      "group": "Interface & Alertes",
+      "faction": "Toutes",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_gui_button_press",
+      "folder": "GUI",
+      "file": "Button_Press.wav",
+      "group": "Interface & Alertes",
+      "faction": "Toutes",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_gui_button_select",
+      "folder": "GUI",
+      "file": "Button_Select.wav",
+      "group": "Interface & Alertes",
+      "faction": "Toutes",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_gui_button_select_2",
+      "folder": "GUI",
+      "file": "Button_Select_2.wav",
+      "group": "Interface & Alertes",
+      "faction": "Toutes",
+      "mode": "add"
+    },
+    {
+      "id": "sfx_gui_enemy_fleet_alarm",
+      "folder": "GUI",
+      "file": "Enemy_Fleet_Alarm.wav",
+      "group": "Interface & Alertes",
+      "faction": "Toutes",
+      "mode": "add"
+    }
+  ],
+  "skydomes": [],
+  "rawSelectedIds": [
+    "m_supergate_space",
+    "m_ori_station",
+    "m_ori_satellite",
+    "m_ori_sensor",
+    "m_tauri_starbase5",
+    "m_tauri_f302",
+    "m_tauri_mine",
+    "m_asg_carrier",
+    "mus_1945_sgc_theme1",
+    "mus_1945_sgc_theme5",
+    "mus_a_new_adventure",
+    "mus_abydos_sg1",
+    "mus_ancient_chant",
+    "mus_baal_divided",
+    "mus_baals_move",
+    "mus_battle_of_the_supergate",
+    "mus_chosen_for_life_or_death",
+    "mus_final_battle",
+    "mus_journey_to_celestis",
+    "mus_lazarus_battle",
+    "mus_map_loading",
+    "mus_medical_time_ambience",
+    "mus_stargate_origins",
+    "mus_the_decision_main_title",
+    "mus_murderer_of_untold_millions",
+    "mus_o_neillinbound",
+    "mus_ori_ark_battle",
+    "mus_replicator",
+    "mus_resistance",
+    "mus_return_to_active_duty",
+    "mus_sg1_vs_the_aliens",
+    "mus_sgc_battle1",
+    "mus_sgc_battle_preparation",
+    "mus_stargate_advice",
+    "mus_stargate_tense_theme",
+    "mus_supergate",
+    "mus_tauri_lose",
+    "mus_tauri_lose1",
+    "mus_the_armada",
+    "mus_the_bomb",
+    "mus_the_cure",
+    "mus_the_doci",
+    "mus_the_ori_fleet",
+    "mus_space_ambient1",
+    "vox_adria",
+    "vox_anubis",
+    "vox_apollo",
+    "vox_apophis",
+    "vox_aris_boch",
+    "vox_artemis",
+    "vox_atavus",
+    "vox_atlantis",
+    "vox_aurora",
+    "vox_baal",
+    "vox_bill_lee",
+    "vox_bratac",
+    "vox_carter",
+    "vox_cetus",
+    "vox_daedalus",
+    "vox_emmerson",
+    "vox_goauld_anubis_super_hatak",
+    "vox_goauld_artilleryhatak",
+    "vox_goauld_newhatak",
+    "vox_goauld_oldhatak",
+    "vox_hammond",
+    "vox_harper",
+    "vox_helia",
+    "vox_jackson",
+    "vox_jaffa",
+    "vox_jaffa_female",
+    "vox_jaffa_guard",
+    "vox_jaffa_rebel",
+    "vox_janus",
+    "vox_kawalsky",
+    "vox_korolev",
+    "vox_lorne",
+    "vox_marine",
+    "vox_melia",
+    "vox_mitchell",
+    "vox_moros",
+    "vox_niam",
+    "vox_oberoth",
+    "vox_oneill",
+    "vox_ori_prior",
+    "vox_ori_soldier",
+    "vox_paul_davis",
+    "vox_priest",
+    "vox_prometheus",
+    "vox_queen",
+    "vox_reynolds",
+    "vox_selmak",
+    "vox_sga",
+    "vox_sokar",
+    "vox_steve",
+    "vox_sun_tzu",
+    "vox_tauri_fighter_bomber",
+    "vox_tealc",
+    "vox_todd",
+    "vox_tokra",
+    "vox_trebal",
+    "vox_warren",
+    "vox_wraith_hive",
+    "vox_wraith_superhive",
+    "vox_x303",
+    "vox_x304",
+    "vox_zelenka",
+    "m_asu_dread",
+    "m_rep_fifth",
+    "m_rep_carter",
+    "m_asg_furnace",
+    "m_anc_mine",
+    "m_npc_tollan",
+    "m_npc_cyborg",
+    "vox_asgard_beliskner",
+    "vox_asgard_daniel_jackson",
+    "vox_asgard_oneill",
+    "vox_ashrak",
+    "vox_cronus",
+    "vox_general_wraith",
+    "vox_goauld_field_commander",
+    "vox_goauld_fighter_bomber",
+    "vox_goauld_pyramid",
+    "vox_goauld_space_station",
+    "vox_goauld_system_flag_ship",
+    "vox_herak",
+    "vox_heruur",
+    "vox_horus",
+    "vox_michael",
+    "vox_osiris",
+    "vox_quetesh",
+    "vox_ra",
+    "vox_seth",
+    "vox_talus",
+    "vox_tanith",
+    "vox_thor",
+    "vox_wraith_artillerie",
+    "vox_wraith_brute",
+    "vox_wraith_fighter_bomber",
+    "vox_wraith_harvester",
+    "vox_wraith_hunter",
+    "vox_wraith_korvette",
+    "vox_wraith_kreuzer",
+    "vox_wraith_officer",
+    "vox_wraith_schlachtkreuzer",
+    "vox_wraith_station",
+    "vox_wraith_zerstoerer",
+    "vox_yu",
+    "m_ori_adria",
+    "m_ori_mothership",
+    "m_ori_cruiser",
+    "m_tauri_sol",
+    "mus_abydos_goauld_battle",
+    "mus_alkesh_invasion",
+    "mus_angry_goauld_nox",
+    "mus_atlantistakesflight",
+    "mus_atlantis_battle",
+    "mus_battle_over_the_ocean",
+    "mus_dart_battle",
+    "mus_desert_tokra",
+    "mus_forest_land",
+    "mus_forest_land1",
+    "mus_gate_to_atlantis",
+    "mus_goauld_lose",
+    "mus_hathor",
+    "mus_jaffa_ambience_land",
+    "mus_jaffa_battle",
+    "mus_jaffa_battle1",
+    "mus_kull_warrior",
+    "mus_last_of_the_system_lords",
+    "mus_teyla_village",
+    "mus_the_rising",
+    "mus_merlin",
+    "mus_messages",
+    "mus_morgan_le_fay",
+    "mus_nox_theme1",
+    "mus_quetesh_takes_over",
+    "mus_serpent",
+    "mus_the_hologram",
+    "mus_thors_arrival",
+    "mus_urgo_ambience",
+    "mus_wraith_seeing_the_dead",
+    "mus_wraith_abductions",
+    "mus_wraith_lair",
+    "mus_wraith_lose",
+    "mus_wraith_lose1",
+    "mus_wraith_howl",
+    "mus_indeterminable_situation_nox",
+    "sfx_effects_supergate_close",
+    "sfx_effects_supergate_dial",
+    "sfx_effects_supergate_horizon",
+    "sfx_effects_supergate_open",
+    "sfx_effects_engine_boost_tauri",
+    "sfx_weapon_ancient_anti_ship",
+    "sfx_weapon_anti_replicator_weapon",
+    "sfx_weapon_ancient_superlaser",
+    "sfx_weapon_ori_superlaser_2",
+    "sfx_weapon_railgun",
+    "sfx_weapon_replicator_heavy_impulse",
+    "sfx_weapon_replicator_medium_impulse",
+    "sfx_weapon_replicator_small_impulse",
+    "sfx_weapon_railgun_min",
+    "sfx_weapon_railgun_v2_1",
+    "sfx_weapon_railgun_v2_2",
+    "sfx_weapon_railgun_v3_1",
+    "sfx_weapon_railgun_v3_2",
+    "sfx_weapon_railgun_v3_3",
+    "sfx_weapon_asuran_gate_sat_laser",
+    "sfx_weapon_goauld_orbital_strike",
+    "sfx_weapon_grace_heavy_energy",
+    "sfx_weapon_grace_small_energy",
+    "sfx_weapon_ori_superlaser",
+    "sfx_engine_ancient_cityship",
+    "sfx_engine_ancient_heavy_engine",
+    "sfx_engine_ancient_low_engine",
+    "sfx_engine_ancient_puddlejumper_engine",
+    "sfx_engine_asgard_heavy_engine",
+    "sfx_engine_asgard_low_engine",
+    "sfx_engine_asgard_medium_engine",
+    "sfx_engine_default_low_engine",
+    "sfx_engine_default_heavy_engine",
+    "sfx_engine_goauld_alkesh_engine",
+    "sfx_engine_goauld_deathglider_engine",
+    "sfx_engine_goauld_deathglider_engine_2",
+    "sfx_engine_goauld_hatak_engine",
+    "sfx_engine_goauld_heavy_engine",
+    "sfx_engine_goauld_low_engine",
+    "sfx_engine_goauld_probe_engine",
+    "sfx_engine_hyperspace_off",
+    "sfx_engine_ori_engine",
+    "sfx_engine_tauri_bc304_engine",
+    "sfx_engine_tauri_f302_engine",
+    "sfx_engine_tauri_uav_engine",
+    "sfx_engine_tauri_x303_engine",
+    "sfx_engine_wraith_cruiser_engine_loud",
+    "sfx_engine_wraith_dart_engine",
+    "sfx_engine_wraith_heavy_engine",
+    "sfx_engine_wraith_hive_engine",
+    "sfx_engine_wraith_hive_engine_2",
+    "sfx_engine_wraith_low_engine",
+    "sfx_explosions_explosion_aurora_class",
+    "sfx_explosions_explosion_corvette_death_1",
+    "sfx_gui_enemy_fleet_alarm",
+    "sfx_gui_button_select_2",
+    "sfx_gui_button_select",
+    "sfx_gui_button_press",
+    "sfx_gui_button_go_out",
+    "sfx_gui_button_go_in",
+    "sfx_gui_button_error"
+  ],
+  "musicTargetOverrides": {},
+  "modelModeOverrides": {
+    "m_ori_adria": "add",
+    "m_ori_cruiser": "add",
+    "m_tauri_sol": "add",
+    "m_supergate_space": "replace",
+    "m_supergate_only": "replace",
+    "m_stargate_mw": "replace",
+    "m_stargate_peg": "replace",
+    "m_asuran_gatesat": "replace",
+    "m_ori_mothership": "replace",
+    "m_ori_station": "replace",
+    "m_ori_satellite": "replace",
+    "m_ori_shipyard": "replace",
+    "m_ori_sensor": "replace",
+    "m_ori_corvette": "replace",
+    "m_ori_fighter": "replace",
+    "m_ori_doci": "replace",
+    "m_tauri_starbase5": "replace",
+    "m_tauri_starbase3": "replace",
+    "m_tauri_f302": "replace",
+    "m_tauri_t302c": "replace",
+    "m_tauri_mine": "replace",
+    "m_tauri_shipyard": "replace",
+    "m_tauri_cargo": "replace",
+    "m_asu_cruiser": "replace",
+    "m_asu_dread": "replace",
+    "m_asu_frigate": "replace",
+    "m_asu_destroyer": "replace",
+    "m_asu_corvette": "replace",
+    "m_rep_carter": "replace",
+    "m_rep_fifth": "replace",
+    "m_asg_carrier": "replace",
+    "m_asg_vanir": "replace",
+    "m_asg_furnace": "replace",
+    "m_asg_othala": "replace",
+    "m_asg_odin": "replace",
+    "m_anc_fortress": "replace",
+    "m_anc_janus": "replace",
+    "m_anc_mine": "replace",
+    "m_goa_hassara": "replace",
+    "m_goa_superhatak": "replace",
+    "m_wra_shipyard": "replace",
+    "m_wra_todd": "replace",
+    "m_npc_grace": "replace",
+    "m_npc_tollan": "add",
+    "m_npc_genii": "add",
+    "m_npc_cyborg": "add"
+  },
+  "modelNoteOverrides": {
+    "m_ori_adria": "Nouveau titan",
+    "m_tauri_sol": "titan en plus orienté porte chasseur lourd et guerre nucléaire "
+  },
+  "sfxModeOverrides": {},
+  "voiceModeOverrides": {}
+}

@@ -1,0 +1,5 @@
+// Relance tout l'audit dans l'ordre des dépendances. Lecture seule sur le mod.
+import {spawnSync} from 'node:child_process';import path from 'node:path';import {fileURLToPath} from 'node:url';
+const d=path.dirname(fileURLToPath(import.meta.url));let ko=0;
+for(const s of ['axe1_unites','transversal_schema','transversal_modificateurs','axe2_liens','axe4_recherches','axe2_cumuls','axe3_objets','axe3_compatibilite','axe3_emplacements','axe2_cumuls_objets','axe2_capacites','axe1_paliers','axe1_limites','axe4_couverture_armes','axe5_pnj','axe6_economie','axe7_journaux','axe7_config','axe8_references','axe8_doublons','axe8_lisibilite','axe8_concordance','axe8_semantique','axe8_factions','axe8_orphelines','axe8_planches','axe8_planches_contenu','axe8_pnj_identite','constats','rapport']){const r=spawnSync(process.execPath,[path.join(d,s+'.mjs')],{encoding:'utf8',maxBuffer:1<<28});console.log(r.status?'ÉCHEC':'ok',s);if(r.status){ko++;console.log(r.stderr.slice(0,400))}}
+process.exitCode=ko?1:0;

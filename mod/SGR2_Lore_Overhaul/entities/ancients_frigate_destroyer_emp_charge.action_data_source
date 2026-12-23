@@ -1,0 +1,185 @@
+{
+  "version": 0,
+  "target_filters": [
+    {
+      "target_filter_id": "emp_charge_auto_cast_high_priority_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "composite_or",
+            "constraints": [
+              {
+                "constraint_type": "has_antimatter"
+              },
+              {
+                "constraint_type": "has_shields"
+              }
+            ]
+          },
+          {
+            "constraint_type": "is_always_a_threat"
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "emp_charge_auto_cast_low_priority_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "cruiser",
+          "frigate"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "composite_or",
+            "constraints": [
+              {
+                "constraint_type": "has_antimatter"
+              },
+              {
+                "constraint_type": "has_shields"
+              }
+            ]
+          },
+          {
+            "constraint_type": "is_always_a_threat"
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "emp_charge_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "corvette",
+          "cruiser",
+          "frigate",
+          "strikecraft",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "antimatter_cost_value",
+      "action_value": {
+        "values": [
+          75
+        ]
+      }
+    },
+    {
+      "action_value_id": "cooldown_time_value",
+      "action_value": {
+        "values": [
+          60
+        ]
+      }
+    },
+    {
+      "action_value_id": "empowered_antimatter_remove_value",
+      "action_value": {
+        "values": [
+          60
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.3
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "empowered_shield_damage_value",
+      "action_value": {
+        "values": [
+          300
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            1.5
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "non_empowered_antimatter_remove_value",
+      "action_value": {
+        "values": [
+          40
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.2
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "non_empowered_shield_damage_value",
+      "action_value": {
+        "values": [
+          200
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "emp_charge_penetration_value",
+      "action_value": {
+        "values": [
+          500
+        ]
+      }
+    },
+    {
+      "action_value_id": "projectile_travel_speed_value",
+      "action_value": {
+        "values": [
+          2000
+        ]
+      }
+    },
+    {
+      "action_value_id": "radius_value",
+      "action_value": {
+        "values": [
+          600
+        ]
+      }
+    },
+    {
+      "action_value_id": "range_value",
+      "action_value": {
+        "values": [
+          6000
+        ]
+      }
+    }
+  ]
+}

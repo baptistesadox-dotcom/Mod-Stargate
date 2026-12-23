@@ -7,6 +7,8 @@
 export function computeFactionModifiers(factionData, completedTechsSet) {
   const wpnByTag = {}; // tag -> { damage, cooldown_duration, range, penetration }
   const unitByTag = {}; // tag -> { max_hull_points, max_armor_points, armor_strength, max_shield_points, ... }
+  const fleetByShip = {};
+  const burstTypes = new Set();
   const emp = {
     max_supply_add: 0,
     max_supply_scalar: 0,
@@ -23,6 +25,7 @@ export function computeFactionModifiers(factionData, completedTechsSet) {
   for (const rId of completedTechsSet) {
     const rs = factionData.research[rId];
     if (!rs) continue;
+    for (const type of rs.burstTypes || []) burstTypes.add(type);
 
     for (const m of rs.weaponMods) {
       if (m.weapon_type === 'planet_bombing') continue;
@@ -33,11 +36,18 @@ export function computeFactionModifiers(factionData, completedTechsSet) {
       }
     }
 
+    for (const m of rs.fleetMods || []) for (const ship of m.ships) {
+      const row = fleetByShip[ship] ??= {};
+      row[m.modifier_type] = (row[m.modifier_type] || 0) + m.value;
+    }
     for (const m of rs.unitMods) {
+      // Wraith research adds points per second independently of percentage bonuses.
+      const key = m.value_behavior === 'additive' && /_point_restore_rate$/.test(m.modifier_type)
+        ? m.modifier_type + '_flat' : m.modifier_type;
       const tags = (m.tags && m.tags.length) ? m.tags : ['ALL'];
       for (const t of tags) {
         if (!unitByTag[t]) unitByTag[t] = {};
-        unitByTag[t][m.modifier_type] = (unitByTag[t][m.modifier_type] || 0) + (m.value || 0);
+        unitByTag[t][key] = (unitByTag[t][key] || 0) + (m.value || 0);
       }
     }
 
@@ -57,7 +67,7 @@ export function computeFactionModifiers(factionData, completedTechsSet) {
     }
   }
 
-  return { wpnByTag, unitByTag, emp, unlocked: new Set(completedTechsSet) };
+  return { wpnByTag, unitByTag, fleetByShip, burstTypes, emp, unlocked: new Set(completedTechsSet) };
 }
 
 function sumTagMod(modMap, entityTags, key) {
@@ -72,25 +82,27 @@ function sumTagMod(modMap, entityTags, key) {
     if (v > bestSpecific) bestSpecific = v;
     if (v < negSpecific) negSpecific = v;
   }
-  return total + (key === 'cooldown_duration' || key === 'strikecraft_build_time' || key === 'ability_cooldown_duration' ? negSpecific : bestSpecific);
+  return total + bestSpecific + negSpecific;
 }
 
 export function buildCombatUnitInstance(unitDef, factionData, mods, level = 1, itemBonus = null, side = 0, startX = 0) {
   const lvIdx = Math.max(0, Math.min(level - 1, unitDef.levels.length - 1));
   const lv = unitDef.levels[lvIdx];
   const tags = unitDef.tags;
+  const fleet = mods.fleetByShip?.[unitDef.id];
+  const bonus = key => sumTagMod(mods.unitByTag, tags, key) + (fleet?.[key] || 0);
 
-  const hullMult   = 1 + sumTagMod(mods.unitByTag, tags, 'max_hull_points') + ((itemBonus && itemBonus.hullMult) || 0);
-  const armorMult  = 1 + sumTagMod(mods.unitByTag, tags, 'max_armor_points') + ((itemBonus && itemBonus.armorMult) || 0);
-  const shieldMult = 1 + sumTagMod(mods.unitByTag, tags, 'max_shield_points') + ((itemBonus && itemBonus.shieldMult) || 0);
-  const armStrAdd  = sumTagMod(mods.unitByTag, tags, 'armor_strength') + ((itemBonus && itemBonus.armorStr) || 0);
+  const hullMult   = 1 + bonus('max_hull_points') + ((itemBonus && itemBonus.hullMult) || 0);
+  const armorMult  = 1 + bonus('max_armor_points') + ((itemBonus && itemBonus.armorMult) || 0);
+  const shieldMult = 1 + bonus('max_shield_points') + ((itemBonus && itemBonus.shieldMult) || 0);
+  const armStrAdd  = bonus('armor_strength') + ((itemBonus && itemBonus.armorStr) || 0);
 
-  const hullRegMult   = 1 + sumTagMod(mods.unitByTag, tags, 'hull_point_restore_rate');
-  const armorRegMult  = 1 + sumTagMod(mods.unitByTag, tags, 'armor_point_restore_rate');
-  const shieldRegMult = 1 + sumTagMod(mods.unitByTag, tags, 'shield_point_restore_rate');
-  const speedMult     = 1 + sumTagMod(mods.unitByTag, tags, 'max_linear_speed');
-  const abCdMult      = Math.max(0.5, 1 + sumTagMod(mods.unitByTag, tags, 'ability_cooldown_duration'));
-  const scBtMult      = Math.max(0.45, 1 + sumTagMod(mods.unitByTag, tags, 'strikecraft_build_time'));
+  const regeneration = (pool, rate, scalar, floor) =>
+    (rate + bonus(pool + '_point_restore_rate_flat')) * (1 + bonus(pool + '_point_restore_rate')) *
+    Math.max(floor, scalar + bonus(pool + '_point_restore_scalar_after_damage_taken'));
+  const speedMult     = 1 + bonus('max_linear_speed');
+  const abCdMult      = Math.max(0.5, 1 + bonus('ability_cooldown_duration'));
+  const scBtMult      = Math.max(0.45, 1 + bonus('strikecraft_build_time'));
 
   const maxHull = Math.max(1, lv.hull * hullMult);
   const maxArmor = lv.armor * armorMult;
@@ -99,6 +111,8 @@ export function buildCombatUnitInstance(unitDef, factionData, mods, level = 1, i
 
   // Antimatter & level weapon scaling
   const amLv = unitDef.amLevels[Math.min(lvIdx, unitDef.amLevels.length - 1)] || { max: 0, regen: 0, wpnDmgBonus: 0, wpnCdBonus: 0 };
+
+  const maxAm = amLv.max * (1 + bonus('max_antimatter'));
 
   // Compute effective weapons
   const weapons = [];
@@ -189,6 +203,8 @@ export function buildCombatUnitInstance(unitDef, factionData, mods, level = 1, i
 
   // Abilities (gated by unit level & unlocked tech prerequisites)
   const unlockedSet = mods.unlocked || new Set();
+  // Ability power: +0.5 % per point on what abilities deal or restore (see scripts/ship_abilities/build.cjs)
+  const abPower = 1 + 0.005 * bonus('spell_power');
   const abilities = unitDef.abilities
     .filter(a => {
       if (level < (a.minimum || 1)) return false;
@@ -199,12 +215,16 @@ export function buildCombatUnitInstance(unitDef, factionData, mods, level = 1, i
     })
     .map(a => ({
       ...a,
+      power: ['aoe_damage', 'single_damage', 'shield_restore', 'hull_repair'].includes(a.kind) ? a.power * abPower : a.power,
+      renewal: a.renewal && { ...a.renewal, hull: a.renewal.hull * abPower, armor: a.renewal.armor * abPower, shield: a.renewal.shield * abPower,
+        initial: a.renewal.initial.map(op => ({ ...op, points: op.points * abPower })) },
       effCd: a.cooldown * abCdMult,
       cdLeft: Math.min(6, a.cooldown * 0.15) // brief initial lock before first cast
     }));
 
   return {
     uid: unitDef.id,
+    targetType: unitDef.targetType,
     role: unitDef.role,
     kind: unitDef.kind || null,
     durability: unitDef.durability || 0,
@@ -216,15 +236,17 @@ export function buildCombatUnitInstance(unitDef, factionData, mods, level = 1, i
     side,
     x: startX,
     speed: unitDef.speed * speedMult,
-    hyperCharge: unitDef.hyperCharge || 8,
+    hyperCharge: (unitDef.hyperCharge || 8) * Math.max(0, 1 + bonus('hyperspace_charge_time')),
     hull: maxHull, maxHull,
     armor: maxArmor, maxArmor, armorStr,
     shield: maxShield, maxShield,
-    hullRegen: lv.hullRegen * hullRegMult * Math.max(0.08, lv.hullCombatScalar + sumTagMod(mods.unitByTag, tags, 'hull_point_restore_scalar_after_damage_taken')),
-    armorRegen: lv.armorRegen * armorRegMult * Math.max(0.08, lv.armorCombatScalar + sumTagMod(mods.unitByTag, tags, 'armor_point_restore_scalar_after_damage_taken')),
-    shieldRegen: lv.shieldRegen * shieldRegMult * Math.max(0.12, lv.shieldCombatScalar + sumTagMod(mods.unitByTag, tags, 'shield_point_restore_scalar_after_damage_taken')),
-    burstPct: lv.burstPct,
-    burstCd: lv.burstCd || 30,
+    hullRegen: regeneration('hull', lv.hullRegen, lv.hullCombatScalar, 0.08),
+    armorRegen: regeneration('armor', lv.armorRegen, lv.armorCombatScalar, 0.08),
+    shieldRegen: regeneration('shield', lv.shieldRegen, lv.shieldCombatScalar, 0.12),
+    // The health table gives the size of a burst, not permission to use one.
+    // Only permanent research unlocks are modelled here.
+    burstPct: mods.burstTypes?.has(unitDef.targetType) ? Math.min(1, lv.burstPct * (1 + bonus('shield_burst_restore_points'))) : 0,
+    burstCd: (lv.burstCd || 30) * (1 + bonus('shield_burst_restore_cooldown_duration')),
     burstCdLeft: 0,
     weapons,
     maxRange: maxRange || 5000,
@@ -233,7 +255,7 @@ export function buildCombatUnitInstance(unitDef, factionData, mods, level = 1, i
     bombDps,
     totalEstDps,
     squadrons,
-    am: amLv.max, maxAm: amLv.max, amRegen: amLv.regen,
+    am: maxAm, maxAm, amRegen: amLv.regen * (1 + bonus('antimatter_restore_rate')),
     abilities,
     dpsBuffMult: 1, dpsBuffTimer: 0,
     jamDebuffMult: 1, jamDebuffTimer: 0,
@@ -333,6 +355,33 @@ function pickTarget(attacker, enemies, rng) {
     if (score > bestScore) { bestScore = score; best = e; }
   }
   return best;
+}
+
+// Start a repeated repair on those who need it: the caster, the worst-hit ally or everyone in range. Never stacks.
+function startRenewal(ab, u, friends, stats, side) {
+  const r = ab.renewal, scope = ab.renewalScope;
+  const lack = f => (r.shield ? 1 - f.shield / Math.max(1, f.maxShield) : 0) * (f.maxShield > 0 ? 1 : 0)
+    + (r.hull ? 1 - f.hull / f.maxHull : 0) + (r.armor && f.maxArmor > 0 ? 1 - f.armor / f.maxArmor : 0);
+  const eligible = f => f.alive && !f.escaped && lack(f) > 0.12 &&
+    (!scope.types.length || scope.types.includes(f.targetType));
+  let targets = scope.area ? friends.filter(f => Math.abs(f.x - u.x) <= (ab.radius || 5000))
+    : scope.targeted ? friends.filter(f => f !== u && (!scope.range || Math.abs(f.x - u.x) <= scope.range)) : [u];
+  targets = targets.filter(eligible);
+  if (scope.targeted && !scope.area && targets.length > 1) targets = [targets.reduce((a, b) => lack(b) > lack(a) ? b : a)];
+  for (const f of targets) {
+    for (const { type, points } of r.initial) {
+      const pools = type === 'shields_only' ? ['shield'] : type === 'hull_and_armor_only' ? ['hull','armor'] : [];
+      for (const pool of pools) {
+        const max = pool === 'shield' ? f.maxShield : pool === 'hull' ? f.maxHull : f.maxArmor;
+        const add = Math.min(points, max - f[pool]);
+        f[pool] += add;
+        u.abHealDone += add;
+        stats.abHeal[side] += add;
+      }
+    }
+    (f.renewals ??= new Map()).set(ab.id, { ...r, left: r.seconds, by: u });
+  }
+  return targets.length > 0;
 }
 
 /**
@@ -451,6 +500,17 @@ export function resolveTacticalBattle(unitsA, unitsB, opts = {}) {
         if (u.shield < u.maxShield) u.shield = Math.min(u.maxShield, u.shield + u.shieldRegen);
         if (u.armor < u.maxArmor) u.armor = Math.min(u.maxArmor, u.armor + u.armorRegen);
         if (u.hull < u.maxHull) u.hull = Math.min(u.maxHull, u.hull + u.hullRegen);
+
+        if (u.renewals) for (const [id, r] of u.renewals) {
+          let done = 0;
+          for (const [pool, max] of [['hull', u.maxHull], ['armor', u.maxArmor], ['shield', u.maxShield]]) {
+            const add = Math.min(max - u[pool], r[pool] * max);
+            if (add > 0) { u[pool] += add; done += add; }
+          }
+          r.by.abHealDone += done;
+          stats.abHeal[s] += done;
+          if (--r.left <= 0) u.renewals.delete(id);
+        }
 
         // Retreating ship charges hyperspace instead of advancing
         if (u.retreating) {
@@ -576,6 +636,8 @@ export function resolveTacticalBattle(unitsA, unitsB, opts = {}) {
             u.dpsBuffTimer = Math.max(u.dpsBuffTimer, ab.duration);
             used = true;
           }
+
+          if (ab.renewal && (used || ab.kind === 'renewal')) used = startRenewal(ab, u, friends, stats, s) || used;
 
           if (used) {
             u.am -= ab.antimatter;

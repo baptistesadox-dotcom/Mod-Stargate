@@ -1,0 +1,117 @@
+{
+  "version": 0,
+  "level_count": 2,
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          112,
+          90
+        ]
+      }
+    },
+    {
+      "action_value_id": "am",
+      "action_value": {
+        "values": [
+          155,
+          155
+        ]
+      }
+    },
+    {
+      "action_value_id": "dur_0",
+      "action_value": {
+        "values": [
+          12,
+          17
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.03,
+            0.0425
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "v_m00_0",
+      "action_value": {
+        "values": [
+          -0.22,
+          -0.34
+        ]
+      }
+    },
+    {
+      "action_value_id": "v_m10_0",
+      "action_value": {
+        "values": [
+          0.3,
+          0.52
+        ]
+      }
+    },
+    {
+      "action_value_id": "radius_0",
+      "action_value": {
+        "values": [
+          5000,
+          5000
+        ]
+      }
+    },
+    {
+      "action_value_id": "need_0",
+      "action_value": {
+        "values": [
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "m00_0",
+      "buff_unit_modifier": {
+        "modifier_type": "max_linear_speed",
+        "value_behavior": "scalar",
+        "value_id": "v_m00_0"
+      }
+    }
+  ],
+  "buff_weapon_modifiers": [
+    {
+      "buff_weapon_modifier_id": "m10_0",
+      "buff_weapon_modifier": {
+        "modifier_type": "cooldown_duration",
+        "value_behavior": "scalar",
+        "value_id": "v_m10_0",
+        "tags": [
+          "point_defense"
+        ]
+      }
+    }
+  ],
+  "target_filters": [
+    {
+      "target_filter_id": "area_0",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    }
+  ]
+}

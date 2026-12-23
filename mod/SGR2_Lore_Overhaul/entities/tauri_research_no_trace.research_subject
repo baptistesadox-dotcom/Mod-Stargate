@@ -4,8 +4,8 @@
     "tier": 1,
     "field": "civilian_logistics",
     "field_coord": [
-        3,
-        1
+        2,
+        6
     ],
     "research_time": 232,
     "price": {
@@ -17,7 +17,12 @@
         {
             "modifier_type": "planet_corruption_debuff_strength",
             "value_behavior": "scalar",
-            "value": -0.1
+            "value": -0.25
+        },
+        {
+            "modifier_type": "culture_resistance_rate",
+            "value_behavior": "additive",
+            "value": 0.01
         }
     ],
     "prerequisites": [

@@ -4,7 +4,7 @@
     "tier": 2,
     "field": "military_engineering",
     "field_coord": [
-        5,
+        4,
         0
     ],
     "research_time": 208,
@@ -29,7 +29,7 @@
             "all_owned_units_target_filter": {
                 "unit_types": [
                     "capital_ship",
-                    "frigate"
+                    "corvette"
                 ],
                 "ownerships": [
                     "self"
@@ -51,7 +51,14 @@
                 ]
             },
             "action_data_source": "sgr89_tauri_fleet_2_effect",
-            "buff": "sgr89_tauri_fleet_2_effect"
+            "buff": "sgr89_tauri_fleet_2_effect",
+            "tooltip_sub_header_label": "sgr89_tauri_fleet_2_beneficiaries",
+            "tooltip_lines": [
+                {
+                    "rendering_type": "buff_unit_modifier",
+                    "unit_modifier_id": "legacy"
+                }
+            ]
         }
     ]
 }

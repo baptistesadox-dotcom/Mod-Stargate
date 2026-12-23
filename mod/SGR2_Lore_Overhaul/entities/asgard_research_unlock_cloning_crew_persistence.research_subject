@@ -5,7 +5,7 @@
     "field": "military_logistics",
     "field_coord": [
         5,
-        2
+        1
     ],
     "research_time": 163,
     "price": {
@@ -52,7 +52,23 @@
                 ]
             ],
             "action_data_source": "asgard_ability_cloning_crew_persistence",
-            "buff": "asgard_ability_cloning_crew_persistence"
+            "buff": "asgard_ability_cloning_crew_persistence",
+            "tooltip_sub_header_label": "asgard_research_unlock_cloning_crew_persistence_beneficiaries",
+            "tooltip_lines": [
+                {
+                    "rendering_type": "single_value",
+                    "label_text": "tooltip.ability.experience_given",
+                    "value_id": "experience_rate_per_minute",
+                    "value_color": "positive",
+                    "value_suffix": "per_minute"
+                },
+                {
+                    "rendering_type": "single_value",
+                    "label_text": "tooltip.ability.experience_given_level_cap",
+                    "value_id": "training_max_level",
+                    "value_color": "positive"
+                }
+            ]
         }
     ],
     "name": "asgard_research_unlock_cloning_crew_persistence_name",

@@ -1,0 +1,68 @@
+{
+  "version": 0,
+  "level_count": 1,
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          78
+        ]
+      }
+    },
+    {
+      "action_value_id": "am",
+      "action_value": {
+        "values": [
+          160
+        ]
+      }
+    },
+    {
+      "action_value_id": "range",
+      "action_value": {
+        "values": [
+          4200
+        ]
+      }
+    },
+    {
+      "action_value_id": "give_0",
+      "action_value": {
+        "values": [
+          50
+        ]
+      }
+    },
+    {
+      "action_value_id": "give_1",
+      "action_value": {
+        "values": [
+          90
+        ]
+      }
+    }
+  ],
+  "target_filters": [
+    {
+      "target_filter_id": "target",
+      "target_filter": {
+        "unit_types": [
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "self",
+          "friendly"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "not_self"
+          }
+        ]
+      }
+    }
+  ]
+}

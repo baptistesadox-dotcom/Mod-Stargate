@@ -1,0 +1,9 @@
+// Noms en double a l'interieur d'une meme faction, et texte francais identique a l'anglais
+const {E,T,list,index,PJ,COURT,gui,nom,walk,loc,L,fs,path,read,couche}=require('./lib.cjs');
+for(const p of PJ){const j=E(p,'player');const us=[...(j.buildable_units||[]),...(j.faction_buildable_units||[]),...(j.structures||[]),...(j.buildable_strikecraft||[]),...(j.ability_created_units||[])].filter((x,i,a)=>a.indexOf(x)===i);const m={};for(const u of us)(m[nom(u)]??=[]).push(u);
+ const rs=[...(j.research?.research_subjects||[]),...(j.research?.faction_research_subjects||[])];const mr={};for(const r of rs){const R=E(r,'research_subject');if(R)(mr[T(R.name)]??=[]).push(r)}
+ const its=[...(j.ship_components||[]),...(j.planet_components||[]),...(j.faction_ship_components||[]),...(j.faction_planet_components||[])];const mi={};for(const r of new Set(its)){const R=E(r,'unit_item');if(R)(mi[T(R.name)]??=[]).push(r)}
+ for(const [l,o] of [['unites',m],['recherches',mr],['objets',mi]])for(const n in o)if(o[n].length>1)console.log(COURT[p],l,'"'+n+'"',o[n].join(', '))}
+// textes L1 non traduits
+const fr=read(path.join(L[0],'localized_text','fr.localized_text')),en=read(path.join(L[0],'localized_text','en.localized_text'));let same=[],vide=[],manqF=[],manqE=[];for(const k in fr){if(!(k in en))manqE.push(k);if(typeof fr[k]==='string'&&!fr[k].trim())vide.push(k);if(k in en&&fr[k]===en[k]&&/[a-z]{4,} [a-z]{3,} [a-z]{3,}/.test(fr[k]))same.push(k)}for(const k in en)if(!(k in fr))manqF.push(k);
+console.log('\nL1 : cles fr',Object.keys(fr).length,'en',Object.keys(en).length,'| fr=en (phrases)',same.length,'| vides',vide.length,'| absentes en fr',manqF.length,'| absentes en en',manqE.length);console.log(same.slice(0,25).map(k=>k+' = '+fr[k].slice(0,90)).join('\n'));console.log('absentes en fr :',manqF.slice(0,20).join(', '));console.log('absentes en en :',manqE.slice(0,20).join(', '));

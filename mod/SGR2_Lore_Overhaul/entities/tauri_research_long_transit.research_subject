@@ -4,8 +4,8 @@
     "tier": 4,
     "field": "military_logistics",
     "field_coord": [
-        9,
-        0
+        8,
+        3
     ],
     "research_time": 700,
     "price": {
@@ -17,7 +17,7 @@
         {
             "modifier_type": "hyperspace_speed",
             "value_behavior": "scalar",
-            "value": 0.1,
+            "value": 0.25,
             "tags": [
                 "frigate"
             ]
@@ -31,6 +31,23 @@
     "name": "tauri_research_long_transit_name",
     "name_uppercase": "tauri_research_long_transit_name_uppercase",
     "description": "tauri_research_long_transit_description",
-    "hud_icon": "vasari_rebel_titan_gravity_pulse_ability_hud_icon",
-    "tooltip_picture": "goauld_titan_baal_tooltip_picture"
+    "hud_icon": "sgr_sgf_tauri_research_long_transit_hud_icon",
+    "tooltip_picture": "sgr_sgf_tauri_research_long_transit_tooltip_picture",
+    "empire_modifiers": [
+        {
+            "modifier_type": "trade_credits_income_rate",
+            "value_behavior": "scalar",
+            "value": 0.1
+        },
+        {
+            "modifier_type": "trade_metal_income_rate",
+            "value_behavior": "scalar",
+            "value": 0.1
+        },
+        {
+            "modifier_type": "trade_crystal_income_rate",
+            "value_behavior": "scalar",
+            "value": 0.1
+        }
+    ]
 }

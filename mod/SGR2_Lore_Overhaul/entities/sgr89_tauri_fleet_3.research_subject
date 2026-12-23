@@ -4,7 +4,7 @@
     "tier": 3,
     "field": "military_engineering",
     "field_coord": [
-        7,
+        6,
         0
     ],
     "research_time": 336,
@@ -56,7 +56,26 @@
                 ]
             },
             "action_data_source": "sgr89_tauri_fleet_3_effect",
-            "buff": "sgr89_tauri_fleet_3_effect"
+            "buff": "sgr89_tauri_fleet_3_effect",
+            "tooltip_sub_header_label": "sgr89_tauri_fleet_3_beneficiaries",
+            "tooltip_lines": [
+                {
+                    "rendering_type": "buff_unit_modifier",
+                    "unit_modifier_id": "legacy"
+                },
+                {
+                    "rendering_type": "buff_unit_modifier",
+                    "unit_modifier_id": "armor_point_restore_rate"
+                },
+                {
+                    "rendering_type": "buff_unit_modifier",
+                    "unit_modifier_id": "hull_point_restore_scalar_after_damage_taken"
+                },
+                {
+                    "rendering_type": "buff_unit_modifier",
+                    "unit_modifier_id": "armor_point_restore_scalar_after_damage_taken"
+                }
+            ]
         }
     ]
 }

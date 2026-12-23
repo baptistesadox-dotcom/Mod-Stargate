@@ -1,138 +1,141 @@
 {
-    "version": 0,
-    "spatial": {
-        "radius": 875.14,
-        "box": {
-            "center": [
-                250.96,
-                138.87,
-                339.64
-            ],
-            "extents": [
-                250.96,
-                138.87,
-                339.64
-            ]
+  "version": 0,
+  "spatial": {
+    "radius": 875.14,
+    "box": {
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "extents": [
+        501.91,
+        277.73,
+        679.29
+      ]
+    },
+    "can_be_displaced_on_collision": false
+  },
+  "physics": {},
+  "ai": {
+    "attack_target_type_groups_to_ignore": [
+      "torpedo_strikecraft"
+    ]
+  },
+  "ai_attack_target": {
+    "attack_priority": 25,
+    "is_always_a_threat": false
+  },
+  "user_interface": {
+    "can_be_controlled_by_selected_planet": true,
+    "pip_type": "capital_ship",
+    "can_ever_be_selected": true,
+    "selection_priority": 100,
+    "has_sub_selection_grouping": true,
+    "selection_group_unit_type": "factory_structure"
+  },
+  "structure": {
+    "slot_type": "civilian",
+    "slots_required": 2,
+    "roles": [
+      "unit_factory"
+    ],
+    "build_group_id": "civilian"
+  },
+  "formation": {
+    "leader_priority": 3,
+    "offsets_per_formation_type": {
+      "ships_and_structures": {
+        "rank": 4,
+        "group": 5
+      }
+    }
+  },
+  "health": {
+    "release_time_after_death": 60,
+    "can_collide_duration_after_death": 3.8,
+    "durability": 600,
+    "levels": [
+      {
+        "max_hull_points": 800,
+        "hull_point_restore_rate": 6,
+        "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+        "max_armor_points": 800,
+        "armor_point_restore_rate": 8,
+        "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+        "armor_strength": 75,
+        "max_shield_points": 7500,
+        "shield_point_restore_rate": 10,
+        "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+        "shield_point_restore_scalar_after_damage_taken": 0.25,
+        "shield_burst_restore": {
+          "cooldown_duration": 60,
+          "restore_percentage": 0.5
         },
-        "can_be_displaced_on_collision": false
-    },
-    "physics": {},
-    "ai": {
-        "attack_target_type_groups_to_ignore": [
-            "torpedo_strikecraft"
-        ]
-    },
-    "ai_attack_target": {
-        "attack_priority": 25,
-        "is_always_a_threat": false
-    },
-    "user_interface": {
-        "can_be_controlled_by_selected_planet": true,
-        "pip_type": "capital_ship",
-        "can_ever_be_selected": true,
-        "selection_priority": 100,
-        "has_sub_selection_grouping": true,
-        "selection_group_unit_type": "factory_structure"
-    },
-    "structure": {
-        "slot_type": "civilian",
-        "slots_required": 2,
-        "roles": [
-            "unit_factory"
-        ],
-        "build_group_id": "civilian"
-    },
-    "formation": {
-        "leader_priority": 3,
-        "offsets_per_formation_type": {
-            "ships_and_structures": {
-                "rank": 4,
-                "group": 5
-            }
-        }
-    },
-    "health": {
-        "release_time_after_death": 60,
-        "can_collide_duration_after_death": 3.8,
-        "durability": 600,
-        "levels": [
-            {
-                "max_hull_points": 800,
-                "hull_point_restore_rate": 6,
-                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
-                "max_armor_points": 800,
-                "armor_point_restore_rate": 8,
-                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
-                "armor_strength": 75,
-                "max_shield_points": 7500,
-                "shield_point_restore_rate": 10,
-                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
-                "shield_point_restore_scalar_after_damage_taken": 0.25,
-                "shield_burst_restore": {
-                    "cooldown_duration": 60,
-                    "restore_percentage": 0.5
-                },
-                "experience_given_on_death": 50
-            }
-        ]
-    },
-    "corruption": {
-        "max_corruption": 1000,
-        "corruption_decay_rate": 12.5,
-        "corruption_decay_delay_duration_after_gain": 60,
-        "corruption_thresholds": [
-            0.1,
-            0.5,
-            0.9
-        ]
-    },
-    "unit_factory": {
-        "build_kinds": [
-            "titan"
-        ],
-        "default_rally_point_offset": [
-            0,
-            0,
-            5000
-        ]
-    },
-    "build": {
-        "build_time": 75,
-        "price": {
-            "credits": 1000,
-            "metal": 250,
-            "crystal": 100
-        },
-        "prerequisites": [
-            [
-                "tauri_research_bc305_titan"
-            ],
-            [
-                "tauri_research_v7_titan_hephestus"
-            ]
-        ],
-        "build_kind": "structure",
-        "build_radius": 919
-    },
-    "ship_component_shop": {},
-    "target_filter_unit_type": "structure",
-    "tags": [
-        "structure"
+        "experience_given_on_death": 50
+      }
+    ]
+  },
+  "corruption": {
+    "max_corruption": 1000,
+    "corruption_decay_rate": 12.5,
+    "corruption_decay_delay_duration_after_gain": 60,
+    "corruption_thresholds": [
+      0.1,
+      0.5,
+      0.9
+    ]
+  },
+  "unit_factory": {
+    "build_kinds": [
+      "titan"
     ],
-    "virtual_supply_cost": 10,
-    "abilities": [
-        {
-            "abilities": [
-                "asgard_orbital_factory_retrofit"
-            ]
-        }
+    "default_rally_point_offset": [
+      0,
+      0,
+      5000
+    ]
+  },
+  "build": {
+    "build_time": 150,
+    "price": {
+      "credits": 2500,
+      "metal": 500,
+      "crystal": 500
+    },
+    "prerequisites": [
+      [
+        "tauri_research_bc305_titan"
+      ],
+      [
+        "tauri_research_v7_titan_hephestus"
+      ],
+      [
+        "tauri_research_titan_sol"
+      ]
     ],
-    "skin_groups": [
-        {
-            "skins": [
-                "tauri_orbital_factory_titan"
-            ]
-        }
-    ],
-    "action_effect_size": "medium_unit"
+    "build_kind": "structure",
+    "build_radius": 919
+  },
+  "ship_component_shop": {},
+  "target_filter_unit_type": "structure",
+  "tags": [
+    "structure"
+  ],
+  "virtual_supply_cost": 10,
+  "abilities": [
+    {
+      "abilities": [
+        "asgard_orbital_factory_retrofit"
+      ]
+    }
+  ],
+  "skin_groups": [
+    {
+      "skins": [
+        "tauri_orbital_factory_titan"
+      ]
+    }
+  ],
+  "action_effect_size": "medium_unit"
 }

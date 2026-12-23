@@ -4,14 +4,14 @@
         "radius": 258.21,
         "box": {
             "center": [
-                57.46,
-                29.29,
-                128.74
+                0,
+                11.88,
+                40.12
             ],
             "extents": [
-                57.46,
-                8.8,
-                88.18
+                110.87,
+                37.41,
+                217.36
             ]
         },
         "collision_rank": 2
@@ -68,7 +68,7 @@
         "attack_target_type_groups_to_ignore": [
             "torpedo_strikecraft_corvette"
         ],
-        "attack_target_type_groups_matching_weapon": "tauri_asgard_plasma_beam",
+        "attack_target_type_groups_matching_weapon": "tauri_capital_plasma_beam",
         "auto_follow_target_priority": 5,
         "pursuit": {
             "min_distance_to_target": 5000
@@ -98,7 +98,7 @@
     "weapons": {
         "weapons": [
             {
-                "weapon": "tauri_asgard_plasma_beam",
+                "weapon": "tauri_capital_plasma_beam",
                 "mesh_point": "weapon.2.front",
                 "weapon_position": [
                     39.88,
@@ -132,7 +132,7 @@
                 }
             },
             {
-                "weapon": "tauri_asgard_plasma_beam",
+                "weapon": "tauri_capital_plasma_beam",
                 "mesh_point": "weapon.2.front",
                 "weapon_position": [
                     -40.3,
@@ -144,74 +144,6 @@
                         -40.3,
                         -3.26,
                         148.82
-                    ]
-                ],
-                "forward": [
-                    0,
-                    0,
-                    1
-                ],
-                "up": [
-                    0,
-                    1,
-                    0
-                ],
-                "yaw_arc": {
-                    "min_angle": -40,
-                    "max_angle": 40
-                },
-                "pitch_arc": {
-                    "min_angle": -35,
-                    "max_angle": 35
-                }
-            },
-            {
-                "weapon": "tauri_asgard_plasma_beam",
-                "mesh_point": "weapon.0.front",
-                "weapon_position": [
-                    20.66,
-                    20.27,
-                    169.38
-                ],
-                "non_turret_muzzle_positions": [
-                    [
-                        20.66,
-                        20.27,
-                        169.38
-                    ]
-                ],
-                "forward": [
-                    0,
-                    0,
-                    1
-                ],
-                "up": [
-                    0,
-                    1,
-                    0
-                ],
-                "yaw_arc": {
-                    "min_angle": -40,
-                    "max_angle": 40
-                },
-                "pitch_arc": {
-                    "min_angle": -35,
-                    "max_angle": 35
-                }
-            },
-            {
-                "weapon": "tauri_asgard_plasma_beam",
-                "mesh_point": "weapon.0.front",
-                "weapon_position": [
-                    19.62,
-                    20.27,
-                    128.51
-                ],
-                "non_turret_muzzle_positions": [
-                    [
-                        19.62,
-                        20.27,
-                        128.51
                     ]
                 ],
                 "forward": [
@@ -1074,17 +1006,18 @@
     "target_filter_unit_type": "capital_ship",
     "tags": [
         "capital_ship",
-        "mem_supercapital"
+        "mem_supercapital",
+        "mem_hero5"
     ],
     "is_loot_collector": true,
     "capture_points": 12,
     "abilities": [
         {
             "abilities": [
-                "tauri_ability_nuke_teleport",
-                "tauri_ability_asgard_shield_burst",
-                "tauri_ability_odyssey_time_dilation",
-                "tauri_ability_asgard_core_overdrive"
+                "sgr90_odyssey_veil",
+                "sgr90_zpm",
+                "sgr90_subspace_scan",
+                "tauri_ability_odyssey_time_dilation"
             ]
         }
     ],

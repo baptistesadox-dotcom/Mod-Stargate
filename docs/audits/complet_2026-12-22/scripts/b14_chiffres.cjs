@@ -1,0 +1,4 @@
+// Nombres annonces dans les textes a verifier + capacites dont le texte ne colle pas
+const {E,T,couche}=require('./lib.cjs');
+const vals=(id)=>{const d=E(id,'action_data_source');return d?(d.action_values||[]).map(v=>v.action_value_id+'='+(v.action_value?.values||[]).join('/')+(v.action_value?.transform_type?'('+v.action_value.transform_type+')':'')).join(' | '):'pas de source'};
+for(const id of ['asurans_ability_seize_control','ancients_item_planet_antarctica_outpost','asgard_item_planet_hala_projector']){const a=E(id,'ability')||{};const i=E(id,'unit_item')||{};console.log('\n##',id,'L'+(couche(id,'ability')+1));console.log('  fr:',T(a.gui?.description||i.description)?.replace(/\n/g,' / '));console.log('  objet fr:',T(i.description)?.replace(/\n/g,' / ')?.slice(0,500));console.log('  valeurs:',vals(a.action_data_source||i.action_data_source||id))}

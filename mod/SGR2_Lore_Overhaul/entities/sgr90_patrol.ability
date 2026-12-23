@@ -1,0 +1,95 @@
+{
+  "version": 0,
+  "action_data_source": "sgr90_patrol",
+  "active_actions": {
+    "cooldown_time": "cd",
+    "actions": {
+      "actions": [
+        {
+          "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+          "radius_origin_unit": {
+            "unit_type": "current_spawner"
+          },
+          "radius_value": "radius_0",
+          "operators": [
+            {
+              "operator_type": "apply_buff",
+              "buff": "sgr90_patrol_0",
+              "constraint": {
+                "constraint_type": "unit_passes_target_filter",
+                "unit": {
+                  "unit_type": "operand_destination"
+                },
+                "target_filter_id": "area_0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "auto_cast": {
+      "enabled_by_default_behavior": "always",
+      "caster_constraint": {
+        "constraint_type": "composite_and",
+        "constraints": [
+          {
+            "constraint_type": "unit_passes_unit_constraint",
+            "unit": {
+              "unit_type": "current_spawner"
+            },
+            "unit_constraint": {
+              "constraint_type": "weapon_has_target"
+            }
+          },
+          {
+            "constraint_type": "has_valid_targets_in_radius",
+            "radius_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "target_filter_id": "area_0",
+            "radius_value": "radius_0",
+            "target_count_value": "need_0"
+          }
+        ]
+      }
+    },
+    "antimatter_cost": "am"
+  },
+  "gui": {
+    "hud_icon": "trader_carrier_capital_ship_rapid_manufacturing_ability_hud_icon",
+    "name": "sgr90_patrol_name",
+    "description": "sgr90_patrol_description",
+    "targeting": {
+      "targeting_type": "radius",
+      "values": {
+        "radius": "radius_0"
+      }
+    },
+    "tooltip_line_groups": [
+      {
+        "header_text": "sgr90_in_range_ally_wings",
+        "lines": [
+          {
+            "rendering_type": "buff_weapon_modifier",
+            "weapon_modifier_id": "m00_0"
+          },
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "m01_0"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.duration",
+            "value_id": "dur_0",
+            "value_suffix": "seconds"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.radius",
+            "value_id": "radius_0"
+          }
+        ]
+      }
+    ]
+  }
+}

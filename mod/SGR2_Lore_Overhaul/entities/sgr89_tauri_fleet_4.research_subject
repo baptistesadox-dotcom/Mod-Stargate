@@ -4,7 +4,7 @@
     "tier": 4,
     "field": "military_engineering",
     "field_coord": [
-        9,
+        8,
         0
     ],
     "research_time": 512,
@@ -48,7 +48,18 @@
                 ]
             },
             "action_data_source": "sgr89_tauri_fleet_4_effect",
-            "buff": "sgr89_tauri_fleet_4_effect"
+            "buff": "sgr89_tauri_fleet_4_effect",
+            "tooltip_sub_header_label": "sgr89_tauri_fleet_4_beneficiaries",
+            "tooltip_lines": [
+                {
+                    "rendering_type": "buff_unit_modifier",
+                    "unit_modifier_id": "legacy"
+                },
+                {
+                    "rendering_type": "buff_unit_modifier",
+                    "unit_modifier_id": "max_antimatter"
+                }
+            ]
         }
     ]
 }

@@ -1,6 +1,5 @@
 {
     "version": 0,
-    "active_duration": "eabs_dur",
     "stacking_limit": {
         "stacking_limit": "fixed_one",
         "stacking_limit_met_behavior": "replace_existing_buff"
@@ -29,11 +28,43 @@
                         "unit_modifier_id": "eabs_u_shreg"
                     },
                     {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.shield_restore_rate",
+                        "value_id": "eabs_renewal",
+                        "value_float_format": "percentage_one_decimal_place",
+                        "value_color": "positive",
+                        "value_suffix": "per_second"
+                    },
+                    {
                         "rendering_type": "buff_weapon_modifier",
                         "weapon_modifier_id": "eabs_w_cd"
                     }
                 ]
             }
         ]
-    }
+    },
+    "make_dead_on_all_finite_time_actions_done": true,
+    "time_actions": [
+        {
+            "execution_interval_value": "fixed_one",
+            "execution_interval_count_value": "eabs_dur",
+            "action_group": {
+                "actions": [
+                    {
+                        "action_type": "use_unit_operators_on_single_unit",
+                        "destination_unit": {
+                            "unit_type": "current_spawner"
+                        },
+                        "operators": [
+                            {
+                                "operator_type": "repair_damage",
+                                "affect_type": "shields_only",
+                                "repair_value": "eabs_renewal"
+                            }
+                        ]
+                    }
+                ]
+            }
+        }
+    ]
 }

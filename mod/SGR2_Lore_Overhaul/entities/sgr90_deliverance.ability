@@ -1,0 +1,116 @@
+{
+  "version": 0,
+  "action_data_source": "sgr90_deliverance",
+  "level_source": "internal_level",
+  "min_required_unit_levels": [
+    5,
+    9
+  ],
+  "is_ultimate_ability": true,
+  "active_actions": {
+    "cooldown_time": "cd",
+    "actions": {
+      "actions": [
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "current_spawner"
+          },
+          "operators": [
+            {
+              "operator_type": "play_point_effect",
+              "effect_definition": {
+                "binding": "action_data_source",
+                "mesh_point": "center",
+                "effect": "cast"
+              }
+            }
+          ]
+        },
+        {
+          "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+          "radius_origin_unit": {
+            "unit_type": "current_spawner"
+          },
+          "radius_value": "radius_0",
+          "operators": [
+            {
+              "operator_type": "apply_damage",
+              "damage_source": "ability",
+              "damage_affect_type": "hull_and_armor_and_shields",
+              "damage_value": "damage_0",
+              "penetration_value": "pen_0",
+              "constraint": {
+                "constraint_type": "unit_passes_target_filter",
+                "unit": {
+                  "unit_type": "operand_destination"
+                },
+                "target_filter_id": "area_0"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "auto_cast": {
+      "enabled_by_default_behavior": "always",
+      "caster_constraint": {
+        "constraint_type": "composite_and",
+        "constraints": [
+          {
+            "constraint_type": "unit_passes_unit_constraint",
+            "unit": {
+              "unit_type": "current_spawner"
+            },
+            "unit_constraint": {
+              "constraint_type": "weapon_has_target"
+            }
+          },
+          {
+            "constraint_type": "has_valid_targets_in_radius",
+            "radius_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "target_filter_id": "area_0",
+            "radius_value": "radius_0",
+            "target_count_value": "need_0"
+          }
+        ]
+      }
+    },
+    "antimatter_cost": "am"
+  },
+  "gui": {
+    "hud_icon": "ori_capital_deliverance_hud_icon",
+    "name": "sgr90_deliverance_name",
+    "description": "sgr90_deliverance_description",
+    "targeting": {
+      "targeting_type": "radius",
+      "values": {
+        "radius": "radius_0"
+      }
+    },
+    "tooltip_line_groups": [
+      {
+        "header_text": "sgr90_in_range_enemy_ships",
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.damage",
+            "value_id": "damage_0"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.armor_penetration",
+            "value_id": "pen_0"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.radius",
+            "value_id": "radius_0"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,90 +1,90 @@
 {
-    "version": 0,
-    "target_filters": [
-        {
-            "target_filter_id": "horizon_enemy_filter",
-            "target_filter": {
-                "unit_types": [
-                    "corvette",
-                    "frigate",
-                    "cruiser",
-                    "capital_ship",
-                    "super_capital_ship",
-                    "titan",
-                    "starbase"
-                ],
-                "ownerships": [
-                    "enemy"
-                ]
-            }
-        }
-    ],
-    "action_values": [
-        {
-            "action_value_id": "hz_am",
-            "action_value": {
-                "values": [
-                    140,
-                    160
-                ]
-            }
-        },
-        {
-            "action_value_id": "hz_cd",
-            "action_value": {
-                "values": [
-                    88,
-                    74
-                ]
-            }
-        },
-        {
-            "action_value_id": "hz_range",
-            "action_value": {
-                "values": [
-                    9200,
-                    10200
-                ]
-            }
-        },
-        {
-            "action_value_id": "hz_radius",
-            "action_value": {
-                "values": [
-                    5800,
-                    6800
-                ]
-            }
-        },
-        {
-            "action_value_id": "hz_dmg",
-            "action_value": {
-                "values": [
-                    950,
-                    1450
-                ]
-            }
-        },
-        {
-            "action_value_id": "hz_pen",
-            "action_value": {
-                "values": [
-                    1250,
-                    1400
-                ]
-            }
-        }
-    ],
-    "effect_alias_bindings": [
-        {
-            "alias_name": "hz_blast_vfx",
-            "alias_binding": {
-                "particle_effect": "vfx_tauri_nuke_detonation",
-                "sounds": [
-                    "weapon_impact_tech_planetbomb"
-                ]
-            }
-        }
-    ],
-    "level_count": 2
+  "version": 0,
+  "target_filters": [
+    {
+      "target_filter_id": "horizon_enemy_filter",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan",
+          "starbase"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "hz_am",
+      "action_value": {
+        "values": [
+          140,
+          160
+        ]
+      }
+    },
+    {
+      "action_value_id": "hz_cd",
+      "action_value": {
+        "values": [
+          88,
+          74
+        ]
+      }
+    },
+    {
+      "action_value_id": "hz_range",
+      "action_value": {
+        "values": [
+          9200,
+          10200
+        ]
+      }
+    },
+    {
+      "action_value_id": "hz_radius",
+      "action_value": {
+        "values": [
+          5800,
+          6800
+        ]
+      }
+    },
+    {
+      "action_value_id": "hz_dmg",
+      "action_value": {
+        "values": [
+          950,
+          1450
+        ]
+      }
+    },
+    {
+      "action_value_id": "hz_pen",
+      "action_value": {
+        "values": [
+          1250,
+          1400
+        ]
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "hz_blast_vfx",
+      "alias_binding": {
+        "particle_effect": "vfx_tauri_nuke_detonation",
+        "sounds": [
+          "sgr_eaw_sfx_explosions_explosion_vbig"
+        ]
+      }
+    }
+  ],
+  "level_count": 2
 }

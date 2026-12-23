@@ -1,0 +1,7 @@
+const fs=require('fs'),path=require('path');const D=process.env.LOCALAPPDATA+'/sins2/logs';
+const top=(x,n)=>Object.entries(x).sort((a,b)=>b[1]-a[1]).slice(0,n).map(([k,v])=>k+' x'+v).join(' | ');
+for(const [f,n] of [["sins2_log_333_[2026-12-22][16-51-55]_12972.txt",4],["sins2_log_29744.txt",2],["sins2_log_29744.txt",4],["sins2_log_24236.txt",2]]){const L=fs.readFileSync(path.join(D,f),'utf8').split(/\r?\n/);let g=0;const P={},hum=[],ia={};const diff={};let bloc='';
+for(const l of L){const q=l.match(/lobby\.player_slot\.(\d+)\s*=\s*(.*)/);if(q&&g===n-1)diff[q[1]]=/difficulty=(\w+)/.exec(q[2])?.[1]||'humain';if(/Setup simulation\. random_seed/.test(l))g++;if(g!==n)continue;
+const s=l.match(/Player status: (\{.*\})/);if(s){const j=JSON.parse(s[1]);(j.is_ai?(ia[j.player_index]??=[]):hum).push([j.planets,j.used_fleet_supply])}
+const m=l.match(/AI STALL (CLEARED )?player="(.*?)" kind=(\w+) duration=([\d.]+) details=(\{.*\})\s*$/);if(!m)continue;const j=JSON.parse(m[5]);const p=P[j.player_index]??={r:{},n:0};p.n++;for(const x of j.why.fleets||[]){const k=(x.last_refusal?.context||'-')+':'+(x.last_refusal?.reason||'-');p.r[k]=(p.r[k]||0)+1}}
+console.log('\n=== ',f.slice(10,42),'partie',n,'| humain planetes',hum.map(x=>x[0]).join('').replace(/(.)\1+/g,(a,b)=>b+'x'+a.length+' '));for(const i in ia){const a=ia[i];console.log('#'+i,(diff[i]||'?').padEnd(6),'planetes max',Math.max(...a.map(x=>x[0])),'ravit max',Math.max(...a.map(x=>x[1])),'|',P[i]?top(P[i].r,5):'aucune plainte')}}

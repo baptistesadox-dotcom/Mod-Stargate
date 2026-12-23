@@ -1,0 +1,120 @@
+{
+  "version": 0,
+  "action_data_source": "sgr90_mesh",
+  "level_source": "internal_level",
+  "min_required_unit_levels": [
+    0,
+    2,
+    4,
+    6,
+    8
+  ],
+  "active_actions": {
+    "cooldown_time": "cd",
+    "actions": {
+      "actions": [
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "target"
+          },
+          "operators": [
+            {
+              "operator_type": "play_point_effect",
+              "effect_definition": {
+                "binding": "action_data_source",
+                "mesh_point": "center",
+                "effect": "cast"
+              }
+            }
+          ]
+        },
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "target"
+          },
+          "operators": [
+            {
+              "operator_type": "apply_buff",
+              "buff": "sgr90_mesh_0"
+            }
+          ]
+        }
+      ]
+    },
+    "auto_cast": {
+      "enabled_by_default_behavior": "always",
+      "target_definitions": [
+        {
+          "target_filter": "target",
+          "target_constraint": {
+            "constraint_type": "unit_passes_unit_constraint",
+            "unit": {
+              "unit_type": "target"
+            },
+            "unit_constraint": {
+              "constraint_type": "has_missing_hull",
+              "percentage_missing_threshold": 0.25
+            }
+          }
+        }
+      ]
+    },
+    "antimatter_cost": "am",
+    "targeting_type": "unit_targeted",
+    "target_filters": [
+      "target"
+    ],
+    "range": "range"
+  },
+  "gui": {
+    "hud_icon": "trader_robotics_cruiser_repair_droids_ability_hud_icon",
+    "name": "sgr90_mesh_name",
+    "description": "sgr90_mesh_description",
+    "targeting": {
+      "targeting_type": "range",
+      "values": {
+        "range": "range"
+      }
+    },
+    "tooltip_line_groups": [
+      {
+        "header_text": "sgr90_target_ally_line",
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.hull_and_armor_restore_rate",
+            "value_id": "regen_hull_0",
+            "value_float_format": "percentage_one_decimal_place",
+            "value_color": "positive",
+            "value_suffix": "per_second"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr90_total_repair",
+            "value_id": "regen_hull_0",
+            "value_float_format": "percentage_one_decimal_place",
+            "value_color": "positive",
+            "value_modifiers": [
+              {
+                "operator_type": "multiply",
+                "operand_value": "dur_0"
+              }
+            ]
+          },
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "m00_0"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.duration",
+            "value_id": "dur_0",
+            "value_suffix": "seconds"
+          }
+        ]
+      }
+    ]
+  }
+}

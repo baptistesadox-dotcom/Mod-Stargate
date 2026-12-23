@@ -1,0 +1,62 @@
+{
+  "version": 2,
+  "nodes": [
+    { "id": 1, "name": "Center", "x": [0, 0], "y": [0, 0], "z": [0, 0], "yaw": [0, 0], "pitch": [0, 0], "roll": [0, 0] },
+    { "id": 2, "name": "Nozzle", "x": [0, 0], "y": [0, 0], "z": [-5, -5], "yaw": [0, 0], "pitch": [0, 0], "roll": [0, 0] }
+  ],
+  "emitters": [
+    {
+      "id": 10,
+      "name": "MissileBeaconFlare",
+      "type": "point",
+      "emit_max_particle_count": [1, 1],
+      "emit_rate": { "primary_emit_rate": [1, 1] },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "color": "ff88eeff",
+        "fade_out_time": [0.1, 0.1],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [18, 23],
+          "texture_0": "sgr_tauri_missile_flare",
+          "uber_constants": { "basic_constants": { "emissive_factor": 1.65, "depth_fade_opacity": 0.3 } }
+        },
+        "mesh": {},
+        "light": { "type": "point_finite", "color": "ff66e0ff", "intensity": 520, "surface_radius": 1 }
+      },
+      "forward_velocity": [0, 0]
+    },
+    {
+      "id": 11,
+      "name": "ThrusterPlume",
+      "type": "point",
+      "emit_max_particle_count": [1, 1],
+      "emit_rate": { "primary_emit_rate": [1, 1] },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "color": "ffffcc55",
+        "fade_out_time": [0.1, 0.1],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "top",
+          "width": [10, 14],
+          "height": [36, 46],
+          "texture_0": "aclight_clr",
+          "uber_constants": { "basic_constants": { "emissive_factor": 1.5, "depth_fade_opacity": 0.3 } }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [0, 0]
+    }
+  ],
+  "modifiers": [],
+  "emitter_to_node_attachments": [
+    { "attacher_id": 10, "attachee_id": 1 },
+    { "attacher_id": 11, "attachee_id": 2 }
+  ],
+  "modifier_to_emitter_attachments": [],
+  "max_effect_radius_scalar": 1.5
+}

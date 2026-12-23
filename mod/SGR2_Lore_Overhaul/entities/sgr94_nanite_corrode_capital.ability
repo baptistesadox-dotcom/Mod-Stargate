@@ -1,0 +1,105 @@
+{
+  "version": 0,
+  "action_data_source": "sgr94_nanite_corrode_capital",
+  "active_actions": {
+    "cooldown_time": "cor_cd",
+    "antimatter_cost": "cor_am",
+    "targeting_type": "unit_targeted",
+    "target_filters": [
+      "corrode_enemy_filter"
+    ],
+    "range": "cor_range",
+    "actions": {
+      "actions": [
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "target"
+          },
+          "operators": [
+            {
+              "operator_type": "play_point_effect",
+              "effect_definition": {
+                "binding": "action_data_source",
+                "mesh_point": "center",
+                "effect": "cor_vfx"
+              }
+            }
+          ]
+        },
+        {
+          "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+          "radius_origin_unit": {
+            "unit_type": "target"
+          },
+          "radius_value": "cor_radius",
+          "operators": [
+            {
+              "constraint": {
+                "constraint_type": "unit_passes_target_filter",
+                "unit": {
+                  "unit_type": "operand_destination"
+                },
+                "target_filter_id": "corrode_enemy_filter"
+              },
+              "operator_type": "apply_buff",
+              "buff": "asurans_buff_nanite_corrode"
+            }
+          ]
+        }
+      ]
+    },
+    "auto_cast": {
+      "enabled_by_default_behavior": "always",
+      "target_definitions": [
+        {
+          "target_filter": "corrode_enemy_filter"
+        }
+      ]
+    }
+  },
+  "gui": {
+    "hud_icon": "asurans_cruiser_atropos_hud_icon",
+    "tooltip_picture": "asurans_cruiser_atropos_tooltip_picture",
+    "name": "asurans_ability_nanite_corrode_name",
+    "description": "sgr94_nanite_corrode_capital_description",
+    "targeting": {
+      "targeting_type": "range",
+      "values": {
+        "range": "cor_range"
+      }
+    },
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "cor_u_arm"
+          },
+          {
+            "rendering_type": "buff_weapon_modifier",
+            "weapon_modifier_id": "cor_w_cd"
+          },
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "cor_u_spd"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.duration",
+            "value_id": "cor_dur",
+            "value_suffix": "seconds"
+          }
+        ]
+      }
+    ]
+  },
+  "level_source": "internal_level",
+  "min_required_unit_levels": [
+    0,
+    2,
+    4,
+    6,
+    8
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "version": 0,
+  "per_buff_memory_declaration": {
+    "float_variable_ids": [
+      "corruption_consumed"
+    ]
+  },
+  "target_filters": [
+    {
+      "target_filter_id": "repair_cloud_auto_cast_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "corvette",
+          "cruiser",
+          "frigate",
+          "starbase",
+          "structure",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "friendly"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_fully_built"
+          },
+          {
+            "constraint_type": "composite_or",
+            "constraints": [
+              {
+                "constraint_type": "has_missing_hull",
+                "percentage_missing_threshold": 0.15
+              },
+              {
+                "constraint_type": "has_missing_armor",
+                "percentage_missing_threshold": 0.15
+              }
+            ]
+          },
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_buff",
+              "buff": "ancients_cruiser_tantillus_repair_cloud",
+              "include_pending_buffs": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "repair_cloud_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "corvette",
+          "cruiser",
+          "frigate",
+          "starbase",
+          "structure",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "friendly"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_fully_built"
+          }
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "repair_cloud_antimatter_cost_value",
+      "action_value": {
+        "values": [
+          50
+        ]
+      }
+    },
+    {
+      "action_value_id": "repair_cloud_auto_cast_target_count_value",
+      "action_value": {
+        "values": [
+          1
+        ]
+      }
+    },
+    {
+      "action_value_id": "repair_cloud_cooldown_time_value",
+      "action_value": {
+        "values": [
+          60
+        ]
+      }
+    },
+    {
+      "action_value_id": "repair_cloud_execution_interval_count_value",
+      "action_value": {
+        "values": [
+          20
+        ]
+      }
+    },
+    {
+      "action_value_id": "repair_cloud_repair_rate_value",
+      "action_value": {
+        "values": [
+          35
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.175
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "repair_cloud_radius_value",
+      "action_value": {
+        "values": [
+          4000
+        ]
+      }
+    },
+    {
+      "action_value_id": "corruption_removal_rate_value",
+      "action_value": {
+        "values": [
+          30
+        ]
+      }
+    },
+    {
+      "action_value_id": "target_corruption_available",
+      "action_value": {
+        "transform_type": "per_current_corruption",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          1
+        ]
+      }
+    },
+    {
+      "action_value_id": "target_corruption_consumed",
+      "action_value": {
+        "transform_type": "current_buff_memory_value",
+        "memory_float_variable_id": "corruption_consumed",
+        "values": [
+          1
+        ]
+      }
+    }
+  ]
+}

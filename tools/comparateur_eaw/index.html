@@ -1,0 +1,1396 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comparateur Stargate EAW vs SGR2 — Sélection 3D &amp; Audio</title>
+<style>
+  :root {
+    --bg: #080d18;
+    --bg-elev: #0f1729;
+    --card: #131e33;
+    --card-hover: #182640;
+    --border: #233454;
+    --border-hi: #3a5a8f;
+    --text: #e6eefc;
+    --muted: #8ea2c4;
+    --accent: #38bdf8;
+    --accent-dim: rgba(56, 189, 248, 0.16);
+    --gold: #f5b942;
+    --gold-dim: rgba(245, 185, 66, 0.16);
+    --green: #34d399;
+    --green-dim: rgba(52, 211, 153, 0.16);
+    --red: #f87171;
+    --red-dim: rgba(248, 113, 113, 0.16);
+    --purple: #a78bfa;
+    --purple-dim: rgba(167, 139, 250, 0.16);
+    --radius: 10px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: radial-gradient(circle at top center, #11203d 0%, var(--bg) 55%);
+    color: var(--text);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    font-size: 13.5px;
+    line-height: 1.45;
+    min-height: 100vh;
+    padding-bottom: 92px;
+  }
+
+  /* Header */
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: rgba(8, 13, 24, 0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+  }
+  .header-inner {
+    max-width: 1480px;
+    margin: 0 auto;
+    padding: 12px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .gate-icon {
+    width: 36px; height: 36px; border-radius: 50%;
+    border: 3px solid var(--accent);
+    box-shadow: 0 0 14px rgba(56, 189, 248, 0.5), inset 0 0 12px rgba(56, 189, 248, 0.45);
+    display: grid; place-items: center;
+    font-weight: 800; font-size: 13px; color: var(--accent);
+    flex-shrink: 0;
+  }
+  .brand h1 { font-size: 17px; font-weight: 700; letter-spacing: 0.01em; }
+  .brand p { font-size: 11.5px; color: var(--muted); }
+
+  .summary-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .counter-pill {
+    background: var(--bg-elev);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 5px 11px;
+    font-size: 12px;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+  }
+  .counter-pill strong { color: var(--accent); }
+
+  /* Buttons */
+  .btn {
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--text);
+    border-radius: 8px;
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: 0.14s ease;
+    white-space: nowrap;
+  }
+  .btn:hover { background: var(--card-hover); border-color: var(--border-hi); }
+  .btn-primary {
+    background: linear-gradient(135deg, #0ea5e9, #2563eb);
+    border-color: #38bdf8;
+    color: #fff;
+  }
+  .btn-primary:hover { filter: brightness(1.1); }
+  .btn-gold {
+    background: var(--gold-dim);
+    border-color: rgba(245, 185, 66, 0.45);
+    color: var(--gold);
+  }
+  .btn-green {
+    background: var(--green-dim);
+    border-color: rgba(52, 211, 153, 0.45);
+    color: var(--green);
+  }
+  .btn-sm { padding: 4px 8px; font-size: 11.5px; border-radius: 6px; }
+  .btn-play {
+    background: var(--accent-dim);
+    border-color: rgba(56, 189, 248, 0.4);
+    color: var(--accent);
+  }
+  .btn-play.playing {
+    background: var(--green-dim);
+    border-color: var(--green);
+    color: var(--green);
+  }
+
+  /* Tabs & Filters */
+  .nav-wrap {
+    max-width: 1480px;
+    margin: 0 auto;
+    padding: 0 20px 10px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tab {
+    background: transparent;
+    border: 1px solid transparent;
+    color: var(--muted);
+    padding: 7px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.14s ease;
+  }
+  .tab:hover { color: var(--text); background: rgba(255,255,255,0.04); }
+  .tab.active {
+    color: var(--accent);
+    background: var(--accent-dim);
+    border-color: rgba(56, 189, 248, 0.4);
+  }
+  .tab .cnt {
+    font-size: 11px;
+    opacity: 0.8;
+    margin-left: 4px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  main { max-width: 1480px; margin: 16px auto 0; padding: 0 20px; }
+
+  .filter-bar {
+    background: var(--bg-elev);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 12px 14px;
+    margin-bottom: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    justify-content: space-between;
+  }
+  .filter-group { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+  .chip {
+    border: 1px solid var(--border);
+    background: var(--card);
+    color: var(--muted);
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.12s ease;
+  }
+  .chip:hover { color: var(--text); border-color: var(--border-hi); }
+  .chip.active {
+    background: var(--accent-dim);
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .search-input {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    color: var(--text);
+    border-radius: 8px;
+    padding: 6px 11px;
+    font-size: 12.5px;
+    min-width: 220px;
+    outline: none;
+  }
+  .search-input:focus { border-color: var(--accent); }
+  select.mini-select {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    color: var(--text);
+    border-radius: 6px;
+    padding: 3px 7px;
+    font-size: 11.5px;
+  }
+
+  /* Badges */
+  .badge {
+    display: inline-flex; align-items: center;
+    padding: 2px 7px; border-radius: 999px;
+    font-size: 10.5px; font-weight: 700;
+    white-space: nowrap;
+  }
+  .b-crit { background: var(--red-dim); color: var(--red); }
+  .b-high { background: var(--gold-dim); color: var(--gold); }
+  .b-med  { background: var(--accent-dim); color: var(--accent); }
+  .b-opt  { background: var(--purple-dim); color: var(--purple); }
+  .b-ok   { background: var(--green-dim); color: var(--green); }
+  .b-neu  { background: rgba(255,255,255,0.08); color: var(--muted); }
+
+  /* 3D Model Cards */
+  .models-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(560px, 1fr));
+    gap: 14px;
+  }
+  @media (max-width: 660px) { .models-grid { grid-template-columns: 1fr; } }
+
+  .model-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+  .model-card.selected {
+    border-color: var(--green);
+    box-shadow: 0 0 0 1px rgba(52, 211, 153, 0.35);
+  }
+  .model-head {
+    padding: 11px 14px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+    border-bottom: 1px solid var(--border);
+    background: rgba(255,255,255,0.015);
+  }
+  .check-label {
+    display: flex; align-items: flex-start; gap: 10px; cursor: pointer; flex: 1;
+  }
+  .check-label input[type="checkbox"] {
+    width: 18px; height: 18px; margin-top: 2px; accent-color: var(--green); cursor: pointer; flex-shrink: 0;
+  }
+  .model-title { font-weight: 700; font-size: 14px; }
+  .model-meta { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 4px; }
+
+  .compare-split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1px;
+    background: var(--border);
+  }
+  .pane {
+    background: #0b1222;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .pane-label {
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.04em;
+    color: var(--muted); font-weight: 700;
+  }
+  .pane-label.eaw { color: var(--accent); }
+  .img-box {
+    aspect-ratio: 16 / 10;
+    background: #060b16;
+    border-radius: 6px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: zoom-in;
+    position: relative;
+    border: 1px solid rgba(255,255,255,0.06);
+  }
+  .img-box img {
+    width: 100%; height: 100%; object-fit: contain;
+    transition: transform 0.2s ease;
+  }
+  .img-box:hover img { transform: scale(1.04); }
+  .no-img {
+    color: var(--muted); font-size: 11.5px; text-align: center; padding: 12px;
+  }
+  .pane-foot {
+    font-size: 11px; color: var(--muted);
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    font-family: ui-monospace, Consolas, monospace;
+  }
+  .model-note {
+    padding: 9px 14px;
+    font-size: 12px;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+  }
+  .mode-bar {
+    padding: 8px 14px;
+    border-top: 1px solid var(--border);
+    background: rgba(8, 13, 24, 0.55);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .seg-group {
+    display: inline-flex;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 2px;
+    gap: 2px;
+  }
+  .seg-btn {
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    font-size: 11.5px;
+    font-weight: 600;
+    padding: 4px 9px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.12s ease;
+  }
+  .seg-btn:hover { color: var(--text); }
+  .seg-btn.active-replace {
+    background: var(--gold-dim);
+    color: var(--gold);
+    box-shadow: inset 0 0 0 1px rgba(245, 185, 66, 0.45);
+  }
+  .seg-btn.active-add {
+    background: var(--purple-dim);
+    color: var(--purple);
+    box-shadow: inset 0 0 0 1px rgba(167, 139, 250, 0.55);
+  }
+  .seg-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+  .add-note-input {
+    flex: 1;
+    min-width: 210px;
+    background: var(--bg);
+    border: 1px solid rgba(167, 139, 250, 0.45);
+    color: var(--text);
+    border-radius: 6px;
+    padding: 4px 8px;
+    font-size: 11.5px;
+    outline: none;
+  }
+  .add-note-input:focus { border-color: var(--purple); }
+
+  /* List / Audio Tables */
+  .audio-list { display: flex; flex-direction: column; gap: 6px; }
+  .audio-row {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px 12px;
+    display: grid;
+    grid-template-columns: 28px 36px 1fr auto auto;
+    align-items: center;
+    gap: 10px;
+    transition: 0.12s ease;
+  }
+  .audio-row:hover { background: var(--card-hover); }
+  .audio-row.selected { border-color: rgba(52, 211, 153, 0.55); background: rgba(52, 211, 153, 0.05); }
+  .audio-row input[type="checkbox"] { width: 17px; height: 17px; accent-color: var(--green); cursor: pointer; }
+  .audio-name { font-weight: 600; font-size: 13px; }
+  .audio-sub { font-size: 11px; color: var(--muted); font-family: ui-monospace, Consolas, monospace; }
+
+  /* Voices Grid */
+  .voices-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+    gap: 12px;
+  }
+  .voice-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 12px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+  .voice-card.selected { border-color: var(--green); background: rgba(52, 211, 153, 0.04); }
+  .voice-samples { display: flex; flex-wrap: wrap; gap: 5px; }
+
+  /* Skydomes Grid */
+  .sky-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 12px;
+  }
+  .sky-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    display: flex; flex-direction: column;
+  }
+  .sky-card.selected { border-color: var(--green); box-shadow: 0 0 0 1px rgba(52,211,153,0.35); }
+  .sky-card .img-box { border-radius: 0; border: none; aspect-ratio: 16/9; }
+  .sky-foot { padding: 9px 11px; display: flex; align-items: center; gap: 8px; justify-content: space-between; }
+
+  /* Sticky Global Audio Player */
+  .player-dock {
+    position: fixed;
+    left: 0; right: 0; bottom: 0;
+    z-index: 50;
+    background: rgba(11, 18, 34, 0.96);
+    backdrop-filter: blur(12px);
+    border-top: 1px solid var(--border-hi);
+    padding: 10px 20px;
+  }
+  .player-inner {
+    max-width: 1480px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: auto minmax(160px, 280px) 1fr auto;
+    align-items: center;
+    gap: 14px;
+  }
+  .player-title { font-weight: 700; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .player-sub { font-size: 11px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .seek-wrap { display: flex; align-items: center; gap: 10px; }
+  .seek-wrap input[type="range"] { flex: 1; accent-color: var(--accent); cursor: pointer; }
+  .time-txt { font-size: 11.5px; color: var(--muted); font-variant-numeric: tabular-nums; min-width: 78px; text-align: center; }
+  .vol-wrap { display: flex; align-items: center; gap: 6px; font-size: 11.5px; color: var(--muted); }
+  .vol-wrap input[type="range"] { width: 84px; accent-color: var(--accent); }
+
+  /* Modal Zoom */
+  .modal-bg {
+    position: fixed; inset: 0; z-index: 80;
+    background: rgba(4, 8, 16, 0.88);
+    backdrop-filter: blur(6px);
+    display: none; align-items: center; justify-content: center;
+    padding: 20px;
+  }
+  .modal-bg.open { display: flex; }
+  .modal-box {
+    background: var(--bg-elev);
+    border: 1px solid var(--border-hi);
+    border-radius: 12px;
+    max-width: 1180px; width: 100%;
+    max-height: 92vh; overflow: auto;
+    padding: 16px;
+  }
+  .modal-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; gap: 10px; }
+  .modal-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .modal-grid.single { grid-template-columns: 1fr; }
+  .modal-grid img { width: 100%; max-height: 70vh; object-fit: contain; background: #050912; border-radius: 8px; border: 1px solid var(--border); }
+
+  /* Toast */
+  .toast {
+    position: fixed; top: 76px; right: 20px; z-index: 90;
+    background: #102a22; border: 1px solid var(--green); color: var(--green);
+    padding: 10px 16px; border-radius: 8px; font-weight: 600; font-size: 13px;
+    box-shadow: 0 8px 28px rgba(0,0,0,0.45);
+    display: none;
+  }
+  .toast.show { display: block; }
+
+  .export-box {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px;
+    display: flex; flex-direction: column; gap: 14px;
+  }
+  .export-pre {
+    background: #070b14; border: 1px solid var(--border); border-radius: 8px;
+    padding: 12px; font-family: ui-monospace, Consolas, monospace; font-size: 11.5px;
+    color: #b9d4ff; max-height: 460px; overflow: auto; white-space: pre-wrap;
+  }
+  .warning-banner {
+    background: var(--gold-dim);
+    border: 1px solid rgba(245, 185, 66, 0.4);
+    color: var(--gold);
+    padding: 10px 14px;
+    border-radius: 8px;
+    margin-bottom: 14px;
+    font-size: 12.5px;
+    display: none;
+  }
+</style>
+</head>
+<body><style>
+body:not(.classic)>header,body:not(.classic)>main,.classic #library{display:none}
+#library{max-width:1530px;margin:auto;padding:20px}
+#library h1{font-size:23px}
+#library small{color:#a7bad6;overflow-wrap:anywhere}
+.libline,#sections{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#library .libline{justify-content:space-between}
+#library select,#library input:not([type=checkbox]){background:#0b1528;color:var(--text);border:1px solid var(--border-hi);padding:9px;border-radius:7px;min-width:0}
+#query{flex:1;min-width:200px!important}
+#sections{margin:18px 0 10px}
+#cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(345px,100%),1fr));gap:15px}
+#cards article{display:flex;flex-direction:column;gap:9px;padding:15px;background:var(--card);border:1px solid var(--border);border-radius:11px;overflow-wrap:anywhere}
+#cards article.picked{border-color:var(--accent)}
+#cards h3{font-size:16px}
+#cards p{flex:1;color:#c9d6ec}
+#cards b{display:block;color:var(--accent);font-size:12px;margin-bottom:4px}
+.pictures{display:flex;background:#070e1c;border-radius:7px;overflow:hidden}
+.pictures figure{flex:1;min-width:0;text-align:center;color:var(--muted);font-size:12px;padding:6px}
+.pictures img{display:block;cursor:zoom-in;width:100%;height:174px;object-fit:contain}
+#library button:disabled{opacity:.4}
+#library nav{background:#0c1424;padding:10px 0;position:sticky;top:0;z-index:5;margin-bottom:12px}
+#library a{color:var(--accent)}
+</style>
+<section id="library">
+<div class="libline"><div><h1>Stargate • Catalogue Empire at War</h1>
+<small>Sources locales EAW et intégrations SGR2 · <a href="?classique">Comparateur initial et ancienne sélection</a></small></div>
+<div class="libline"><button class="btn" id="chosen">Ma sélection</button><button class="btn" id="exportLib">Export JSON</button><button class="btn btn-primary" id="saveLib">Enregistrer mes choix</button></div></div>
+<div id="sections"></div>
+<div id="breakdown" style="color:#a7bad6;margin:0 0 12px"></div>
+<div class="libline"><input type="search" id="query" placeholder="Rechercher un modèle, un son, une cible…">
+<select id="status"><option value="">Tous les statuts</option><option>À étudier</option><option>Intégré</option><option>Converti</option><option>Adapté</option><option>Doublon</option><option value="choix">Ma sélection</option></select>
+<select id="family"></select><select id="faction"></select><button class="btn" id="resetLib">Réinitialiser</button></div>
+<details style="margin-top:12px;color:#a7bad6"><summary>Comment lire les fiches ?</summary>Intégré indique un fichier présent et référencé dans le mod. Converti indique un fichier présent sans liaison directe identifiée. Adapté désigne une source retravaillée. Les propositions sont déduites des noms, des catégories et des correspondances connues. Les entrées des archives MEG sont indexées dans Autres. Les choix sont indépendants du comparateur initial. Seules les fiches cochées figurent dans la sélection. Aucun import automatique.</details>
+<nav class="libline"><span id="matches">Chargement…</span><div class="libline"><button class="btn btn-sm" id="prev">← Précédent</button><button class="btn btn-sm" id="next">Suivant →</button></div></nav>
+<div id="cards"></div>
+</section>
+
+<header>
+  <div class="header-inner">
+    <div class="brand">
+      <div class="gate-icon">SG</div>
+      <div>
+        <h1>Comparateur Stargate EAW vs SGR2</h1>
+        <p>Prévisualise les modèles 3D, écoute les musiques, voix &amp; bruitages, coche tes choix puis enregistre.</p>
+      </div>
+    </div>
+    <div class="summary-bar">
+      <div class="counter-pill" id="liveSummary">Chargement...</div>
+      <button class="btn btn-gold" onclick="applyPreset('recommended')">Sélection conseillée</button>
+      <button class="btn btn-primary" onclick="saveToServer()">Enregistrer ma sélection</button>
+      <button class="btn" onclick="copyTextSummary()">Copier le résumé</button>
+    </div>
+  </div>
+  <div class="nav-wrap">
+    <div class="tabs" id="tabsBar">
+      <button class="tab active" data-tab="models">Modèles 3D <span class="cnt" id="cnt-models"></span></button>
+      <button class="tab" data-tab="music">Musiques <span class="cnt" id="cnt-music"></span></button>
+      <button class="tab" data-tab="voices">Voix EN <span class="cnt" id="cnt-voices"></span></button>
+      <button class="tab" data-tab="sfx">Bruitages &amp; Portes <span class="cnt" id="cnt-sfx"></span></button>
+      <button class="tab" data-tab="skydomes">Skydomes &amp; Textures <span class="cnt" id="cnt-skydomes"></span></button>
+      <button class="tab" data-tab="export">Récapitulatif &amp; Export</button>
+    </div>
+    <div style="display:flex; gap:6px; flex-wrap:wrap;">
+      <button class="btn btn-sm" onclick="applyPreset('wave1')">Vague 1 (Audio)</button>
+      <button class="btn btn-sm" onclick="applyPreset('wave2')">Vague 2 (Voix)</button>
+      <button class="btn btn-sm" onclick="applyPreset('wave3')">Vague 3 (3D prio.)</button>
+      <button class="btn btn-sm" onclick="clearAll()">Tout décocher</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div id="fileProtoWarn" class="warning-banner">
+    Mode fichier local détecté : lance <strong>Ouvrir_Comparateur.bat</strong> pour activer la lecture audio directe et la sauvegarde automatique de ta sélection.
+  </div>
+  <div id="filterArea"></div>
+  <div id="contentArea"></div>
+</main>
+
+<!-- Global Audio Dock -->
+<div class="player-dock">
+  <div class="player-inner">
+    <div style="display:flex; gap:6px;">
+      <button class="btn btn-play" id="dockPlayBtn" onclick="toggleDockPlay()" disabled>&#9654; Lecture</button>
+      <button class="btn btn-sm" onclick="stopAudio()">&#9632;</button>
+    </div>
+    <div style="min-width:0;">
+      <div class="player-title" id="dockTitle">Aucun son en lecture</div>
+      <div class="player-sub" id="dockSub">Clique sur un bouton Lecture dans n'importe quel onglet</div>
+    </div>
+    <div class="seek-wrap">
+      <input type="range" id="dockSeek" min="0" max="100" value="0" step="0.1">
+      <span class="time-txt" id="dockTime">0:00 / 0:00</span>
+    </div>
+    <div class="vol-wrap">
+      <span>Vol</span>
+      <input type="range" id="dockVol" min="0" max="1" step="0.02" value="0.75">
+    </div>
+  </div>
+</div>
+
+<!-- Lightbox Modal -->
+<div class="modal-bg" id="zoomModal" onclick="if(event.target===this) closeZoom()">
+  <div class="modal-box">
+    <div class="modal-head">
+      <div>
+        <h3 id="zoomTitle" style="font-size:15px;"></h3>
+        <div id="zoomSub" style="font-size:12px; color:var(--muted);"></div>
+      </div>
+      <button class="btn" onclick="closeZoom()">Fermer (Échap)</button>
+    </div>
+    <div id="zoomBody"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+let CATALOG = null;
+let ACTIVE_TAB = 'models';
+let FILTERS = {
+  models: { faction: 'Toutes', wave: 'Toutes', q: '' },
+  music: { faction: 'Toutes', q: '' },
+  voices: { faction: 'Toutes', q: '' },
+  sfx: { group: 'Tous', faction: 'Toutes', q: '' },
+  skydomes: { kind: 'Tous', q: '' }
+};
+let STATE = {
+  selected: {},       // id -> true
+  musicTarget: {},    // mus_id -> faction override
+  modelMode: {},      // m_id -> 'replace' | 'add'
+  modelNote: {},      // m_id -> optional custom role/name when 'add'
+  sfxMode: {},        // sfx_id -> 'replace' | 'add'
+  voiceMode: {},      // vox_id -> 'add' | 'replace'
+};
+
+function getModelMode(m) {
+  if (!m.curUnit) return 'add';
+  if (STATE.modelMode[m.id]) return STATE.modelMode[m.id];
+  return /ajouter/i.test(m.action) && !/remplacer/i.test(m.action) ? 'add' : 'replace';
+}
+
+function setModelMode(id, mode) {
+  STATE.modelMode[id] = mode;
+  STATE.selected[id] = true; // choosing a mode activates selection automatically
+  persistLocal();
+  renderContentOnly();
+}
+
+function setModelNote(id, val) {
+  if (val.trim()) STATE.modelNote[id] = val;
+  else delete STATE.modelNote[id];
+  persistLocal();
+}
+
+function setVisibleModelsMode(mode) {
+  const visible = getVisibleItems('models');
+  let changed = 0;
+  for (const m of visible) {
+    if (mode === 'replace' && !m.curUnit) continue;
+    STATE.modelMode[m.id] = mode;
+    changed++;
+  }
+  persistLocal();
+  renderContentOnly();
+  toast(`${changed} modèles visibles passés en mode « ${mode === 'add' ? 'Ajouter en plus' : 'Remplacer'} ».`);
+}
+
+function getSfxMode(s) {
+  if (!s.currentSfx) return 'add';
+  return STATE.sfxMode[s.id] || 'add';
+}
+
+function getVoiceMode(v) {
+  return STATE.voiceMode[v.id] || 'add';
+}
+
+const AUDIO = new Audio();
+AUDIO.volume = 0.75;
+let CURRENT_URL = null;
+
+function toast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(toast._tm);
+  toast._tm = setTimeout(() => t.classList.remove('show'), 2800);
+}
+
+function fmtTime(s) {
+  if (!isFinite(s) || s < 0) return '0:00';
+  const m = Math.floor(s / 60);
+  const sec = Math.floor(s % 60);
+  return `${m}:${sec < 10 ? '0' : ''}${sec}`;
+}
+
+function playUrl(url, title, subtitle) {
+  if (CURRENT_URL === url && !AUDIO.paused) {
+    AUDIO.pause();
+    updateDockButtons();
+    return;
+  }
+  CURRENT_URL = url;
+  AUDIO.src = url;
+  AUDIO.play().catch(err => toast('Erreur lecture audio : ' + err.message));
+  document.getElementById('dockTitle').textContent = title;
+  document.getElementById('dockSub').textContent = subtitle || '';
+  document.getElementById('dockPlayBtn').disabled = false;
+  updateDockButtons();
+}
+
+function toggleDockPlay() {
+  if (!CURRENT_URL) return;
+  if (AUDIO.paused) AUDIO.play();
+  else AUDIO.pause();
+  updateDockButtons();
+}
+
+function stopAudio() {
+  AUDIO.pause();
+  AUDIO.currentTime = 0;
+  CURRENT_URL = null;
+  document.getElementById('dockTitle').textContent = 'Aucun son en lecture';
+  document.getElementById('dockSub').textContent = 'Clique sur un bouton Lecture dans n\'importe quel onglet';
+  document.getElementById('dockSeek').value = 0;
+  document.getElementById('dockTime').textContent = '0:00 / 0:00';
+  document.getElementById('dockPlayBtn').disabled = true;
+  updateDockButtons();
+}
+
+function updateDockButtons() {
+  const btn = document.getElementById('dockPlayBtn');
+  const playing = CURRENT_URL && !AUDIO.paused;
+  btn.innerHTML = playing ? '&#10074;&#10074; Pause' : '&#9654; Lecture';
+  btn.classList.toggle('playing', !!playing);
+  document.querySelectorAll('[data-audio-url]').forEach(el => {
+    const match = el.getAttribute('data-audio-url') === CURRENT_URL && !AUDIO.paused;
+    el.classList.toggle('playing', match);
+    if (el.dataset.shortPlay) el.innerHTML = match ? '&#10074;&#10074;' : '&#9654;';
+  });
+}
+
+AUDIO.addEventListener('timeupdate', () => {
+  if (AUDIO.duration) {
+    document.getElementById('dockSeek').value = (AUDIO.currentTime / AUDIO.duration) * 100;
+    document.getElementById('dockTime').textContent = `${fmtTime(AUDIO.currentTime)} / ${fmtTime(AUDIO.duration)}`;
+  }
+});
+AUDIO.addEventListener('ended', updateDockButtons);
+AUDIO.addEventListener('pause', updateDockButtons);
+AUDIO.addEventListener('play', updateDockButtons);
+document.getElementById('dockSeek').addEventListener('input', e => {
+  if (AUDIO.duration) AUDIO.currentTime = (Number(e.target.value) / 100) * AUDIO.duration;
+});
+document.getElementById('dockVol').addEventListener('input', e => {
+  AUDIO.volume = Number(e.target.value);
+});
+
+function persistLocal() {
+  try { localStorage.setItem('sgr2_eaw_selection_v1', JSON.stringify(STATE)); } catch {}
+  updateCounters();
+}
+
+function toggleItem(id, checked) {
+  if (checked) STATE.selected[id] = true;
+  else delete STATE.selected[id];
+  persistLocal();
+  const card = document.querySelector(`[data-card-id="${id}"]`);
+  if (card) card.classList.toggle('selected', !!checked);
+}
+
+function applyDefaults(onlyPredicate = null) {
+  const all = [
+    ...CATALOG.models,
+    ...CATALOG.music,
+    ...CATALOG.voices,
+    ...CATALOG.sfx,
+    ...CATALOG.skydomes,
+  ];
+  for (const item of all) {
+    if (onlyPredicate) {
+      if (onlyPredicate(item)) STATE.selected[item.id] = true;
+    } else if (item.defaultSelected) {
+      STATE.selected[item.id] = true;
+    }
+  }
+}
+
+function applyPreset(preset) {
+  if (preset === 'recommended') {
+    STATE.selected = {};
+    applyDefaults();
+    toast('Sélection conseillée (Vagues 1 à 3) appliquée.');
+  } else if (preset === 'wave1') {
+    applyDefaults(i => i.wave === 1 && i.defaultSelected);
+    toast('Vague 1 (Musiques & Bruitages recommandés) ajoutée.');
+  } else if (preset === 'wave2') {
+    applyDefaults(i => i.wave === 2 && i.defaultSelected);
+    toast('Vague 2 (Voix EN recommandées) ajoutée.');
+  } else if (preset === 'wave3') {
+    applyDefaults(i => i.wave === 3 && i.defaultSelected);
+    toast('Vague 3 (Modèles 3D prioritaires) ajoutée.');
+  }
+  persistLocal();
+  renderCurrentTab();
+}
+
+function clearAll() {
+  STATE.selected = {};
+  persistLocal();
+  renderCurrentTab();
+  toast('Toutes les cases ont été décochées.');
+}
+
+function selectVisible(selectBool) {
+  const visible = getVisibleItems(ACTIVE_TAB);
+  for (const item of visible) {
+    if (selectBool) STATE.selected[item.id] = true;
+    else delete STATE.selected[item.id];
+  }
+  persistLocal();
+  renderCurrentTab();
+}
+
+function updateCounters() {
+  if (!CATALOG) return;
+  const countSel = arr => arr.filter(x => STATE.selected[x.id]).length;
+  const selModels = CATALOG.models.filter(x => STATE.selected[x.id]);
+  const cm = selModels.length;
+  const cmAdd = selModels.filter(x => getModelMode(x) === 'add').length;
+  const cmRep = cm - cmAdd;
+  const cmu = countSel(CATALOG.music);
+  const cv = countSel(CATALOG.voices);
+  const cs = countSel(CATALOG.sfx);
+  const ck = countSel(CATALOG.skydomes);
+
+  document.getElementById('cnt-models').textContent = `(${cm}/${CATALOG.models.length})`;
+  document.getElementById('cnt-music').textContent = `(${cmu}/${CATALOG.music.length})`;
+  document.getElementById('cnt-voices').textContent = `(${cv}/${CATALOG.voices.length})`;
+  document.getElementById('cnt-sfx').textContent = `(${cs}/${CATALOG.sfx.length})`;
+  document.getElementById('cnt-skydomes').textContent = `(${ck}/${CATALOG.skydomes.length})`;
+
+  document.getElementById('liveSummary').innerHTML =
+    `<strong>${cm}</strong> 3D (${cmRep} rempl., ${cmAdd} ajouts) &middot; <strong>${cmu}</strong> musiques &middot; <strong>${cv}</strong> voix &middot; <strong>${cs}</strong> SFX &middot; <strong>${ck}</strong> skydomes`;
+}
+
+function buildExportPayload() {
+  const models = CATALOG.models.filter(x => STATE.selected[x.id]).map(x => {
+    const mode = getModelMode(x);
+    return {
+      id: x.id,
+      faction: x.faction,
+      mode,
+      modeLabel: mode === 'add' ? 'Ajouter en plus' : 'Remplacer',
+      label: x.label,
+      targetUnit: mode === 'replace' ? x.curUnit : null,
+      inspiredByUnit: x.curUnit || null,
+      customNote: STATE.modelNote[x.id] || null,
+      alo: x.alo,
+      wave: x.wave,
+    };
+  });
+  const music = CATALOG.music.filter(x => STATE.selected[x.id]).map(x => ({
+    id: x.id, file: x.file, targetFaction: STATE.musicTarget[x.id] || x.faction, tag: x.tag
+  }));
+  const voices = CATALOG.voices.filter(x => STATE.selected[x.id]).map(x => ({
+    id: x.id,
+    speaker: x.speaker,
+    folder: x.folder,
+    faction: x.faction,
+    mode: getVoiceMode(x),
+    engClips: x.count,
+  }));
+  const sfx = CATALOG.sfx.filter(x => STATE.selected[x.id]).map(x => ({
+    id: x.id,
+    folder: x.folder,
+    file: x.file,
+    group: x.group,
+    faction: x.faction,
+    mode: getSfxMode(x),
+  }));
+  const skydomes = CATALOG.skydomes.filter(x => STATE.selected[x.id]).map(x => ({
+    id: x.id, kind: x.kind, file: x.file, name: x.name
+  }));
+  return {
+    savedAt: new Date().toISOString(),
+    totals: {
+      models: models.length,
+      modelsReplace: models.filter(m => m.mode === 'replace').length,
+      modelsAdd: models.filter(m => m.mode === 'add').length,
+      music: music.length,
+      voices: voices.length,
+      sfx: sfx.length,
+      skydomes: skydomes.length,
+    },
+    models, music, voices, sfx, skydomes,
+    rawSelectedIds: Object.keys(STATE.selected),
+    musicTargetOverrides: STATE.musicTarget,
+    modelModeOverrides: STATE.modelMode,
+    modelNoteOverrides: STATE.modelNote,
+    sfxModeOverrides: STATE.sfxMode,
+    voiceModeOverrides: STATE.voiceMode,
+  };
+}
+
+async function saveToServer() {
+  const payload = buildExportPayload();
+  try {
+    const res = await fetch('/api/selection', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    });
+    const j = await res.json();
+    if (j.ok) toast('Sélection enregistrée dans selection_baptiste.json !');
+    else toast('Erreur sauvegarde : ' + j.error);
+  } catch {
+    downloadJson();
+  }
+}
+
+function downloadJson() {
+  const payload = buildExportPayload();
+  const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'selection_baptiste.json';
+  a.click();
+  toast('Fichier selection_baptiste.json téléchargé.');
+}
+
+function buildHumanTextSummary() {
+  const p = buildExportPayload();
+  const lines = [
+    `Ma sélection Stargate EAW (${p.totals.models} modèles 3D [${p.totals.modelsReplace} remplacements, ${p.totals.modelsAdd} ajouts en plus], ${p.totals.music} musiques, ${p.totals.voices} locuteurs voix, ${p.totals.sfx} bruitages, ${p.totals.skydomes} skydomes/textures) :`,
+    '',
+    `## Modèles 3D (${p.models.length})`,
+    ...p.models.map(m => {
+      const dest = m.mode === 'add'
+        ? `AJOUTER EN PLUS${m.customNote ? ' — ' + m.customNote : ''}`
+        : `REMPLACER ${m.targetUnit}`;
+      return `- [${m.faction}] [${dest}] ${m.label} (${m.alo})`;
+    }),
+    '',
+    `## Musiques (${p.music.length})`,
+    ...p.music.map(m => `- [${m.targetFaction}] ${m.file}`),
+    '',
+    `## Voix EN (${p.voices.length} locuteurs)`,
+    ...p.voices.map(v => `- [${v.faction}] [${v.mode === 'replace' ? 'REMPLACER' : 'AJOUTER'}] ${v.speaker} (${v.engClips} répliques EN)`),
+    '',
+    `## Bruitages (${p.sfx.length})`,
+    ...p.sfx.map(s => `- [${s.group} / ${s.faction}] [${s.mode === 'replace' ? 'REMPLACER' : 'AJOUTER'}] ${s.folder}/${s.file}`),
+    '',
+    `## Skydomes & Textures (${p.skydomes.length})`,
+    ...p.skydomes.map(k => `- [${k.kind}] ${k.file}`),
+  ];
+  return lines.join('\n');
+}
+
+async function copyTextSummary() {
+  const txt = buildHumanTextSummary();
+  try {
+    await navigator.clipboard.writeText(txt);
+    toast('Résumé copié dans le presse-papiers !');
+  } catch {
+    ACTIVE_TAB = 'export';
+    setActiveTabUi();
+    renderCurrentTab();
+    toast('Copie bloquée : utilise le bloc texte dans Récapitulatif.');
+  }
+}
+
+function prioClass(p) {
+  if (p === 'Critique') return 'b-crit';
+  if (p === 'Élevée') return 'b-high';
+  if (p === 'Moyenne') return 'b-med';
+  return 'b-opt';
+}
+
+function getVisibleItems(tab) {
+  if (!CATALOG) return [];
+  if (tab === 'models') {
+    const f = FILTERS.models;
+    const q = f.q.toLowerCase();
+    return CATALOG.models.filter(x =>
+      (f.faction === 'Toutes' || x.faction === f.faction) &&
+      (f.wave === 'Toutes' || String(x.wave) === f.wave) &&
+      (!q || (x.label + ' ' + x.alo + ' ' + (x.curUnit || '') + ' ' + x.note).toLowerCase().includes(q))
+    );
+  }
+  if (tab === 'music') {
+    const f = FILTERS.music;
+    const q = f.q.toLowerCase();
+    return CATALOG.music.filter(x =>
+      (f.faction === 'Toutes' || (STATE.musicTarget[x.id] || x.faction) === f.faction) &&
+      (!q || (x.name + ' ' + x.file + ' ' + x.tag).toLowerCase().includes(q))
+    );
+  }
+  if (tab === 'voices') {
+    const f = FILTERS.voices;
+    const q = f.q.toLowerCase();
+    return CATALOG.voices.filter(x =>
+      (f.faction === 'Toutes' || x.faction === f.faction) &&
+      (!q || (x.speaker + ' ' + x.faction).toLowerCase().includes(q))
+    );
+  }
+  if (tab === 'sfx') {
+    const f = FILTERS.sfx;
+    const q = f.q.toLowerCase();
+    return CATALOG.sfx.filter(x =>
+      (f.group === 'Tous' || x.group === f.group) &&
+      (f.faction === 'Toutes' || x.faction === f.faction) &&
+      (!q || (x.name + ' ' + x.file + ' ' + x.group + ' ' + x.faction).toLowerCase().includes(q))
+    );
+  }
+  if (tab === 'skydomes') {
+    const f = FILTERS.skydomes;
+    const q = f.q.toLowerCase();
+    return CATALOG.skydomes.filter(x =>
+      (f.kind === 'Tous' || x.kind === f.kind) &&
+      (!q || (x.name + ' ' + x.file).toLowerCase().includes(q))
+    );
+  }
+  return [];
+}
+
+function openZoomModel(id) {
+  const m = CATALOG.models.find(x => x.id === id);
+  if (!m) return;
+  document.getElementById('zoomTitle').textContent = `${m.label} (${m.faction})`;
+  document.getElementById('zoomSub').textContent = `Actuel : ${m.curMesh} (${m.curSource})  ↔  EAW : ${m.alo} (${m.aloMb} Mo)`;
+  const left = m.curImg
+    ? `<div><div class="pane-label" style="margin-bottom:6px;">Actuel SGR2 (${m.curMesh})</div><img src="${m.curImg}"></div>`
+    : `<div><div class="pane-label" style="margin-bottom:6px;">Actuel SGR2</div><div class="no-img" style="padding:60px;background:#050912;border-radius:8px;">Nouvel ajout (pas d'unité existante)</div></div>`;
+  const right = `<div><div class="pane-label eaw" style="margin-bottom:6px;">Modèle EAW (${m.alo})</div><img src="${m.eawImg}"></div>`;
+  document.getElementById('zoomBody').innerHTML = `<div class="modal-grid">${left}${right}</div><p style="margin-top:10px;color:var(--muted);font-size:12.5px;">${m.note}</p>`;
+  document.getElementById('zoomModal').classList.add('open');
+}
+
+function openZoomSky(id) {
+  const s = CATALOG.skydomes.find(x => x.id === id);
+  if (!s) return;
+  document.getElementById('zoomTitle').textContent = s.name;
+  document.getElementById('zoomSub').textContent = `${s.kind} — ${s.file}`;
+  document.getElementById('zoomBody').innerHTML = `<div class="modal-grid single"><img src="${s.imgUrl}"></div>`;
+  document.getElementById('zoomModal').classList.add('open');
+}
+
+function closeZoom() { document.getElementById('zoomModal').classList.remove('open'); }
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeZoom(); });
+
+function renderFilters() {
+  const area = document.getElementById('filterArea');
+  if (ACTIVE_TAB === 'export') { area.innerHTML = ''; return; }
+
+  const mkChips = (items, current, onClickExpr) => items.map(v =>
+    `<button class="chip ${current === v ? 'active' : ''}" onclick="${onClickExpr}('${v.replace(/'/g, "\\'")}')">${v}</button>`
+  ).join('');
+
+  let leftHtml = '';
+  let qVal = FILTERS[ACTIVE_TAB].q || '';
+
+  if (ACTIVE_TAB === 'models') {
+    const facs = ['Toutes', ...new Set(CATALOG.models.map(x => x.faction))];
+    leftHtml = `
+      <div class="filter-group">${mkChips(facs, FILTERS.models.faction, 'setModelFac')}</div>
+      <div class="filter-group">
+        ${mkChips(['Toutes', '3', '4'], FILTERS.models.wave, 'setModelWave').replace(/>3</g, '>Vague 3 (Prio.)<').replace(/>4</g, '>Vague 4 (Bonus)<')}
+      </div>`;
+  } else if (ACTIVE_TAB === 'music') {
+    const facs = ['Toutes', 'Ori', "Tau'ri", 'Asurans', "Goa'uld / Ba'al", 'Anciens', 'Asgard', 'Wraith', 'Général / Ambiance'];
+    leftHtml = `<div class="filter-group">${mkChips(facs, FILTERS.music.faction, 'setMusicFac')}</div>`;
+  } else if (ACTIVE_TAB === 'voices') {
+    const facs = ['Toutes', "Tau'ri", 'Ori', 'Asurans', 'Anciens', "Goa'uld / Ba'al", 'Wraith', 'Asgard', 'PNJ / Mineures'];
+    leftHtml = `<div class="filter-group">${mkChips(facs, FILTERS.voices.faction, 'setVoiceFac')}</div>`;
+  } else if (ACTIVE_TAB === 'sfx') {
+    const groups = ['Tous', ...new Set(CATALOG.sfx.map(x => x.group))];
+    const facs = ['Toutes', 'Ori', "Tau'ri", 'Asurans', 'Anciens', 'Asgard', "Goa'uld / Ba'al", 'Wraith', 'PNJ / Mineures', 'Toutes'];
+    const uniqFacs = [...new Set(facs)];
+    leftHtml = `
+      <div class="filter-group">${mkChips(groups, FILTERS.sfx.group, 'setSfxGroup')}</div>
+      <div class="filter-group">${mkChips(uniqFacs, FILTERS.sfx.faction, 'setSfxFac')}</div>`;
+  } else if (ACTIVE_TAB === 'skydomes') {
+    const kinds = ['Tous', 'Texture Superporte', 'Skydome spatial'];
+    leftHtml = `<div class="filter-group">${mkChips(kinds, FILTERS.skydomes.kind, 'setSkyKind')}</div>`;
+  }
+
+  const extraModelBtns = ACTIVE_TAB === 'models' ? `
+        <button class="btn btn-sm" style="border-color:rgba(167,139,250,0.5);color:var(--purple);" onclick="setVisibleModelsMode('add')">Visibles → + Ajouter en plus</button>
+        <button class="btn btn-sm" style="border-color:rgba(245,185,66,0.45);color:var(--gold);" onclick="setVisibleModelsMode('replace')">Visibles → Remplacer</button>` : '';
+
+  area.innerHTML = `
+    <div class="filter-bar">
+      <div style="display:flex; flex-direction:column; gap:7px;">${leftHtml}</div>
+      <div class="filter-group">
+        <input class="search-input" type="search" placeholder="Rechercher..." value="${qVal.replace(/"/g, '&quot;')}" oninput="setSearch(this.value)">
+        ${extraModelBtns}
+        <button class="btn btn-sm btn-green" onclick="selectVisible(true)">Tout cocher ici</button>
+        <button class="btn btn-sm" onclick="selectVisible(false)">Décocher ici</button>
+      </div>
+    </div>`;
+}
+
+function setModelFac(v) { FILTERS.models.faction = v; renderCurrentTab(); }
+function setModelWave(v) { FILTERS.models.wave = v; renderCurrentTab(); }
+function setMusicFac(v) { FILTERS.music.faction = v; renderCurrentTab(); }
+function setVoiceFac(v) { FILTERS.voices.faction = v; renderCurrentTab(); }
+function setSfxGroup(v) { FILTERS.sfx.group = v; renderCurrentTab(); }
+function setSfxFac(v) { FILTERS.sfx.faction = v; renderCurrentTab(); }
+function setSkyKind(v) { FILTERS.skydomes.kind = v; renderCurrentTab(); }
+function setSearch(v) { FILTERS[ACTIVE_TAB].q = v; renderContentOnly(); }
+
+function renderContentOnly() {
+  const area = document.getElementById('contentArea');
+
+  if (ACTIVE_TAB === 'models') {
+    const list = getVisibleItems('models');
+    area.innerHTML = `<div class="models-grid">` + list.map(m => {
+      const sel = !!STATE.selected[m.id];
+      const mode = getModelMode(m);
+      const curNote = STATE.modelNote[m.id] || '';
+      const curSizeTxt = m.curKb ? `${m.curKb} Ko` : m.curSource;
+      return `
+      <div class="model-card ${sel ? 'selected' : ''}" data-card-id="${m.id}">
+        <div class="model-head">
+          <label class="check-label">
+            <input type="checkbox" ${sel ? 'checked' : ''} onchange="toggleItem('${m.id}', this.checked)">
+            <div>
+              <div class="model-title">${m.label}</div>
+              <div class="model-meta">
+                <span class="badge b-neu">${m.faction}</span>
+                <span class="badge ${prioClass(m.priority)}">${m.priority}</span>
+                <span class="badge ${mode === 'add' ? 'b-opt' : 'b-high'}">${mode === 'add' ? '+ Ajouter en plus' : 'Remplacer'}</span>
+                <span class="badge b-neu">Vague ${m.wave}</span>
+                ${m.curSource === 'BASE vanilla' ? '<span class="badge b-crit">Mesh vanilla actuel !</span>' : ''}
+              </div>
+            </div>
+          </label>
+          <button class="btn btn-sm" onclick="openZoomModel('${m.id}')">Zoom</button>
+        </div>
+        <div class="compare-split">
+          <div class="pane">
+            <div class="pane-label"><span>${mode === 'add' && m.curUnit ? 'Référence actuelle (conservée)' : 'Actuel (SGR2)'}</span><span>${curSizeTxt}</span></div>
+            <div class="img-box" onclick="openZoomModel('${m.id}')">
+              ${m.curImg ? `<img loading="lazy" src="${m.curImg}" alt="${m.curMesh}">` : `<div class="no-img">${m.curUnit ? 'Aperçu L1/L2 indisponible (' + m.curMesh + ')' : 'Nouvel ajout (absent de SGR2)'}</div>`}
+            </div>
+            <div class="pane-foot" title="${m.curMesh}">${m.curMesh} (${m.curSource})</div>
+          </div>
+          <div class="pane">
+            <div class="pane-label eaw"><span>Proposé (EAW)</span><span>${m.aloMb} Mo ALO</span></div>
+            <div class="img-box" onclick="openZoomModel('${m.id}')">
+              <img loading="lazy" src="${m.eawImg}" alt="${m.alo}" onerror="this.outerHTML='<div class=no-img>Rendu en attente...</div>'">
+            </div>
+            <div class="pane-foot" title="${m.alo}">${m.alo}</div>
+          </div>
+        </div>
+        <div class="mode-bar">
+          <div class="seg-group" title="Choisir si ce modèle remplace l'actuel ou est ajouté comme unité supplémentaire">
+            <button class="seg-btn ${mode === 'replace' ? 'active-replace' : ''}" ${!m.curUnit ? 'disabled title="Aucune unité existante à remplacer"' : ''} onclick="setModelMode('${m.id}', 'replace')">Remplacer l'actuel</button>
+            <button class="seg-btn ${mode === 'add' ? 'active-add' : ''}" onclick="setModelMode('${m.id}', 'add')">+ Ajouter en plus</button>
+          </div>
+          ${mode === 'add' ? `<input class="add-note-input" type="text" placeholder="Rôle / nom souhaité (optionnel, ex: variante lourde, héros...)" value="${curNote.replace(/"/g, '&quot;')}" oninput="setModelNote('${m.id}', this.value)">` : `<span style="font-size:11px; color:var(--muted);">Remplacera <code>${m.curUnit}</code></span>`}
+        </div>
+        <div class="model-note">${m.note}</div>
+      </div>`;
+    }).join('') + `</div>`;
+    return;
+  }
+
+  if (ACTIVE_TAB === 'music') {
+    const list = getVisibleItems('music');
+    const facOpts = ['Ori', "Tau'ri", 'Asurans', "Goa'uld / Ba'al", 'Anciens', 'Asgard', 'Wraith', 'Général / Ambiance'];
+    area.innerHTML = `<div class="audio-list">` + list.map(m => {
+      const sel = !!STATE.selected[m.id];
+      const curFac = STATE.musicTarget[m.id] || m.faction;
+      return `
+      <div class="audio-row ${sel ? 'selected' : ''}" data-card-id="${m.id}">
+        <input type="checkbox" ${sel ? 'checked' : ''} onchange="toggleItem('${m.id}', this.checked)">
+        <button class="btn btn-sm btn-play" data-short-play="1" data-audio-url="${m.audioUrl}"
+          onclick="playUrl('${m.audioUrl}', '${m.name.replace(/'/g,"\\'")}', 'Musique EAW — ${curFac.replace(/'/g,"\\'")}')">&#9654;</button>
+        <div style="min-width:0;">
+          <div class="audio-name">${m.name} ${m.defaultSelected ? '<span class="badge b-ok" style="margin-left:5px;">Conseillé</span>' : ''}</div>
+          <div class="audio-sub">${m.file} &middot; ${m.mb} Mo &middot; ${m.tag}</div>
+        </div>
+        <select class="mini-select" title="Playlist cible" onchange="STATE.musicTarget['${m.id}']=this.value; persistLocal();">
+          ${facOpts.map(f => `<option value="${f}" ${f === curFac ? 'selected' : ''}>Playlist : ${f}</option>`).join('')}
+        </select>
+        <span class="badge b-neu">Vague ${m.wave}</span>
+      </div>`;
+    }).join('') + `</div>`;
+    updateDockButtons();
+    return;
+  }
+
+  if (ACTIVE_TAB === 'voices') {
+    const list = getVisibleItems('voices');
+    const hasExistingVoices = new Set(['Asgard', "Goa'uld / Ba'al", 'Wraith']);
+    area.innerHTML = `<div class="voices-grid">` + list.map(v => {
+      const sel = !!STATE.selected[v.id];
+      const vMode = getVoiceMode(v);
+      const modeSelect = hasExistingVoices.has(v.faction)
+        ? `<select class="mini-select" style="margin-top:4px;" onchange="STATE.voiceMode['${v.id}']=this.value; persistLocal();">
+             <option value="add" ${vMode === 'add' ? 'selected' : ''}>+ Ajouter en plus des voix existantes</option>
+             <option value="replace" ${vMode === 'replace' ? 'selected' : ''}>Remplacer les voix existantes</option>
+           </select>`
+        : '';
+      return `
+      <div class="voice-card ${sel ? 'selected' : ''}" data-card-id="${v.id}">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:8px;">
+          <label class="check-label">
+            <input type="checkbox" ${sel ? 'checked' : ''} onchange="toggleItem('${v.id}', this.checked)">
+            <div>
+              <div class="model-title">${v.speaker}</div>
+              <div class="model-meta">
+                <span class="badge b-neu">${v.faction}</span>
+                <span class="badge b-med">${v.count} répliques EN</span>
+                ${v.defaultSelected ? '<span class="badge b-ok">Conseillé</span>' : ''}
+              </div>
+              ${modeSelect}
+            </div>
+          </label>
+        </div>
+        <div class="voice-samples">
+          ${v.samples.map(s => `
+            <button class="btn btn-sm btn-play" data-audio-url="${s.url}"
+              onclick="playUrl('${s.url}', '${v.speaker.replace(/'/g,"\\'")} — ${s.label.replace(/'/g,"\\'")}', 'Voix EN (${v.faction.replace(/'/g,"\\'")})')">
+              &#9654; ${s.label.split(' ').slice(-2).join(' ')}
+            </button>`).join('')}
+        </div>
+      </div>`;
+    }).join('') + `</div>`;
+    updateDockButtons();
+    return;
+  }
+
+  if (ACTIVE_TAB === 'sfx') {
+    const list = getVisibleItems('sfx');
+    area.innerHTML = `<div class="audio-list">` + list.map(s => {
+      const sel = !!STATE.selected[s.id];
+      const sMode = getSfxMode(s);
+      const curCtrl = s.currentSfx
+        ? `<div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
+             <button class="btn btn-sm btn-gold" data-audio-url="${s.currentSfx.url}"
+               onclick="playUrl('${s.currentSfx.url}', 'ACTUEL SGR2 : ${s.currentSfx.label}', 'Son actuellement dans le mod')">&#9654; Actuel</button>
+             <select class="mini-select" onchange="STATE.sfxMode['${s.id}']=this.value; persistLocal();">
+               <option value="add" ${sMode === 'add' ? 'selected' : ''}>+ Ajouter en variante</option>
+               <option value="replace" ${sMode === 'replace' ? 'selected' : ''}>Remplacer l'actuel</option>
+             </select>
+           </div>`
+        : `<span class="badge b-opt">+ Nouvel ajout</span>`;
+      return `
+      <div class="audio-row ${sel ? 'selected' : ''}" data-card-id="${s.id}">
+        <input type="checkbox" ${sel ? 'checked' : ''} onchange="toggleItem('${s.id}', this.checked)">
+        <button class="btn btn-sm btn-play" data-short-play="1" data-audio-url="${s.audioUrl}"
+          onclick="playUrl('${s.audioUrl}', '${s.name.replace(/'/g,"\\'")}', '${s.group} (${s.faction.replace(/'/g,"\\'")})')">&#9654;</button>
+        <div style="min-width:0;">
+          <div class="audio-name">${s.name} ${s.defaultSelected ? '<span class="badge b-ok" style="margin-left:5px;">Conseillé</span>' : ''}</div>
+          <div class="audio-sub">${s.folder}/${s.file} &middot; ${s.kb} Ko &middot; ${s.group} &middot; ${s.faction}</div>
+        </div>
+        ${curCtrl}
+        <span class="badge b-med">${s.faction}</span>
+      </div>`;
+    }).join('') + `</div>`;
+    updateDockButtons();
+    return;
+  }
+
+  if (ACTIVE_TAB === 'skydomes') {
+    const list = getVisibleItems('skydomes');
+    area.innerHTML = `<div class="sky-grid">` + list.map(k => {
+      const sel = !!STATE.selected[k.id];
+      return `
+      <div class="sky-card ${sel ? 'selected' : ''}" data-card-id="${k.id}">
+        <div class="img-box" onclick="openZoomSky('${k.id}')">
+          <img loading="lazy" src="${k.imgUrl}" alt="${k.name}">
+        </div>
+        <div class="sky-foot">
+          <label class="check-label" style="align-items:center;">
+            <input type="checkbox" ${sel ? 'checked' : ''} onchange="toggleItem('${k.id}', this.checked)">
+            <div style="min-width:0;">
+              <div style="font-weight:600; font-size:12.5px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;">${k.name}</div>
+              <div style="font-size:10.5px; color:var(--muted);">${k.kind}</div>
+            </div>
+          </label>
+          <button class="btn btn-sm" onclick="openZoomSky('${k.id}')">Zoom</button>
+        </div>
+      </div>`;
+    }).join('') + `</div>`;
+    return;
+  }
+
+  if (ACTIVE_TAB === 'export') {
+    const summary = buildHumanTextSummary();
+    area.innerHTML = `
+      <div class="export-box">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+          <div>
+            <h2 style="font-size:16px;">Récapitulatif de ta sélection</h2>
+            <p style="font-size:12.5px; color:var(--muted);">Clique sur <strong>Enregistrer ma sélection</strong> pour sauver directement dans <code>tools/comparateur_eaw/selection_baptiste.json</code>, puis dis-moi simplement « importe ma sélection » !</p>
+          </div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button class="btn btn-primary" onclick="saveToServer()">Enregistrer dans le dossier</button>
+            <button class="btn btn-green" onclick="copyTextSummary()">Copier le résumé</button>
+            <button class="btn" onclick="downloadJson()">Télécharger JSON</button>
+          </div>
+        </div>
+        <pre class="export-pre">${summary.replace(/</g, '&lt;')}</pre>
+      </div>`;
+  }
+}
+
+function renderCurrentTab() {
+  renderFilters();
+  renderContentOnly();
+  updateCounters();
+}
+
+function setActiveTabUi() {
+  document.querySelectorAll('.tab').forEach(b => b.classList.toggle('active', b.dataset.tab === ACTIVE_TAB));
+}
+
+document.getElementById('tabsBar').addEventListener('click', e => {
+  const btn = e.target.closest('.tab');
+  if (!btn) return;
+  ACTIVE_TAB = btn.dataset.tab;
+  setActiveTabUi();
+  renderCurrentTab();
+});
+
+async function init() {
+  if (location.protocol === 'file:') {
+    document.getElementById('fileProtoWarn').style.display = 'block';
+  }
+  const res = await fetch('/catalog.json');
+  CATALOG = await res.json();
+
+  // Load saved server selection if present, else localStorage, else recommended defaults
+  let loaded = false;
+  try {
+    const sr = await fetch('/api/selection');
+    const saved = await sr.json();
+    if (saved && Array.isArray(saved.rawSelectedIds)) {
+      STATE.selected = {};
+      saved.rawSelectedIds.forEach(id => STATE.selected[id] = true);
+      STATE.musicTarget = saved.musicTargetOverrides || {};
+      STATE.modelMode = saved.modelModeOverrides || {};
+      STATE.modelNote = saved.modelNoteOverrides || {};
+      STATE.sfxMode = saved.sfxModeOverrides || {};
+      STATE.voiceMode = saved.voiceModeOverrides || {};
+      loaded = true;
+    }
+  } catch {}
+  if (!loaded) {
+    try {
+      const raw = localStorage.getItem('sgr2_eaw_selection_v1');
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        STATE = {
+          selected: parsed.selected || {},
+          musicTarget: parsed.musicTarget || {},
+          modelMode: parsed.modelMode || {},
+          modelNote: parsed.modelNote || {},
+          sfxMode: parsed.sfxMode || {},
+          voiceMode: parsed.voiceMode || {},
+        };
+        loaded = true;
+      }
+    } catch {}
+  }
+  if (!loaded) {
+    applyDefaults();
+  }
+  renderCurrentTab();
+}
+
+if(location.protocol==='file:'){
+ document.getElementById('library').innerHTML='<h1>Comparateur Stargate</h1><p>Ouvre <a href="http://127.0.0.1:8789/">le catalogue local</a>. Si le serveur est arrêté, lance Ouvrir_Comparateur.bat dans ce dossier.</p>';
+}else if(location.search.includes('classique')){
+ document.body.classList.add('classic');
+ init();
+}else{
+ const script=document.createElement('script');
+ script.src='/library.js';
+ document.body.append(script);
+}
+</script>
+</body>
+</html>
