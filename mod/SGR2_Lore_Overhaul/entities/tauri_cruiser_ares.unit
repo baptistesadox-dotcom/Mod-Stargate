@@ -69,7 +69,7 @@
         "attack_target_type_groups_to_ignore": [
             "torpedo_strikecraft_corvette"
         ],
-        "attack_target_type_groups_matching_weapon": "tauri_railgun_heavy",
+        "attack_target_type_groups_matching_weapon": "tauri_railgun_heavy_2x",
         "auto_follow_target_priority": 5,
         "pursuit": {
             "min_distance_to_target": 4000
@@ -145,10 +145,15 @@
                 "pitch_arc": {
                     "min_angle": -35,
                     "max_angle": 35
-                }
+                },
+                "required_research_prerequisites": [
+                    [
+                        "tauri_research_asgard_beaming"
+                    ]
+                ]
             },
             {
-                "weapon": "tauri_railgun_heavy",
+                "weapon": "tauri_railgun_heavy_2x",
                 "mesh_point": "weapon.1.front",
                 "weapon_position": [
                     0.76,
@@ -182,7 +187,7 @@
                 }
             },
             {
-                "weapon": "tauri_railgun_heavy",
+                "weapon": "tauri_railgun_heavy_2x",
                 "mesh_point": "weapon.1.front",
                 "weapon_position": [
                     -0.76,
