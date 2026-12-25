@@ -13,7 +13,7 @@
         "description": "tauri_civilian_midas_description"
       },
       "unit_mesh": {
-        "mesh": "tauri_civilian_midas",
+        "mesh": "sgr95_tauri_civilian_midas",
         "shader": "ship",
         "is_shadow_blocker": true
       },
@@ -603,7 +603,19 @@
               ]
             }
           }
-        ]
+        ],
+        "exhaust_effects": {
+          "particle_effects": [
+            {
+              "mesh_point": "exhaust.0",
+              "particle_effect": "sgr_tauri_exhaust_08"
+            },
+            {
+              "mesh_point": "exhaust.1",
+              "particle_effect": "sgr_tauri_exhaust_08"
+            }
+          ]
+        }
       },
       "sounds": {
         "move_sounds": {
