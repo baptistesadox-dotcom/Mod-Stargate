@@ -41,6 +41,12 @@ flanc('asgard_capital_odin', 'asgard_capital_odin_ion_medium_side', 2, ([, d]) =
 flanc('asurans_cruiser_atropos', 'asurans_pulse_pd', 2, ([g, d]) => { poser(g, 'weapon.0.left', -1, [[-69.6, -3.3, 334.53]]); poser(d, 'weapon.0.right', 1, [[69.54, -3.3, 334.53]]); });
 flanc('ori_capital_expurgation', 'ori_pulse_heavy', 4, ([g1, g2, d1, d2]) => { for (const [g, d] of [[g1, d1], [g2, d2]]) poser(d, 'weapon.1.right', 1, g.non_turret_muzzle_positions.map(([x, y, z]) => [-x, y, z])); });
 
+// 6. Force du blindage des deux titans goa'uld au niveau 10 : 1695 et 1707, faute de frappe du mod d'origine (1665 pour 165). Meme pas que les autres niveaux. Accord du 25/12/2026.
+for (const [id, faux, juste] of [['goauld_titan_anubis', 1695, 195], ['goauld_titan_baal', 1707, 207]]) revise(id, 'unit', u => { const l = u.health.levels.at(-1); if (l.armor_strength === faux) l.armor_strength = juste; });
+// Meme accord : la force du blindage baissait au dernier niveau (valeur du niveau 8 recopiee), et un gain d'antimatiere du destroyer wraith sautait a 0,8 entre 0,55 et 0,65.
+for (const [id, faux, juste] of [['npc_nakai_mothership', 213.1, 226.9], ['npc_berserker_command', 230.7, 246.6]]) revise(id, 'unit', u => { const l = u.health.levels.at(-1); if (l.armor_strength === faux) l.armor_strength = juste; });
+revise('wraith_cruiser_destroyer', 'unit', u => { const v = u.levels.levels[2].unit_modifiers.additive_values; if (v.antimatter_restore_rate === .8) v.antimatter_restore_rate = .6; });
+
 const files = o.changes(); console.log(files.size + ' fichiers'); for (const k of files.keys()) console.log('  ', k);
 if (process.argv.includes('--detail')) for (const id of ['tauri_titan_sol', 'ori_titan_sanctuary', 'ori_cruiser_purifier', 'npc_tollan_ion_cannon', 'ancients_cruiser_citadel_escort']) for (const w of entity(id, 'unit').weapons.weapons) console.log(id, w.weapon, w.mesh_point, JSON.stringify(w.weapon_position), JSON.stringify(w.non_turret_muzzle_positions));
 if (process.argv.includes('--write') && files.size) console.log('Sauvegarde', o.write(files, 'encyclopedie'));
