@@ -53,8 +53,13 @@ Dossiers `st_*`. Pièces : `station.py` (première version, trop « jouet »), p
 ## Base Hadès (25/12/2026)
 
 - `st_hades` : citadelle verticale, choisie par l'utilisateur parmi quatre propositions, avec des canons environ deux fois plus petits que sur l'ébauche.
+- Agrandie 2,5 fois le 25/12 au soir (`k` = 0,775, choix de l'utilisateur : « un AG3 est presque aussi gros »). `FIN` garde les fenêtres, plaques et chasseurs garés à l'échelle des vaisseaux. En changeant la taille d'une base, déplacer aussi à la main `unit_factory.base_build_point` (sinon les vaisseaux sortent dans la coque) et `min_camera_distance`.
 - `st_hades_a` (famille du Dédale), `st_hades_b` (anneau à neuf chevrons), `st_hades_d` (étoile) : propositions non retenues, gardées comme base pour d'autres structures. Elles n'ont pas de réglages de jeu.
 - Pièces des grandes bases (étages, fuselages, entrées de hangar) : `bastion.py`.
+
+## Changer la taille d'un modèle déjà en jeu
+
+`node agrandir.cjs <mod> <unité> <facteur> <rayon actuel> [--write]`, puis `boucliers/build.cjs --write`. Garde les sommets et les textures, refait la table de survol, suit les armes, les points d'attache et la caméra. Utilisé le 25/12 pour la Forge Orbitale Réplicateur (x 2).
 
 ## Refaire l'icône d'un modèle déjà en jeu
 

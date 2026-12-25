@@ -1,12 +1,19 @@
 """Base stellaire Hades : citadelle verticale (choisie le 25/12/2026). Fut central, quatre boucliers en ailes, plateau d appontage a mi-hauteur, petites tourelles au sommet des boucliers."""
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from bastion import *
+import acier, bastion
+# Base agrandie le 25/12/2026 : plaques, fenetres et chasseurs gares plus petits, pour garder l'echelle des vaisseaux.
+FIN = .72
+if not hasattr(acier, 'peau2_o'): acier.peau2_o, acier.fenetres_o = acier.peau2, acier.fenetres
+def _peau(F, g=1, m=4, sauf=(), n=None, t=1): acier.peau2_o(F, g, m, sauf, n, t * FIN)
+def _fen(F, x0, x1, y, g=4.6, pas=9.5, graine=1, plein=.5, groupe=7): acier.fenetres_o(F, x0, x1, y, g * FIN, pas * FIN, graine, plein, groupe)
+for _m in (acier, bastion): _m.peau2, _m.fenetres = _peau, _fen
 HABIT = {**HABIT, 'tuile': 640}
 P = lambda a, r: (r * math.cos(math.radians(a)), r * math.sin(math.radians(a)))
 KT, LT = .74, 215   # tourelles lourdes : echelle, longueur des tubes
 LOURD = [(*P(a, 838), 990, a - 180) for a in (135, 225, 45, 315)]; TOITS = (180, 0, 90, 270); PDH = [(*P(a, 905), 250, a - 180) for a in TOITS]
 MISS = [[(*P(a, 660 + i * 112), 282) for i in (0, 1)] for a in (180, 0)]
-JEU = {'unites': ['tauri_starbase_hades'], 'k': .31, 'armes': [[(x, y + d, z) for x, y, z in L for d in (-56, 56)] for L in MISS] + [bouches(h[:3], 1, h[3], KT, 3, LT) for h in LOURD] + [[monde(p[:3], 1, p[3], 1.7, (-90, 0, 46))] for p in PDH], 'hangar': [{'p': [-1240, 0, 120], 'rot': [1, 0, 0, 0, 1, 0, 0, 0, 1]}, {'p': [0, 1240, 120], 'rot': [0, 0, -1, 0, 1, 0, 1, 0, 0]}, {'p': [0, -1240, 120], 'rot': [0, 0, 1, 0, 1, 0, -1, 0, 0]}, {'p': [1240, 0, 120], 'rot': [-1, 0, 0, 0, 1, 0, 0, 0, -1]}], 'garder': ['exhaust']}
+JEU = {'unites': ['tauri_starbase_hades'], 'k': .775, 'points': {'above': [[0, 0, 1790]], 'aura': [[0, 0, -1790]], 'ship_build': [[-1560, 0, 0]]}, 'armes': [[(x, y + d, z) for x, y, z in L for d in (-56, 56)] for L in MISS] + [bouches(h[:3], 1, h[3], KT, 3, LT) for h in LOURD] + [[monde(p[:3], 1, p[3], 1.7, (-90, 0, 46))] for p in PDH], 'hangar': [{'p': [-1240, 0, 120], 'rot': [1, 0, 0, 0, 1, 0, 0, 0, 1]}, {'p': [0, 1240, 120], 'rot': [0, 0, -1, 0, 1, 0, 1, 0, 0]}, {'p': [0, -1240, 120], 'rot': [0, 0, 1, 0, 1, 0, -1, 0, 0]}, {'p': [1240, 0, 120], 'rot': [-1, 0, 0, 0, 1, 0, 0, 0, -1]}], 'garder': ['exhaust']}
 
 
 def construire():
@@ -22,7 +29,7 @@ def construire():
         a, b, c, d = Q[i], Q[(i + 1) % 16], *[(p[0] * .54, p[1] * .54) for p in (Q[(i + 1) % 16], Q[i])]; F = Paroi(A, (*a, 40), (*b, 40), (*c, 40), (*d, 40), (0, 0, 9e4)); blindage(F, 6, F.L - 6, 6, F.H - 6, 970 + i, (60, 150), (40, 90), (1, 3), 1.6, .04, mat=MOYEN if i % 4 in (1, 2) else CLAIR); garde(A, (a[0] * .985, a[1] * .985, 40), (b[0] * .985, b[1] * .985, 40), 16, 90, 1.6)
     for a in (0, 90, 180, 270):
         A.poser(a - 180); bloc(A, -1010, -500, -230, 230, 40, 250, 60, CLAIR, 1000 + a, 'hgda', {'a': ((40, 420, 20, 170),)}, (('g', .5, .55), ('d', .5, .55)), 1.5); gueule(A, -1011, 170, 58, 206, 210, 1, 4); T = plan(A, 40, 1); T.plaque(-1060, -1030, -200, 200, 4, ORANGE, 0); [feu(A, (-1200, y, 58), 7) for y in (-150, 150)]
-        [f302(A, (-860, s * 330, 52), 180 + s * 30, 1.8) for s in (1, -1)]; [A.boite(-700, -620, s * 270 - 24, s * 270 + 24, 40, 84, (MOYEN, ORANGE)[a % 180 == 0], .8) for s in (1, -1)]
+        [f302(A, (x, s * y, 48), 180 + s * 30, .95) for s in (1, -1) for x, y in ((-900, 300), (-850, 345), (-800, 390))]; [A.boite(-700, -620, s * 270 - 24, s * 270 + 24, 40, 84, (MOYEN, ORANGE)[a % 180 == 0], .8) for s in (1, -1)]
         if a % 180 == 0: cellules(A, -800, -138, 256, 4, 5, 50)
         else: bloc(A, -800, -590, -110, 110, 246, 300, 20, MOYEN, 1020 + a, 'hgda', {}, (('a', .5, .6),), 1.1); [dome_radar(A, (x, y, 300), 34) for x, y in ((-740, -50), (-650, 50))]
     A.libre()
