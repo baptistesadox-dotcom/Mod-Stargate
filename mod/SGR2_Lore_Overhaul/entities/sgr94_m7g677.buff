@@ -1,0 +1,26 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "restart_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "active_duration": "duration",
+  "unit_mutations": [
+    "disable_can_use_weapons",
+    "disable_can_use_active_abilities"
+  ],
+  "unit_modifiers": [
+    {
+      "modifier_type": "max_linear_speed",
+      "value_behavior": "scalar",
+      "value_id": "stop"
+    }
+  ],
+  "gui": {
+    "name": "sgr94_m7g677_name",
+    "hud_icon": "ancients_item_control_chair_hud_icon",
+    "visibility_scope": "negative"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "version": 0,
+  "action_data_source": "sgr94_tauri_trade_hub",
+  "passive_actions": {
+    "persistant_buff": "sgr94_tauri_trade_hub_on_self"
+  },
+  "gui": {
+    "hud_icon": "tauri_orbital_trade_port_hud_icon",
+    "tooltip_picture": "tauri_orbital_trade_port_tooltip_picture",
+    "name": "sgr94_tauri_trade_hub_name",
+    "description": "sgr94_tauri_trade_hub_description",
+    "tooltip_line_groups": [
+      {
+        "header_text": "sgr.tooltip.on_host_planet_sub_header_label",
+        "lines": [
+          {
+            "rendering_type": "buff_planet_modifier",
+            "planet_modifier_id": "sgr94_tauri_trade_hub_commerce"
+          },
+          {
+            "rendering_type": "buff_planet_modifier",
+            "planet_modifier_id": "sgr94_tauri_trade_hub_ship_price"
+          },
+          {
+            "rendering_type": "buff_planet_modifier",
+            "planet_modifier_id": "sgr94_tauri_trade_hub_ship_time"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "version": 0,
+  "item_type": "ship_component",
+  "hud_icon": "sgr97_goauld_item_hangar_expansion_capital_hud_icon",
+  "tooltip_icon": "sgr97_goauld_item_hangar_expansion_capital_hud_icon",
+  "tooltip_picture": "sgr97_goauld_item_hangar_expansion_capital_tooltip_picture",
+  "name": "goauld_item_hangar_expansion_name",
+  "description": "goauld_item_hangar_expansion_description",
+  "build_time": 30,
+  "price": {
+    "credits": 750,
+    "metal": 150,
+    "crystal": 125
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "offense",
+      "count": 1
+    }
+  ],
+  "required_unit_tags": [
+    "titan"
+  ],
+  "build_prerequisites": [
+    [
+      "goauld_research_unlock_item_hangar_expansion"
+    ]
+  ],
+  "owner_constraint": {
+    "constraint_type": "is_carrier"
+  },
+  "max_count_on_unit": 1,
+  "build_group_id": "offense",
+  "unit_modifiers": [
+    {
+      "modifier_type": "max_squadron_capacity",
+      "value_behavior": "additive",
+      "values": [
+        4
+      ]
+    }
+  ]
+}

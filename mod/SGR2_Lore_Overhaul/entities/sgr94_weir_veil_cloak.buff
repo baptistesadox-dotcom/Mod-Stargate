@@ -1,0 +1,48 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "restart_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "active_duration": "duration",
+  "provides_cloak": true,
+  "required_product": "dlc_Herald",
+  "cloak_alpha_value": "alpha",
+  "cloak_fade_duration_value": "fade",
+  "unit_modifiers": [
+    {
+      "modifier_type": "cloak_quality",
+      "value_behavior": "additive",
+      "value_id": "quality"
+    }
+  ],
+  "time_actions": [
+    {
+      "execution_interval_value": "fixed_one",
+      "action_group": {
+        "constraint": {
+          "constraint_type": "composite_not",
+          "constraint": {
+            "constraint_type": "unit_passes_unit_constraint",
+            "unit": {
+              "unit_type": "current_spawner"
+            },
+            "unit_constraint": {
+              "constraint_type": "has_buff",
+              "buff": "sgr94_weir_veil_quiet",
+              "include_pending_buffs": true
+            }
+          }
+        },
+        "actions": [
+          {
+            "action_type": "make_buff_dead",
+            "buff": "current_buff"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "preserve_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": false,
+  "make_dead_on_source_ability_released": true,
+  "make_dead_on_current_spawner_ownership_changed_from_buff_ownership": true,
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_current_spawner_damaged",
+      "action_group": {
+        "constraint": {
+          "constraint_type": "composite_and",
+          "constraints": [
+            {
+              "constraint_type": "unit_passes_unit_constraint",
+              "unit": {
+                "unit_type": "current_spawner"
+              },
+              "unit_constraint": {
+                "constraint_type": "has_missing_shields",
+                "percentage_missing_threshold": 0.999
+              }
+            },
+            {
+              "constraint_type": "composite_not",
+              "constraint": {
+                "constraint_type": "unit_passes_unit_constraint",
+                "unit": {
+                  "unit_type": "current_spawner"
+                },
+                "unit_constraint": {
+                  "constraint_type": "has_buff",
+                  "buff": "sgr94_pendant_cooling",
+                  "include_pending_buffs": true
+                }
+              }
+            }
+          ]
+        },
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr94_pendant"
+              },
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr94_pendant_cooling"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

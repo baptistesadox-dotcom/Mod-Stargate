@@ -1,0 +1,55 @@
+{
+  "version": 0,
+  "item_type": "planet_component",
+  "build_group_id": "utility",
+  "hud_icon": "sgr97_goauld_item_planet_regency_hud_icon",
+  "tooltip_picture": "sgr97_goauld_item_planet_regency_tooltip_picture",
+  "name": "goauld_item_planet_regency_name",
+  "description": "goauld_item_planet_regency_description",
+  "build_time": 90,
+  "price": {
+    "credits": 1000,
+    "metal": 250,
+    "crystal": 200
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "utility",
+      "count": 1
+    }
+  ],
+  "max_count_on_unit": 1,
+  "required_planet_level": 10,
+  "planet_type_groups": [
+    {
+      "planet_types": [
+        "barren",
+        "city",
+        "crystalline",
+        "desert",
+        "ferrous",
+        "ice",
+        "irradiated",
+        "magnetic",
+        "oceanic",
+        "swamp",
+        "terran",
+        "volcanic"
+      ],
+      "build_prerequisites": [
+        [
+          "goauld_research_unlock_item_planet_regency"
+        ]
+      ]
+    }
+  ],
+  "planet_modifiers": [
+    {
+      "modifier_type": "max_civilian_structure_slots",
+      "value_behavior": "additive",
+      "values": [
+        4
+      ]
+    }
+  ]
+}

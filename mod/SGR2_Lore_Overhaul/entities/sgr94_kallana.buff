@@ -1,0 +1,94 @@
+{
+  "version": 0,
+  "active_duration": "alutar_remote_planetary_shield_duration",
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "restart_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_buff_started",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "center",
+              "effect_by_size": {
+                "small_unit": "alutar_remote_planetary_shield_on_planet_small",
+                "medium_unit": "alutar_remote_planetary_shield_on_planet_medium",
+                "large_unit": "alutar_remote_planetary_shield_on_planet_large"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "trigger_event_type": "on_current_spawner_player_ownership_changed",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "make_buff_dead"
+          }
+        ]
+      }
+    },
+    {
+      "trigger_event_type": "on_buff_started",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr94_kallana_charge"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "unit_mutations": [
+    "enable_can_have_shields_burst_restored"
+  ],
+  "planet_modifiers": [
+    {
+      "buff_planet_modifier_id": "remote_planetary_shield_max_planet_shield_points"
+    }
+  ],
+  "gui": {
+    "hud_icon": "sgr_sgf_ori_research_kallana_seal_hud_icon",
+    "name": "sgr94_kallana_name",
+    "is_visible_within_unit_tooltip": true,
+    "visibility_scope": "positive"
+  },
+  "time_actions": [
+    {
+      "first_action_delay_time_value": "settle",
+      "execution_interval_value": "fixed_one",
+      "action_group": {
+        "constraint": {
+          "constraint_type": "value_comparison",
+          "value_a": "left",
+          "comparison_type": "less_than",
+          "value_b": "fixed_one"
+        },
+        "actions": [
+          {
+            "action_type": "make_buff_dead",
+            "buff": "current_buff"
+          }
+        ]
+      }
+    }
+  ]
+}

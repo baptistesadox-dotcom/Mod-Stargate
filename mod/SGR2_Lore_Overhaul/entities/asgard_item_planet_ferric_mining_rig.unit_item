@@ -1,0 +1,38 @@
+{
+  "version": 0,
+  "item_type": "planet_component",
+  "build_group_id": "economy",
+  "hud_icon": "sgr97_goauld_item_planet_ferric_mining_rig_hud_icon",
+  "tooltip_icon": "sgr97_goauld_item_planet_ferric_mining_rig_hud_icon",
+  "tooltip_picture": "sgr97_goauld_item_planet_ferric_mining_rig_tooltip_picture",
+  "name": "trader_ferric_mining_rig_unit_item_name",
+  "description": "trader_ferric_mining_rig_unit_item_description",
+  "build_time": 60,
+  "price": {
+    "credits": 750,
+    "metal": 200,
+    "crystal": 100
+  },
+  "max_count_on_unit": 1,
+  "planet_type_groups": [
+    {
+      "planet_types": [
+        "ferrous"
+      ],
+      "build_prerequisites": [
+        [
+          "asgard_research_unlock_item_planet_ferric_mining_rig"
+        ]
+      ]
+    }
+  ],
+  "planet_modifiers": [
+    {
+      "modifier_type": "mining_track_metal_income_rate",
+      "value_behavior": "additive",
+      "values": [
+        2
+      ]
+    }
+  ]
+}

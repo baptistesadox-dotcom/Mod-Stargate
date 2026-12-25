@@ -1,0 +1,92 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "preserve_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": false,
+  "make_dead_on_source_ability_released": true,
+  "make_dead_on_current_spawner_ownership_changed_from_buff_ownership": true,
+  "time_actions": [
+    {
+      "execution_interval_value": "fixed_one",
+      "action_group": {
+        "constraint": {
+          "constraint_type": "composite_and",
+          "constraints": [
+            {
+              "constraint_type": "composite_not",
+              "constraint": {
+                "constraint_type": "unit_passes_unit_constraint",
+                "unit": {
+                  "unit_type": "current_spawner"
+                },
+                "unit_constraint": {
+                  "constraint_type": "has_buff",
+                  "buff": "sgr94_tartarus_locked",
+                  "include_pending_buffs": true
+                }
+              }
+            },
+            {
+              "constraint_type": "has_valid_targets_in_radius",
+              "radius_origin_unit": {
+                "unit_type": "current_spawner"
+              },
+              "radius_value": "watch",
+              "target_count_value": "fixed_one",
+              "target_filter_id": "raid"
+            }
+          ]
+        },
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr94_tartarus_locked"
+              }
+            ]
+          },
+          {
+            "action_type": "use_position_operators_on_single_position",
+            "position": {
+              "position_type": "distance_in_direction_from_position",
+              "distance_value": "exit",
+              "direction": {
+                "direction_type": "unit_forward",
+                "unit": {
+                  "unit_type": "current_spawner"
+                }
+              },
+              "source_position": {
+                "position_type": "unit_position",
+                "unit": {
+                  "unit_type": "current_spawner"
+                }
+              }
+            },
+            "position_operators": [
+              {
+                "operator_type": "create_unit",
+                "unit_to_create": "sgr94_tartarus_guard",
+                "buff_on_created_unit": "sgr94_tartarus_guard_life",
+                "unit_forward": {
+                  "direction_type": "unit_forward",
+                  "unit": {
+                    "unit_type": "current_spawner"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

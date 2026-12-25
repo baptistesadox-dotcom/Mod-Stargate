@@ -1,0 +1,66 @@
+{
+  "version": 0,
+  "item_type": "planet_component",
+  "build_group_id": "defense",
+  "hud_icon": "sgr97_goauld_item_planet_garrison_militia_outpost_hud_icon",
+  "tooltip_icon": "sgr97_goauld_item_planet_garrison_militia_outpost_hud_icon",
+  "name": "goauld_item_planet_garrison_militia_outpost_name",
+  "description": "goauld_item_planet_garrison_militia_outpost_description",
+  "build_time": 90,
+  "price": {
+    "credits": 1000,
+    "metal": 300,
+    "crystal": 200
+  },
+  "max_count_on_unit": 1,
+  "planet_type_groups": [
+    {
+      "planet_types": [
+        "asteroid",
+        "barren",
+        "city",
+        "crystalline",
+        "desert",
+        "ferrous",
+        "hive_asteroid",
+        "ice",
+        "ice_asteroid",
+        "ice_moon",
+        "irradiated",
+        "magnetic",
+        "moon",
+        "oceanic",
+        "pirate_base",
+        "ship_graveyard",
+        "swamp",
+        "terran",
+        "volcanic",
+        "volcanic_moon"
+      ],
+      "build_prerequisites": [
+        [
+          "goauld_research_unlock_item_planet_garrison_militia_outpost"
+        ]
+      ]
+    }
+  ],
+  "is_planet_garrison": true,
+  "planet_garrison_hud_icons": {
+    "hold": "trader_garrison_recruitment_center_unit_item_hold_hud_icon",
+    "roam_defensive": "trader_garrison_recruitment_center_unit_item_roam_defensive_hud_icon",
+    "roam_offensive": "trader_garrison_recruitment_center_unit_item_roam_offensive_hud_icon"
+  },
+  "unit_mutations": [
+    "mem_has_garrison"
+  ],
+  "planet_modifiers": [
+    {
+      "modifier_type": "max_garrison_supply",
+      "value_behavior": "additive",
+      "values": [
+        50
+      ]
+    }
+  ],
+  "tooltip_picture": "sgr97_goauld_item_planet_garrison_militia_outpost_tooltip_picture"
+}

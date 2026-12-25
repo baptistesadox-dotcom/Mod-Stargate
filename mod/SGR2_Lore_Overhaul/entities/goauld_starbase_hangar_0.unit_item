@@ -1,0 +1,29 @@
+{
+  "version": 0,
+  "item_type": "ship_component",
+  "hud_icon": "sgr97_goauld_starbase_hangar_0_hud_icon",
+  "tooltip_icon": "sgr97_goauld_starbase_hangar_0_hud_icon",
+  "tooltip_picture": "sgr97_goauld_starbase_hangar_0_tooltip_picture",
+  "name": "trader_starbase_hangar_0_unit_item_name",
+  "description": "trader_starbase_hangar_0_unit_item_description",
+  "build_time": 60,
+  "price": {
+    "credits": 900,
+    "metal": 320,
+    "crystal": 100
+  },
+  "required_unit_tags": [
+    "starbase"
+  ],
+  "max_count_on_unit": 1,
+  "build_group_id": "offense",
+  "unit_modifiers": [
+    {
+      "modifier_type": "max_squadron_capacity",
+      "value_behavior": "additive",
+      "values": [
+        6
+      ]
+    }
+  ]
+}

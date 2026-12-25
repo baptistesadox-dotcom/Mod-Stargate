@@ -1,0 +1,65 @@
+{
+  "version": 0,
+  "item_type": "planet_component",
+  "build_group_id": "defense",
+  "hud_icon": "sgr97_goauld_item_planet_tactical_relay_hud_icon",
+  "tooltip_picture": "sgr97_goauld_item_planet_tactical_relay_tooltip_picture",
+  "name": "goauld_item_planet_tactical_relay_name",
+  "description": "goauld_item_planet_tactical_relay_description",
+  "build_time": 60,
+  "max_count_on_unit": 1,
+  "required_planet_level": 3,
+  "price": {
+    "credits": 600,
+    "metal": 100,
+    "crystal": 125
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "defense",
+      "count": 1
+    }
+  ],
+  "planet_type_groups": [
+    {
+      "build_prerequisites": [
+        [
+          "goauld_research_unlock_item_planet_tactical_relay"
+        ]
+      ],
+      "planet_types": [
+        "asteroid",
+        "barren",
+        "city",
+        "crystalline",
+        "desert",
+        "ferrous",
+        "gas_giant",
+        "hive_asteroid",
+        "ice_asteroid",
+        "ice",
+        "ice_moon",
+        "irradiated",
+        "magnetic",
+        "moon",
+        "oceanic",
+        "pirate_base",
+        "ship_graveyard",
+        "swamp",
+        "terran",
+        "volcanic",
+        "volcanic_moon"
+      ]
+    }
+  ],
+  "planet_modifiers": [
+    {
+      "modifier_type": "max_military_structure_slots",
+      "value_behavior": "additive",
+      "values": [
+        5
+      ]
+    }
+  ],
+  "ability": "goauld_item_planet_tactical_relay"
+}

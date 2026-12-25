@@ -1,0 +1,39 @@
+{
+  "version": 0,
+  "item_type": "ship_component",
+  "hud_icon": "sgr97_wraith_item_deploy_starbase_hud_icon",
+  "name": "wraith_item_deploy_starbase_name",
+  "description": "wraith_item_deploy_starbase_description",
+  "build_time": 30,
+  "price": {
+    "credits": 2400,
+    "metal": 600,
+    "crystal": 450
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "offense",
+      "count": 1
+    },
+    {
+      "exotic_type": "defense",
+      "count": 1
+    }
+  ],
+  "required_unit_tags": [
+    "frigate",
+    "capital_ship"
+  ],
+  "consumable_stack_count": [
+    1
+  ],
+  "max_count_on_unit": 1,
+  "build_prerequisites": [
+    [
+      "wraith_research_unlock_starbase"
+    ]
+  ],
+  "build_group_id": "consumable",
+  "ability": "wraith_item_deploy_starbase",
+  "tooltip_picture": "sgr97_wraith_item_deploy_starbase_tooltip_picture"
+}

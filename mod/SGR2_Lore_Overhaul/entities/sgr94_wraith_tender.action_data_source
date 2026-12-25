@@ -1,0 +1,63 @@
+{
+  "version": 0,
+  "level_count": 1,
+  "action_values": [
+    {
+      "action_value_id": "range",
+      "action_value": {
+        "values": [
+          8200
+        ]
+      }
+    },
+    {
+      "action_value_id": "feed",
+      "action_value": {
+        "values": [
+          650
+        ]
+      }
+    },
+    {
+      "action_value_id": "spent",
+      "action_value": {
+        "values": [
+          3
+        ]
+      }
+    }
+  ],
+  "target_filters": [
+    {
+      "target_filter_id": "wounded",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "self"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "composite_or",
+            "constraints": [
+              {
+                "constraint_type": "has_missing_hull",
+                "percentage_missing_threshold": 0.1
+              },
+              {
+                "constraint_type": "has_missing_armor",
+                "percentage_missing_threshold": 0.1
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

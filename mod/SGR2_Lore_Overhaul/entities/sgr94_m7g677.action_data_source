@@ -1,0 +1,54 @@
+{
+  "version": 0,
+  "level_count": 1,
+  "action_values": [
+    {
+      "action_value_id": "range",
+      "action_value": {
+        "values": [
+          15000
+        ]
+      }
+    },
+    {
+      "action_value_id": "duration",
+      "action_value": {
+        "values": [
+          4
+        ]
+      }
+    },
+    {
+      "action_value_id": "window",
+      "action_value": {
+        "values": [
+          25
+        ]
+      }
+    },
+    {
+      "action_value_id": "stop",
+      "action_value": {
+        "values": [
+          -1
+        ]
+      }
+    }
+  ],
+  "target_filters": [
+    {
+      "target_filter_id": "darts",
+      "target_filter": {
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "has_definition",
+            "unit_definition": "wraith_strikecraft_dart"
+          }
+        ]
+      }
+    }
+  ]
+}

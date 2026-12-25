@@ -1,0 +1,57 @@
+{
+  "version": 0,
+  "item_type": "planet_component",
+  "build_group_id": "utility",
+  "hud_icon": "sgr97_asgard_item_planet_auxiliary_supply_depot_hud_icon",
+  "tooltip_icon": "sgr97_asgard_item_planet_auxiliary_supply_depot_hud_icon",
+  "tooltip_picture": "sgr97_asgard_item_planet_auxiliary_supply_depot_tooltip_picture",
+  "name": "asgard_item_planet_auxiliary_supply_depot_name",
+  "description": "asgard_item_planet_auxiliary_supply_depot_description",
+  "build_time": 60,
+  "price": {
+    "credits": 750,
+    "metal": 200,
+    "crystal": 100
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "economic",
+      "count": 1
+    }
+  ],
+  "max_count_on_unit": 1,
+  "planet_type_groups": [
+    {
+      "planet_types": [
+        "asteroid",
+        "barren",
+        "city",
+        "crystalline",
+        "desert",
+        "ferrous",
+        "gas_giant",
+        "hive_asteroid",
+        "ice_asteroid",
+        "ice",
+        "ice_moon",
+        "irradiated",
+        "magnetic",
+        "moon",
+        "oceanic",
+        "pirate_base",
+        "swamp",
+        "terran",
+        "volcanic",
+        "volcanic_moon"
+      ],
+      "build_prerequisites": [
+        [
+          "asgard_research_unlock_item_planet_auxiliary_supply_depot"
+        ]
+      ]
+    }
+  ],
+  "npc_range_origin": {
+    "between_gravity_well_range": 15
+  }
+}

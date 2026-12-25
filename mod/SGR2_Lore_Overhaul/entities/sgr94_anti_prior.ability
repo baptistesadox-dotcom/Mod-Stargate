@@ -1,0 +1,56 @@
+{
+  "version": 0,
+  "action_data_source": "sgr94_anti_prior",
+  "gui": {
+    "hud_icon": "sgr_sgf_tauri_research_anti_prior_disruptor_hud_icon",
+    "tooltip_picture": "sgr_sgf_tauri_research_anti_prior_disruptor_tooltip_picture",
+    "name": "sgr94_anti_prior_name",
+    "description": "sgr94_anti_prior_description",
+    "targeting": {
+      "targeting_type": "range",
+      "values": {
+        "range": "range"
+      }
+    }
+  },
+  "level_source": "research_prerequisites_per_level",
+  "level_prerequisites": [
+    [
+      [
+        "tauri_research_anti_prior_disruptor"
+      ]
+    ]
+  ],
+  "active_actions": {
+    "cooldown_time": "cd",
+    "actions": {
+      "actions": [
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "target"
+          },
+          "operators": [
+            {
+              "operator_type": "apply_buff",
+              "buff": "sgr94_anti_prior"
+            }
+          ]
+        }
+      ]
+    },
+    "auto_cast": {
+      "enabled_by_default_behavior": "always",
+      "target_definitions": [
+        {
+          "target_filter": "prior"
+        }
+      ]
+    },
+    "targeting_type": "unit_targeted",
+    "target_filters": [
+      "prior"
+    ],
+    "range": "range"
+  }
+}

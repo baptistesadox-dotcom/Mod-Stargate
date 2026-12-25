@@ -1,0 +1,112 @@
+{
+  "version": 0,
+  "item_type": "planet_component",
+  "build_group_id": "economy",
+  "hud_icon": "sgr97_goauld_item_planet_labour_camp_hud_icon",
+  "tooltip_picture": "sgr97_goauld_item_planet_labour_camp_tooltip_picture",
+  "name": "goauld_item_planet_labour_camp_name",
+  "description": "goauld_item_planet_labour_camp_description",
+  "build_time": 60,
+  "price": {
+    "credits": 750,
+    "metal": 100,
+    "crystal": 50
+  },
+  "max_count_on_unit": 1,
+  "planet_type_groups": [
+    {
+      "planet_types": [
+        "asteroid",
+        "barren",
+        "city",
+        "crystalline",
+        "desert",
+        "ferrous",
+        "hive_asteroid",
+        "ice",
+        "ice_asteroid",
+        "ice_moon",
+        "irradiated",
+        "magnetic",
+        "moon",
+        "oceanic",
+        "pirate_base",
+        "ship_graveyard",
+        "swamp",
+        "terran",
+        "volcanic",
+        "volcanic_moon"
+      ],
+      "build_prerequisites": [
+        [
+          "goauld_research_unlock_item_planet_labour_camp"
+        ]
+      ]
+    }
+  ],
+  "planet_modifiers": [
+    {
+      "modifier_type": "max_allied_population_factor",
+      "value_behavior": "additive",
+      "values": [
+        -0.15
+      ]
+    },
+    {
+      "modifier_type": "commerce_track_credit_income_rate_per_population",
+      "value_behavior": "scalar",
+      "values": [
+        -0.3
+      ]
+    },
+    {
+      "modifier_type": "population_growth_rate",
+      "value_behavior": "scalar",
+      "values": [
+        -0.15
+      ]
+    },
+    {
+      "modifier_type": "any_development_track_build_price",
+      "value_behavior": "scalar",
+      "values": [
+        -0.1
+      ]
+    },
+    {
+      "modifier_type": "any_development_track_build_time",
+      "value_behavior": "scalar",
+      "values": [
+        -0.15
+      ]
+    },
+    {
+      "modifier_type": "factory_unit_build_price",
+      "value_behavior": "scalar",
+      "values": [
+        -0.1
+      ]
+    },
+    {
+      "modifier_type": "factory_unit_build_time",
+      "value_behavior": "scalar",
+      "values": [
+        -0.15
+      ]
+    },
+    {
+      "modifier_type": "structure_build_price",
+      "value_behavior": "scalar",
+      "values": [
+        -0.1
+      ]
+    },
+    {
+      "modifier_type": "structure_build_time",
+      "value_behavior": "scalar",
+      "values": [
+        -0.15
+      ]
+    }
+  ]
+}

@@ -13,7 +13,7 @@
         "description": "ori_orbital_extractor_metal_description"
       },
       "unit_mesh": {
-        "mesh": "sgr_ori_orbital_extractor",
+        "mesh": "sgr96_ori_extracteur",
         "shader": "ship",
         "is_shadow_blocker": true
       },
@@ -100,11 +100,15 @@
             }
           ]
         },
-        "shield_effect": "sgr86_ori_advent_metal_extractor_structure",
+        "shield_effect": "sgr_bouclier_sgr96_ori_extracteur",
         "flair_effects": [
           {
             "mesh_point_name": "center",
             "particle_effect": "advent_metal_extraction_effect"
+          },
+          {
+            "mesh_point_name": "flair.coeur_0",
+            "particle_effect": "sgr96_ori_coeur_57"
           }
         ]
       },

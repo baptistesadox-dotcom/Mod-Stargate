@@ -1,0 +1,173 @@
+{
+  "version": 0,
+  "action_data_source": "goauld_item_fv_eye_of_ra",
+  "level_source": "unit_item",
+  "passive_actions": {
+    "persistant_buff": "goauld_item_fv_eye_of_ra"
+  },
+  "gui": {
+    "hud_icon": "goauld_item_fv_eye_of_ra_hud_icon",
+    "tooltip_picture": "goauld_item_fv_eye_of_ra_tooltip_picture",
+    "name": "goauld_item_fv_eye_of_ra_name",
+    "description": "goauld_item_fv_eye_of_ra_description",
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "shield_points_buff"
+          },
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "shield_restore_buff"
+          },
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "shield_point_restore_scalar_after_damage_taken"
+          }
+        ]
+      },
+      {
+        "header_text": "sgr.tooltip.on_ability_goauld_titan_baal_graviton_bomb",
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr.tooltip.ability.damage_multiplier",
+            "value_id": "graviton_bomb_scalar",
+            "value_float_format": "one_decimal_place"
+          }
+        ]
+      },
+      {
+        "header_text": "sgr.tooltip.on_ability_goauld_titan_baal_gravity_shield",
+        "lines": [
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "linear_speed_debuff_base"
+          },
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "angular_speed_debuff_base"
+          }
+        ]
+      },
+      {
+        "header_text": "sgr.tooltip.on_ability_goauld_titan_anubis_obliteration",
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr.tooltip.ability.damage_multiplier",
+            "value_id": "obliteration_scalar",
+            "value_float_format": "one_decimal_place"
+          }
+        ]
+      },
+      {
+        "header_text": "sgr.tooltip.on_ability_goauld_titan_baal_permeation",
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr.tooltip.ability.additional_damage_on_gravity_wave_weapons",
+            "value_id": "permeation_damage_bonus",
+            "value_float_format": "percentage_one_decimal_place"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr.tooltip.ability.additional_damage_through_shields",
+            "value_id": "permeation_bypass_bonus",
+            "value_float_format": "percentage_one_decimal_place"
+          }
+        ]
+      },
+      {
+        "header_text": "sgr.tooltip.on_ability_goauld_titan_anubis_storm_of_vengeance",
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr.tooltip.ability.damage_multiplier",
+            "value_id": "storm_of_vengeance_scalar",
+            "value_float_format": "one_decimal_place"
+          }
+        ]
+      },
+      {
+        "header_text": "sgr.tooltip.on_ability_goauld_titan_baal_inertia_field",
+        "lines": [
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "linear_speed_buff_base"
+          },
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "linear_accel_buff_base"
+          }
+        ]
+      },
+      {
+        "header_text": "sgr.tooltip.on_ability_goauld_titan_anubis_retributive_shield",
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr.tooltip.ability.additional_max_stacks",
+            "value_id": "retributive_shield_stacks"
+          }
+        ]
+      }
+    ]
+  },
+  "active_actions": {
+    "cooldown_time": "sgr97_anubis_cooldown",
+    "actions": {
+      "actions": [
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "current_spawner"
+          },
+          "operators": [
+            {
+              "operator_type": "apply_buff",
+              "buff": "sgr97_anubis_deploye"
+            },
+            {
+              "operator_type": "add_unit_item",
+              "unit_item": "sgr97_anubis_forme"
+            }
+          ]
+        }
+      ]
+    },
+    "auto_cast": {
+      "enabled_by_default_behavior": "always",
+      "caster_constraint": {
+        "constraint_type": "composite_and",
+        "constraints": [
+          {
+            "constraint_type": "unit_passes_unit_constraint",
+            "unit": {
+              "unit_type": "current_spawner"
+            },
+            "unit_constraint": {
+              "constraint_type": "has_definition",
+              "unit_definition": "goauld_titan_anubis"
+            }
+          },
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "unit_passes_unit_constraint",
+              "unit": {
+                "unit_type": "current_spawner"
+              },
+              "unit_constraint": {
+                "constraint_type": "has_buff",
+                "buff": "sgr97_anubis_deploye",
+                "include_pending_buffs": true
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

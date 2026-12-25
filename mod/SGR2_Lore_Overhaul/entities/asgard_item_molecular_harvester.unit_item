@@ -1,0 +1,36 @@
+{
+  "version": 0,
+  "item_type": "ship_component",
+  "hud_icon": "sgr97_asgard_item_molecular_harvester_hud_icon",
+  "tooltip_picture": "sgr97_asgard_item_molecular_harvester_tooltip_picture",
+  "name": "asgard_item_molecular_harvester_name",
+  "description": "asgard_item_molecular_harvester_description",
+  "build_time": 45,
+  "price": {
+    "credits": 1200,
+    "metal": 200,
+    "crystal": 300
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "offense",
+      "count": 1
+    },
+    {
+      "exotic_type": "defense",
+      "count": 1
+    }
+  ],
+  "required_unit_tags": [
+    "capital_ship",
+    "titan"
+  ],
+  "build_prerequisites": [
+    [
+      "asgard_research_unlock_item_molecular_harvester"
+    ]
+  ],
+  "max_count_on_unit": 1,
+  "build_group_id": "defense",
+  "ability": "asgard_item_molecular_harvester"
+}

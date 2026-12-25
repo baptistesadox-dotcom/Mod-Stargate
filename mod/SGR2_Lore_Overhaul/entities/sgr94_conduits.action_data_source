@@ -1,0 +1,164 @@
+{
+  "version": 0,
+  "level_count": 1,
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          100
+        ]
+      }
+    },
+    {
+      "action_value_id": "duration",
+      "action_value": {
+        "values": [
+          40
+        ]
+      }
+    },
+    {
+      "action_value_id": "tick",
+      "action_value": {
+        "values": [
+          2
+        ]
+      }
+    },
+    {
+      "action_value_id": "linger",
+      "action_value": {
+        "values": [
+          3
+        ]
+      }
+    },
+    {
+      "action_value_id": "recharge",
+      "action_value": {
+        "values": [
+          200
+        ]
+      }
+    },
+    {
+      "action_value_id": "cycle",
+      "action_value": {
+        "values": [
+          -0.2
+        ]
+      }
+    },
+    {
+      "action_value_id": "alert",
+      "action_value": {
+        "values": [
+          22000
+        ]
+      }
+    }
+  ],
+  "target_filters": [
+    {
+      "target_filter_id": "foe",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "yard",
+      "target_filter": {
+        "ownerships": [
+          "self"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "composite_or",
+            "constraints": [
+              {
+                "constraint_type": "has_definition",
+                "unit_definition": "asurans_orbital_factory_frigate"
+              },
+              {
+                "constraint_type": "has_definition",
+                "unit_definition": "asurans_orbital_factory_capital"
+              },
+              {
+                "constraint_type": "has_definition",
+                "unit_definition": "asurans_orbital_factory_titan"
+              },
+              {
+                "constraint_type": "has_definition",
+                "unit_definition": "asurans_orbital_factory_exotic"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "defense",
+      "target_filter": {
+        "ownerships": [
+          "self"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "composite_or",
+            "constraints": [
+              {
+                "constraint_type": "composite_or",
+                "constraints": [
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "asurans_orbital_shield_regenerator"
+                  },
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "asurans_orbital_hangar_defense"
+                  },
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "asurans_orbital_defense_beam"
+                  },
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "asurans_orbital_heavy_defense"
+                  }
+                ]
+              },
+              {
+                "constraint_type": "composite_or",
+                "constraints": [
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "asurans_starbase_gaia"
+                  },
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "asurans_orbital_heavy_hangar"
+                  },
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "asurans_replicator_station"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "version": 0,
+  "item_type": "ship_component",
+  "hud_icon": "sgr97_asgard_item_computer_core_ability_hud_icon",
+  "tooltip_picture": "sgr97_asgard_item_computer_core_ability_tooltip_picture",
+  "name": "asgard_item_computer_core_ability_name",
+  "description": "asgard_item_computer_core_ability_description",
+  "build_time": 60,
+  "price": {
+    "credits": 800,
+    "metal": 125,
+    "crystal": 250
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "utility",
+      "count": 1
+    }
+  ],
+  "required_unit_tags": [
+    "capital_ship",
+    "titan",
+    "starbase"
+  ],
+  "build_prerequisites": [
+    [
+      "asgard_research_unlock_item_computer_core_ability"
+    ]
+  ],
+  "max_count_on_unit": 1,
+  "build_group_id": "utility",
+  "unit_modifiers": [
+    {
+      "modifier_type": "ability_cooldown_duration",
+      "value_behavior": "scalar",
+      "values": [
+        -0.25
+      ]
+    },
+    {
+      "modifier_type": "ability_antimatter_cost",
+      "value_behavior": "scalar",
+      "values": [
+        -0.1
+      ]
+    }
+  ]
+}

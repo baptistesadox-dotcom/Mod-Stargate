@@ -35,7 +35,21 @@
                         }
                     ]
                 }
-            ]
+            ],
+            "constraint": {
+                "constraint_type": "composite_not",
+                "constraint": {
+                    "constraint_type": "unit_passes_unit_constraint",
+                    "unit": {
+                        "unit_type": "target"
+                    },
+                    "unit_constraint": {
+                        "constraint_type": "has_buff",
+                        "buff": "sgr94_hive_jammer",
+                        "include_pending_buffs": true
+                    }
+                }
+            }
         },
         "auto_cast": {
             "enabled_by_default_behavior": "always",

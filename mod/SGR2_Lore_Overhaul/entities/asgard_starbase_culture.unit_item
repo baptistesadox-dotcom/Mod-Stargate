@@ -1,0 +1,48 @@
+{
+  "version": 0,
+  "item_type": "ship_component",
+  "hud_icon": "sgr97_asgard_starbase_culture_hud_icon",
+  "tooltip_icon": "sgr97_asgard_starbase_culture_hud_icon",
+  "tooltip_picture": "sgr97_asgard_starbase_culture_tooltip_picture",
+  "name": "asgard_starbase_culture_name",
+  "description": "asgard_starbase_culture_description",
+  "build_time": 90,
+  "price": {
+    "credits": 1500,
+    "metal": 300,
+    "crystal": 500
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "utility",
+      "count": 1
+    }
+  ],
+  "required_unit_tags": [
+    "starbase"
+  ],
+  "build_prerequisites": [
+    [
+      "asgard_research_unlock_orbital_culture"
+    ]
+  ],
+  "build_group_id": "utility",
+  "player_modifiers": {
+    "empire_modifiers": [
+      {
+        "modifier_type": "max_influence_points",
+        "value_behavior": "additive",
+        "value": 1
+      }
+    ]
+  },
+  "unit_modifiers": [
+    {
+      "modifier_type": "culture_rate",
+      "value_behavior": "additive",
+      "values": [
+        0.015
+      ]
+    }
+  ]
+}

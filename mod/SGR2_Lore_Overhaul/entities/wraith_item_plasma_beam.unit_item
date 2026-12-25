@@ -1,0 +1,31 @@
+{
+  "version": 0,
+  "item_type": "ship_component",
+  "hud_icon": "sgr97_wraith_item_plasma_beam_hud_icon",
+  "tooltip_picture": "sgr97_wraith_item_plasma_beam_tooltip_picture",
+  "name": "wraith_item_plasma_beam_name",
+  "description": "wraith_item_plasma_beam_description",
+  "build_time": 75,
+  "price": {
+    "credits": 1000,
+    "metal": 200,
+    "crystal": 300
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "offense",
+      "count": 2
+    }
+  ],
+  "required_unit_tags": [
+    "mem_superheavy_cruiser"
+  ],
+  "build_prerequisites": [
+    [
+      "wraith_research_unlock_item_plasma_beam"
+    ]
+  ],
+  "max_count_on_unit": 1,
+  "build_group_id": "offense",
+  "ability": "wraith_item_plasma_beam"
+}

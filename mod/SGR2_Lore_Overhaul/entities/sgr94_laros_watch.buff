@@ -1,0 +1,58 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "preserve_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": false,
+  "make_dead_on_source_ability_released": true,
+  "make_dead_on_current_spawner_ownership_changed_from_buff_ownership": true,
+  "time_actions": [
+    {
+      "execution_interval_value": "interval",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+            "radius_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "radius_value": "range",
+            "operators_constraint": {
+              "constraint_type": "unit_passes_target_filter",
+              "unit": {
+                "unit_type": "operand_destination"
+              },
+              "target_filter_id": "wings"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_damage",
+                "damage_source": "ability",
+                "damage_affect_type": "hull_and_armor_and_shields",
+                "damage_value": "damage",
+                "penetration_value": "pen"
+              },
+              {
+                "operator_type": "play_weapon_effects",
+                "effect_alias_binding": "action_data_source",
+                "mesh_point": "center",
+                "effects": {
+                  "projectile_travel_effect": "sgr94_laros_travel",
+                  "hit_hull_effect": "sgr94_laros_impact",
+                  "hit_shield_effect": "sgr94_laros_impact"
+                }
+              }
+            ],
+            "max_target_count_value": "count",
+            "travel_time": {
+              "travel_time_source": "speed_and_distance",
+              "travel_speed_value": "speed"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

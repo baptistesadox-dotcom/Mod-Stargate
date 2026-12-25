@@ -1,0 +1,55 @@
+{
+  "version": 0,
+  "level_count": 1,
+  "action_values": [
+    {
+      "action_value_id": "range",
+      "action_value": {
+        "values": [
+          13000
+        ]
+      }
+    },
+    {
+      "action_value_id": "interval",
+      "action_value": {
+        "values": [
+          4
+        ]
+      }
+    },
+    {
+      "action_value_id": "recharge",
+      "action_value": {
+        "values": [
+          12
+        ]
+      }
+    }
+  ],
+  "target_filters": [
+    {
+      "target_filter_id": "docked",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "self",
+          "ally"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "has_missing_antimatter",
+            "amount_missing_threshold": 1
+          }
+        ]
+      }
+    }
+  ]
+}

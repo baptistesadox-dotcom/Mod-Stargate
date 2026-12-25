@@ -1,0 +1,56 @@
+{
+  "version": 0,
+  "item_type": "ship_component",
+  "hud_icon": "sgr97_wraith_item_psychic_adept_warren_hud_icon",
+  "tooltip_picture": "sgr97_wraith_item_psychic_adept_warren_tooltip_picture",
+  "name": "wraith_item_psychic_adept_warren_name",
+  "description": "wraith_item_psychic_adept_warren_description",
+  "item_level_count": 2,
+  "item_level_source": "research_prerequisites_per_level",
+  "item_level_prerequisites": [
+    [
+      [
+        "wraith_research_upgrade_item_psychic_adept_warren"
+      ]
+    ]
+  ],
+  "build_time": 50,
+  "price": {
+    "credits": 1250,
+    "metal": 175,
+    "crystal": 300
+  },
+  "required_unit_tags": [
+    "capital_ship",
+    "titan",
+    "starbase"
+  ],
+  "exotic_price": [
+    {
+      "exotic_type": "offense",
+      "count": 1
+    },
+    {
+      "exotic_type": "utility",
+      "count": 1
+    }
+  ],
+  "build_prerequisites": [
+    [
+      "wraith_research_unlock_item_psychic_adept_warren"
+    ]
+  ],
+  "max_count_on_unit": 1,
+  "build_group_id": "utility",
+  "ability": "wraith_item_psychic_adept_warren",
+  "unit_modifiers": [
+    {
+      "modifier_type": "unity_points",
+      "value_behavior": "additive",
+      "values": [
+        1,
+        2
+      ]
+    }
+  ]
+}

@@ -25,7 +25,22 @@
               }
             ]
           }
-        ]
+        ],
+        "constraint": {
+          "constraint_type": "composite_not",
+          "constraint": {
+            "constraint_type": "unit_passes_unit_constraint",
+            "unit": {
+              "unit_type": "current_spawner",
+              "redirection": "current_gravity_well_primary_fixture"
+            },
+            "unit_constraint": {
+              "constraint_type": "has_buff",
+              "buff": "sgr94_anubis_jam_blocked",
+              "include_pending_buffs": true
+            }
+          }
+        }
       }
     }
   ],

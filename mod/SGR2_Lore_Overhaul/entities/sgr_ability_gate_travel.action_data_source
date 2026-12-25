@@ -15,6 +15,14 @@
                     {
                         "constraint_type": "has_mutation",
                         "mutation": "mem_has_phase_stabilizer"
+                    },
+                    {
+                        "constraint_type": "composite_not",
+                        "constraint": {
+                            "constraint_type": "has_buff",
+                            "buff": "sgr94_anubis_jam_blocked",
+                            "include_pending_buffs": true
+                        }
                     }
                 ]
             }

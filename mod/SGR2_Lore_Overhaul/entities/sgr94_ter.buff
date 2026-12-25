@@ -1,0 +1,27 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "restart_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "unit_modifiers": [
+    {
+      "modifier_type": "detection_range",
+      "value_behavior": "additive",
+      "value_id": "radius"
+    },
+    {
+      "modifier_type": "detection_quality",
+      "value_behavior": "additive",
+      "value_id": "quality"
+    }
+  ],
+  "active_duration": "duration",
+  "gui": {
+    "name": "sgr94_ter_name",
+    "hud_icon": "vasari_defensive_tower_unit_item_hud_icon",
+    "visibility_scope": "positive"
+  }
+}

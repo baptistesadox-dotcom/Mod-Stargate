@@ -1,0 +1,69 @@
+{
+  "version": 0,
+  "item_type": "ship_component",
+  "hud_icon": "sgr97_ancients_item_armor_nanite_hud_icon",
+  "tooltip_picture": "sgr97_ancients_item_armor_nanite_tooltip_picture",
+  "name": "ancients_item_armor_nanite_name",
+  "description": "ancients_item_armor_nanite_description",
+  "item_level_count": 2,
+  "item_level_source": "research_prerequisites_per_level",
+  "item_level_prerequisites": [
+    [
+      [
+        "ancients_research_upgrade_item_armor_nanite"
+      ]
+    ]
+  ],
+  "build_time": 30,
+  "price": {
+    "credits": 1200,
+    "metal": 150,
+    "crystal": 275
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "defense",
+      "count": 2
+    }
+  ],
+  "required_unit_tags": [
+    "capital_ship",
+    "mem_supercapital",
+    "mem_superheavy_cruiser",
+    "titan",
+    "starbase"
+  ],
+  "build_prerequisites": [
+    [
+      "ancients_research_unlock_item_armor_nanite"
+    ]
+  ],
+  "max_count_on_unit": 1,
+  "build_group_id": "defense",
+  "unit_modifiers": [
+    {
+      "modifier_type": "max_armor_points",
+      "value_behavior": "scalar",
+      "values": [
+        0.35,
+        0.7
+      ]
+    },
+    {
+      "modifier_type": "armor_strength",
+      "value_behavior": "additive",
+      "values": [
+        20,
+        40
+      ]
+    },
+    {
+      "modifier_type": "armor_point_restore_rate",
+      "value_behavior": "scalar",
+      "values": [
+        1,
+        2
+      ]
+    }
+  ]
+}

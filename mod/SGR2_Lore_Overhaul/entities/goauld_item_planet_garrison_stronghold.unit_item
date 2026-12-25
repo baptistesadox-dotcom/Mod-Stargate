@@ -1,0 +1,68 @@
+{
+  "version": 0,
+  "item_type": "planet_component",
+  "build_group_id": "defense",
+  "hud_icon": "sgr97_goauld_item_planet_garrison_stronghold_hud_icon",
+  "tooltip_icon": "sgr97_goauld_item_planet_garrison_stronghold_hud_icon",
+  "name": "goauld_item_planet_garrison_stronghold_name",
+  "description": "goauld_item_planet_garrison_stronghold_description",
+  "build_time": 90,
+  "price": {
+    "credits": 2000,
+    "metal": 600,
+    "crystal": 550
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "offense",
+      "count": 1
+    }
+  ],
+  "max_count_on_unit": 1,
+  "required_planet_level": 6,
+  "planet_type_groups": [
+    {
+      "planet_types": [
+        "barren",
+        "city",
+        "crystalline",
+        "desert",
+        "ferrous",
+        "ice",
+        "irradiated",
+        "magnetic",
+        "oceanic",
+        "terran",
+        "swamp",
+        "volcanic"
+      ],
+      "build_prerequisites": [
+        [
+          "goauld_research_unlock_item_planet_garrison_stronghold"
+        ]
+      ]
+    }
+  ],
+  "other_item_requirements": {
+    "needed_items": [
+      "goauld_item_planet_garrison_militia_outpost"
+    ]
+  },
+  "planet_modifiers": [
+    {
+      "modifier_type": "max_health_points",
+      "value_behavior": "additive",
+      "values": [
+        1500
+      ]
+    },
+    {
+      "modifier_type": "max_garrison_supply",
+      "value_behavior": "additive",
+      "values": [
+        100
+      ]
+    }
+  ],
+  "tooltip_picture": "sgr97_goauld_item_planet_garrison_stronghold_tooltip_picture"
+}

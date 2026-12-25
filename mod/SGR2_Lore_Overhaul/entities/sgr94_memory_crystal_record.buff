@@ -1,0 +1,144 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "preserve_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": false,
+  "make_dead_on_current_spawner_made_dead": false,
+  "make_dead_on_current_spawner_ownership_changed_from_buff_ownership": true,
+  "time_actions": [
+    {
+      "first_action_delay_time_value": "fixed_one",
+      "execution_interval_count_value": "fixed_one",
+      "action_group": {
+        "constraint": {
+          "constraint_type": "composite_not",
+          "constraint": {
+            "constraint_type": "unit_passes_unit_constraint",
+            "unit": {
+              "unit_type": "current_spawner"
+            },
+            "unit_constraint": {
+              "constraint_type": "has_buff",
+              "buff": "sgr94_memory_crystal_posted",
+              "include_pending_buffs": true
+            }
+          }
+        },
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "give_experience",
+                "experience_value": "lab"
+              }
+            ],
+            "constraint": {
+              "constraint_type": "unit_passes_unit_constraint",
+              "unit": {
+                "unit_type": "current_spawner",
+                "redirection": "current_gravity_well_primary_fixture"
+              },
+              "unit_constraint": {
+                "constraint_type": "has_buff",
+                "buff": "sgr94_heimdall_watch",
+                "include_pending_buffs": true
+              }
+            }
+          },
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "give_experience",
+                "experience_value": "saved"
+              }
+            ],
+            "constraint": {
+              "constraint_type": "unit_passes_unit_constraint",
+              "unit": {
+                "unit_type": "current_spawner",
+                "redirection": "current_gravity_well_primary_fixture"
+              },
+              "unit_constraint": {
+                "constraint_type": "has_buff",
+                "buff": "sgr94_memory_crystal_yard",
+                "include_pending_buffs": true
+              }
+            }
+          },
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner",
+              "redirection": "current_gravity_well_primary_fixture"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr94_memory_crystal_used"
+              }
+            ],
+            "constraint": {
+              "constraint_type": "unit_passes_unit_constraint",
+              "unit": {
+                "unit_type": "current_spawner",
+                "redirection": "current_gravity_well_primary_fixture"
+              },
+              "unit_constraint": {
+                "constraint_type": "has_buff",
+                "buff": "sgr94_memory_crystal_yard",
+                "include_pending_buffs": true
+              }
+            }
+          },
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr94_memory_crystal_posted"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_current_spawner_made_dead",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_position_operators_on_single_position",
+            "position": {
+              "position_type": "unit_position",
+              "unit": {
+                "unit_type": "current_spawner"
+              }
+            },
+            "position_operators": [
+              {
+                "operator_type": "create_buff_agent",
+                "buff_on_agent": "sgr94_memory_crystal_beacon"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "version": 0,
+  "action_data_source": "goauld_starbase_salvage_crew",
+  "level_source": "unit_item",
+  "passive_actions": {
+    "persistant_buff": "goauld_starbase_salvage_crew_on_self"
+  },
+  "gui": {
+    "hud_icon": "sgr97_goauld_starbase_salvage_crew_hud_icon",
+    "tooltip_picture": "sgr97_goauld_starbase_salvage_crew_tooltip_picture",
+    "name": "goauld_starbase_salvage_crew_name",
+    "description": "goauld_starbase_salvage_crew_description",
+    "targeting": {
+      "targeting_type": "radius",
+      "values": {
+        "radius": "aura_radius"
+      }
+    },
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr.tooltip.ability.salvage_metal_rate",
+            "value_id": "metal_income_interval_limit",
+            "value_float_format": "two_decimal_place",
+            "value_suffix": "per_second"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr.tooltip.ability.salvage_crystal_rate",
+            "value_id": "crystal_income_interval_limit",
+            "value_float_format": "two_decimal_place",
+            "value_suffix": "per_second"
+          }
+        ]
+      }
+    ]
+  }
+}

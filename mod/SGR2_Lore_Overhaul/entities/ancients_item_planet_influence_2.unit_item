@@ -1,0 +1,75 @@
+{
+  "version": 0,
+  "item_type": "planet_component",
+  "build_group_id": "utility",
+  "hud_icon": "sgr97_ancients_item_planet_influence_2_hud_icon",
+  "tooltip_icon": "sgr97_ancients_item_planet_influence_2_hud_icon",
+  "tooltip_picture": "sgr97_ancients_item_planet_influence_2_tooltip_picture",
+  "name": "ancients_item_planet_influence_2_name",
+  "description": "ancients_item_planet_influence_2_description",
+  "build_time": 60,
+  "price": {
+    "credits": 750,
+    "metal": 100,
+    "crystal": 200
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "utility",
+      "count": 1
+    }
+  ],
+  "max_count_on_unit": 1,
+  "planet_type_groups": [
+    {
+      "planet_types": [
+        "asteroid",
+        "barren",
+        "city",
+        "crystalline",
+        "desert",
+        "ferrous",
+        "gas_giant",
+        "ice_asteroid",
+        "ice",
+        "irradiated",
+        "hive_asteroid",
+        "magnetic",
+        "moon",
+        "ice_moon",
+        "volcanic_moon",
+        "oceanic",
+        "ship_graveyard",
+        "swamp",
+        "terran",
+        "volcanic"
+      ],
+      "build_prerequisites": [
+        [
+          "ancients_research_unlock_item_planet_influence_2"
+        ]
+      ]
+    }
+  ],
+  "player_modifiers": {
+    "empire_modifiers": [
+      {
+        "value_behavior": "scalar",
+        "modifier_type": "influence_points_recharge_rate",
+        "value": 0.1
+      }
+    ]
+  },
+  "planet_modifiers": [
+    {
+      "modifier_type": "max_influence_points",
+      "value_behavior": "additive",
+      "values": [
+        1
+      ]
+    }
+  ],
+  "npc_range_origin": {
+    "between_gravity_well_range": 15
+  }
+}

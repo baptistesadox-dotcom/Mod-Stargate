@@ -1,0 +1,58 @@
+{
+  "version": 0,
+  "action_data_source": "sgr94_kino",
+  "gui": {
+    "hud_icon": "sgr97_sgr94_kino_hud_icon",
+    "name": "sgr94_kino_name",
+    "description": "sgr94_kino_description"
+  },
+  "level_source": "unit_item",
+  "active_actions": {
+    "cooldown_time": "cd",
+    "actions": {
+      "actions": [
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "target"
+          },
+          "operators": [
+            {
+              "operator_type": "apply_buff",
+              "buff": "sgr94_kino"
+            }
+          ]
+        },
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "target",
+            "redirection": "current_gravity_well"
+          },
+          "operators": [
+            {
+              "operator_type": "apply_buff",
+              "buff": "sgr94_kino_feed"
+            }
+          ]
+        }
+      ]
+    },
+    "auto_cast": {
+      "enabled_by_default_behavior": "always",
+      "target_definitions": [
+        {
+          "target_filter": "world"
+        }
+      ],
+      "type": "pick_planet_within_gravity_well_distance",
+      "gravity_well_distance_range": "jumps"
+    },
+    "targeting_type": "unit_targeted",
+    "target_filters": [
+      "world"
+    ],
+    "between_gravity_well_range": "jumps",
+    "targeting_ui": "pick_gravity_well"
+  }
+}

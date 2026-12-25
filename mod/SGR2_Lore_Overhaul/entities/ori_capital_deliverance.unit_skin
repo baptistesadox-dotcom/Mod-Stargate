@@ -16,7 +16,7 @@
         "description": "ori_capital_deliverance_description"
       },
       "unit_mesh": {
-        "mesh": "ori_capital_deliverance",
+        "mesh": "sgr96_ori_deliverance",
         "shader": "ship",
         "is_shadow_blocker": true
       },
@@ -116,9 +116,13 @@
             "mesh_point_name": "center",
             "particle_effect": "tec_damage_capital_1",
             "constraint": "is_crippled"
+          },
+          {
+            "mesh_point_name": "flair.coeur_0",
+            "particle_effect": "sgr96_ori_coeur_445"
           }
         ],
-        "shield_effect": "sgr86_ori_ancients_aurora_shield",
+        "shield_effect": "sgr_bouclier_sgr96_ori_deliverance",
         "effect_alias_bindings": [
           {
             "alias_name": "ancients_laser_medium_muzzle",

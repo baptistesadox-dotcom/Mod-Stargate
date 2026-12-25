@@ -1,0 +1,41 @@
+{
+  "version": 0,
+  "item_type": "ship_component",
+  "hud_icon": "sgr97_goauld_starbase_salvage_crew_hud_icon",
+  "tooltip_icon": "sgr97_goauld_starbase_salvage_crew_hud_icon",
+  "tooltip_picture": "sgr97_goauld_starbase_salvage_crew_tooltip_picture",
+  "name": "goauld_starbase_salvage_crew_name",
+  "description": "goauld_starbase_salvage_crew_description",
+  "item_level_count": 2,
+  "item_level_source": "research_prerequisites_per_level",
+  "item_level_prerequisites": [
+    [
+      [
+        "goauld_research_upgrade_starbase_salvage_crew"
+      ]
+    ]
+  ],
+  "build_time": 90,
+  "price": {
+    "credits": 1200,
+    "metal": 20,
+    "crystal": 150
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "economic",
+      "count": 1
+    }
+  ],
+  "build_prerequisites": [
+    [
+      "goauld_research_unlock_starbase_salvage_crew"
+    ]
+  ],
+  "required_unit_tags": [
+    "starbase"
+  ],
+  "max_count_on_unit": 1,
+  "build_group_id": "utility",
+  "ability": "goauld_starbase_salvage_crew"
+}

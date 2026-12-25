@@ -1,0 +1,22 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "restart_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "active_duration": "linger",
+  "weapon_modifiers": [
+    {
+      "modifier_type": "cooldown_duration",
+      "value_behavior": "scalar",
+      "value_id": "cycle"
+    }
+  ],
+  "gui": {
+    "name": "sgr94_conduits_name",
+    "hud_icon": "sgr_sgf_asurans_research_subducts_hud_icon",
+    "visibility_scope": "positive"
+  }
+}

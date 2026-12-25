@@ -1,0 +1,30 @@
+{
+  "version": 0,
+  "active_duration": "dur_0",
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "replace_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "gui": {
+    "hud_icon": "trader_siege_capital_ship_precision_targeting_ability_hud_icon",
+    "name": "sgr94_sun_tzu_focus_name",
+    "visibility_scope": "negative",
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "m00_0"
+          }
+        ]
+      }
+    ]
+  },
+  "unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "m00_0"
+    }
+  ]
+}

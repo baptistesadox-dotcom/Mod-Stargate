@@ -1,0 +1,40 @@
+{
+  "version": 0,
+  "item_type": "ship_component",
+  "hud_icon": "sgr97_asgard_item_additional_shield_emitters_hud_icon",
+  "tooltip_icon": "sgr97_asgard_item_additional_shield_emitters_hud_icon",
+  "name": "asgard_item_deflection_shield_name",
+  "description": "asgard_item_deflection_shield_description",
+  "build_time": 30,
+  "price": {
+    "credits": 1500,
+    "metal": 200,
+    "crystal": 300
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "offense",
+      "count": 1
+    },
+    {
+      "exotic_type": "defense",
+      "count": 1
+    }
+  ],
+  "required_unit_tags": [
+    "capital_ship",
+    "mem_supercapital",
+    "titan",
+    "starbase",
+    "mem_advanced_station"
+  ],
+  "max_count_on_unit": 1,
+  "build_prerequisites": [
+    [
+      "asgard_research_unlock_item_deflection_shield"
+    ]
+  ],
+  "build_group_id": "defense",
+  "ability": "asgard_item_deflection_shield",
+  "tooltip_picture": "sgr97_asgard_item_additional_shield_emitters_tooltip_picture"
+}

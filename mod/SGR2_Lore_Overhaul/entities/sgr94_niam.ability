@@ -1,0 +1,62 @@
+{
+  "version": 0,
+  "action_data_source": "sgr94_niam",
+  "gui": {
+    "hud_icon": "sgr_sgf_asurans_research_niam_treaty_hud_icon",
+    "tooltip_picture": "sgr_sgf_asurans_research_niam_treaty_tooltip_picture",
+    "name": "sgr94_niam_name",
+    "description": "sgr94_niam_description",
+    "targeting": {
+      "targeting_type": "range",
+      "values": {
+        "range": "range"
+      }
+    }
+  },
+  "level_source": "unit_item",
+  "active_actions": {
+    "cooldown_time": "cd",
+    "actions": {
+      "actions": [
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "target"
+          },
+          "operators": [
+            {
+              "operator_type": "apply_buff",
+              "buff": "sgr94_niam_quiet"
+            },
+            {
+              "operator_type": "apply_buff",
+              "buff": "sgr94_niam_cloak"
+            }
+          ]
+        }
+      ]
+    },
+    "auto_cast": {
+      "enabled_by_default_behavior": "always",
+      "caster_constraint": {
+        "constraint_type": "has_valid_targets_in_radius",
+        "radius_origin_unit": {
+          "unit_type": "current_spawner"
+        },
+        "radius_value": "alert",
+        "target_count_value": "fixed_one",
+        "target_filter_id": "foe"
+      },
+      "target_definitions": [
+        {
+          "target_filter": "transport"
+        }
+      ]
+    },
+    "targeting_type": "unit_targeted",
+    "target_filters": [
+      "transport"
+    ],
+    "range": "range"
+  }
+}

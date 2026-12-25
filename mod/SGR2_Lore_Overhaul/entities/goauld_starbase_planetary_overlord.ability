@@ -1,0 +1,44 @@
+{
+  "version": 0,
+  "action_data_source": "goauld_starbase_planetary_overlord",
+  "level_source": "unit_item",
+  "passive_actions": {
+    "persistant_buff": "goauld_starbase_planetary_overlord_on_self"
+  },
+  "gui": {
+    "hud_icon": "sgr97_goauld_starbase_planetary_overlord_hud_icon",
+    "name": "goauld_starbase_planetary_overlord_name",
+    "description": "goauld_starbase_planetary_overlord_description",
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "buff_planet_modifier",
+            "planet_modifier_id": "max_allegiance_bonus"
+          },
+          {
+            "rendering_type": "buff_planet_modifier",
+            "planet_modifier_id": "max_military_slots_bonus"
+          },
+          {
+            "rendering_type": "buff_planet_modifier",
+            "planet_modifier_id": "max_structure_builder_bonus"
+          },
+          {
+            "rendering_type": "buff_planet_modifier",
+            "planet_modifier_id": "culture_output_debuff"
+          }
+        ]
+      },
+      {
+        "header_text": "sgr.tooltip.if_planet_has_garrison_tooltip_lines_sub_header_label",
+        "lines": [
+          {
+            "rendering_type": "buff_planet_modifier",
+            "planet_modifier_id": "garrison_bonus"
+          }
+        ]
+      }
+    ]
+  }
+}

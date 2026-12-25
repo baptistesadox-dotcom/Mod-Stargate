@@ -1,0 +1,60 @@
+{
+  "version": 0,
+  "level_count": 1,
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          55
+        ]
+      }
+    },
+    {
+      "action_value_id": "range",
+      "action_value": {
+        "values": [
+          7200
+        ]
+      }
+    },
+    {
+      "action_value_id": "craft",
+      "action_value": {
+        "values": [
+          4
+        ]
+      }
+    }
+  ],
+  "target_filters": [
+    {
+      "target_filter_id": "carrier",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan",
+          "starbase",
+          "structure"
+        ],
+        "ownerships": [
+          "self",
+          "ally"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_carrier"
+          },
+          {
+            "constraint_type": "has_missing_strikecraft",
+            "amount_missing_threshold": 1
+          }
+        ]
+      }
+    }
+  ]
+}

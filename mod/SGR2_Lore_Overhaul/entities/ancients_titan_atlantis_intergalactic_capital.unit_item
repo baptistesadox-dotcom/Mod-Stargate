@@ -1,0 +1,92 @@
+{
+  "version": 0,
+  "item_type": "ship_component",
+  "hud_icon": "sgr97_ancients_titan_atlantis_intergalactic_capital_hud_icon",
+  "tooltip_picture": "sgr97_ancients_titan_atlantis_intergalactic_capital_tooltip_picture",
+  "name": "ancients_titan_atlantis_intergalactic_capital_name",
+  "description": "ancients_titan_atlantis_intergalactic_capital_description",
+  "item_level_count": 2,
+  "item_level_source": "research_prerequisites_per_level",
+  "item_level_prerequisites": [
+    [
+      [
+        "ancients_research_upgrade_titan_item_intergalactic_capital"
+      ]
+    ]
+  ],
+  "build_time": 60,
+  "price": {
+    "metal": 600,
+    "crystal": 600
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "ultimate",
+      "count": 1
+    }
+  ],
+  "required_unit_tags": [
+    "titan"
+  ],
+  "max_count_on_unit": 1,
+  "build_prerequisites": [
+    [
+      "ancients_research_unlock_titan_item_intergalactic_capital"
+    ]
+  ],
+  "build_group_id": "utility",
+  "is_ruler_ship": true,
+  "player_modifiers": {
+    "empire_modifiers": [
+      {
+        "modifier_type": "civilian_research_rate",
+        "value_behavior": "scalar",
+        "value": 0.5
+      },
+      {
+        "modifier_type": "military_research_rate",
+        "value_behavior": "scalar",
+        "value": 0.5
+      },
+      {
+        "value_behavior": "scalar",
+        "modifier_type": "influence_points_recharge_rate",
+        "value": 0.15
+      }
+    ]
+  },
+  "unit_modifiers": [
+    {
+      "modifier_type": "credit_income_rate",
+      "value_behavior": "additive",
+      "values": [
+        10,
+        20
+      ]
+    },
+    {
+      "modifier_type": "culture_rate",
+      "value_behavior": "additive",
+      "values": [
+        0.012,
+        0.024
+      ]
+    },
+    {
+      "modifier_type": "civilian_research_points",
+      "value_behavior": "additive",
+      "values": [
+        2,
+        4
+      ]
+    },
+    {
+      "modifier_type": "military_research_points",
+      "value_behavior": "additive",
+      "values": [
+        2,
+        4
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "version": 0,
+  "level_count": 1,
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          200
+        ]
+      }
+    }
+  ],
+  "target_filters": [
+    {
+      "target_filter_id": "gate",
+      "target_filter": {
+        "unit_types": [
+          "planet"
+        ],
+        "ownerships": [
+          "self",
+          "ally"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "has_mutation",
+            "mutation": "mem_has_phase_stabilizer"
+          },
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_buff",
+              "buff": "sgr94_anubis_jam_blocked",
+              "include_pending_buffs": true
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

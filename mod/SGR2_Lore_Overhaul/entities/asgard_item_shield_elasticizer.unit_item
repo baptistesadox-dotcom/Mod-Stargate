@@ -1,0 +1,35 @@
+{
+  "version": 0,
+  "item_type": "ship_component",
+  "hud_icon": "sgr97_asgard_item_additional_shield_emitters_hud_icon",
+  "tooltip_icon": "sgr97_asgard_item_additional_shield_emitters_hud_icon",
+  "tooltip_picture": "sgr97_asgard_item_additional_shield_emitters_tooltip_picture",
+  "name": "asgard_item_shield_elasticizer_name",
+  "description": "asgard_item_shield_elasticizer_description",
+  "build_time": 60,
+  "price": {
+    "credits": 1500,
+    "metal": 200,
+    "crystal": 300
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "defense",
+      "count": 2
+    }
+  ],
+  "required_unit_tags": [
+    "capital_ship",
+    "titan",
+    "starbase",
+    "mem_advanced_station"
+  ],
+  "max_count_on_unit": 1,
+  "build_prerequisites": [
+    [
+      "asgard_research_unlock_item_shield_elasticizer"
+    ]
+  ],
+  "build_group_id": "defense",
+  "ability": "asgard_item_shield_elasticizer"
+}

@@ -1,0 +1,110 @@
+{
+  "version": 0,
+  "level_count": 1,
+  "action_values": [
+    {
+      "action_value_id": "damage",
+      "action_value": {
+        "values": [
+          420
+        ]
+      }
+    },
+    {
+      "action_value_id": "pen",
+      "action_value": {
+        "values": [
+          1200
+        ]
+      }
+    },
+    {
+      "action_value_id": "cycle",
+      "action_value": {
+        "values": [
+          5.5
+        ]
+      }
+    },
+    {
+      "action_value_id": "watch",
+      "action_value": {
+        "values": [
+          22000
+        ]
+      }
+    },
+    {
+      "action_value_id": "speed",
+      "action_value": {
+        "values": [
+          2500
+        ]
+      }
+    }
+  ],
+  "target_filters": [
+    {
+      "target_filter_id": "raiders",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_bombing_planet"
+          }
+        ]
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "asgard_ion_heavy_muzzle",
+      "alias_binding": {
+        "particle_effect": "advent_plasma_bolt_muzzle",
+        "sounds": [
+          "weapon_psicapitallaserheavy_muzzle",
+          "weapon_psicapitallaserheavy_muzzle_alt1"
+        ]
+      }
+    },
+    {
+      "alias_name": "asgard_ion_heavy_travel",
+      "alias_binding": {
+        "particle_effect": "asgard_ionbolt_medium"
+      }
+    },
+    {
+      "alias_name": "asgard_ion_heavy_hit_hull",
+      "alias_binding": {
+        "particle_effect": "asgard_ionbolt_medium_impact",
+        "sounds": [
+          "weapon_impact_energy_medium_hithull",
+          "weapon_impact_energy_medium_hithull_01",
+          "weapon_impact_energy_medium_hithull_02"
+        ]
+      }
+    },
+    {
+      "alias_name": "asgard_ion_heavy_hit_shield",
+      "alias_binding": {
+        "particle_effect": "asgard_ionbolt_medium_impact",
+        "sounds": [
+          "weapon_impact_generic_medium_hitshields",
+          "weapon_impact_generic_medium_hitshields_01",
+          "weapon_impact_generic_medium_hitshields_02",
+          "weapon_impact_generic_medium_hitshields_03"
+        ]
+      }
+    }
+  ]
+}

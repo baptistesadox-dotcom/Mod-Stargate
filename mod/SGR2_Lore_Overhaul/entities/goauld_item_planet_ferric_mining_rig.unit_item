@@ -1,0 +1,30 @@
+{
+  "version": 0,
+  "item_type": "planet_component",
+  "build_group_id": "economy",
+  "hud_icon": "sgr97_goauld_item_planet_ferric_mining_rig_hud_icon",
+  "tooltip_icon": "sgr97_goauld_item_planet_ferric_mining_rig_hud_icon",
+  "tooltip_picture": "sgr97_goauld_item_planet_ferric_mining_rig_tooltip_picture",
+  "name": "trader_ferric_mining_rig_unit_item_name",
+  "description": "trader_ferric_mining_rig_unit_item_description",
+  "build_time": 75,
+  "price": {
+    "credits": 1500,
+    "metal": 50,
+    "crystal": 250
+  },
+  "max_count_on_unit": 1,
+  "planet_type_groups": [
+    {
+      "planet_types": [
+        "ferrous"
+      ],
+      "build_prerequisites": [
+        [
+          "goauld_research_unlock_item_planet_ferric_mining_rig"
+        ]
+      ]
+    }
+  ],
+  "ability": "trader_ferric_mining_rig"
+}
