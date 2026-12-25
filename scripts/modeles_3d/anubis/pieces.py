@@ -20,18 +20,21 @@ b = open(W + '/anubis/titan.bin', 'rb').read(); nv, nt = np.frombuffer(b, np.uin
 DOME = int(np.nonzero(np.bincount(P0) == 7200)[0][0]); NB = np.bincount(P0)[P0]; BRAS = NB == 90; ANNEAU = (NB == 2736) | (NB == 14); Z3 = lambda s: np.zeros(int(s.sum()), int); fixe = (P0 != DOME) & ~BRAS & ~ANNEAU; corps = (V0, I0[fixe], Z3(fixe)); dome = (V0, I0[P0 == DOME], np.zeros(7200, int)); bras_tous = (V0, I0[BRAS], Z3(BRAS)); anneau_seul = (V0, I0[ANNEAU], Z3(ANNEAU))
 J = I0[P0 == DOME]; T = V0[J, :3]; C = T.mean(1); ang = np.degrees(np.arctan2(C[:, 0], C[:, 2])) % 360; sec = (ang // 30).astype(int); mid = np.radians(sec * 30 + 15)
 rho = np.einsum('tvi,ti->tv', T[..., [0, 2]], np.stack([np.sin(mid), np.cos(mid)], 1)); lat = np.einsum('tvi,ti->tv', T[..., [0, 2]], np.stack([np.cos(mid), -np.sin(mid)], 1)); ecart = T[..., 1] - plan(rho)
-petale = (np.hypot(T[..., 0], T[..., 2]).min(1) > 89.5) & (T[..., 1].min(1) > 166.5) & (ecart.max(1) > .4) & ~((np.abs(rho - 239).max(1) < .6)); lot = np.round((ang - 15) / 60).astype(int) % 6   # chaque arete va au petale le plus proche
+N3 = np.cross(T[:, 1] - T[:, 0], T[:, 2] - T[:, 0]); N3 = N3 / np.maximum(1e-9, np.linalg.norm(N3, axis=1, keepdims=True))
+_h = np.hypot(T[..., 0], T[..., 2]); petale = ((_h.min(1) > 89.5) | ((_h.max(1) > 105) & (np.abs(N3[:, 1]) < .3))) & (T[..., 1].min(1) > 166.5) & (ecart.max(1) > .4) & ~((np.abs(rho - 239).max(1) < .6)); lot = np.round((ang - 15) / 60).astype(int) % 6   # chaque arete va au petale le plus proche
 if __name__ == '__main__':
     for k in range(0, 12, 2): q = petale & (lot == k // 2); print('petale', k, q.sum(), 'rho', rho[q].min().round(1), rho[q].max().round(1), 'lat', [(int(x), np.abs(lat[q][np.abs(rho[q] - x) < 4]).max().round(1) if (np.abs(rho[q] - x) < 4).any() else None) for x in (98, 120, 170, 240)], 'ecart', ecart[q].min().round(1), ecart[q].max().round(1))
 CR = 10.; dn = lambda r, e: (r + NM[0] * e, plan(r) + NM[1] * e)                          # point (rho, y) a la distance e de la facette
 def secteur(a): s, c = sin(a), cos(a); return lambda r, y, l: (r * s + l * c, y, r * c - l * s)
 def noyau():
-    p = Piece(); cou = (T[..., 1].max(1) < 124.6) & (np.hypot(T[..., 0], T[..., 2]).max(1) < 202); k = ~petale & ~cou; p.tri(V0, J[k], 0)
+    p = Piece(); cou = (T[..., 1].max(1) < 124.6) & (np.hypot(T[..., 0], T[..., 2]).max(1) < 202); R3 = np.hypot(T[..., 0], T[..., 2]); dedans = (R3.min(1) > 181) & (R3.max(1) < 202.6) & (T[..., 1].max(1) < 204) & (np.abs(N3[:, 1]) < .3); k = ~petale & ~cou & ~dedans; p.tri(V0, J[k], 0)
     for j in range(6):
-        g = secteur(radians(60 * j + 15)); d = lambda r, e, l: g(*dn(r, e), l); f = lambda r: r * TAN; r0, r1 = 86., 239.; n = g(NM[0], NM[1], 0)
+        g = secteur(radians(60 * j + 15)); d = lambda r, e, l: g(*dn(r, e), l); f = lambda r: r * TAN + .5; r0, r1 = 86., 238.5; n = g(NM[0], NM[1], 0)
         p.quad([d(r0, -CR, -f(r0)), d(r0, -CR, f(r0)), d(r1, -CR, f(r1)), d(r1, -CR, -f(r1))], uvr('C', 0, 1, 0, 1), 1, n)                # fond du logement
-        for s in (-1, 1): p.quad([d(r0, 0, s * f(r0)), d(r1, 0, s * f(r1)), d(r1, -CR, s * f(r1)), d(r0, -CR, s * f(r0))], uvr('D', 0, .25, 0, .9), 1, g(0, 0, -s))
-        p.quad([d(r1, 0, -f(r1)), d(r1, 0, f(r1)), d(r1, -CR, f(r1)), d(r1, -CR, -f(r1))], uvr('C', 0, .5, 0, .06), 1, g(-1, 0, 0)); p.quad([d(r0, 8, -f(r0)), d(r0, 8, f(r0)), d(r0, -CR, f(r0)), d(r0, -CR, -f(r0))], uvr('C', 0, .3, .5, .6), 1, g(1, 0, 0))
+        for s in (-1, 1): p.quad([d(r0, -.25, s * f(r0)), d(r1, -.25, s * f(r1)), d(r1, -CR, s * f(r1)), d(r0, -CR, s * f(r0))], uvr('D', 0, .25, 0, .9), 1, g(0, 0, -s))
+        p.quad([d(239, -.05, -f(r1)), d(239, -.05, f(r1)), d(r1, -CR, f(r1)), d(r1, -CR, -f(r1))], uvr('C', 0, .5, 0, .06), 1, g(-1, 0, 0)); p.quad([d(r0, 8, -f(r0)), d(r0, 8, f(r0)), d(r0, -CR, f(r0)), d(r0, -CR, -f(r0))], uvr('C', 0, .3, .5, .6), 1, g(1, 0, 0))
+    for i in range(24):
+        a, b = 2 * pi * i / 24, 2 * pi * (i + 1) / 24; q = lambda r, t_: (r * sin(t_), plan(r) - 15, r * cos(t_)); m_ = (a + b) / 2; p.quad([q(76, a), q(76, b), q(232, b), q(232, a)], uvr('E', .02 * i, .02 * i + .02, .1, .9), 1, (.4 * sin(m_), .9, .4 * cos(m_)))
     cyl(p, RC, -20, 125, 'E', 4, 48)
     for i in range(48): a, b = 2 * pi * i / 48, 2 * pi * (i + 1) / 48; q = lambda r, t_: (r * sin(t_), 124.2, r * cos(t_)); p.quad([q(RC - 2, a), q(RC - 2, b), q(204, b), q(204, a)], uvr('C', .02 * i, .02 * i + .02, .3, .4), 1, (0, -1, 0))
     return p.fin()
@@ -47,7 +50,10 @@ def etage():
         for r0, r1, a0, a1, y in ((RC - 4, RP, a, c, 112), (RP - 3, RM, b, c, 114)): p.quad([q(r0, a0, y), q(r0, a1, y), q(r1, a1, y), q(r1, a0, y)], uvr('C', u * .8, u * .8 + .1, .1, .2), 1, (0, 1, 0))
     return p.fin()
 def petales(j=0):
-    p = Piece(); q = petale & (lot == j); p.tri(V0, J[q], 0); g = secteur(radians(60 * j + 15)); d = lambda r, e, l: g(*dn(r, e), l); r0, r1 = 97.5, 239.; f = lambda r: r * TAN - .6; b, h = -CR + 1, 2.
+    p = Piece(); q = petale & (lot == j); p.tri(V0, J[q], 0); g = secteur(radians(60 * j + 15)); d = lambda r, e, l: g(*dn(r, e), l); r0, r1 = 97.5, 239.; f = lambda r: r * TAN - .6; b, h = -CR + 1, .5; p.quad([d(r0, h, -f(r0)), d(r0, h, f(r0)), d(r1, h, f(r1)), d(r1, h, -f(r1))], uvr('C', .02, .98, .02, .98), 1, g(NM[0], NM[1], 0))   # couvercle sous le relief, qui ne couvre pas tout le bout
+    r2, e2 = 122., 6.   # petit bloc plein au bout : le relief d'origine y est ouvert
+    p.quad([d(r0, e2, -f(r0)), d(r0, e2, f(r0)), d(r2, e2 - 1.5, f(r2)), d(r2, e2 - 1.5, -f(r2))], uvr('C', .1, .5, .1, .4), 1, g(NM[0], NM[1], 0)); p.quad([d(r0, e2, -f(r0)), d(r0, e2, f(r0)), d(r0, h, f(r0)), d(r0, h, -f(r0))], uvr('C', .1, .5, .5, .6), 1, g(-1, 0, 0)); p.quad([d(r2, e2 - 1.5, -f(r2)), d(r2, e2 - 1.5, f(r2)), d(r2, h, f(r2)), d(r2, h, -f(r2))], uvr('C', .1, .5, .6, .7), 1, g(1, 0, 0))
+    for s in (-1, 1): p.quad([d(r0, e2, s * f(r0)), d(r2, e2 - 1.5, s * f(r2)), d(r2, h, s * f(r2)), d(r0, h, s * f(r0))], uvr('C', .1, .5, .7, .8), 1, g(0, 0, s))
     p.quad([d(r0, b, -f(r0)), d(r0, b, f(r0)), d(r1, b, f(r1)), d(r1, b, -f(r1))], uvr('C', .02, .98, .02, .98), 1, g(-NM[0], -NM[1], 0))
     for s in (-1, 1): p.quad([d(r0, h, s * f(r0)), d(r1, h, s * f(r1)), d(r1, b, s * f(r1)), d(r0, b, s * f(r0))], uvr('D', .3, .7, .05, .95), 1, g(0, 0, s))
     p.quad([d(r1, h, -f(r1)), d(r1, h, f(r1)), d(r1, b, f(r1)), d(r1, b, -f(r1))], uvr('C', 0, .3, .2, .3), 1, g(1, 0, 0)); p.quad([d(r0, h, -f(r0)), d(r0, h, f(r0)), d(r0, b, f(r0)), d(r0, b, -f(r0))], uvr('C', 0, .3, 0, .1), 1, g(-1, 0, 0)); return p.fin()
@@ -66,10 +72,22 @@ def grille():
         p.quad([q(0, a, 158), q(72, a, 158), q(72, b, 158)] + [q(0, b, 158)], uvr('E', u * .5, u * .5 + .03, .4, .6), 1, (0, 1, 0))
         for (r0, y0), (r1, y1), v in (((72, 243), (80, 247), .1), ((80, 247), (88, 246), .3), ((88, 246), (108, 230), .6), ((108, 230), (108, 218), .9)): s = np.array(((y0 - y1) * sin(m), r1 - r0, (y0 - y1) * cos(m))); p.quad([q(r0, a, y0), q(r0, b, y0), q(r1, b, y1), q(r1, a, y1)], uvr('F', u, u + e, v - .1, v + .1), 1, s)
     return p.fin()
-def anneau(): return anneau_seul   # secteurs exterieurs et poutres : la poutre est la moitie basse du bras, son bout reste pris dans le bloc du bras
+def boite(p, a, x, y0, y1, r0, r1, bouts=True):
+    """Bloc plein dans l'axe du bras d'angle a : demi-largeur x, de y0 a y1, du rayon r0 au rayon r1."""
+    g = secteur(a); c = lambda r, y, l: g(r, y, l); N = lambda r, y, l: g(r, y, l)
+    p.quad([c(r0, y1, -x), c(r0, y1, x), c(r1, y1, x), c(r1, y1, -x)], uvr('C', .02, .4, .02, .9), 1, (0, 1, 0)); p.quad([c(r0, y0, -x), c(r0, y0, x), c(r1, y0, x), c(r1, y0, -x)], uvr('C', .5, .9, .02, .9), 1, (0, -1, 0))
+    for s in (-1, 1): p.quad([c(r0, y1, s * x), c(r1, y1, s * x), c(r1, y0, s * x), c(r0, y0, s * x)], uvr('C', .02, .9, .4, .8), 1, N(0, 0, s))
+    if bouts:
+        for r, s in ((r0, -1), (r1, 1)): p.quad([c(r, y1, -x), c(r, y1, x), c(r, y0, x), c(r, y0, -x)], uvr('C', .1, .5, .1, .5), 1, N(s, 0, 0))
+def anneau():
+    """Secteurs exterieurs et poutres (moitie basse des bras). Ouverts la ou passait le bras ferme : un bloc plein relie chaque secteur au suivant, et la poutre recoit son dessus."""
+    p = Piece(); p.tri(V0, I0[ANNEAU], 0)
+    for k in range(8): a = radians(45 * k); boite(p, a, 44, -100, -18, 446, 634); g = secteur(a); p.quad([g(326, -52, -40), g(326, -52, 40), g(698, -52, 40), g(698, -52, -40)], uvr('C', .02, .3, .02, .98), 1, (0, 1, 0)); p.quad([g(698, -52, -40), g(698, -52, 40), g(698, -107, 40), g(698, -107, -40)], uvr('C', .1, .5, .1, .4), 1, g(1, 0, 0)); p.quad([g(326, -52, -40), g(326, -52, 40), g(326, -79, 40), g(326, -79, -40)], uvr('C', .1, .5, .5, .7), 1, g(-1, 0, 0))
+    return p.fin()
 def angle_bras(I): c = V0[I, :3].mean((0, 1)); return round(degrees(atan2(c[0], c[2])) / 45) % 8
 _b = [I0[P0 == k] for k in np.unique(P0[BRAS])]; _b = {angle_bras(x): x for x in _b}; assert len(_b) == 8
-def bras(k): return V0, _b[k], np.zeros(90, int)
+def bras(k):
+    p = Piece(); p.tri(V0, _b[k], 0); boite(p, radians(45 * k), 51.4, -50.6, 3.4, 497.5, 700); g = secteur(radians(45 * k)); p.quad([g(697.4, -50.6, -52), g(697.4, -50.6, 52), g(697.4, -107, 52), g(697.4, -107, -52)], uvr('C', .1, .6, .1, .4), 1, g(-1, 0, 0)); return p.fin()   # interieur plein : ses bouts et son dessous n'existaient pas
 CHARNIERE = (522., 4.)   # la ou sont maintenant les tourelles lourdes : elles ne quittent pas le bras
 def pose_bras(k, angle):
     m = radians(45 * k); u, y = np.array((sin(m), 0, cos(m))), np.array((0, 1., 0)); l = np.array((cos(m), 0, -sin(m))); t_ = radians(-angle); f = lambda v: (v @ l) * l + (v @ u) * (cos(t_) * u + sin(t_) * y) + (v @ y) * (-sin(t_) * u + cos(t_) * y); H = u * CHARNIERE[0] + y * CHARNIERE[1]; return np.stack([f(e) for e in np.eye(3)]), H - f(H)

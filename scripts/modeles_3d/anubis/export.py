@@ -7,7 +7,7 @@ for n, (V, I, mi) in Q.toutes().items():   # une seule matiere par piece : avec 
     for k in sorted(set(mi.tolist())): L[n + ('_b' if k and 0 in mi else '')] = (V, I[mi == k], mi[mi == k])
 shutil.rmtree(D); [os.makedirs(D + '/' + k, exist_ok=True) for k in ('meshes', 'mesh_materials', 'textures', 'entities')]
 for n, (V, I, mi) in L.items():
-    nom = PRE + n; us = sorted(set(int(x) for x in mi)); ms = [bpy.data.materials.new(f'{nom}_0')]; o = objet(nom, V, I, ms, [us.index(int(x)) for x in mi]); me = o.data; nn = [M.to_3x3() @ Vector(l.vector) for l in me.corner_normals]; me.transform(M)
+    nom = PRE + n; us = sorted(set(int(x) for x in mi)); ms = [bpy.data.materials.new(f'{nom}_0')]; o = objet(nom, V, I, ms, [us.index(int(x)) for x in mi], np.asarray(mi) == 0); me = o.data; nn = [M.to_3x3() @ Vector(l.vector) for l in me.corner_normals]; me.transform(M)
     if M.to_3x3().determinant() < 0: raise SystemExit('determinant')
     me.normals_split_custom_set(nn); bpy.ops.object.select_all(action='DESELECT'); o.select_set(True); bpy.context.view_layer.objects.active = o; T_ = tempfile.mkdtemp(); g = os.path.join(T_, nom)
     bpy.ops.export_scene.gltf(filepath=g, export_format='GLTF_SEPARATE', export_yup=False, use_selection=True, export_apply=False, export_image_format='NONE', export_tangents=False); j = json.load(open(g + '.gltf', encoding='utf-8')); [x.pop('doubleSided', None) for x in j['materials']]; [x.__setitem__('name', x['name'].rsplit('_', 1)[1]) for x in j['materials']]; json.dump(j, open(g + '.gltf', 'w', encoding='utf-8'))

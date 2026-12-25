@@ -5,9 +5,12 @@ W = os.environ['W']; T = W + '/tex/'
 def lire(f):
     b = open(f, 'rb').read(); n, t = np.frombuffer(b, np.uint32, 2); V = np.frombuffer(b, np.float32, n * 8, 8).reshape(-1, 8); I = np.frombuffer(b, np.uint32, t * 3, 8 + n * 32).reshape(-1, 3); P = np.frombuffer(b, np.uint32, t, 8 + n * 32 + t * 12); return V, I, P
 def versB(p): p = np.asarray(p, float); return np.stack([-p[..., 2], p[..., 0], p[..., 1]], -1)
-def objet(nom, V, I, mats, idx=None):
+def objet(nom, V, I, mats, idx=None, orig=None):
     """V : pos, normale, uv (repere du jeu)."""
-    u, inv = np.unique(I.ravel(), return_inverse=True); Q = V[u]; J = inv.reshape(-1, 3); p = versB(Q[:, :3]); nn = versB(Q[:, 3:6]); fn = np.cross(p[J[:, 1]] - p[J[:, 0]], p[J[:, 2]] - p[J[:, 0]]); s = (fn * nn[J].sum(1)).sum(1) < 0; J = J.copy(); J[s] = J[s][:, ::-1]
+    u, inv = np.unique(I.ravel(), return_inverse=True); Q = V[u]; J = inv.reshape(-1, 3); p = versB(Q[:, :3]); nn = versB(Q[:, 3:6]); fn = np.cross(p[J[:, 1]] - p[J[:, 0]], p[J[:, 2]] - p[J[:, 0]]); s = (fn * nn[J].sum(1)).sum(1) < 0
+    orig = np.asarray(idx) == 0 if orig is None and idx is not None and len(mats) > 1 else orig
+    if orig is not None: s[np.asarray(orig)] = True   # triangles d'origine : garder leur sens (le changement de repere les retourne tous)
+    J = J.copy(); J[s] = J[s][:, ::-1]
     me = bpy.data.meshes.new(nom); me.from_pydata(p.tolist(), [], J.tolist()); [me.materials.append(m) for m in mats]; l = me.uv_layers.new(name='UVMap'); uv = Q[J.ravel(), 6:8].copy(); uv[:, 1] = 1 - uv[:, 1]; l.data.foreach_set('uv', uv.astype(np.float32).ravel())
     if idx is not None: me.polygons.foreach_set('material_index', np.asarray(idx, np.int32))
     me.polygons.foreach_set('use_smooth', np.ones(len(J), bool)); me.update(); me.normals_split_custom_set([tuple(x) for x in nn[J.ravel()] / np.maximum(1e-9, np.linalg.norm(nn[J.ravel()], axis=1, keepdims=True))]); o = bpy.data.objects.new(nom, me); bpy.context.scene.collection.objects.link(o); return o
