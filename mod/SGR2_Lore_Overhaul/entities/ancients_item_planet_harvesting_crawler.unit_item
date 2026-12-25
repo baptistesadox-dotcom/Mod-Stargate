@@ -1,0 +1,38 @@
+{
+  "version": 0,
+  "item_type": "planet_component",
+  "build_group_id": "economy",
+  "hud_icon": "enc_aa9e3ef67acfec10c9bc_big_ada6",
+  "tooltip_icon": "enc_aa9e3ef67acfec10c9bc_big_ada6",
+  "tooltip_picture": "enc_aa9e3ef67acfec10c9bc_big_8bf9",
+  "name": "trader_harvesting_crawler_unit_item_name",
+  "description": "trader_harvesting_crawler_unit_item_description",
+  "build_time": 60,
+  "price": {
+    "credits": 750,
+    "metal": 200,
+    "crystal": 100
+  },
+  "max_count_on_unit": 1,
+  "planet_type_groups": [
+    {
+      "planet_types": [
+        "crystalline"
+      ],
+      "build_prerequisites": [
+        [
+          "ancients_research_unlock_item_planet_harvesting_crawler"
+        ]
+      ]
+    }
+  ],
+  "planet_modifiers": [
+    {
+      "modifier_type": "mining_track_crystal_income_rate",
+      "value_behavior": "additive",
+      "values": [
+        1.5
+      ]
+    }
+  ]
+}
