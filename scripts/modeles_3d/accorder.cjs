@@ -7,4 +7,4 @@ rw(P, j => { for (const g of G) if (g.moteurs) j.moteurs[g.unite] = Object.entri
 // Hermes : ses canons sont aussi ecrits dans points.json.
 const r = x => Math.round(x * 100) / 100, pos = (g, [x, y, z]) => [r(y * g.echelle), r((z - g.z0) * g.echelle + g.cy), r((g.x0 - x) * g.echelle + g.cz)];
 rw(P, j => { for (const g of G) if (j.bouches[g.unite]) j.bouches[g.unite] = g.armes.map(q => ({ point: q.point, p: pos(g, g.points[q.point][q.bouches[0]]) })); });
-rw(B, j => { for (const g of G) if (!j.includes(g.unite)) j.push(g.unite); });
+rw(B, j => { for (const g of G) if (!g.sans_bouclier && !j.includes(g.unite)) j.push(g.unite); });

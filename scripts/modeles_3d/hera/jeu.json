@@ -1,0 +1,105 @@
+{
+ "vaisseau": "hera",
+ "mesh": "sgr95_tauri_cruiser_hera",
+ "unite": "tauri_cruiser_hera",
+ "cuit": "@cuit",
+ "dossier": "@dossier",
+ "echelle": 0.125,
+ "x0": 1074,
+ "z0": 0,
+ "cy": 0,
+ "cz": 41.26,
+ "eclat": 1.5,
+ "taille_orm": 2048,
+ "taille_msk": 2048,
+ "points": {
+  "center": [
+   [1404.1, 0, 0]
+  ],
+  "aura": [
+   [1404.1, 0, -530.1]
+  ],
+  "above": [
+   [1404.1, 0, 496]
+  ],
+  "flair.Flair_Blink_Small": [
+   [1450, 242, -150],
+   [250, 344, 344],
+   [250, -344, -344],
+   [250, 344, -344]
+  ],
+  "flair.Flair_BlinkRed_Small_Ship": [
+   [1450, -242, -150],
+   [250, -344, 344]
+  ],
+  "weapon.0.front": [
+   [1317, 23, 292],
+   [1317, -23, 292],
+   [1317, 23, -292],
+   [1317, -23, -292]
+  ],
+  "weapon.1.front": [
+   [1914, 7.5, 267],
+   [1914, -7.5, 267],
+   [1794, 271, 7.5],
+   [1794, 271, -7.5],
+   [1794, -271, 7.5],
+   [1794, -271, -7.5]
+  ],
+  "exhaust.0": [
+   [2138, 98, 98]
+  ],
+  "exhaust.1": [
+   [2138, -98, 98]
+  ],
+  "exhaust.2": [
+   [2138, 98, -98]
+  ],
+  "exhaust.3": [
+   [2138, -98, -98]
+  ]
+ },
+ "moteurs": {
+  "exhaust.0": "sgr_tauri_exhaust_12",
+  "exhaust.1": "sgr_tauri_exhaust_12",
+  "exhaust.2": "sgr_tauri_exhaust_12",
+  "exhaust.3": "sgr_tauri_exhaust_12"
+ },
+ "armes": [
+  {
+   "point": "weapon.0.front",
+   "bouches": [
+    0,
+    1
+   ]
+  },
+  {
+   "point": "weapon.0.front",
+   "bouches": [
+    2,
+    3
+   ]
+  },
+  {
+   "point": "weapon.1.front",
+   "bouches": [
+    0,
+    1
+   ]
+  },
+  {
+   "point": "weapon.1.front",
+   "bouches": [
+    2,
+    3
+   ]
+  },
+  {
+   "point": "weapon.1.front",
+   "bouches": [
+    4,
+    5
+   ]
+  }
+ ]
+}

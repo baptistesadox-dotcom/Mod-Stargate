@@ -34,6 +34,8 @@ Chaque vaisseau est décrit par un script (`<nom>/forme.py`), en pixels des plan
 | `achille` | Achille | images « BC-305 Achilles » de Balint More-Saghi (usage privé) |
 | `concordia` | Concordia | aucune : silhouette d'origine gardée |
 | `nyx` | Nyx | aucune : silhouette d'origine gardée |
+| `midas`, `demeter` | Midas et Déméter (25/12) | aucune : silhouette d'origine, style acier ; coque commune dans `cargo.py` |
+| `hera` | Héra (25/12) | aucune : silhouette d'origine (bloc et quatre bras), style acier |
 
 Ordre : `reglages.cjs` (écrit les `jeu.json`), habillage, export, `poser.cjs`, `accorder.cjs <racine> --write <vaisseaux>`, puis `scripts/boucliers/build.cjs --write`.
 
@@ -48,7 +50,20 @@ Dossiers `st_*`. Pièces : `station.py` (première version, trop « jouet »), p
 - **Non utilisés :** `st_mine`, `st_missile`, `st_plasma`, `st_railgun` ; ces structures ne sont plus constructibles depuis le 22/12.
 - **Conversion des textures :** `texconv` échoue parfois sur la puce Intel ; `exporter.py` passe par la carte NVIDIA et réessaie.
 
+## Base Hadès (25/12/2026)
+
+- `st_hades` : citadelle verticale, choisie par l'utilisateur parmi quatre propositions, avec des canons environ deux fois plus petits que sur l'ébauche.
+- `st_hades_a` (famille du Dédale), `st_hades_b` (anneau à neuf chevrons), `st_hades_d` (étoile) : propositions non retenues, gardées comme base pour d'autres structures. Elles n'ont pas de réglages de jeu.
+- Pièces des grandes bases (étages, fuselages, entrées de hangar) : `bastion.py`.
+
+## Refaire l'icône d'un modèle déjà en jeu
+
+`node photo.cjs <mod> <dossier> <modèle>...`, puis `blender -b -P photo.py -- <dossier> <sortie> <modèle>[:angle]...`, puis `vignettes.ps1 <sortie>/<modèle> <textures> <sortie> <unité> -nu -portrait -fond <unité au fond correct>`. Utilisé le 25/12 pour les 19 vaisseaux dont les textures ont été réparées.
+
 ## À savoir
+
+- **Tourelles dans une boucle :** `tourelle_pd` et `tourelle_lourde` remettent le repère à zéro. Les poser après la boucle, avec leur position générale.
+- **Midas :** pas de bouclier en jeu, donc `sans_bouclier` dans ses réglages.
 
 - **Relief (normales) :** le jeu attend la convention DirectX (vert vers le bas). `exporter.py` inverse le vert de Blender. Vérifié sur 17 textures d'origine sur 18. `relief.cjs [--write] <texture>` remet dans le bon sens une texture inversée. Fait le 23/12/2026 pour `sgr_bc304_nrm` et `ori_mothership_nrm` ; restent `sgr_hatak_mk3_nrm` et `sgr_eaw_tauri_misc_normal_nrm` (à demander).
 - **Repère :** le jeu compte Z dans l'autre sens que Blender. L'outil d'export attend (x, y, -z). Un texte sur la coque sert de contrôle : il doit se lire à l'endroit.
