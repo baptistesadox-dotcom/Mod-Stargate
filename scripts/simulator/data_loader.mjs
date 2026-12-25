@@ -323,9 +323,12 @@ function parseUnit(uid) {
   let totalBaseDps = 0, totalPdDps = 0, totalBombDps = 0;
   const rawWeaponMounts = (u.weapons && u.weapons.weapons) || [];
   for (const wRef of rawWeaponMounts) {
-    if (wRef.required_unit_item || wRef.required_research_prerequisites) continue;
-    const pw = parseWeapon(wRef.weapon);
-    if (!pw) continue;
+    if (wRef.required_unit_item) continue;
+    const pw0 = parseWeapon(wRef.weapon);
+    if (!pw0) continue;
+    // Weapon locked behind a research: kept with its lock, fired only once unlocked.
+    const gate = wRef.required_research_prerequisites || null;
+    const pw = gate ? { ...pw0, id: pw0.id + '|' + JSON.stringify(gate), gate } : pw0;
     if (!weaponMap.has(pw.id)) weaponMap.set(pw.id, { ...pw, count: 0 });
     weaponMap.get(pw.id).count++;
     if (pw.isBombing) totalBombDps += pw.bombDps;

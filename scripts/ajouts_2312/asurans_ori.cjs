@@ -1,24 +1,39 @@
 'use strict';
-const {full,unit,copy,get,create,revise,units,friends,enemy,filter,byId,op,apply,repair,action,single,self,target,first,who,planet,well,has,buffed,not,test,when,pass,and,area,nearby,spawn,expire,pulse,event,delay,keep,spell,source,buff,ground,shipItem,ship,tag,hint,stackMod,vals,graphic,assert}=require('./core.cjs');
+const {full,unit,copy,get,create,revise,units,friends,enemy,filter,byId,op,apply,repair,action,single,self,target,first,who,planet,well,has,buffed,not,test,when,pass,and,area,nearby,spawn,expire,pulse,event,delay,keep,spell,source,buff,ground,shipItem,ship,tag,hint,edit,add,localized,translate,phrases,stackMod,vals,graphic,assert}=require('./core.cjs');
 const {localScan,yard}=require('./service.cjs');
 
 // 27. Visuel et emplacement des armes de la cité déjà pilotée par les PNJ.
-// Utiliser les emplacements de super-capitaux asurans sans évincer Epheus.
-const city=full('asuras_city'),cities='asurans_research_planet_assimilation_speed',line='asurans_capital_battleship';
+// Titan depuis le 25/12/2026, à la demande de l'utilisateur : elle partage la limite d'un titan avec Epheus et attend sa propre recherche de palier 5.
+// Avant, c'était un super-capital : jusqu'à six, dès le palier 4.
+const city=full('asuras_city'),launch=full('asuras_launch'),cities='asurans_research_planet_assimilation_speed',epheus='asurans_titan_epheus',foundry='asurans_research_unlock_titan_epheus';
 ship('asurans',city,'sgr_npc_asuran_titan_atlantis',
-  ['Cité-vaisseau d’Asuras','Asuras city-ship','Forteresse de siège mobile. Tenez l’orbite en déployant les drones et couvrez les alliés par projection de bouclier.','Mobile siege fortress. Hold orbit with drones and project a shield over nearby allies.'],
+  ['Cité-vaisseau d’Asuras','Asuras city-ship','Titan de siège · Forteresse mobile. Tenez l’orbite en déployant les drones et couvrez les alliés par projection de bouclier. Un seul titan à la fois : la cité ou l’Epheus.','Siege titan · Mobile fortress. Hold orbit with drones and project a shield over nearby allies. One titan at a time: the city or the Epheus.'],
   u=>{
-    const ref=unit(line);
-    for(const k of ['tags','target_filter_unit_type','player_ai','ai_attack_target','item_builds','items'])u[k]=copy(ref[k]);
+    const ref=unit(epheus);
+    for(const k of ['target_filter_unit_type','ai_attack_target','item_builds','items','is_phase_lane_stabilizer'])u[k]=copy(ref[k]);
+    u.tags=['titan']; delete u.player_ai;
     u.user_interface.pip_type=ref.user_interface.pip_type;
     u.build.build_kind=ref.build.build_kind;
     u.build.build_group_id=ref.build.build_group_id;
-    u.build.prerequisites=[[...ref.build.prerequisites[0],cities]];
+    u.build.prerequisites=[[launch]];
     u.carrier.strikecraft_kinds=['interceptor'];
-    for(const k of ['cloak_ability','is_phase_lane_stabilizer','trade_port','passive_income'])delete u[k];
+    for(const k of ['cloak_ability','trade_port','passive_income'])delete u[k];
     u.abilities=[{abilities:['ancients_titan_atlantis_drone_swarm','ancients_titan_atlantis_shield_projection','sgr90_synchronization','sgr90_consensus']}];
-  },{after:'asurans_capital_antaeus'});
-hint(cities,city);
+  },{after:epheus});
+create(launch,'research_subject',{version:0,domain:'military',tier:4,field:'military_engineering',field_coord:[9,6],research_time:360,
+  price:{credits:3500,metal:1400,crystal:1400},exotic_price:[{exotic_type:'ultimate',count:2},{exotic_type:'defense',count:1}],prerequisites:[[foundry,cities]],
+  ...localized(launch,['Envol de la cité d’Asuras','Asuras city launch',
+    'Débloque\n• Cité-vaisseau d’Asuras (titan de siège)\n\nLe Collectif arrache sa cité à la planète et la lance dans la guerre. Un seul titan à la fois : la cité ou l’Epheus.',
+    'Unlocks\n• Asuras city-ship (siege titan)\n\nThe Collective tears its city from the planet and sends it to war. One titan at a time: the city or the Epheus.']),
+  name_uppercase:launch+'_name_uppercase',hud_icon:'ancients_titan_atlantis_hud_icon',tooltip_picture:'ancients_titan_atlantis_tooltip_picture'});
+edit('asurans',p=>{
+  // Un titan se range apres Epheus dans la liste de construction, et sa recherche passe en dernier pour l'IA.
+  p.buildable_units=p.buildable_units.filter(x=>x!==city);add(p.buildable_units,city,epheus);
+  add(p.research.research_subjects,launch,foundry);add(p.ai.research_priorities,launch,'sgr89_asurans_fleet_4');
+});
+{ // La recherche des cités n'ouvre plus la construction : on retire la ligne ajoutée le 23/12.
+  const d=get(cities,'research_subject').description;translate(d,...phrases.map((p,i)=>p[d].split('\n').filter(l=>l!==(i?'Unlocks — Asuras city-ship':'Débloque — Cité-vaisseau d’Asuras')).join('\n')));
+}
 
 // 28 et 29. Le masque tactique coupe le tir. L’occultation visuelle est
 // conditionnée par le jeu comme sur le Jumper existant. Les restrictions

@@ -122,6 +122,7 @@ export function buildCombatUnitInstance(unitDef, factionData, mods, level = 1, i
   let totalEstDps = 0;
 
   for (const w of unitDef.weapons) {
+    if (w.gate && !w.gate.some(g => g.every(k => mods.unlocked?.has(k)))) continue;
     if (w.isBombing) { bombDps += w.bombDps * w.count; continue; }
     const dmgMult = Math.max(0.2, 1 + sumTagMod(mods.wpnByTag, w.tags, 'damage') + (amLv.wpnDmgBonus || 0) + ((itemBonus && itemBonus.dmgMult) || 0));
     const cdMult  = Math.max(0.45, 1 + sumTagMod(mods.wpnByTag, w.tags, 'cooldown_duration') + (amLv.wpnCdBonus || 0));

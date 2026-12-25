@@ -353,6 +353,13 @@ export function generateFfaMap(numPlayers, rng, ecoBias, militiaMult, size = '70
   return planets;
 }
 
+// Firepower without the weapons still locked behind a research.
+export function activeDps(u, techs) {
+  let d = u.totalBaseDps;
+  for (const w of u.weapons) if (w.gate && !w.isBombing && !hasPrereqs(w.gate, techs)) d -= w.baseDps * w.count * (w.isPD ? 0.6 : 1);
+  return d;
+}
+
 export function hasPrereqs(prereqs, techSet) {
   if (!prereqs || !prereqs.length) return true;
   // Exact Sins II semantics: outer array is OR, inner group is AND
@@ -549,7 +556,7 @@ function scoreUnitForBuild(unitDef, pState, dw, timeSec, rng) {
 
   const lv0 = unitDef.levels[0];
   const ehp = lv0.hull + lv0.armor + lv0.shield;
-  const estDps = unitDef.totalBaseDps + unitDef.squadCap * 32 + unitDef.abilities.length * 12;
+  const estDps = activeDps(unitDef, pState.techs) + unitDef.squadCap * 32 + unitDef.abilities.length * 12;
   const sup = Math.max(1, unitDef.supply);
   const eqCost = unitDef.price.credits + unitDef.price.metal * 2.5 + unitDef.price.crystal * 3.5 + 1;
 
