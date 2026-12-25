@@ -1,0 +1,33 @@
+{
+  "version": 0,
+  "item_type": "ship_component",
+  "hud_icon": "sgr97_wraith_starbase_planetary_shield_array_hud_icon",
+  "tooltip_icon": "sgr97_wraith_starbase_planetary_shield_array_hud_icon",
+  "tooltip_picture": "sgr97_wraith_starbase_planetary_shield_array_tooltip_picture",
+  "name": "wraith_starbase_planetary_shield_array_name",
+  "description": "wraith_starbase_planetary_shield_array_description",
+  "build_time": 120,
+  "price": {
+    "credits": 900,
+    "metal": 180,
+    "crystal": 180
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "defense",
+      "count": 1
+    }
+  ],
+  "required_unit_tags": [
+    "starbase"
+  ],
+  "max_count_on_unit": 1,
+  "build_prerequisites": [
+    [
+      "wraith_research_unlock_starbase_planetary_shield_array"
+    ]
+  ],
+  "build_group_id": "defense",
+  "ability": "wraith_starbase_planetary_shield_array",
+  "will_make_planet_invulnerable": true
+}

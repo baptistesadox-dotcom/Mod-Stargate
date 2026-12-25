@@ -1,0 +1,826 @@
+{
+  "version": 0,
+  "skin_stages": [
+    {
+      "is_main_view_icon_visible_camera_distance": 28000,
+      "min_camera_distance": 25,
+      "gui": {
+        "hud_icon": "tauri_f302_hud_icon",
+        "hud_monochrome_icon": "tauri_f302_main_view_icon",
+        "tooltip_picture": "tauri_f302_tooltip_picture",
+        "hud_picture": "tauri_f302_hud_picture",
+        "name": "sgr94_f302_strike_name",
+        "description": "sgr94_f302_strike_description"
+      },
+      "unit_mesh": {
+        "mesh": "tauri_f302",
+        "shader": "ship",
+        "is_shadow_blocker": true
+      },
+      "main_view_icon": {
+        "group": "ship",
+        "icon": "tauri_f302_main_view_icon",
+        "selected_icon": "tauri_f302_main_view_icon_selected",
+        "sub_selected_icon": "tauri_f302_main_view_icon_sub_selected"
+      },
+      "effects": {
+        "exhaust_effects": {
+          "particle_effects": [
+            {
+              "particle_effect": "exhaustsmall"
+            }
+          ],
+          "trail_effects": [
+            {
+              "trail_effect": "fighterpsicombat"
+            }
+          ]
+        },
+        "effect_alias_bindings": [
+          {
+            "alias_name": "wraith_strikecraft_dart_plasma_muzzle",
+            "alias_binding": {
+              "particle_effect": "advent_laser_bolt_pd_muzzle",
+              "sounds": [
+                "Weapon_Wraith_Plasma_Light_Muzzle",
+                "Weapon_Wraith_Plasma_Light_Muzzle_alt1"
+              ]
+            }
+          },
+          {
+            "alias_name": "wraith_strikecraft_dart_plasma_travel",
+            "alias_binding": {
+              "particle_effect": "wraith_plasma_bolt_pd"
+            }
+          },
+          {
+            "alias_name": "wraith_strikecraft_dart_plasma_hit_hull",
+            "alias_binding": {
+              "particle_effect": "advent_laser_bolt_impact_pd",
+              "sounds": [
+                "weapon_impact_energy_pointdefense_hithull",
+                "weapon_impact_energy_pointdefense_hithull_01",
+                "weapon_impact_energy_pointdefense_hithull_02"
+              ]
+            }
+          },
+          {
+            "alias_name": "wraith_strikecraft_dart_plasma_hit_shield",
+            "alias_binding": {
+              "particle_effect": "advent_laser_bolt_impact_pd",
+              "sounds": [
+                "weapon_impact_generic_pointdefense_hitshields",
+                "weapon_impact_generic_pointdefense_hitshields_01",
+                "weapon_impact_generic_pointdefense_hitshields_02",
+                "weapon_impact_generic_pointdefense_hitshields_03"
+              ]
+            }
+          },
+          {
+            "alias_name": "tauri_plasma_beam_muzzle",
+            "alias_binding": {
+              "particle_effect": "tauri_plasma_beam_muzzle",
+              "sounds": [
+                "sgr_eaw_sfx_weapon_asgard_plasma_beam"
+              ]
+            }
+          },
+          {
+            "alias_name": "tauri_plasma_beam",
+            "alias_binding": {
+              "beam": "tauri_plasma_beam"
+            }
+          },
+          {
+            "alias_name": "tauri_plasma_beam_hit_hull",
+            "alias_binding": {
+              "particle_effect": "tauri_plasma_beam_impact",
+              "sounds": [
+                "weapon_impact_energy_heavy_hithull",
+                "weapon_impact_energy_heavy_hithull_01"
+              ]
+            }
+          },
+          {
+            "alias_name": "tauri_plasma_beam_hit_shield",
+            "alias_binding": {
+              "particle_effect": "tauri_plasma_beam_impact",
+              "sounds": [
+                "weapon_impact_generic_heavy_hitshields",
+                "weapon_impact_generic_heavy_hitshields_01"
+              ]
+            }
+          },
+          {
+            "alias_name": "tauri_railgun_muzzle",
+            "alias_binding": {
+              "particle_effect": "tauri_railgun_muzzle",
+              "sounds": [
+                "sgr_eaw_sfx_weapon_railgun_v2_1",
+                "sgr_eaw_sfx_weapon_railgun_v2_2"
+              ]
+            }
+          },
+          {
+            "alias_name": "tauri_railgun_travel",
+            "alias_binding": {
+              "particle_effect": "tauri_railgun_tracer"
+            }
+          },
+          {
+            "alias_name": "tauri_railgun_hit_hull",
+            "alias_binding": {
+              "particle_effect": "tauri_railgun_impact",
+              "sounds": [
+                "weapon_impact_physical_medium_hithull",
+                "weapon_impact_physical_medium_hithull_01"
+              ]
+            }
+          },
+          {
+            "alias_name": "tauri_railgun_hit_shield",
+            "alias_binding": {
+              "particle_effect": "tauri_railgun_impact",
+              "sounds": [
+                "weapon_impact_generic_medium_hitshields",
+                "weapon_impact_generic_medium_hitshields_01"
+              ]
+            }
+          },
+          {
+            "alias_name": "tauri_railgun_pd_muzzle",
+            "alias_binding": {
+              "particle_effect": "tauri_railgun_muzzle",
+              "sounds": [
+                "sgr_eaw_sfx_weapon_railgun_v3_1",
+                "sgr_eaw_sfx_weapon_railgun_v3_2",
+                "sgr_eaw_sfx_weapon_railgun_v3_3"
+              ]
+            }
+          },
+          {
+            "alias_name": "tauri_railgun_pd_travel",
+            "alias_binding": {
+              "particle_effect": "tauri_railgun_pd_tracer"
+            }
+          },
+          {
+            "alias_name": "tauri_railgun_pd_hit_hull",
+            "alias_binding": {
+              "particle_effect": "tauri_railgun_impact",
+              "sounds": [
+                "weapon_impact_physical_light_hithull",
+                "weapon_impact_physical_light_hithull_01"
+              ]
+            }
+          },
+          {
+            "alias_name": "tauri_railgun_pd_hit_shield",
+            "alias_binding": {
+              "particle_effect": "tauri_railgun_impact",
+              "sounds": [
+                "weapon_impact_generic_light_hitshields",
+                "weapon_impact_generic_light_hitshields_01"
+              ]
+            }
+          },
+          {
+            "alias_name": "tauri_nuke_muzzle",
+            "alias_binding": {
+              "particle_effect": "tauri_nuke_muzzle",
+              "sounds": [
+                "sgr_eaw_sfx_weapon_tauri_missile_medium"
+              ]
+            }
+          },
+          {
+            "alias_name": "tauri_nuke_hit_hull",
+            "alias_binding": {
+              "particle_effect": "tauri_nuke_impact",
+              "sounds": [
+                "sgr_eaw_sfx_effects_missile_death_3"
+              ]
+            }
+          },
+          {
+            "alias_name": "tauri_nuke_hit_shield",
+            "alias_binding": {
+              "particle_effect": "tauri_nuke_impact",
+              "sounds": [
+                "sgr_eaw_sfx_effects_missile_death_3"
+              ]
+            }
+          },
+          {
+            "alias_name": "trader_battle_capital_ship_heavy_gauss_weapon_muzzle",
+            "alias_binding": {
+              "particle_effect": "tech_capital_gauss_cannon_muzzleflash",
+              "sounds": [
+                "sgr_eaw_sfx_weapon_railgun_v2_1",
+                "sgr_eaw_sfx_weapon_railgun_v2_2"
+              ]
+            }
+          },
+          {
+            "alias_name": "trader_battle_capital_ship_heavy_gauss_weapon_projectile_travel",
+            "alias_binding": {
+              "particle_effect": "tech_capital_gauss_cannon_travel"
+            }
+          },
+          {
+            "alias_name": "trader_battle_capital_ship_heavy_gauss_weapon_hit_hull",
+            "alias_binding": {
+              "particle_effect": "tech_capital_gauss_cannon_impact",
+              "sounds": [
+                "weapon_impact_physical_heavy_hithull",
+                "weapon_impact_physical_heavy_hithull_01"
+              ]
+            }
+          },
+          {
+            "alias_name": "trader_battle_capital_ship_heavy_gauss_weapon_hit_shield",
+            "alias_binding": {
+              "particle_effect": "tech_capital_gauss_cannon_impact",
+              "sounds": [
+                "weapon_impact_generic_heavy_hitshields",
+                "weapon_impact_generic_heavy_hitshields_01"
+              ]
+            }
+          },
+          {
+            "alias_name": "trader_antifighter_frigate_point_defense_autocannon_weapon_muzzle",
+            "alias_binding": {
+              "particle_effect": "trader_point_defense_autocannon_weapon_muzzle",
+              "sounds": [
+                "sgr_eaw_sfx_weapon_railgun_v3_1",
+                "sgr_eaw_sfx_weapon_railgun_v3_2",
+                "sgr_eaw_sfx_weapon_railgun_v3_3"
+              ]
+            }
+          },
+          {
+            "alias_name": "trader_antifighter_frigate_point_defense_autocannon_weapon_projectile_travel",
+            "alias_binding": {
+              "particle_effect": "trader_point_defense_autocannon_weapon_projectile_travel"
+            }
+          },
+          {
+            "alias_name": "trader_antifighter_frigate_point_defense_autocannon_weapon_hit_hull",
+            "alias_binding": {
+              "particle_effect": "pd_autocannon_impact",
+              "sounds": [
+                "weapon_impact_physical_pointdefense_hithull",
+                "weapon_impact_physical_pointdefense_hithull_01"
+              ]
+            }
+          },
+          {
+            "alias_name": "trader_antifighter_frigate_point_defense_autocannon_weapon_hit_shield",
+            "alias_binding": {
+              "particle_effect": "pd_autocannon_impact",
+              "sounds": [
+                "weapon_impact_generic_pointdefense_hitshields",
+                "weapon_impact_generic_pointdefense_hitshields_01"
+              ]
+            }
+          },
+          {
+            "alias_name": "trader_bomber_strikecraft_heavy_missile_weapon_muzzle",
+            "alias_binding": {
+              "particle_effect": "bomber_torpedo_muzzle",
+              "sounds": [
+                "sgr_eaw_sfx_weapon_tauri_missile_small"
+              ]
+            }
+          },
+          {
+            "alias_name": "asgard_beam_muzzle",
+            "alias_binding": {
+              "particle_effect": "asgard_beam_muzzle"
+            }
+          },
+          {
+            "alias_name": "asgard_beam",
+            "alias_binding": {
+              "beam": "asgard_beam",
+              "sounds": [
+                "sgr_asgard_beam_travel_attenue"
+              ]
+            }
+          },
+          {
+            "alias_name": "asgard_beam_hit_hull",
+            "alias_binding": {
+              "particle_effect": "asgard_beam_impact",
+              "sounds": [
+                "weapon_impact_energy_heavy_hithull",
+                "weapon_impact_energy_heavy_hithull_01",
+                "weapon_impact_energy_heavy_hithull_02"
+              ]
+            }
+          },
+          {
+            "alias_name": "asgard_beam_hit_shield",
+            "alias_binding": {
+              "particle_effect": "asgard_beam_impact",
+              "sounds": [
+                "weapon_impact_generic_heavy_hitshields",
+                "weapon_impact_generic_heavy_hitshields_01",
+                "weapon_impact_generic_heavy_hitshields_02",
+                "weapon_impact_generic_heavy_hitshields_03"
+              ]
+            }
+          },
+          {
+            "alias_name": "asgard_ion_medium_muzzle",
+            "alias_binding": {
+              "particle_effect": "advent_plasma_bolt_muzzle",
+              "sounds": [
+                "weapon_psicapitallaserheavy_muzzle",
+                "weapon_psicapitallaserheavy_muzzle_alt1"
+              ]
+            }
+          },
+          {
+            "alias_name": "asgard_ion_medium_travel",
+            "alias_binding": {
+              "particle_effect": "asgard_ionbolt_medium"
+            }
+          },
+          {
+            "alias_name": "asgard_ion_medium_hit_hull",
+            "alias_binding": {
+              "particle_effect": "asgard_ionbolt_medium_impact",
+              "sounds": [
+                "weapon_impact_energy_medium_hithull",
+                "weapon_impact_energy_medium_hithull_01",
+                "weapon_impact_energy_medium_hithull_02"
+              ]
+            }
+          },
+          {
+            "alias_name": "asgard_ion_medium_hit_shield",
+            "alias_binding": {
+              "particle_effect": "asgard_ionbolt_medium_impact",
+              "sounds": [
+                "weapon_impact_generic_medium_hitshields",
+                "weapon_impact_generic_medium_hitshields_01",
+                "weapon_impact_generic_medium_hitshields_02",
+                "weapon_impact_generic_medium_hitshields_03"
+              ]
+            }
+          },
+          {
+            "alias_name": "asgard_laser_medium_muzzle",
+            "alias_binding": {
+              "particle_effect": "asgard_laser_medium_muzzle",
+              "sounds": [
+                "weapon_muzzle_psi_energy_pd",
+                "weapon_muzzle_psi_energy_pd_01",
+                "weapon_muzzle_psi_energy_pd_02",
+                "weapon_muzzle_psi_energy_pd_03"
+              ]
+            }
+          },
+          {
+            "alias_name": "asgard_laser_medium_travel",
+            "alias_binding": {
+              "particle_effect": "asgard_laser_medium"
+            }
+          },
+          {
+            "alias_name": "asgard_laser_medium_hit_hull",
+            "alias_binding": {
+              "particle_effect": "asgard_laser_medium_impact",
+              "sounds": [
+                "weapon_impact_energy_medium_hithull",
+                "weapon_impact_energy_medium_hithull_01",
+                "weapon_impact_energy_medium_hithull_02"
+              ]
+            }
+          },
+          {
+            "alias_name": "asgard_laser_medium_hit_shield",
+            "alias_binding": {
+              "particle_effect": "asgard_laser_medium_impact",
+              "sounds": [
+                "weapon_impact_generic_medium_hitshields",
+                "weapon_impact_generic_medium_hitshields_01",
+                "weapon_impact_generic_medium_hitshields_02",
+                "weapon_impact_generic_medium_hitshields_03"
+              ]
+            }
+          },
+          {
+            "alias_name": "asgard_pulse_pd_muzzle",
+            "alias_binding": {
+              "particle_effect": "asgard_pulse_pd_muzzle",
+              "sounds": [
+                "weapon_muzzle_phase_light_wavecannon",
+                "weapon_muzzle_phase_light_wavecannon_01",
+                "sgr_eaw_sfx_weapon_railgun",
+                "sgr_eaw_sfx_weapon_railgun_min",
+                "sgr_eaw_sfx_weapon_railgun_v2_1",
+                "sgr_eaw_sfx_weapon_railgun_v2_2",
+                "sgr_eaw_sfx_weapon_railgun_v3_1",
+                "sgr_eaw_sfx_weapon_railgun_v3_2",
+                "sgr_eaw_sfx_weapon_railgun_v3_3"
+              ]
+            }
+          },
+          {
+            "alias_name": "asgard_pulse_pd_travel",
+            "alias_binding": {
+              "particle_effect": "asgard_pulse_pd"
+            }
+          },
+          {
+            "alias_name": "asgard_pulse_pd_hit_hull",
+            "alias_binding": {
+              "particle_effect": "asgard_pulse_pd_impact",
+              "sounds": [
+                "weapon_impact_physical_light_hithull",
+                "weapon_impact_physical_light_hithull_01",
+                "weapon_impact_physical_light_hithull_02",
+                "weapon_impact_physical_light_hithull_03",
+                "weapon_impact_physical_light_hithull_04"
+              ]
+            }
+          },
+          {
+            "alias_name": "asgard_pulse_pd_hit_shield",
+            "alias_binding": {
+              "particle_effect": "asgard_pulse_pd_impact",
+              "sounds": [
+                "weapon_impact_generic_light_hitshields",
+                "weapon_impact_generic_light_hitshields_01",
+                "weapon_impact_generic_light_hitshields_02",
+                "weapon_impact_generic_light_hitshields_03"
+              ]
+            }
+          },
+          {
+            "alias_name": "asgard_capital_tyr_interference_activate",
+            "alias_binding": {
+              "particle_effect": "plasma_nova_generator_activate"
+            }
+          },
+          {
+            "alias_name": "asgard_capital_tyr_celerity_activate",
+            "alias_binding": {
+              "particle_effect": "capitalability_powersurgeactivate"
+            }
+          },
+          {
+            "alias_name": "asgard_capital_tyr_celerity",
+            "alias_binding": {
+              "particle_effect": "power_surge",
+              "sounds": [
+                "ability_activate_phase_powersurge"
+              ]
+            }
+          },
+          {
+            "alias_name": "advent_battle_capital_ship_detonate_antimatter_buff_on_target_large",
+            "alias_binding": {
+              "particle_effect": "detonate_antimatter_on_target_large"
+            }
+          },
+          {
+            "alias_name": "advent_battle_capital_ship_detonate_antimatter_buff_on_target_medium",
+            "alias_binding": {
+              "particle_effect": "detonate_antimatter_on_target_medium"
+            }
+          },
+          {
+            "alias_name": "advent_battle_capital_ship_detonate_antimatter_buff_on_target_small",
+            "alias_binding": {
+              "particle_effect": "detonate_antimatter_on_target_small"
+            }
+          },
+          {
+            "alias_name": "advent_battle_capital_ship_detonate_antimatter_muzzle",
+            "alias_binding": {
+              "particle_effect": "detonate_antimatter_muzzle",
+              "sounds": [
+                "ability_activate_detonate_am"
+              ]
+            }
+          },
+          {
+            "alias_name": "advent_battle_capital_ship_detonate_antimatter_travel",
+            "alias_binding": {
+              "particle_effect": "detonate_antimatter_travel"
+            }
+          },
+          {
+            "alias_name": "asgard_planet_bombing_muzzle",
+            "alias_binding": {
+              "particle_effect": "asgard_planet_bombing_muzzle",
+              "sounds": [
+                "weapon_loop_phase_energy_planetbomb"
+              ]
+            }
+          },
+          {
+            "alias_name": "ancients_drone_muzzle",
+            "alias_binding": {
+              "particle_effect": "ancients_drone_muzzle",
+              "sounds": [
+                "weapon_muzzle_phase_medium_missile",
+                "weapon_muzzle_phase_medium_missile_01",
+                "weapon_muzzle_phase_medium_missile_02",
+                "weapon_muzzle_phase_medium_missile_03"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_planet_bombing_muzzle",
+            "alias_binding": {
+              "particle_effect": "goauld_planet_bombing_muzzle",
+              "sounds": [
+                "Weapon_Goauld_Plasma_HeavyBomb_Muzzle"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_planet_bombing_travel",
+            "alias_binding": {
+              "particle_effect": "goauld_planet_bombing"
+            }
+          },
+          {
+            "alias_name": "goauld_planet_bombing_hit_hull",
+            "alias_binding": {
+              "particle_effect": "nuke",
+              "sounds": [
+                "weapon_impact_tech_planetbomb"
+              ]
+            }
+          },
+          {
+            "alias_name": "goauld_planet_bombing_hit_shield",
+            "alias_binding": {
+              "particle_effect": "nuke",
+              "sounds": [
+                "weapon_impact_tech_planetbomb"
+              ]
+            }
+          },
+          {
+            "alias_name": "tauri_nuke_heavy_muzzle",
+            "alias_binding": {
+              "particle_effect": "tauri_nuke_muzzle",
+              "sounds": [
+                "sgr_eaw_sfx_weapon_tauri_missile_heavy"
+              ]
+            }
+          },
+          {
+            "alias_name": "tauri_missile_light_muzzle",
+            "alias_binding": {
+              "particle_effect": "tauri_nuke_muzzle",
+              "sounds": [
+                "sgr_eaw_sfx_weapon_tauri_missile_small"
+              ]
+            }
+          },
+          {
+            "alias_name": "tauri_planet_bombing_muzzle",
+            "alias_binding": {
+              "particle_effect": "tec_battle_capital_bombing_muzzle",
+              "sounds": [
+                "sgr_eaw_sfx_weapon_tauri_b302_bomb_drop",
+                "sgr_eaw_sfx_weapon_tauri_missile_heavy"
+              ]
+            }
+          },
+          {
+            "alias_name": "tauri_planet_bombing_hit_hull",
+            "alias_binding": {
+              "particle_effect": "nuke",
+              "sounds": [
+                "sgr_eaw_sfx_explosions_explosion_vbig"
+              ]
+            }
+          },
+          {
+            "alias_name": "tauri_planet_bombing_hit_shield",
+            "alias_binding": {
+              "particle_effect": "nuke",
+              "sounds": [
+                "sgr_eaw_sfx_explosions_explosion_vbig"
+              ]
+            }
+          }
+        ]
+      },
+      "sounds": {
+        "move_sounds": {
+          "engine": "sgr_eaw_sfx_engine_tauri_f302_engine"
+        },
+        "dialogue": {
+          "spawned": {
+            "neutral": [
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_select_1",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_select_2",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_select",
+              "sgr_eaw_vox_mitchell_mitchell_select_1",
+              "sgr_eaw_vox_mitchell_mitchell_select_2",
+              "sgr_eaw_vox_mitchell_mitchell_select_3"
+            ]
+          },
+          "selected": {
+            "neutral": [
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_select_1",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_select_2",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_select",
+              "sgr_eaw_vox_mitchell_mitchell_select_1",
+              "sgr_eaw_vox_mitchell_mitchell_select_2",
+              "sgr_eaw_vox_mitchell_mitchell_select_3"
+            ],
+            "scared": [
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_select_1",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_select_2",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_select",
+              "sgr_eaw_vox_mitchell_mitchell_select_1",
+              "sgr_eaw_vox_mitchell_mitchell_select_2",
+              "sgr_eaw_vox_mitchell_mitchell_select_3"
+            ]
+          },
+          "order_issued": {
+            "neutral": [
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_move_2",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_move",
+              "sgr_eaw_vox_mitchell_mitchell_move_1",
+              "sgr_eaw_vox_mitchell_mitchell_move_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_move_2",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_move",
+              "sgr_eaw_vox_mitchell_mitchell_move_1",
+              "sgr_eaw_vox_mitchell_mitchell_move_2"
+            ],
+            "smug": [
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_move_2",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_move",
+              "sgr_eaw_vox_mitchell_mitchell_move_1",
+              "sgr_eaw_vox_mitchell_mitchell_move_2"
+            ]
+          },
+          "attack_order_issued": {
+            "neutral": [
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_attack_2",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_attack_3",
+              "sgr_eaw_vox_mitchell_mitchell_attack_1",
+              "sgr_eaw_vox_mitchell_mitchell_attack_2",
+              "sgr_eaw_vox_mitchell_mitchell_attack_3"
+            ],
+            "scared": [
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_attack_2",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_attack_3",
+              "sgr_eaw_vox_mitchell_mitchell_attack_1",
+              "sgr_eaw_vox_mitchell_mitchell_attack_2",
+              "sgr_eaw_vox_mitchell_mitchell_attack_3"
+            ],
+            "smug": [
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_attack_2",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_attack_3",
+              "sgr_eaw_vox_mitchell_mitchell_attack_1",
+              "sgr_eaw_vox_mitchell_mitchell_attack_2",
+              "sgr_eaw_vox_mitchell_mitchell_attack_3"
+            ]
+          },
+          "hyperspace_charge_started": {
+            "neutral": [
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_move_2",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_move",
+              "sgr_eaw_vox_mitchell_mitchell_move_1",
+              "sgr_eaw_vox_mitchell_mitchell_move_2"
+            ]
+          },
+          "retreat": {
+            "neutral": [
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_guard_2",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_guard",
+              "sgr_eaw_vox_mitchell_mitchell_move_1",
+              "sgr_eaw_vox_mitchell_mitchell_move_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_guard_2",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_guard",
+              "sgr_eaw_vox_mitchell_mitchell_move_1",
+              "sgr_eaw_vox_mitchell_mitchell_move_2"
+            ]
+          },
+          "shields_down": {
+            "neutral": [
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_attack_2",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_attack_3",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_guard_2",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_guard",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_move_2",
+              "sgr_eaw_vox_mitchell_mitchell_defeat"
+            ],
+            "scared": [
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_attack_2",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_attack_3",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_guard_2",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_guard",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_move_2",
+              "sgr_eaw_vox_mitchell_mitchell_defeat"
+            ]
+          },
+          "armor_down": {
+            "neutral": [
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_attack_2",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_attack_3",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_guard_2",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_guard",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_move_2",
+              "sgr_eaw_vox_mitchell_mitchell_defeat"
+            ],
+            "scared": [
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_attack_2",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_attack_3",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_guard_2",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_guard",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_move_2",
+              "sgr_eaw_vox_mitchell_mitchell_defeat"
+            ]
+          },
+          "became_crippled": {
+            "neutral": [
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_attack_2",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_attack_3",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_guard_2",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_guard",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_move_2",
+              "sgr_eaw_vox_mitchell_mitchell_defeat"
+            ],
+            "scared": [
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_attack_2",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_attack_3",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_guard_2",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_guard",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_move_2",
+              "sgr_eaw_vox_mitchell_mitchell_defeat"
+            ]
+          },
+          "destroyed": {
+            "neutral": [
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_attack_2",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_attack_3",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_guard_2",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_guard",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_move_2",
+              "sgr_eaw_vox_mitchell_mitchell_defeat"
+            ],
+            "scared": [
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_attack_1",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_attack_2",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_attack_3",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_guard_2",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_guard",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_move_2",
+              "sgr_eaw_vox_mitchell_mitchell_defeat"
+            ]
+          },
+          "cannot_hyperspace": {
+            "neutral": [
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_guard_2",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_guard",
+              "sgr_eaw_vox_mitchell_mitchell_attack_1",
+              "sgr_eaw_vox_mitchell_mitchell_attack_2",
+              "sgr_eaw_vox_mitchell_mitchell_attack_3",
+              "sgr_eaw_vox_mitchell_mitchell_critical_hp",
+              "sgr_eaw_vox_mitchell_mitchell_defeat",
+              "sgr_eaw_vox_mitchell_mitchell_low_hp"
+            ],
+            "scared": [
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_guard_2",
+              "sgr_eaw_vox_tauri_fighter_bomber_fb_guard",
+              "sgr_eaw_vox_mitchell_mitchell_attack_1",
+              "sgr_eaw_vox_mitchell_mitchell_attack_2",
+              "sgr_eaw_vox_mitchell_mitchell_attack_3",
+              "sgr_eaw_vox_mitchell_mitchell_critical_hp",
+              "sgr_eaw_vox_mitchell_mitchell_defeat",
+              "sgr_eaw_vox_mitchell_mitchell_low_hp"
+            ]
+          }
+        }
+      },
+      "death_sequence_group": "strikecraft0"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 0,
+  "item_type": "ship_component",
+  "hud_icon": "sgr97_asgard_starbase_upgrade_civil_integration_hud_icon",
+  "tooltip_picture": "sgr97_asgard_starbase_upgrade_civil_integration_tooltip_picture",
+  "name": "asgard_starbase_upgrade_civil_integration_name",
+  "description": "asgard_starbase_upgrade_civil_integration_description",
+  "build_time": 60,
+  "price": {
+    "credits": 1200,
+    "metal": 300,
+    "crystal": 450
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "economic",
+      "count": 1
+    },
+    {
+      "exotic_type": "utility",
+      "count": 1
+    }
+  ],
+  "required_unit_tags": [
+    "starbase"
+  ],
+  "max_count_on_unit": 1,
+  "build_prerequisites": [
+    [
+      "asgard_research_unlock_starbase_civil_integration"
+    ]
+  ],
+  "build_group_id": "utility",
+  "is_ruler_ship": true,
+  "ability": "asgard_starbase_upgrade_civil_integration"
+}

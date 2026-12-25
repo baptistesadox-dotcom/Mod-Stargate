@@ -1,0 +1,29 @@
+{
+  "version": 0,
+  "item_type": "ship_component",
+  "hud_icon": "sgr97_ancients_starbase_hangar_0_hud_icon",
+  "tooltip_icon": "sgr97_ancients_starbase_hangar_0_hud_icon",
+  "tooltip_picture": "sgr97_ancients_starbase_hangar_0_tooltip_picture",
+  "name": "ancients_titan_atlantis_upgrade_hangar_0_name",
+  "description": "ancients_titan_atlantis_upgrade_hangar_0_description",
+  "build_time": 30,
+  "price": {
+    "credits": 1500,
+    "metal": 500,
+    "crystal": 250
+  },
+  "required_unit_tags": [
+    "titan"
+  ],
+  "max_count_on_unit": 1,
+  "build_group_id": "offense",
+  "unit_modifiers": [
+    {
+      "modifier_type": "max_squadron_capacity",
+      "value_behavior": "additive",
+      "values": [
+        8
+      ]
+    }
+  ]
+}

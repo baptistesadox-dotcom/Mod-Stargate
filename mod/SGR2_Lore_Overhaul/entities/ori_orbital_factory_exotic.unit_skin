@@ -13,7 +13,7 @@
         "description": "ori_orbital_factory_exotic_description"
       },
       "unit_mesh": {
-        "mesh": "sgr_ori_orbital_factory_exotic",
+        "mesh": "sgr96_ori_creuset",
         "shader": "ship",
         "is_shadow_blocker": true
       },
@@ -100,7 +100,7 @@
             }
           ]
         },
-        "shield_effect": "sgr86_ori_advent_exotic_factory_structure",
+        "shield_effect": "sgr_bouclier_sgr96_ori_creuset",
         "flair_effects": [
           {
             "mesh_point_name": "center",
@@ -112,6 +112,10 @@
             "mesh_point_name": "center",
             "particle_effect": "sgr86_forge_exotic",
             "constraint": "is_exotic_factory_busy"
+          },
+          {
+            "mesh_point_name": "flair.coeur_0",
+            "particle_effect": "sgr96_ori_coeur_302"
           }
         ]
       },

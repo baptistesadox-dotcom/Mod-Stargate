@@ -1,0 +1,69 @@
+{
+  "version": 0,
+  "item_type": "planet_component",
+  "build_group_id": "economy",
+  "hud_icon": "sgr97_ancients_item_planet_remote_drone_refinery_hud_icon",
+  "tooltip_icon": "sgr97_ancients_item_planet_remote_drone_refinery_hud_icon",
+  "tooltip_picture": "sgr97_ancients_item_planet_remote_drone_refinery_tooltip_picture",
+  "name": "trader_remote_drone_refinery_unit_item_name",
+  "description": "trader_remote_drone_refinery_unit_item_description",
+  "build_time": 60,
+  "price": {
+    "credits": 750,
+    "metal": 200,
+    "crystal": 100
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "economic",
+      "count": 1
+    }
+  ],
+  "max_count_on_unit": 1,
+  "planet_type_groups": [
+    {
+      "planet_types": [
+        "asteroid",
+        "barren",
+        "city",
+        "crystalline",
+        "desert",
+        "ferrous",
+        "gas_giant",
+        "ice_asteroid",
+        "ice",
+        "irradiated",
+        "hive_asteroid",
+        "magnetic",
+        "moon",
+        "ice_moon",
+        "volcanic_moon",
+        "oceanic",
+        "swamp",
+        "terran",
+        "volcanic"
+      ],
+      "build_prerequisites": [
+        [
+          "ancients_research_unlock_item_planet_remote_drone_refinery"
+        ]
+      ]
+    }
+  ],
+  "planet_modifiers": [
+    {
+      "modifier_type": "orbital_extraction_metal_income_rate",
+      "value_behavior": "scalar",
+      "values": [
+        0.5
+      ]
+    },
+    {
+      "modifier_type": "orbital_extraction_crystal_income_rate",
+      "value_behavior": "scalar",
+      "values": [
+        0.5
+      ]
+    }
+  ]
+}

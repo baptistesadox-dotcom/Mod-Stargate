@@ -1,0 +1,11 @@
+# blender -b <cuit>/<vaisseau>.blend -P vignettes.py -- <dossier> : portrait et silhouette sur fond transparent, meme angle que le reste de la flotte.
+import bpy, sys, os, math; from mathutils import Vector, Matrix
+D = sys.argv[sys.argv.index('--') + 1]; S = bpy.context.scene; o = next(x for x in S.objects if x.type == 'MESH'); S.render.engine = 'CYCLES'; S.cycles.samples = 96; S.cycles.use_denoising = True; S.render.film_transparent = True; S.render.image_settings.file_format = 'PNG'; S.render.image_settings.color_mode = 'RGBA'; S.render.image_settings.color_depth = '8'
+p = bpy.context.preferences.addons['cycles'].preferences; p.compute_device_type = 'OPTIX'; p.get_devices(); [setattr(x, 'use', x.type != 'CPU') for x in p.devices]; S.cycles.device = 'GPU'
+W = bpy.data.worlds.new('w'); S.world = W; W.use_nodes = True; b = next(x for x in W.node_tree.nodes if x.type == 'BACKGROUND'); b.inputs[0].default_value = (.62, .7, .86, 1); b.inputs[1].default_value = .55; S.view_settings.view_transform = 'Standard'
+for e, r, c in ((3.3, (38, -30, -40), (1, .97, .92)), (1.1, (-60, 15, 140), (.6, .78, 1))):
+    l = bpy.data.objects.new('l', bpy.data.lights.new('l', 'SUN')); l.data.energy = e * 1.12; l.data.color = c; l.data.angle = .05; l.rotation_euler = [math.radians(v) for v in r]; S.collection.objects.link(l)
+c = bpy.data.objects.new('cam', bpy.data.cameras.new('cam')); S.collection.objects.link(c); S.camera = c; c.data.clip_end = 1e5; c.data.type = 'ORTHO'
+for nom, k, h, (w, hh) in (('portrait', (-1.0, -1.22, .74), (0, 0, 1), (2200, 1100)), ('silhouette', (0, 0, 1), (0, 1, 0), (1600, 800))):
+    z = Vector(k).normalized(); x = Vector(h).cross(z).normalized(); y = z.cross(x); q = Matrix((x, y, z)); P = [q @ v.co for v in o.data.vertices]; a = [(min(v[i] for v in P), max(v[i] for v in P)) for i in (0, 1)]; m = [(u + v) / 2 for u, v in a]
+    c.data.ortho_scale = max(a[0][1] - a[0][0], (a[1][1] - a[1][0]) * w / hh) * 1.03; c.matrix_world = Matrix.Translation(x * m[0] + y * m[1] + z * (max(v[2] for v in P) + 500)) @ q.transposed().to_4x4(); S.render.resolution_x, S.render.resolution_y = w, hh; S.render.filepath = os.path.join(D, nom + '.png'); bpy.ops.render.render(write_still=True)

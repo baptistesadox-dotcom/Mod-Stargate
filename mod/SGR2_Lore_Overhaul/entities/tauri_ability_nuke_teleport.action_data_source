@@ -13,6 +13,16 @@
                 ],
                 "ownerships": [
                     "enemy"
+                ],
+                "constraints": [
+                    {
+                        "constraint_type": "composite_not",
+                        "constraint": {
+                            "constraint_type": "has_buff",
+                            "buff": "sgr94_hive_jammer",
+                            "include_pending_buffs": true
+                        }
+                    }
                 ]
             }
         }

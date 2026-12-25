@@ -1,0 +1,72 @@
+{
+  "version": 0,
+  "item_type": "ship_component",
+  "hud_icon": "sgr97_ancients_item_energy_booster_hud_icon",
+  "tooltip_picture": "sgr97_ancients_item_energy_booster_tooltip_picture",
+  "name": "advent_energy_booster_unit_item_name",
+  "description": "advent_energy_booster_unit_item_description",
+  "item_level_count": 2,
+  "item_level_source": "research_prerequisites_per_level",
+  "item_level_prerequisites": [
+    [
+      [
+        "ancients_research_upgrade_item_energy_booster"
+      ]
+    ]
+  ],
+  "build_time": 30,
+  "price": {
+    "credits": 600,
+    "metal": 125,
+    "crystal": 200
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "offense",
+      "count": 1
+    }
+  ],
+  "required_unit_tags": [
+    "capital_ship",
+    "mem_limited_capital",
+    "mem_superheavy_cruiser",
+    "mem_supercapital",
+    "titan",
+    "starbase"
+  ],
+  "build_prerequisites": [
+    [
+      "ancients_research_unlock_item_energy_booster"
+    ]
+  ],
+  "owner_constraint": {
+    "constraint_type": "has_weapon",
+    "weapon_tag": "energy"
+  },
+  "max_count_on_unit": 1,
+  "build_group_id": "offense",
+  "weapon_modifiers": [
+    {
+      "modifier_type": "damage",
+      "value_behavior": "scalar",
+      "values": [
+        0.15,
+        0.3
+      ],
+      "tags": [
+        "energy"
+      ]
+    },
+    {
+      "modifier_type": "range",
+      "value_behavior": "scalar",
+      "values": [
+        0.15,
+        0.3
+      ],
+      "tags": [
+        "energy"
+      ]
+    }
+  ]
+}

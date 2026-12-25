@@ -73,6 +73,13 @@ for (const id of ['asurans_starbase_gaia', 'ori_starbase', 'sgr87_aux_ori_cruise
 // 11. Attaches vers des emetteurs qui n'existent pas.
 for (const n of fs.readdirSync(path.join(base, 'effects')).filter(f => /^sgr86_(forge|lab)_.*\.particle_effect$/.test(f))) { const k = 'effects/' + n, j = parse(fs.readFileSync(path.join(base, k), 'utf8')), ids = new Set(j.emitters.map(e => e.id)); j.emitter_to_node_attachments = j.emitter_to_node_attachments.filter(a => ids.has(a.attacher_id)); o.pending.set(k, j); }
 
+// 12. Mouvements tau'ri (choix du 23/12) : ils avaient ceux des Asgard. Eclaireur et Morphee inchanges.
+const ALLURE = { frigate: [900, 45], cruiser: [800, 38], capital_ship: [900, 28], titan: [null, 18] }, T = entity('sgr_tauri', 'player');
+for (const id of new Set([...T.buildable_units, ...(T.faction_buildable_units || [])])) { const m = ALLURE[entity(id, 'unit').build.build_kind]; if (!m) continue; revise(id, 'unit', u => { if (m[0]) u.physics.max_linear_speed = m[0]; u.physics.max_angular_speed = id === 'tauri_titan_sol' ? 14 : m[1]; }); }
+
+// 13. Version.
+const META = '.mod_meta_data', VERSION = '8.10.0', meta = parse(fs.readFileSync(path.join(base, META), 'utf8')); for (const k of ['display_name', 'display_version', 'short_description']) meta[k] = meta[k].replace(/\d+\.\d+\.\d+(?=\]| \||$)/, VERSION); o.pending.set(META, meta);
+
 const c = o.changes(); for (const [k, v] of files) { const f = path.join(base, k); if (!fs.existsSync(f) || fs.readFileSync(f, 'utf8') !== v) c.set(k, v); }
 console.log(c.size, 'fichiers a changer'); console.log('zones', log.zones.length, '| rayons', log.rayons.length, '| titres', log.titres.length, '| IA objets', log.ia.join(', '), '| IA cibles', log.cibles.length, log.cibles.filter(x => /\*/.test(x)).join(', '));
 if (process.argv.includes('--liste')) console.log([...c.keys()].join('\n'));

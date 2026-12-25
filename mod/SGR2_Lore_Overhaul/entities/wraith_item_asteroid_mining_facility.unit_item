@@ -1,0 +1,40 @@
+{
+  "version": 0,
+  "item_type": "ship_component",
+  "hud_icon": "sgr97_asgard_starbase_asteroid_mining_facility_hud_icon",
+  "tooltip_picture": "sgr97_asgard_starbase_asteroid_mining_facility_tooltip_picture",
+  "name": "wraith_item_asteroid_mining_facility_name",
+  "description": "wraith_item_asteroid_mining_facility_description",
+  "item_level_count": 3,
+  "item_level_source": "research_prerequisites_per_level",
+  "item_level_prerequisites": [
+    [
+      [
+        "wraith_research_upgrade_item_asteroid_mining_facility_0"
+      ]
+    ],
+    [
+      [
+        "wraith_research_upgrade_item_asteroid_mining_facility_1"
+      ]
+    ]
+  ],
+  "build_time": 60,
+  "price": {
+    "credits": 800,
+    "metal": 125,
+    "crystal": 50
+  },
+  "build_prerequisites": [
+    [
+      "wraith_research_unlock_item_asteroid_mining_facility"
+    ]
+  ],
+  "max_count_on_unit": 1,
+  "required_unit_tags": [
+    "capital_ship",
+    "starbase"
+  ],
+  "build_group_id": "infrastructure",
+  "ability": "wraith_item_asteroid_mining_facility"
+}

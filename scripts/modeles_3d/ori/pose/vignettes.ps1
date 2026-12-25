@@ -1,0 +1,12 @@
+# vignettes.ps1 <portrait.png> <textures du mod> <sortie> <nom> : icone, image de selection et grande image, aux tailles actuelles. Fond ambre des Ori lu sur l'Arche.
+param($r,$t,$o,$n)
+Add-Type -AssemblyName System.Drawing
+Add-Type -ReferencedAssemblies System.Drawing -TypeDefinition 'using System;using System.Drawing;using System.Drawing.Imaging;using System.Runtime.InteropServices;public class Pix{public static byte[] L(Bitmap b){var d=b.LockBits(new Rectangle(0,0,b.Width,b.Height),ImageLockMode.ReadOnly,PixelFormat.Format32bppArgb);var a=new byte[d.Stride*b.Height];Marshal.Copy(d.Scan0,a,0,a.Length);b.UnlockBits(d);return a;}public static Rectangle Cadre(Bitmap b,int s){var a=L(b);int x0=b.Width,y0=b.Height,x1=-1,y1=-1;for(int y=0;y<b.Height;y++)for(int x=0;x<b.Width;x++)if(a[(y*b.Width+x)*4+3]>s){if(x<x0)x0=x;if(x>x1)x1=x;if(y<y0)y0=y;if(y>y1)y1=y;}return new Rectangle(x0,y0,x1-x0+1,y1-y0+1);}}'
+New-Item -ItemType Directory -Force $o | Out-Null
+function New-Toile($w,$h){ $b=New-Object Drawing.Bitmap $w,$h,([Drawing.Imaging.PixelFormat]::Format32bppArgb); $g=[Drawing.Graphics]::FromImage($b); $g.InterpolationMode='HighQualityBicubic'; $g.PixelOffsetMode='HighQuality'; $g.SmoothingMode='HighQuality'; $b,$g }
+function Set-Pose($g,$im,$x,$y,$w,$h){ $s=[math]::Min($w/$im.Width,$h/$im.Height); $dw=$im.Width*$s;$dh=$im.Height*$s; $g.DrawImage($im,[single]($x+($w-$dw)/2),[single]($y+($h-$dh)/2),[single]$dw,[single]$dh) }
+$b=New-Object Drawing.Bitmap $r; $p=$b.Clone([Pix]::Cadre($b,40),[Drawing.Imaging.PixelFormat]::Format32bppArgb); $b.Dispose()
+foreach($k in '','150','200'){
+  $a=New-Object Drawing.Bitmap "$t/${n}_tooltip_picture$k.png"; $w=$a.Width;$h=$a.Height;$a.Dispose(); $coin=[Drawing.Color]::FromArgb(255,22,14,6); $b,$g=New-Toile $w $h; $g.Clear($coin)
+  $q=New-Object Drawing.Drawing2D.GraphicsPath; $q.AddEllipse([single](-$w*.12),[single](-$h*.25),[single]($w*1.24),[single]($h*1.5)); $d=New-Object Drawing.Drawing2D.PathGradientBrush $q; $d.CenterColor=[Drawing.Color]::FromArgb(255,92,56,18); $d.SurroundColors=@($coin); $g.FillPath($d,$q); Set-Pose $g $p ($w*.05) ($h*.06) ($w*.9) ($h*.88); $b.Save("$o/${n}_tooltip_picture$k.png"); $g.Dispose(); $b.Dispose()
+  foreach($e in 'hud_picture','hud_icon'){ $a=New-Object Drawing.Bitmap "$t/${n}_$e$k.png"; $w=$a.Width;$h=$a.Height;$a.Dispose(); $b,$g=New-Toile $w $h; Set-Pose $g $p ($w*.03) ($h*.04) ($w*.94) ($h*.92); $b.Save("$o/${n}_$e$k.png"); $g.Dispose(); $b.Dispose() } }

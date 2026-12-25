@@ -17,5 +17,40 @@
         "credits": 750,
         "metal": 150,
         "crystal": 150
-    }
+    },
+    "buff_providers": [
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "ownerships": [
+                    "self"
+                ],
+                "constraints": [
+                    {
+                        "constraint_type": "composite_or",
+                        "constraints": [
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "wraith_capital_hiveship"
+                            },
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "wraith_titan_superhive"
+                            },
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "wraith_capital_hiveship_kamikaze"
+                            },
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "wraith_cruiser_todd_hive"
+                            }
+                        ]
+                    }
+                ]
+            },
+            "action_data_source": "sgr94_wraith_shuttle_route",
+            "buff": "sgr94_wraith_shuttle_route"
+        }
+    ]
 }

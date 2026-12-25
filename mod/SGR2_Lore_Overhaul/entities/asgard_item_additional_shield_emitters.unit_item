@@ -1,0 +1,60 @@
+{
+  "version": 0,
+  "item_type": "ship_component",
+  "hud_icon": "sgr97_asgard_item_additional_shield_emitters_hud_icon",
+  "tooltip_picture": "sgr97_asgard_item_additional_shield_emitters_tooltip_picture",
+  "name": "asgard_item_additional_shield_emitters_name",
+  "description": "asgard_item_additional_shield_emitters_description",
+  "item_level_count": 2,
+  "item_level_source": "research_prerequisites_per_level",
+  "item_level_prerequisites": [
+    [
+      [
+        "asgard_research_upgrade_item_additional_shield_emitters"
+      ]
+    ]
+  ],
+  "build_time": 30,
+  "price": {
+    "credits": 600,
+    "metal": 125,
+    "crystal": 200
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "defense",
+      "count": 1
+    }
+  ],
+  "required_unit_tags": [
+    "capital_ship",
+    "titan",
+    "starbase",
+    "mem_advanced_station"
+  ],
+  "build_prerequisites": [
+    [
+      "asgard_research_unlock_item_additional_shield_emitters"
+    ]
+  ],
+  "max_count_on_unit": 1,
+  "build_group_id": "defense",
+  "unit_modifiers": [
+    {
+      "modifier_type": "max_shield_points",
+      "value_behavior": "scalar",
+      "values": [
+        0.25,
+        0.4
+      ]
+    },
+    {
+      "modifier_type": "shield_point_restore_rate",
+      "value_behavior": "scalar",
+      "values": [
+        0.3,
+        0.5
+      ]
+    }
+  ]
+}

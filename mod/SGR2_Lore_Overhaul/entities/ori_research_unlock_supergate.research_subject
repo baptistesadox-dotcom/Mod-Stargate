@@ -32,5 +32,24 @@
     "name_uppercase": "ori_research_unlock_supergate_name_uppercase",
     "description": "ori_research_unlock_supergate_description",
     "hud_icon": "ori_orbital_supergate_hud_icon",
-    "tooltip_picture": "ori_orbital_supergate_tooltip_picture"
+    "tooltip_picture": "ori_orbital_supergate_tooltip_picture",
+    "buff_providers": [
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "capital_ship",
+                    "corvette",
+                    "cruiser",
+                    "frigate",
+                    "titan"
+                ],
+                "ownerships": [
+                    "self"
+                ]
+            },
+            "action_data_source": "sgr_ability_gate_travel",
+            "buff": "sgr_ability_gate_travel_trigger"
+        }
+    ]
 }

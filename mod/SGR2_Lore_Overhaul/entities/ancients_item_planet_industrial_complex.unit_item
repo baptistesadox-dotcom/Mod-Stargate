@@ -1,0 +1,57 @@
+{
+  "version": 0,
+  "item_type": "planet_component",
+  "build_group_id": "utility",
+  "hud_icon": "sgr97_ancients_item_planet_industrial_complex_hud_icon",
+  "tooltip_icon": "sgr97_ancients_item_planet_industrial_complex_hud_icon",
+  "tooltip_picture": "sgr97_ancients_item_planet_industrial_complex_tooltip_picture",
+  "name": "trader_industrial_complex_unit_item_name",
+  "description": "trader_industrial_complex_unit_item_description",
+  "build_time": 90,
+  "price": {
+    "credits": 1250,
+    "metal": 350,
+    "crystal": 250
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "economic",
+      "count": 1
+    }
+  ],
+  "max_count_on_unit": 1,
+  "planet_type_groups": [
+    {
+      "planet_types": [
+        "barren",
+        "city",
+        "desert",
+        "ferrous",
+        "swamp",
+        "terran",
+        "volcanic"
+      ],
+      "build_prerequisites": [
+        [
+          "ancients_research_unlock_item_planet_industrial_complex"
+        ]
+      ]
+    }
+  ],
+  "planet_modifiers": [
+    {
+      "modifier_type": "factory_unit_build_time",
+      "value_behavior": "scalar",
+      "values": [
+        -0.25
+      ]
+    },
+    {
+      "modifier_type": "factory_unit_build_price",
+      "value_behavior": "scalar",
+      "values": [
+        -0.05
+      ]
+    }
+  ]
+}

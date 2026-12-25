@@ -1,0 +1,138 @@
+{
+  "version": 0,
+  "level_count": 1,
+  "target_filters": [
+    {
+      "target_filter_id": "alutar_remote_planetary_shield_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "planet"
+        ],
+        "ownerships": [
+          "self"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "raid",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_bombing_planet"
+          }
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "alutar_remote_planetary_shield_duration",
+      "action_value": {
+        "values": [
+          55
+        ]
+      }
+    },
+    {
+      "action_value_id": "alutar_remote_planetary_shield_max_shield_points",
+      "action_value": {
+        "values": [
+          4500
+        ]
+      }
+    },
+    {
+      "action_value_id": "alutar_remote_planetary_shield_shield_restore",
+      "action_value": {
+        "values": [
+          900
+        ]
+      }
+    },
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          155
+        ]
+      }
+    },
+    {
+      "action_value_id": "settle",
+      "action_value": {
+        "values": [
+          6
+        ]
+      }
+    },
+    {
+      "action_value_id": "watch",
+      "action_value": {
+        "values": [
+          22000
+        ]
+      }
+    },
+    {
+      "action_value_id": "left",
+      "action_value": {
+        "transform_type": "per_planet_current_shield_points",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          1
+        ]
+      }
+    }
+  ],
+  "buff_planet_modifiers": [
+    {
+      "buff_planet_modifier_id": "remote_planetary_shield_max_planet_shield_points",
+      "buff_planet_modifier": {
+        "modifier_type": "max_shield_points",
+        "value_behavior": "additive",
+        "value_id": "alutar_remote_planetary_shield_max_shield_points"
+      }
+    },
+    {
+      "buff_planet_modifier_id": "remote_planetary_shield_shield_restore",
+      "buff_planet_modifier": {
+        "modifier_type": "shield_points_restore_rate",
+        "value_behavior": "additive",
+        "value_id": "alutar_remote_planetary_shield_shield_restore"
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "alutar_remote_planetary_shield_on_planet_large",
+      "alias_binding": {
+        "particle_effect": "planetary_large_shield_advent"
+      }
+    },
+    {
+      "alias_name": "alutar_remote_planetary_shield_on_planet_medium",
+      "alias_binding": {
+        "particle_effect": "planetary_shield_advent"
+      }
+    },
+    {
+      "alias_name": "alutar_remote_planetary_shield_on_planet_small",
+      "alias_binding": {
+        "particle_effect": "planetary_small_shield_advent"
+      }
+    }
+  ]
+}

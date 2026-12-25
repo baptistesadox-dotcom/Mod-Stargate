@@ -1,0 +1,43 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "restart_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "active_duration": "duration",
+  "unit_mutations": [
+    "disable_can_auto_acquire_weapon_targets",
+    "disable_can_use_weapons",
+    "disable_can_be_targeted_by_enemies"
+  ],
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_ability_executed",
+      "action_group": {
+        "constraint": {
+          "constraint_type": "unit_passes_unit_constraint",
+          "unit": {
+            "unit_type": "current_spawner"
+          },
+          "unit_constraint": {
+            "constraint_type": "is_using_ability",
+            "ability": "ancients_aurora_drone_swarm"
+          }
+        },
+        "actions": [
+          {
+            "action_type": "make_buff_dead",
+            "buff": "current_buff"
+          }
+        ]
+      }
+    }
+  ],
+  "gui": {
+    "name": "sgr94_weir_veil_name",
+    "hud_icon": "sgr_sgf_asurans_research_aurora_vanish_hud_icon",
+    "visibility_scope": "positive"
+  }
+}

@@ -1,0 +1,18 @@
+# blender -b -P restaurer.py -- <sortie> <modele du mod 1>:<couleur actuelle du mod ou -> ... : textures d'origine en pleine resolution (couleur, relief X et Y, creux, lumieres),
+# avec la teinte actuelle du mod, apprise en comparant les deux images. « - » : couleurs d'origine.
+import bpy, sys, os, json, time, numpy as np
+a = sys.argv[sys.argv.index('--') + 1:]; D = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); MOD = 'C:/Users/baptiste/Mod-Stargate/mod/SGR2_Lore_Overhaul/textures/'; OUT = a[0]; os.makedirs(OUT, exist_ok=True)
+lin = lambda c: np.where(c <= .04045, c / 12.92, ((np.maximum(c, 0) + .055) / 1.055) ** 2.4); srgb = lambda c: np.where(c <= .0031308, c * 12.92, 1.055 * np.maximum(c, 1e-9) ** (1 / 2.4) - .055)
+def lire(f):
+    i = bpy.data.images.load(f); i.colorspace_settings.name = 'Non-Color'; i.alpha_mode = 'CHANNEL_PACKED'; w, h = i.size; p = np.empty(w * h * 4, np.float32); i.pixels.foreach_get(p); bpy.data.images.remove(i); return p.reshape(h, w, 4)
+def taille(x, n):
+    if x.shape[0] == n: return x
+    if x.shape[0] > n: q = x.shape[0] // n; return x.reshape(n, q, n, q, -1).mean((1, 3))
+    q = n // x.shape[0]; H = x.shape[0]; t = (np.arange(n) + .5) / q - .5; i = np.clip(np.floor(t).astype(int), 0, H - 1); j = np.clip(i + 1, 0, H - 1); f = np.clip(t - i, 0, 1).astype(np.float32); y = x[i] * (1 - f)[:, None, None] + x[j] * f[:, None, None]; return y[:, i] * (1 - f)[None, :, None] + y[:, j] * f[None, :, None]
+def garder(nom, x): n = x.shape[0]; i = bpy.data.images.new(nom, n, n, alpha=False); i.colorspace_settings.name = 'Non-Color'; p = np.ones((n, n, 4), np.float32); p[..., :x.shape[2]] = np.clip(x, 0, 1); i.pixels.foreach_set(p.ravel()); i.filepath_raw = f'{OUT}/{nom}.png'; i.file_format = 'PNG'; i.save(); bpy.data.images.remove(i)
+for s in a[1:]:
+    n, ref = s.split(':'); t0 = time.time(); q = json.load(open(f'{D}/g/{n}.json'))['mats'][0]; cl, da, nm = (lire(f'{D}/sgr1/{q[k]}') for k in (0, 1, 2)); N = max(cl.shape[0], nm.shape[0]); cl, da, nm = taille(cl, N), taille(da, N), taille(nm, N); C = lin(cl[..., :3]); feu = np.clip(da[..., 1:3].max(2) * 1.15, 0, 1); ao = np.clip(nm[..., 2], 0, 1); txt = ''
+    if nm[..., 2].std() < .03: ao = np.ones_like(ao)                                     # pas de creux dans ce fichier
+    if ref != '-':
+        r = lire(MOD + ref + '.dds')[..., :3]; m = min(512, r.shape[0]); R, K, G = taille(r, m), taille(cl[..., :3], m), taille(feu[..., None], m)[..., 0]; ok = (K.max(2) > .03) & (G < .05) & (R.max(2) > .004); L = K @ np.array([.3, .59, .11]); X = np.stack([K[..., 0], K[..., 1], K[..., 2], L ** 2, np.ones_like(L)], 2)[ok]; Y = R[ok]; w = np.linalg.lstsq(X, Y, rcond=None)[0]; e = Y - X @ w; txt = 'fidelite %.2f' % (1 - e.var() / Y.var()); Lf = cl[..., :3] @ np.array([.3, .59, .11], np.float32); F = np.clip(np.stack([cl[..., 0], cl[..., 1], cl[..., 2], Lf ** 2, np.ones_like(Lf)], 2) @ w.astype(np.float32), 0, 1); C = lin(F); rf = taille(r, N); C = C * (1 - feu[..., None]) + lin(np.maximum(rf, .8 * cl[..., :3])) * feu[..., None]
+    C = C * (1 - (1 - feu[..., None]) * .50 * (1 - ao[..., None])); garder(n + '_clr', srgb(C)); refl = da[..., 3]; M = min(N, max(1024, N // 2)); garder(n + '_orm', taille(np.stack([.12 + .88 * ao, np.clip(.66 - .34 * refl, .28, .8), .50 * (1 - feu)], 2), M)); garder(n + '_msk', taille(np.stack([0 * feu, 0 * feu, feu * .85], 2), M)); v = np.stack([nm[..., 3], nm[..., 1]], 2) * 2 - 1; z = np.sqrt(np.clip(1 - (v ** 2).sum(2), .05, 1)); garder(n + '_nrm', np.concatenate([v * .5 + .5, (z * .5 + .5)[..., None]], 2)); print('FAIT', n, N, txt, 'clarte %.2f' % srgb(C)[cl[..., :3].max(2) > .03].mean(), 'lueur %.4f' % (feu > .1).mean(), round(time.time() - t0, 1), 's', flush=True)

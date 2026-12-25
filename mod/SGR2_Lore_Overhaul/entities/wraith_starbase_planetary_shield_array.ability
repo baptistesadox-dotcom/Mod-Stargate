@@ -1,0 +1,23 @@
+{
+  "version": 0,
+  "action_data_source": "wraith_starbase_planetary_shield_array",
+  "level_source": "unit_item",
+  "passive_actions": {
+    "persistant_buff": "wraith_starbase_planetary_shield_array_on_self"
+  },
+  "gui": {
+    "hud_icon": "sgr97_wraith_starbase_planetary_shield_array_hud_icon",
+    "name": "wraith_starbase_planetary_shield_array_name",
+    "description": "wraith_starbase_planetary_shield_array_description",
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "buff_planet_modifier",
+            "planet_modifier_id": "planet_bombing_damage_reduction"
+          }
+        ]
+      }
+    ]
+  }
+}

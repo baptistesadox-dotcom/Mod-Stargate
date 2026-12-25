@@ -1,0 +1,25 @@
+{
+  "version": 0,
+  "action_data_source": "goauld_item_planet_slave_market",
+  "level_source": "unit_item",
+  "passive_actions": {
+    "persistant_buff": "goauld_item_planet_slave_market_on_planet"
+  },
+  "gui": {
+    "hud_icon": "sgr97_goauld_item_planet_slave_market_hud_icon",
+    "tooltip_picture": "sgr97_goauld_item_planet_slave_market_tooltip_picture",
+    "name": "goauld_item_planet_slave_market_name",
+    "description": "goauld_item_planet_slave_market_description",
+    "tooltip_line_groups": [
+      {
+        "header_text": "sgr.tooltip.per_self_and_adjacent_planets_label",
+        "lines": [
+          {
+            "rendering_type": "buff_planet_modifier",
+            "planet_modifier_id": "credit_income_bonus"
+          }
+        ]
+      }
+    ]
+  }
+}

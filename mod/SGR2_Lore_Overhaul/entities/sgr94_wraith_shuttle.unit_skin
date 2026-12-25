@@ -1,0 +1,341 @@
+{
+  "version": 0,
+  "skin_stages": [
+    {
+      "is_main_view_icon_visible_camera_distance": 28000,
+      "min_camera_distance": 37.042249,
+      "gui": {
+        "hud_icon": "wraith_corvette_scout_hud_icon",
+        "hud_monochrome_icon": "wraith_corvette_scout_main_view_icon",
+        "hud_picture": "wraith_corvette_scout_hud_picture",
+        "tooltip_picture": "wraith_corvette_scout_tooltip_picture",
+        "name": "sgr94_wraith_shuttle_name",
+        "description": "sgr94_wraith_shuttle_description"
+      },
+      "unit_mesh": {
+        "mesh": "wraith_corvette_scout",
+        "shader": "ship",
+        "is_shadow_blocker": true
+      },
+      "main_view_icon": {
+        "group": "ship",
+        "icon": "wraith_corvette_scout_main_view_icon",
+        "selected_icon": "wraith_corvette_scout_main_view_icon_selected",
+        "sub_selected_icon": "wraith_corvette_scout_main_view_icon_sub_selected"
+      },
+      "effects": {
+        "exhaust_effects": {
+          "particle_effects": [
+            {
+              "particle_effect": "exhaust_wraith_scout"
+            }
+          ]
+        },
+        "hyperspace_effects": {
+          "charge_effect": "hyperspace_tech_frigate_chargeup",
+          "charge_effect_between_stars": "hyperspace_tech_frigate_chargeup_interstellar",
+          "charge_effect_destabilized": "hyperspace_tech_frigate_chargeup_unstable",
+          "travel_effect": "hyperspace_tech_frigate_travel",
+          "travel_effect_between_stars": "hyperspace_tech_frigate_travel_interstellar",
+          "travel_effect_destabilized": "hyperspace_tech_frigate_travel_unstable",
+          "exit_effect": "hyperspace_tech_frigate_exit",
+          "charge_sound": "hyperspace_chargeup",
+          "enter_sound": "sgr_eaw_sfx_engine_hyperspace_enter",
+          "exit_sound": "sgr_eaw_sfx_engine_hyperspace_off"
+        },
+        "damage_effects": {
+          "max_damage_effect_count": 3,
+          "damage_effects": [
+            {
+              "max_count": 2,
+              "weight": 4,
+              "hull_percentage_threshold": 0.99,
+              "particle_effect": "vasari_damage_embers"
+            },
+            {
+              "max_count": 2,
+              "weight": 4,
+              "hull_percentage_threshold": 0.99,
+              "particle_effect": "damage_smoke_1"
+            },
+            {
+              "max_count": 2,
+              "weight": 4,
+              "hull_percentage_threshold": 0.99,
+              "particle_effect": "damage_smoke_2"
+            },
+            {
+              "max_count": 1,
+              "weight": 2,
+              "hull_percentage_threshold": 0.75,
+              "particle_effect": "vasari_damage_plasma_sparks"
+            },
+            {
+              "max_count": 1,
+              "weight": 1,
+              "hull_percentage_threshold": 0.75,
+              "particle_effect": "damage_electricity_2",
+              "sound": "ambient_loop_electrical_damage_01"
+            }
+          ]
+        },
+        "flair_effects": [
+          {
+            "mesh_point_name": "center",
+            "particle_effect": "vasari_damage_corvette",
+            "constraint": "is_crippled"
+          }
+        ]
+      },
+      "sounds": {
+        "move_sounds": {
+          "engine": "sgr_eaw_sfx_engine_wraith_low_engine",
+          "hyperspace_travel": "hyperspace_travel"
+        },
+        "dialogue": {
+          "spawned": {
+            "neutral": [
+              "sgr893_wraith_steve_spawn1",
+              "sgr_eaw_vox_wraith_korvette_wkorvette_spawn",
+              "sgr_eaw_vox_wraith_harvester_wharvester_select_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_select_2",
+              "sgr_eaw_vox_wraith_hunter_whunter_select_1",
+              "sgr_eaw_vox_wraith_hunter_whunter_select_2"
+            ]
+          },
+          "selected": {
+            "neutral": [
+              "sgr893_wraith_steve_select1",
+              "sgr893_wraith_steve_select2",
+              "sgr_eaw_vox_wraith_korvette_wkorvette_select_1",
+              "sgr_eaw_vox_wraith_korvette_wkorvette_select_2",
+              "sgr_eaw_vox_wraith_harvester_wharvester_select_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_select_2",
+              "sgr_eaw_vox_wraith_hunter_whunter_select_1",
+              "sgr_eaw_vox_wraith_hunter_whunter_select_2"
+            ],
+            "scared": [
+              "sgr893_wraith_steve_select1",
+              "sgr893_wraith_steve_select2",
+              "sgr_eaw_vox_wraith_korvette_wkorvette_select_1",
+              "sgr_eaw_vox_wraith_korvette_wkorvette_select_2",
+              "sgr_eaw_vox_wraith_harvester_wharvester_select_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_select_2",
+              "sgr_eaw_vox_wraith_hunter_whunter_select_1",
+              "sgr_eaw_vox_wraith_hunter_whunter_select_2"
+            ]
+          },
+          "order_issued": {
+            "neutral": [
+              "sgr893_wraith_steve_order1",
+              "sgr893_wraith_steve_order2",
+              "sgr893_wraith_steve_order3",
+              "sgr_eaw_vox_wraith_korvette_wkorvette_move",
+              "sgr_eaw_vox_wraith_harvester_wharvester_deploy_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_deploy_2",
+              "sgr_eaw_vox_wraith_harvester_wharvester_move_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_move_2"
+            ],
+            "scared": [
+              "sgr893_wraith_steve_order3",
+              "sgr893_wraith_steve_order1",
+              "sgr893_wraith_steve_order2",
+              "sgr_eaw_vox_wraith_korvette_wkorvette_move",
+              "sgr_eaw_vox_wraith_harvester_wharvester_deploy_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_deploy_2",
+              "sgr_eaw_vox_wraith_harvester_wharvester_move_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_move_2"
+            ],
+            "smug": [
+              "sgr_eaw_vox_wraith_korvette_wkorvette_move",
+              "sgr_eaw_vox_wraith_harvester_wharvester_deploy_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_deploy_2",
+              "sgr_eaw_vox_wraith_harvester_wharvester_move_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_move_2",
+              "sgr_eaw_vox_wraith_harvester_wharvester_move_3",
+              "sgr_eaw_vox_wraith_hunter_whunter_move_1",
+              "sgr_eaw_vox_wraith_hunter_whunter_move_2"
+            ]
+          },
+          "attack_order_issued": {
+            "neutral": [
+              "sgr893_wraith_steve_attack1",
+              "sgr893_wraith_steve_attack2",
+              "sgr893_wraith_steve_attack3",
+              "sgr_eaw_vox_wraith_korvette_wkorvette_attack_1",
+              "sgr_eaw_vox_wraith_korvette_wkorvette_attack_2",
+              "sgr_eaw_vox_wraith_korvette_wkorvette_attack_3",
+              "sgr_eaw_vox_wraith_harvester_wharvester_attack_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_attack_2"
+            ],
+            "scared": [
+              "sgr893_wraith_steve_attack3",
+              "sgr893_wraith_steve_attack1",
+              "sgr893_wraith_steve_attack2",
+              "sgr_eaw_vox_wraith_korvette_wkorvette_attack_1",
+              "sgr_eaw_vox_wraith_korvette_wkorvette_attack_2",
+              "sgr_eaw_vox_wraith_korvette_wkorvette_attack_3",
+              "sgr_eaw_vox_wraith_harvester_wharvester_attack_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_attack_2"
+            ],
+            "smug": [
+              "sgr893_wraith_steve_attack1",
+              "sgr893_wraith_steve_attack2",
+              "sgr893_wraith_steve_attack3",
+              "sgr_eaw_vox_wraith_korvette_wkorvette_attack_1",
+              "sgr_eaw_vox_wraith_korvette_wkorvette_attack_2",
+              "sgr_eaw_vox_wraith_korvette_wkorvette_attack_3",
+              "sgr_eaw_vox_wraith_harvester_wharvester_attack_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_attack_2"
+            ]
+          },
+          "hyperspace_charge_started": {
+            "neutral": [
+              "sgr_eaw_vox_wraith_korvette_wkorvette_move",
+              "sgr_eaw_vox_wraith_harvester_wharvester_deploy_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_deploy_2",
+              "sgr_eaw_vox_wraith_harvester_wharvester_move_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_move_2",
+              "sgr_eaw_vox_wraith_harvester_wharvester_move_3",
+              "sgr_eaw_vox_wraith_hunter_whunter_move_1",
+              "sgr_eaw_vox_wraith_hunter_whunter_move_2"
+            ]
+          },
+          "retreat": {
+            "neutral": [
+              "sgr_eaw_vox_wraith_korvette_wkorvette_move",
+              "sgr_eaw_vox_wraith_harvester_wharvester_deploy_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_deploy_2",
+              "sgr_eaw_vox_wraith_harvester_wharvester_move_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_move_2",
+              "sgr_eaw_vox_wraith_harvester_wharvester_move_3",
+              "sgr_eaw_vox_wraith_hunter_whunter_move_1",
+              "sgr_eaw_vox_wraith_hunter_whunter_move_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_wraith_korvette_wkorvette_move",
+              "sgr_eaw_vox_wraith_harvester_wharvester_deploy_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_deploy_2",
+              "sgr_eaw_vox_wraith_harvester_wharvester_move_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_move_2",
+              "sgr_eaw_vox_wraith_harvester_wharvester_move_3",
+              "sgr_eaw_vox_wraith_hunter_whunter_move_1",
+              "sgr_eaw_vox_wraith_hunter_whunter_move_2"
+            ]
+          },
+          "shields_down": {
+            "neutral": [
+              "sgr_eaw_vox_wraith_korvette_wkorvette_defeat",
+              "sgr_eaw_vox_wraith_harvester_wharvester_attack_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_attack_2",
+              "sgr_eaw_vox_wraith_harvester_wharvester_attack_3",
+              "sgr_eaw_vox_wraith_harvester_wharvester_deploy_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_deploy_2",
+              "sgr_eaw_vox_wraith_harvester_wharvester_move_1",
+              "sgr_eaw_vox_wraith_hunter_whunter_attack_1"
+            ],
+            "scared": [
+              "sgr_eaw_vox_wraith_korvette_wkorvette_defeat",
+              "sgr_eaw_vox_wraith_harvester_wharvester_attack_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_attack_2",
+              "sgr_eaw_vox_wraith_harvester_wharvester_attack_3",
+              "sgr_eaw_vox_wraith_harvester_wharvester_deploy_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_deploy_2",
+              "sgr_eaw_vox_wraith_harvester_wharvester_move_1",
+              "sgr_eaw_vox_wraith_hunter_whunter_attack_1"
+            ]
+          },
+          "armor_down": {
+            "neutral": [
+              "sgr_eaw_vox_wraith_korvette_wkorvette_defeat",
+              "sgr_eaw_vox_wraith_harvester_wharvester_attack_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_attack_2",
+              "sgr_eaw_vox_wraith_harvester_wharvester_attack_3",
+              "sgr_eaw_vox_wraith_harvester_wharvester_deploy_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_deploy_2",
+              "sgr_eaw_vox_wraith_harvester_wharvester_move_1",
+              "sgr_eaw_vox_wraith_hunter_whunter_attack_1"
+            ],
+            "scared": [
+              "sgr_eaw_vox_wraith_korvette_wkorvette_defeat",
+              "sgr_eaw_vox_wraith_harvester_wharvester_attack_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_attack_2",
+              "sgr_eaw_vox_wraith_harvester_wharvester_attack_3",
+              "sgr_eaw_vox_wraith_harvester_wharvester_deploy_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_deploy_2",
+              "sgr_eaw_vox_wraith_harvester_wharvester_move_1",
+              "sgr_eaw_vox_wraith_hunter_whunter_attack_1"
+            ]
+          },
+          "became_crippled": {
+            "neutral": [
+              "sgr_eaw_vox_wraith_korvette_wkorvette_defeat",
+              "sgr_eaw_vox_wraith_harvester_wharvester_attack_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_attack_2",
+              "sgr_eaw_vox_wraith_harvester_wharvester_attack_3",
+              "sgr_eaw_vox_wraith_harvester_wharvester_deploy_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_deploy_2",
+              "sgr_eaw_vox_wraith_harvester_wharvester_move_1",
+              "sgr_eaw_vox_wraith_hunter_whunter_attack_1"
+            ],
+            "scared": [
+              "sgr_eaw_vox_wraith_korvette_wkorvette_defeat",
+              "sgr_eaw_vox_wraith_harvester_wharvester_attack_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_attack_2",
+              "sgr_eaw_vox_wraith_harvester_wharvester_attack_3",
+              "sgr_eaw_vox_wraith_harvester_wharvester_deploy_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_deploy_2",
+              "sgr_eaw_vox_wraith_harvester_wharvester_move_1",
+              "sgr_eaw_vox_wraith_hunter_whunter_attack_1"
+            ]
+          },
+          "destroyed": {
+            "neutral": [
+              "sgr_eaw_vox_wraith_korvette_wkorvette_defeat",
+              "sgr_eaw_vox_wraith_harvester_wharvester_attack_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_attack_2",
+              "sgr_eaw_vox_wraith_harvester_wharvester_attack_3",
+              "sgr_eaw_vox_wraith_harvester_wharvester_deploy_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_deploy_2",
+              "sgr_eaw_vox_wraith_harvester_wharvester_move_1",
+              "sgr_eaw_vox_wraith_hunter_whunter_attack_1"
+            ],
+            "scared": [
+              "sgr_eaw_vox_wraith_korvette_wkorvette_defeat",
+              "sgr_eaw_vox_wraith_harvester_wharvester_attack_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_attack_2",
+              "sgr_eaw_vox_wraith_harvester_wharvester_attack_3",
+              "sgr_eaw_vox_wraith_harvester_wharvester_deploy_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_deploy_2",
+              "sgr_eaw_vox_wraith_harvester_wharvester_move_1",
+              "sgr_eaw_vox_wraith_hunter_whunter_attack_1"
+            ]
+          },
+          "cannot_hyperspace": {
+            "neutral": [
+              "sgr_eaw_vox_wraith_korvette_wkorvette_attack_1",
+              "sgr_eaw_vox_wraith_korvette_wkorvette_attack_2",
+              "sgr_eaw_vox_wraith_korvette_wkorvette_attack_3",
+              "sgr_eaw_vox_wraith_korvette_wkorvette_critical_hp",
+              "sgr_eaw_vox_wraith_korvette_wkorvette_defeat",
+              "sgr_eaw_vox_wraith_korvette_wkorvette_flak",
+              "sgr_eaw_vox_wraith_harvester_wharvester_attack_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_attack_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_wraith_korvette_wkorvette_attack_1",
+              "sgr_eaw_vox_wraith_korvette_wkorvette_attack_2",
+              "sgr_eaw_vox_wraith_korvette_wkorvette_attack_3",
+              "sgr_eaw_vox_wraith_korvette_wkorvette_critical_hp",
+              "sgr_eaw_vox_wraith_korvette_wkorvette_defeat",
+              "sgr_eaw_vox_wraith_korvette_wkorvette_flak",
+              "sgr_eaw_vox_wraith_harvester_wharvester_attack_1",
+              "sgr_eaw_vox_wraith_harvester_wharvester_attack_2"
+            ]
+          }
+        }
+      },
+      "death_sequence_group": "corvette0"
+    }
+  ]
+}

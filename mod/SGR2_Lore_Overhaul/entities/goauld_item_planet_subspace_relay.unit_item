@@ -1,0 +1,58 @@
+{
+  "version": 0,
+  "item_type": "planet_component",
+  "build_group_id": "utility",
+  "hud_icon": "sgr97_goauld_item_planet_subspace_relay_hud_icon",
+  "tooltip_icon": "sgr97_goauld_item_planet_subspace_relay_hud_icon",
+  "tooltip_picture": "sgr97_goauld_item_planet_subspace_relay_tooltip_picture",
+  "name": "goauld_item_planet_subspace_relay_name",
+  "description": "goauld_item_planet_subspace_relay_description",
+  "build_time": 60,
+  "price": {
+    "credits": 750,
+    "metal": 100,
+    "crystal": 200
+  },
+  "max_count_on_unit": 1,
+  "planet_type_groups": [
+    {
+      "planet_types": [
+        "asteroid",
+        "barren",
+        "city",
+        "crystalline",
+        "desert",
+        "ferrous",
+        "hive_asteroid",
+        "ice",
+        "ice_asteroid",
+        "ice_moon",
+        "irradiated",
+        "magnetic",
+        "moon",
+        "oceanic",
+        "pirate_base",
+        "ship_graveyard",
+        "swamp",
+        "terran",
+        "volcanic",
+        "volcanic_moon"
+      ],
+      "build_prerequisites": [
+        [
+          "goauld_research_unlock_item_planet_subspace_relay"
+        ]
+      ]
+    }
+  ],
+  "planet_modifiers": [
+    {
+      "modifier_type": "culture_rate",
+      "value_behavior": "scalar",
+      "values": [
+        0.1
+      ]
+    }
+  ],
+  "ability": "goauld_item_planet_subspace_relay"
+}

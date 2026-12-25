@@ -1,0 +1,49 @@
+{
+  "version": 0,
+  "action_data_source": "sgr94_runner_tag",
+  "gui": {
+    "hud_icon": "sgr97_sgr94_runner_tag_hud_icon",
+    "tooltip_picture": "sgr97_sgr94_runner_tag_tooltip_picture",
+    "name": "sgr94_runner_tag_name",
+    "description": "sgr94_runner_tag_description",
+    "targeting": {
+      "targeting_type": "range",
+      "values": {
+        "range": "range"
+      }
+    }
+  },
+  "level_source": "unit_item",
+  "active_actions": {
+    "cooldown_time": "cd",
+    "actions": {
+      "actions": [
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "target"
+          },
+          "operators": [
+            {
+              "operator_type": "apply_buff",
+              "buff": "sgr94_runner_tag"
+            }
+          ]
+        }
+      ]
+    },
+    "auto_cast": {
+      "enabled_by_default_behavior": "always",
+      "target_definitions": [
+        {
+          "target_filter": "prey"
+        }
+      ]
+    },
+    "targeting_type": "unit_targeted",
+    "target_filters": [
+      "prey"
+    ],
+    "range": "range"
+  }
+}

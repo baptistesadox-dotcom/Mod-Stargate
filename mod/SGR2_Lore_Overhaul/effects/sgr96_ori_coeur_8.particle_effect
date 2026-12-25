@@ -1,0 +1,91 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": 0,
+      "name": "coeur",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    }
+  ],
+  "emitters": [
+    {
+      "id": 1,
+      "name": "noyau",
+      "type": "point",
+      "emit_particle_count_is_always_one": true,
+      "emit_rate": {
+        "primary_emit_rate": [
+          1,
+          1
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "color": "ffffffff",
+        "fade_in_time": [
+          1,
+          1
+        ],
+        "fade_out_time": [
+          1,
+          1
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "shader_type": "uber_multiply_color",
+          "width": [
+            3.68,
+            3.68
+          ],
+          "height": [
+            3.68,
+            3.68
+          ],
+          "texture_0": "t_softglow2",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2.4,
+              "depth_fade_opacity": 0.9
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    }
+  ],
+  "emitter_to_node_attachments": [
+    {
+      "attacher_id": 1,
+      "attachee_id": 0
+    }
+  ],
+  "max_effect_radius_scalar": 2
+}

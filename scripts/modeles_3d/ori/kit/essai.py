@@ -1,0 +1,7 @@
+# essai.py -- <dossier> <structure>,... : construit, enregistre la forme et rend une vue rapide
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from kit import *; import structures, time
+a = sys.argv[sys.argv.index('--') + 1:]; os.makedirs(a[0], exist_ok=True)
+for n in a[1].split(','):
+    t = time.time(); debut(); A = Ori(); structures.LISTE[n](A); o = A.finir(n); o['coeurs'] = [c for p, r in A.coeurs for c in (*p, r)]; V = np.array([v.co for v in o.data.vertices]); print('FORME', n, 'min', V.min(0).round(), 'max', V.max(0).round(), round(time.time() - t, 1), 's', flush=True); bpy.ops.wm.save_as_mainfile(filepath=f'{a[0]}/{n}.blend')
+    S = bpy.context.scene; S.render.engine = 'BLENDER_WORKBENCH'; S.display.shading.light = 'STUDIO'; S.display.shading.color_type = 'MATERIAL'; S.display.shading.show_cavity = True; S.display.shading.cavity_type = 'BOTH'; S.world = bpy.data.worlds.new('w'); c = bpy.data.objects.new('c', bpy.data.cameras.new('c')); S.collection.objects.link(c); S.camera = c; c.data.type = 'ORTHO'; c.data.clip_end = 1e5; S.render.resolution_x = S.render.resolution_y = 900; L = float((V.max(0) - V.min(0)).max()); m = Vector((V.max(0) + V.min(0)) / 2)
+    for k, d in (('1', (-1, -.9, .45)), ('2', (.9, -1, -.35))): z = Vector(d).normalized(); x = Vector((0, 0, 1)).cross(z).normalized(); c.matrix_world = Matrix.Translation(m + z * L * 3) @ Matrix((x, z.cross(x), z)).transposed().to_4x4(); c.data.ortho_scale = L * 1.22; S.render.filepath = f'{a[0]}/{n}_{k}.png'; bpy.ops.render.render(write_still=True)

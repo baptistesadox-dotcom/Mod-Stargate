@@ -1,0 +1,110 @@
+{
+  "version": 0,
+  "level_count": 1,
+  "action_values": [
+    {
+      "action_value_id": "lab",
+      "action_value": {
+        "values": [
+          960
+        ]
+      }
+    },
+    {
+      "action_value_id": "saved",
+      "action_value": {
+        "values": [
+          1800
+        ]
+      }
+    },
+    {
+      "action_value_id": "pickup",
+      "action_value": {
+        "values": [
+          2500
+        ]
+      }
+    },
+    {
+      "action_value_id": "dock",
+      "action_value": {
+        "values": [
+          5000
+        ]
+      }
+    },
+    {
+      "action_value_id": "search",
+      "action_value": {
+        "values": [
+          240
+        ]
+      }
+    },
+    {
+      "action_value_id": "brief",
+      "action_value": {
+        "values": [
+          3
+        ]
+      }
+    }
+  ],
+  "target_filters": [
+    {
+      "target_filter_id": "collector",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "self"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_buff",
+              "buff": "sgr94_memory_crystal_aboard",
+              "include_pending_buffs": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "yard",
+      "target_filter": {
+        "ownerships": [
+          "self"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "composite_or",
+            "constraints": [
+              {
+                "constraint_type": "has_definition",
+                "unit_definition": "asgard_orbital_factory_capital"
+              },
+              {
+                "constraint_type": "has_definition",
+                "unit_definition": "asgard_orbital_factory_titan"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "sgr94_memory_crystal_beacon",
+      "alias_binding": {
+        "particle_effect": "scanning_derelict_loot"
+      }
+    }
+  ]
+}

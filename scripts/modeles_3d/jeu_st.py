@@ -1,0 +1,8 @@
+# blender -b -P jeu_st.py -- <nom>... : ecrit <nom>/jeu.json a partir de forme.JEU (echelle, centre, armes, points). Les points d'attache d'origine sont ajoutes par poser_st.cjs.
+import sys, os, json, importlib.util
+ICI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, ICI)
+PETIT = {'st_reparation', 'st_extracteur', 'st_ag3', 'st_bouclier', 'st_brouilleur', 'st_flak', 'st_relais'}   # textures de 2048 : structures petites ou souvent repetees
+for n in sys.argv[sys.argv.index('--') + 1:]:
+    sp = importlib.util.spec_from_file_location('forme', os.path.join(ICI, n, 'forme.py')); f = importlib.util.module_from_spec(sp); sp.loader.exec_module(f); J = f.JEU; L = lambda l: [[round(float(v), 2) for v in p] for p in l]; t = 2048 if n in PETIT else 4096
+    R = {'vaisseau': n, 'mesh': 'sgr96_' + J['unites'][0].replace('_metal', ''), 'unites': J['unites'], 'cuit': '@cuit', 'dossier': '@dossier', 'echelle': J['k'], 'x0': J.get('x0', 0), 'z0': J.get('z0', 0), 'cy': J.get('cy', 0), 'cz': J.get('cz', 0), 'eclat': 1.5, 'taille_clr': t, 'taille_nrm': t, 'taille_orm': 2048 if t == 4096 else 1024, 'taille_msk': 2048 if t == 4096 else 1024, 'points': {k: L(v) for k, v in J.get('points', {}).items()}, 'armes': [L(a) for a in J['armes']], 'hangar': [{'p': h['p'], 'rot': h['rot']} for h in J.get('hangar', [])], 'garder': J.get('garder', [])}
+    a = os.path.join(ICI, n, 'jeu.json'); vieux = json.load(open(a, encoding='utf-8')) if os.path.exists(a) else {}; R['origine'] = vieux.get('origine'); json.dump(R, open(a, 'w', encoding='utf-8'), indent=1); print('JEU', n, R['mesh'], len(R['armes']), 'armes')

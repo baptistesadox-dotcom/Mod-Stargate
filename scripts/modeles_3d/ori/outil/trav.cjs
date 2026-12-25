@@ -1,0 +1,4 @@
+// node trav.cjs <racine> <sortie.json> az,el unite=mesh... : travaux de rendu pour vue.py
+const fs=require('fs'),[,,P,out,ang,...L]=process.argv,M=P+'/mod/SGR2_Lore_Overhaul/';const mats={},jobs=[],[az,el]=ang.split(',').map(Number),noms=fs.readdirSync(M+'mesh_materials').map(f=>f.slice(0,-14));
+for(const m of L){const t=fs.readFileSync(M+'meshes/'+m+'.mesh').toString('latin1');for(const n of noms){if(!t.includes(n)||mats[n.toLowerCase()])continue;const j=JSON.parse(fs.readFileSync(M+'mesh_materials/'+n+'.mesh_material','utf8').replace(/^\uFEFF/,'')),g=k=>j[k]?M+'textures/'+j[k]+'.dds':null;mats[n.toLowerCase()]={clr:g('base_color_texture'),orm:g('occlusion_roughness_metallic_texture'),msk:g('mask_texture'),nrm:g('normal_texture'),f:j.base_color_factor,m:j.metallic_factor,emi:j.emissive_factor}}jobs.push({id:m,mesh:M+'meshes/'+m+'.mesh',az,el,w:1200,h:700})}
+fs.writeFileSync(out,JSON.stringify({materiaux:mats,jobs}));

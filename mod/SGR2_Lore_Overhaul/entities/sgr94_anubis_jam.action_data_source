@@ -1,0 +1,65 @@
+{
+  "version": 0,
+  "level_count": 1,
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          130
+        ]
+      }
+    },
+    {
+      "action_value_id": "duration",
+      "action_value": {
+        "values": [
+          50
+        ]
+      }
+    },
+    {
+      "action_value_id": "linger",
+      "action_value": {
+        "values": [
+          3
+        ]
+      }
+    }
+  ],
+  "target_filters": [
+    {
+      "target_filter_id": "gates",
+      "target_filter": {
+        "ownerships": [
+          "enemy",
+          "self",
+          "ally"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "composite_or",
+            "constraints": [
+              {
+                "constraint_type": "has_definition",
+                "unit_definition": "ancients_orbital_spacegate"
+              },
+              {
+                "constraint_type": "has_definition",
+                "unit_definition": "tauri_midway_station"
+              },
+              {
+                "constraint_type": "has_definition",
+                "unit_definition": "tauri_orbital_stargate"
+              },
+              {
+                "constraint_type": "has_definition",
+                "unit_definition": "ori_orbital_supergate"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

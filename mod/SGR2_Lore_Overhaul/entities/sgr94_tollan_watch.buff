@@ -1,0 +1,60 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "preserve_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": false,
+  "make_dead_on_source_ability_released": true,
+  "make_dead_on_current_spawner_ownership_changed_from_buff_ownership": true,
+  "time_actions": [
+    {
+      "execution_interval_value": "cycle",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+            "radius_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "radius_value": "watch",
+            "operators_constraint": {
+              "constraint_type": "unit_passes_target_filter",
+              "unit": {
+                "unit_type": "operand_destination"
+              },
+              "target_filter_id": "raiders"
+            },
+            "operators": [
+              {
+                "operator_type": "play_weapon_effects",
+                "effect_alias_binding": "action_data_source",
+                "mesh_point": "center",
+                "effects": {
+                  "muzzle_effect": "asgard_ion_heavy_muzzle",
+                  "projectile_travel_effect": "asgard_ion_heavy_travel",
+                  "hit_hull_effect": "asgard_ion_heavy_hit_hull",
+                  "hit_shield_effect": "asgard_ion_heavy_hit_shield",
+                  "hit_shield_impact_radius_t": 0.9
+                }
+              },
+              {
+                "operator_type": "apply_damage",
+                "damage_source": "ability",
+                "damage_affect_type": "hull_and_armor_and_shields",
+                "damage_value": "damage",
+                "penetration_value": "pen"
+              }
+            ],
+            "max_target_count_value": "fixed_one",
+            "travel_time": {
+              "travel_time_source": "speed_and_distance",
+              "travel_speed_value": "speed"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 0,
+  "required_product": "dlc_Herald",
+  "item_type": "ship_component",
+  "hud_icon": "sgr97_goauld_capital_apophis_cloaking_field_hud_icon",
+  "tooltip_icon": "sgr97_goauld_capital_apophis_cloaking_field_hud_icon",
+  "tooltip_picture": "sgr97_goauld_capital_apophis_cloaking_field_tooltip_picture",
+  "name": "goauld_capital_apophis_cloaking_field_name",
+  "description": "goauld_capital_apophis_cloaking_field_description",
+  "build_time": 60,
+  "price": {
+    "credits": 2000,
+    "metal": 250,
+    "crystal": 400
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "offense",
+      "count": 2
+    },
+    {
+      "exotic_type": "utility",
+      "count": 2
+    }
+  ],
+  "required_unit_tags": [
+    "mem_supercapital"
+  ],
+  "build_prerequisites": [
+    [
+      "goauld_research_unlock_ship_supercapital_apophis_cloaking_field"
+    ]
+  ],
+  "max_count_on_unit": 1,
+  "build_group_id": "utility",
+  "ability": "goauld_capital_apophis_cloaking_field"
+}

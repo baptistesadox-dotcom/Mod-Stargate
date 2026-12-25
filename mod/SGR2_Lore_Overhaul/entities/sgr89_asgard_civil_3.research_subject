@@ -30,5 +30,22 @@
             "value_behavior": "scalar",
             "value": 0.2
         }
+    ],
+    "buff_providers": [
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "capital_ship",
+                    "super_capital_ship",
+                    "titan"
+                ],
+                "ownerships": [
+                    "self"
+                ]
+            },
+            "action_data_source": "sgr94_memory_crystal_record",
+            "buff": "sgr94_memory_crystal_record"
+        }
     ]
 }

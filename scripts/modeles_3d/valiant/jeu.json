@@ -1,0 +1,115 @@
+{
+ "vaisseau": "valiant",
+ "mesh": "sgr95_tauri_frigate_zephyr",
+ "unite": "tauri_frigate_zephyr",
+ "cuit": "@cuit",
+ "dossier": "@dossier",
+ "echelle": 0.106,
+ "x0": 1050,
+ "z0": 103,
+ "cy": -13.05,
+ "cz": -1.36,
+ "eclat": 1.5,
+ "taille_orm": 1024,
+ "taille_msk": 1024,
+ "taille_clr": 2048,
+ "taille_nrm": 2048,
+ "points": {
+  "center": [
+   [1116.7, -0.5, 59.9]
+  ],
+  "above": [
+   [1116.7, -0.5, 459]
+  ],
+  "aura": [
+   [1116.7, -0.5, -321.5]
+  ],
+  "hangar": [
+   [1464, 200, -152],
+   [1464, -200, -152],
+   [1604, 200, -152],
+   [1604, -200, -152],
+   [1180, 60, -150],
+   [1180, -60, -150]
+  ],
+  "ability.0": [
+   [1062, 0, 120]
+  ],
+  "ability.1": [
+   [10, 0, 40]
+  ],
+  "weapon.0.front": [
+   [1006, 316, -11],
+   [1006, -316, -11],
+   [1234, 372, 34],
+   [1234, -372, 34],
+   [451, 46, 190],
+   [451, -46, 190]
+  ],
+  "weapon.1.front": [
+   [1800, 445, 174],
+   [1768, -412, -74],
+   [888, 0, 188],
+   [1800, -445, 174],
+   [1768, 412, -74]
+  ],
+  "bomb": [
+   [725, 20, -154],
+   [725, -20, -154]
+  ],
+  "exhaust.0": [
+   [2040, 298, 12]
+  ],
+  "exhaust.1": [
+   [2040, -298, 12]
+  ],
+  "exhaust.2": [
+   [2040, 390, 12]
+  ],
+  "exhaust.3": [
+   [2040, -390, 12]
+  ]
+ },
+ "moteurs": {
+  "exhaust.0": "sgr_tauri_exhaust_10",
+  "exhaust.1": "sgr_tauri_exhaust_10",
+  "exhaust.2": "sgr_tauri_exhaust_10",
+  "exhaust.3": "sgr_tauri_exhaust_10"
+ },
+ "armes": [
+  {
+   "point": "weapon.0.front",
+   "bouches": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "point": "weapon.1.front",
+   "bouches": [0, 1, 2]
+  },
+  {
+   "point": "weapon.1.front",
+   "bouches": [
+    3,
+    4
+   ]
+  },
+  {
+   "point": "bomb",
+   "bouches": [
+    0
+   ]
+  },
+  {
+   "point": "bomb",
+   "bouches": [
+    1
+   ]
+  }
+ ]
+}

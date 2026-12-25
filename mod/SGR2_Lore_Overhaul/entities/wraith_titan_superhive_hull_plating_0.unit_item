@@ -1,0 +1,49 @@
+{
+  "version": 0,
+  "item_type": "ship_component",
+  "hud_icon": "sgr97_wraith_starbase_structural_integrity_0_hud_icon",
+  "tooltip_icon": "sgr97_wraith_starbase_structural_integrity_0_hud_icon",
+  "tooltip_picture": "sgr97_wraith_starbase_structural_integrity_0_tooltip_picture",
+  "name": "wraith_titan_superhive_hull_plating_0_name",
+  "description": "wraith_titan_superhive_hull_plating_0_description",
+  "build_time": 45,
+  "price": {
+    "credits": 2000,
+    "metal": 600,
+    "crystal": 350
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "defense",
+      "count": 1
+    }
+  ],
+  "required_unit_tags": [
+    "titan"
+  ],
+  "max_count_on_unit": 1,
+  "build_group_id": "defense",
+  "unit_modifiers": [
+    {
+      "modifier_type": "max_hull_points",
+      "value_behavior": "scalar",
+      "values": [
+        0.15
+      ]
+    },
+    {
+      "modifier_type": "max_armor_points",
+      "value_behavior": "scalar",
+      "values": [
+        0.15
+      ]
+    },
+    {
+      "modifier_type": "armor_strength",
+      "value_behavior": "additive",
+      "values": [
+        10
+      ]
+    }
+  ]
+}

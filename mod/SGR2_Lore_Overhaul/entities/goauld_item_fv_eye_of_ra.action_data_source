@@ -1,0 +1,159 @@
+{
+  "version": 0,
+  "action_values": [
+    {
+      "action_value_id": "shield_points_buff_scalar",
+      "action_value": {
+        "values": [
+          0.5
+        ]
+      }
+    },
+    {
+      "action_value_id": "shield_restore_buff_scalar",
+      "action_value": {
+        "values": [
+          0.5
+        ]
+      }
+    },
+    {
+      "action_value_id": "shield_restore_after_damage_rate_scalar",
+      "action_value": {
+        "values": [
+          0.5
+        ]
+      }
+    },
+    {
+      "action_value_id": "obliteration_scalar",
+      "action_value": {
+        "values": [
+          2
+        ]
+      }
+    },
+    {
+      "action_value_id": "storm_of_vengeance_scalar",
+      "action_value": {
+        "values": [
+          1.5
+        ]
+      }
+    },
+    {
+      "action_value_id": "retributive_shield_stacks",
+      "action_value": {
+        "values": [
+          30
+        ]
+      }
+    },
+    {
+      "action_value_id": "permeation_bypass_bonus",
+      "action_value": {
+        "values": [
+          0.15
+        ]
+      }
+    },
+    {
+      "action_value_id": "permeation_damage_bonus",
+      "action_value": {
+        "values": [
+          0.2
+        ]
+      }
+    },
+    {
+      "action_value_id": "graviton_bomb_scalar",
+      "action_value": {
+        "values": [
+          1.5
+        ]
+      }
+    },
+    {
+      "action_value_id": "gravity_shield_slow_bonus",
+      "action_value": {
+        "values": [
+          -0.35
+        ]
+      }
+    },
+    {
+      "action_value_id": "inertia_field_speed_bonus",
+      "action_value": {
+        "values": [
+          0.1
+        ]
+      }
+    },
+    {
+      "action_value_id": "sgr97_anubis_cooldown",
+      "action_value": {
+        "values": [
+          10
+        ]
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "shield_points_buff",
+      "buff_unit_modifier": {
+        "modifier_type": "max_shield_points",
+        "value_behavior": "scalar",
+        "value_id": "shield_points_buff_scalar"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "shield_restore_buff",
+      "buff_unit_modifier": {
+        "modifier_type": "shield_point_restore_rate",
+        "value_behavior": "scalar",
+        "value_id": "shield_restore_buff_scalar"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "shield_point_restore_scalar_after_damage_taken",
+      "buff_unit_modifier": {
+        "modifier_type": "shield_point_restore_scalar_after_damage_taken",
+        "value_behavior": "additive",
+        "value_id": "shield_restore_after_damage_rate_scalar"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "linear_speed_debuff_base",
+      "buff_unit_modifier": {
+        "modifier_type": "max_linear_speed",
+        "value_behavior": "scalar",
+        "value_id": "gravity_shield_slow_bonus"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "angular_speed_debuff_base",
+      "buff_unit_modifier": {
+        "modifier_type": "max_angular_speed",
+        "value_behavior": "scalar",
+        "value_id": "gravity_shield_slow_bonus"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "linear_speed_buff_base",
+      "buff_unit_modifier": {
+        "modifier_type": "max_linear_speed",
+        "value_behavior": "scalar",
+        "value_id": "inertia_field_speed_bonus"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "linear_accel_buff_base",
+      "buff_unit_modifier": {
+        "modifier_type": "max_linear_acceleration",
+        "value_behavior": "scalar",
+        "value_id": "inertia_field_speed_bonus"
+      }
+    }
+  ]
+}

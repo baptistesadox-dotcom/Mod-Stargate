@@ -1,0 +1,36 @@
+{
+  "version": 0,
+  "item_type": "ship_component",
+  "hud_icon": "sgr97_ancients_titan_atlantis_upgrade_drone_launchers_hud_icon",
+  "tooltip_picture": "sgr97_ancients_titan_atlantis_upgrade_drone_launchers_tooltip_picture",
+  "name": "ancients_titan_atlantis_upgrade_drone_launchers_name",
+  "description": "ancients_titan_atlantis_upgrade_drone_launchers_description",
+  "build_time": 30,
+  "price": {
+    "credits": 1500,
+    "metal": 500,
+    "crystal": 250
+  },
+  "required_unit_tags": [
+    "titan"
+  ],
+  "max_count_on_unit": 1,
+  "build_prerequisites": [
+    [
+      "ancients_research_unlock_titan_upgrade_drone_launchers"
+    ]
+  ],
+  "build_group_id": "offense",
+  "weapon_modifiers": [
+    {
+      "modifier_type": "cooldown_duration",
+      "value_behavior": "scalar",
+      "values": [
+        -1
+      ],
+      "tags": [
+        "mem_drone"
+      ]
+    }
+  ]
+}

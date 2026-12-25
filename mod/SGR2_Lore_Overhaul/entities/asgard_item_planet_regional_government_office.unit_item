@@ -1,0 +1,78 @@
+{
+  "version": 0,
+  "item_type": "planet_component",
+  "build_group_id": "utility",
+  "hud_icon": "sgr97_asgard_item_planet_regional_government_office_hud_icon",
+  "tooltip_picture": "sgr97_asgard_item_planet_regional_government_office_tooltip_picture",
+  "name": "trader_regional_government_office_unit_item_name",
+  "description": "trader_regional_government_office_unit_item_description",
+  "item_level_count": 2,
+  "item_level_source": "research_prerequisites_per_level",
+  "item_level_prerequisites": [
+    [
+      [
+        "asgard_research_upgrade_item_planet_regional_government_office"
+      ]
+    ]
+  ],
+  "build_time": 90,
+  "price": {
+    "credits": 1250,
+    "metal": 350,
+    "crystal": 250
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "utility",
+      "count": 1
+    }
+  ],
+  "max_count_on_unit": 1,
+  "required_planet_level": 10,
+  "planet_type_groups": [
+    {
+      "planet_types": [
+        "barren",
+        "city",
+        "crystalline",
+        "desert",
+        "ferrous",
+        "ice",
+        "irradiated",
+        "magnetic",
+        "oceanic",
+        "swamp",
+        "terran",
+        "volcanic"
+      ],
+      "build_prerequisites": [
+        [
+          "asgard_research_unlock_item_planet_regional_government"
+        ]
+      ]
+    }
+  ],
+  "other_item_requirements": {
+    "mutually_exclusive_items": [
+      "asgard_item_planet_command_bunker"
+    ]
+  },
+  "planet_modifiers": [
+    {
+      "modifier_type": "commerce_track_credit_income_rate",
+      "value_behavior": "additive",
+      "values": [
+        0.5,
+        1
+      ]
+    },
+    {
+      "modifier_type": "max_civilian_structure_slots",
+      "value_behavior": "additive",
+      "values": [
+        2,
+        4
+      ]
+    }
+  ]
+}

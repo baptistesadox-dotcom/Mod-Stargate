@@ -1,0 +1,2 @@
+// node vers_bin.cjs entree.mesh sortie.bin : [nv,nt] puis sommets 14 flottants, puis indices
+const {lire}=require('./bin2.cjs'),fs=require('fs');for(const n of process.argv.slice(2)){const m=lire('sgr1/'+n+'.mesh'),h=Buffer.alloc(8);h.writeUInt32LE(m.v.length,0);h.writeUInt32LE(m.nt,4);fs.writeFileSync('g/'+n+'.bin',Buffer.concat([h,Buffer.from(new Float32Array(m.v.flat()).buffer),Buffer.from(new Uint32Array(m.t.flatMap(t=>t.slice(0,3))).buffer)]));fs.writeFileSync('g/'+n+'.json',JSON.stringify({points:m.points,min:m.min,max:m.max}))}

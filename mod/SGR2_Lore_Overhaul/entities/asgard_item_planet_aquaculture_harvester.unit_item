@@ -1,0 +1,38 @@
+{
+  "version": 0,
+  "item_type": "planet_component",
+  "build_group_id": "economy",
+  "hud_icon": "sgr97_asgard_item_planet_aquaculture_harvester_hud_icon",
+  "tooltip_icon": "sgr97_asgard_item_planet_aquaculture_harvester_hud_icon",
+  "tooltip_picture": "sgr97_asgard_item_planet_aquaculture_harvester_tooltip_picture",
+  "name": "trader_aquaculture_harvester_unit_item_name",
+  "description": "trader_aquaculture_harvester_unit_item_description",
+  "build_time": 90,
+  "price": {
+    "credits": 1250,
+    "metal": 350,
+    "crystal": 250
+  },
+  "max_count_on_unit": 1,
+  "planet_type_groups": [
+    {
+      "planet_types": [
+        "oceanic"
+      ],
+      "build_prerequisites": [
+        [
+          "asgard_research_unlock_item_planet_aquaculture_harvester"
+        ]
+      ]
+    }
+  ],
+  "planet_modifiers": [
+    {
+      "modifier_type": "population_growth_rate",
+      "value_behavior": "scalar",
+      "values": [
+        0.5
+      ]
+    }
+  ]
+}

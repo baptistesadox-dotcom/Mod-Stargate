@@ -1,0 +1,59 @@
+{
+  "version": 0,
+  "item_type": "ship_component",
+  "hud_icon": "sgr97_asgard_starbase_upgrade_shields_1_hud_icon",
+  "tooltip_icon": "sgr97_asgard_starbase_upgrade_shields_1_hud_icon",
+  "tooltip_picture": "sgr97_asgard_starbase_upgrade_shields_1_tooltip_picture",
+  "name": "asgard_starbase_upgrade_shields_1_name",
+  "description": "asgard_starbase_upgrade_shields_1_description",
+  "build_time": 150,
+  "price": {
+    "credits": 3000,
+    "metal": 750,
+    "crystal": 1200
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "defense",
+      "count": 2
+    }
+  ],
+  "required_unit_tags": [
+    "starbase"
+  ],
+  "build_prerequisites": [
+    [
+      "asgard_research_unlock_starbase_shield_1"
+    ]
+  ],
+  "max_count_on_unit": 1,
+  "build_group_id": "defense",
+  "other_item_requirements": {
+    "needed_items": [
+      "asgard_starbase_upgrade_shields_0"
+    ]
+  },
+  "unit_modifiers": [
+    {
+      "modifier_type": "max_shield_points",
+      "value_behavior": "additive",
+      "values": [
+        18000
+      ]
+    },
+    {
+      "modifier_type": "shield_point_restore_rate",
+      "value_behavior": "additive",
+      "values": [
+        10
+      ]
+    },
+    {
+      "modifier_type": "shield_burst_restore_cooldown_duration",
+      "value_behavior": "additive",
+      "values": [
+        -20
+      ]
+    }
+  ]
+}

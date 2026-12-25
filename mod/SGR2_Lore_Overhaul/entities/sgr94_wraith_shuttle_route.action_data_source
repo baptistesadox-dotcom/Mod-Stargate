@@ -1,0 +1,87 @@
+{
+  "version": 0,
+  "level_count": 1,
+  "action_values": [
+    {
+      "action_value_id": "flight",
+      "action_value": {
+        "values": [
+          1300
+        ]
+      }
+    },
+    {
+      "action_value_id": "launch",
+      "action_value": {
+        "values": [
+          3200
+        ]
+      }
+    },
+    {
+      "action_value_id": "dock",
+      "action_value": {
+        "values": [
+          3800
+        ]
+      }
+    },
+    {
+      "action_value_id": "pitdock",
+      "action_value": {
+        "transform_type": "surface_radius",
+        "transform_unit": {
+          "unit_type": "current_spawner",
+          "redirection": "current_gravity_well_primary_fixture"
+        },
+        "values": [
+          1.8
+        ]
+      }
+    },
+    {
+      "action_value_id": "rest",
+      "action_value": {
+        "values": [
+          95
+        ]
+      }
+    },
+    {
+      "action_value_id": "life",
+      "action_value": {
+        "values": [
+          90
+        ]
+      }
+    },
+    {
+      "action_value_id": "food",
+      "action_value": {
+        "values": [
+          720
+        ]
+      }
+    }
+  ],
+  "target_filters": [
+    {
+      "target_filter_id": "pit",
+      "target_filter": {
+        "unit_types": [
+          "planet"
+        ],
+        "ownerships": [
+          "self"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "has_buff",
+            "buff": "sgr94_wraith_shuttle_pit_watch",
+            "include_pending_buffs": true
+          }
+        ]
+      }
+    }
+  ]
+}

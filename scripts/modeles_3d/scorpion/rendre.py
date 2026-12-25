@@ -1,0 +1,11 @@
+# blender -b <cuit>/scorpion.blend -P rendre.py -- <dossier> <vues> : rendu du modele fini, eclaire comme dans l'espace.
+import bpy, sys, os, math; from mathutils import Vector, Matrix
+a = sys.argv[sys.argv.index('--') + 1:]; S = bpy.context.scene; o = next(x for x in S.objects if x.type == 'MESH'); S.render.engine = 'CYCLES'; S.cycles.samples = 40; S.cycles.use_denoising = True
+p = bpy.context.preferences.addons['cycles'].preferences; p.compute_device_type = 'OPTIX'; p.get_devices(); [setattr(x, 'use', x.type != 'CPU') for x in p.devices]; S.cycles.device = 'GPU'
+W = bpy.data.worlds.new('w'); S.world = W; W.use_nodes = True; b = next(x for x in W.node_tree.nodes if x.type == 'BACKGROUND'); b.inputs[0].default_value = (.012, .02, .036, 1); b.inputs[1].default_value = 1.6; S.view_settings.view_transform = 'AgX'; S.view_settings.look = 'AgX - Medium High Contrast'
+for n, e, r, c in (('cle', 5.2, (42, -18, -35), (1, .95, .88)), ('contre', 2.6, (-62, 20, 150), (.55, .75, 1)), ('dessous', .55, (170, 0, 0), (.6, .75, 1))):
+    l = bpy.data.objects.new(n, bpy.data.lights.new(n, 'SUN')); l.data.energy = e; l.data.color = c; l.data.angle = .02; l.rotation_euler = [math.radians(v) for v in r]; S.collection.objects.link(l)
+c = bpy.data.objects.new('cam', bpy.data.cameras.new('cam')); S.collection.objects.link(c); S.camera = c; c.data.clip_end = 1e5; c.data.lens = 50
+V = {'avant': ((-1.05, -1.1, .55), (1000, 0, 90), 3000), 'arriere': ((1.15, -1.0, .35), (1080, 0, 90), 2900), 'haut': ((-.3, -.45, 1), (1038, 0, 90), 3000), 'dessous': ((-.8, -.9, -.8), (1038, 0, 90), 3000), 'z1': ((-1, -.8, .5), (450, -40, 110), 1250), 'z2': ((-1, -.62, .4), (1180, -330, 120), 1300), 'z3': ((1, -.55, .35), (1900, -150, 120), 1500), 'pont': ((-.9, -.6, .7), (1080, 0, 215), 420), 'z4': ((-.05, -1, .25), (1560, -540, 170), 1200)}
+for n in a[1].split(','):
+    k, cib, dist = V[n]; z = Vector(k).normalized(); x = Vector((0, 0, 1)).cross(z).normalized(); S.render.resolution_x, S.render.resolution_y = 1500, 900; c.matrix_world = Matrix.Translation(Vector(cib) + z * dist) @ Matrix((x, z.cross(x), z)).transposed().to_4x4(); S.render.filepath = os.path.join(a[0], n + '.png'); bpy.ops.render.render(write_still=True)

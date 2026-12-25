@@ -1,0 +1,157 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "restart_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "make_current_spawner_dead_on_buff_made_dead": true,
+  "active_duration": "life",
+  "unit_mutations": [
+    "disable_can_hyperspace"
+  ],
+  "make_dead_on_parent_buff_made_dead": true,
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_buff_started",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "start_attract_to_unit",
+            "attractor_unit": {
+              "unit_type": "current_spawner",
+              "redirection": "current_gravity_well_primary_fixture"
+            },
+            "max_linear_speed_value": "flight",
+            "time_to_max_linear_speed_value": "fixed_one"
+          }
+        ]
+      }
+    }
+  ],
+  "time_actions": [
+    {
+      "execution_interval_value": "fixed_one",
+      "action_group": {
+        "constraint": {
+          "constraint_type": "composite_and",
+          "constraints": [
+            {
+              "constraint_type": "composite_not",
+              "constraint": {
+                "constraint_type": "unit_passes_unit_constraint",
+                "unit": {
+                  "unit_type": "current_spawner"
+                },
+                "unit_constraint": {
+                  "constraint_type": "has_buff",
+                  "buff": "sgr94_wraith_shuttle_loaded",
+                  "include_pending_buffs": true
+                }
+              }
+            },
+            {
+              "constraint_type": "distance_between_units_comparison",
+              "unit_a": {
+                "unit_type": "current_spawner"
+              },
+              "unit_b": {
+                "unit_type": "current_spawner",
+                "redirection": "current_gravity_well_primary_fixture"
+              },
+              "compare_value": "pitdock",
+              "comparison_type": "less_than"
+            }
+          ]
+        },
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr94_wraith_shuttle_loaded"
+              }
+            ]
+          },
+          {
+            "action_type": "stop_attract_to_unit"
+          },
+          {
+            "action_type": "start_attract_to_unit",
+            "attractor_unit": {
+              "unit_type": "previous_spawner"
+            },
+            "max_linear_speed_value": "flight",
+            "time_to_max_linear_speed_value": "fixed_one"
+          }
+        ]
+      }
+    },
+    {
+      "execution_interval_value": "fixed_one",
+      "action_group": {
+        "constraint": {
+          "constraint_type": "composite_and",
+          "constraints": [
+            {
+              "constraint_type": "unit_passes_unit_constraint",
+              "unit": {
+                "unit_type": "current_spawner"
+              },
+              "unit_constraint": {
+                "constraint_type": "has_buff",
+                "buff": "sgr94_wraith_shuttle_loaded",
+                "include_pending_buffs": true
+              }
+            },
+            {
+              "constraint_type": "distance_between_units_comparison",
+              "unit_a": {
+                "unit_type": "current_spawner"
+              },
+              "unit_b": {
+                "unit_type": "previous_spawner"
+              },
+              "compare_value": "dock",
+              "comparison_type": "less_than"
+            }
+          ]
+        },
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "previous_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "repair_damage",
+                "affect_type": "hull_and_armor_only",
+                "repair_value": "food"
+              }
+            ]
+          },
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "make_dead",
+                "skip_awarding_experience": true,
+                "skip_death_sequence": true,
+                "skip_player_statistics": true
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

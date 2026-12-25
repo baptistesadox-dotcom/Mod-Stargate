@@ -1,0 +1,240 @@
+{
+ "vaisseau": "heracles",
+ "mesh": "sgr95_tauri_capital_heracles",
+ "unite": "tauri_capital_heracles",
+ "cuit": "@cuit",
+ "dossier": "@dossier",
+ "echelle": 0.3157562361856647,
+ "x0": 1106,
+ "z0": 0,
+ "cy": 5.46,
+ "cz": 82.89,
+ "eclat": 1.5,
+ "taille_orm": 2048,
+ "taille_msk": 2048,
+ "points": {
+  "center": [
+   [1368.5, 0, -17.3]
+  ],
+  "above": [
+   [1368.5, 0, 505.3]
+  ],
+  "aura": [
+   [1368.5, 0, -539.8]
+  ],
+  "hangar": [
+   [1008, 0, -126],
+   [1450, 452, -34],
+   [1450, -452, -34]
+  ],
+  "bomb": [
+   [1190, 0, -196],
+   [1390, 0, -196],
+   [1290, 0, -196]
+  ],
+  "weapon.0.front": [
+   [992, -200, -75],
+   [992, 200, -75]
+  ],
+  "weapon.1.front": [
+   [820, -14, 116],
+   [878, -14, 116],
+   [936, -14, 116],
+   [820, 14, 116],
+   [878, 14, 116],
+   [936, 14, 116]
+  ],
+  "weapon.1.left": [
+   [640, -189, -15],
+   [307, -6, 64],
+   [760, -189, -15],
+   [659, -6, 91]
+  ],
+  "weapon.1.right": [
+   [640, 189, -15],
+   [307, 6, 64],
+   [760, 189, -15],
+   [659, 6, 91]
+  ],
+  "weapon.2.front": [
+   [1270, 325, 123],
+   [1500, -325, 123],
+   [640, -189, -61],
+   [1690, 150, 48],
+   [1560, -432, 26],
+   [382, 0, -106],
+   [1270, -325, 123],
+   [1500, 325, 123],
+   [640, 189, -61],
+   [1690, -150, 48],
+   [1560, 432, 26],
+   [1019, 0, -188],
+   [1190, 236, 137],
+   [1560, -236, 137],
+   [760, -189, -61],
+   [2066, 96, 36],
+   [1420, 422, -95],
+   [1639, 0, -188],
+   [1190, -236, 137],
+   [1560, 236, 137],
+   [760, 189, -61],
+   [2066, -96, 36],
+   [1420, -422, -95],
+   [1795, 0, 69]
+  ],
+  "exhaust.0": [
+   [1780, 162, -48]
+  ],
+  "exhaust.1": [
+   [1780, -162, -48]
+  ],
+  "exhaust.2": [
+   [1650, 300, -50]
+  ],
+  "exhaust.3": [
+   [1650, -300, -50]
+  ],
+  "exhaust.4": [
+   [1650, 383, -50]
+  ],
+  "exhaust.5": [
+   [1650, -383, -50]
+  ],
+  "exhaust.6": [
+   [1682, 187, 8]
+  ],
+  "exhaust.7": [
+   [1682, -187, 8]
+  ],
+  "exhaust.8": [
+   [1724, 48, -122]
+  ],
+  "exhaust.9": [
+   [1724, -48, -122]
+  ]
+ },
+ "moteurs": {
+  "exhaust.0": "sgr_tauri_exhaust_22",
+  "exhaust.1": "sgr_tauri_exhaust_22",
+  "exhaust.2": "sgr_tauri_exhaust_10",
+  "exhaust.3": "sgr_tauri_exhaust_10",
+  "exhaust.4": "sgr_tauri_exhaust_10",
+  "exhaust.5": "sgr_tauri_exhaust_10",
+  "exhaust.6": "sgr_tauri_exhaust_05",
+  "exhaust.7": "sgr_tauri_exhaust_05",
+  "exhaust.8": "sgr_tauri_exhaust_08",
+  "exhaust.9": "sgr_tauri_exhaust_08"
+ },
+ "armes": [
+  {
+   "point": "weapon.0.front",
+   "bouches": [
+    0
+   ]
+  },
+  {
+   "point": "weapon.0.front",
+   "bouches": [
+    1
+   ]
+  },
+  {
+   "point": "weapon.1.front",
+   "bouches": [0, 1, 2]
+  },
+  {
+   "point": "weapon.1.front",
+   "bouches": [3, 4, 5]
+  },
+  {
+   "point": "weapon.1.left",
+   "bouches": [
+    0,
+    1
+   ],
+   "avant": [-1, 0, 0]
+  },
+  {
+   "point": "weapon.1.left",
+   "bouches": [
+    2,
+    3
+   ],
+   "avant": [-1, 0, 0]
+  },
+  {
+   "point": "weapon.1.right",
+   "bouches": [
+    0,
+    1
+   ],
+   "avant": [1, 0, 0]
+  },
+  {
+   "point": "weapon.1.right",
+   "bouches": [
+    2,
+    3
+   ],
+   "avant": [1, 0, 0]
+  },
+  {
+   "point": "weapon.2.front",
+   "bouches": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "point": "weapon.2.front",
+   "bouches": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "point": "weapon.2.front",
+   "bouches": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ]
+  },
+  {
+   "point": "weapon.2.front",
+   "bouches": [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "point": "bomb",
+   "bouches": [
+    0,
+    1
+   ]
+  },
+  {
+   "point": "bomb",
+   "bouches": [
+    2,
+    1
+   ]
+  }
+ ]
+}

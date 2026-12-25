@@ -1,0 +1,375 @@
+{
+  "version": 0,
+  "name": {
+    "group": "titan"
+  },
+  "skin_stages": [
+    {
+      "is_main_view_icon_visible_camera_distance": 150237.985734,
+      "min_camera_distance": 3030.490889,
+      "gui": {
+        "hud_icon": "ancients_titan_atlantis_hud_icon",
+        "hud_monochrome_icon": "ancients_titan_atlantis_main_view_icon",
+        "hud_picture": "ancients_titan_atlantis_hud_picture",
+        "tooltip_picture": "ancients_titan_atlantis_tooltip_picture",
+        "name": "sgr94_asuras_city_name",
+        "description": "sgr94_asuras_city_description"
+      },
+      "unit_mesh": {
+        "mesh": "ancients_titan_atlantis",
+        "shader": "ship",
+        "is_shadow_blocker": true
+      },
+      "main_view_icon": {
+        "group": "titan",
+        "icon": "ancients_titan_atlantis_main_view_icon",
+        "selected_icon": "ancients_titan_atlantis_main_view_icon_selected",
+        "sub_selected_icon": "ancients_titan_atlantis_main_view_icon_sub_selected",
+        "cloaked_icon_overlay": "cloaked_located_ping_icon"
+      },
+      "effects": {
+        "hyperspace_effects": {
+          "charge_effect": "hyperspace_ancients_titan_chargeup",
+          "charge_effect_between_stars": "hyperspace_ancients_titan_chargeup_interstellar",
+          "charge_effect_destabilized": "hyperspace_ancients_titan_chargeup_unstable",
+          "travel_effect": "hyperspace_ancients_titan_travel",
+          "travel_effect_between_stars": "hyperspace_ancients_titan_travel_interstellar",
+          "travel_effect_destabilized": "hyperspace_ancients_titan_travel_unstable",
+          "exit_effect": "hyperspace_ancients_titan_exit",
+          "charge_sound": "hyperspace_chargeup",
+          "enter_sound": "sgr_eaw_sfx_engine_hyperspace_enter",
+          "exit_sound": "sgr_eaw_sfx_engine_hyperspace_off"
+        },
+        "damage_effects": {
+          "max_damage_effect_count": 100,
+          "damage_effects": [
+            {
+              "max_count": 15,
+              "weight": 10,
+              "hull_percentage_threshold": 0.99,
+              "particle_effect": "damage_air_decompression",
+              "sound": "ambient_loop_airdecompression"
+            },
+            {
+              "max_count": 5,
+              "weight": 5,
+              "hull_percentage_threshold": 0.99,
+              "particle_effect": "damage_smoke_2"
+            },
+            {
+              "max_count": 10,
+              "weight": 5,
+              "hull_percentage_threshold": 0.75,
+              "particle_effect": "damage_smoke_3"
+            },
+            {
+              "max_count": 15,
+              "weight": 15,
+              "hull_percentage_threshold": 0.75,
+              "particle_effect": "tec_damage_escaping_gas",
+              "sound": "ambient_loop_tech_escaping_gas"
+            },
+            {
+              "max_count": 10,
+              "weight": 10,
+              "hull_percentage_threshold": 0.99,
+              "particle_effect": "damage_electricity",
+              "sound": "ambient_loop_electrical_damage"
+            },
+            {
+              "max_count": 10,
+              "weight": 10,
+              "hull_percentage_threshold": 0.75,
+              "particle_effect": "damage_electricity_2",
+              "sound": "ambient_loop_electrical_damage_01"
+            },
+            {
+              "max_count": 10,
+              "weight": 10,
+              "hull_percentage_threshold": 0.99,
+              "particle_effect": "tec_damage_embers"
+            },
+            {
+              "max_count": 25,
+              "weight": 25,
+              "hull_percentage_threshold": 0.75,
+              "particle_effect": "damage_fire",
+              "sound": "ambient_loop_firedamage"
+            },
+            {
+              "max_count": 15,
+              "weight": 15,
+              "hull_percentage_threshold": 0.75,
+              "particle_effect": "damage_fire_pillar",
+              "sound": "ambient_loop_firepillar_damage"
+            }
+          ]
+        },
+        "flair_effects": [
+          {
+            "mesh_point_name": "center",
+            "particle_effect": "tec_damage_loyalist_titan",
+            "constraint": "is_crippled"
+          }
+        ],
+        "level_up_effect": "titan_levelup",
+        "level_up_sound": "capitalship_levelup",
+        "shield_effect": "ancients_titan_atlantis_shield",
+        "effect_alias_bindings": [
+          {
+            "alias_name": "ancients_drone_muzzle",
+            "alias_binding": {
+              "particle_effect": "ancients_drone_muzzle",
+              "sounds": [
+                "weapon_muzzle_phase_medium_missile",
+                "weapon_muzzle_phase_medium_missile_01",
+                "weapon_muzzle_phase_medium_missile_02",
+                "weapon_muzzle_phase_medium_missile_03"
+              ]
+            }
+          },
+          {
+            "alias_name": "vasari_loyalist_titan_phase_tunneling_activate",
+            "alias_binding": {
+              "particle_effect": "vorastra_phase_tunnel",
+              "sounds": [
+                "ability_activate_phase_phasetunneling"
+              ]
+            }
+          }
+        ]
+      },
+      "sounds": {
+        "move_sounds": {
+          "engine": "sgr_eaw_sfx_engine_ancient_cityship",
+          "hyperspace_travel": "hyperspace_travel"
+        },
+        "dialogue": {
+          "spawned": {
+            "neutral": [
+              "sgr_eaw_vox_atlantis_woolsey_select_1",
+              "sgr_eaw_vox_atlantis_woolsey_select_2",
+              "sgr_eaw_vox_atlantis_woolsey_select_3",
+              "sgr_eaw_vox_janus_janus_select_1",
+              "sgr_eaw_vox_janus_janus_select_2",
+              "sgr_eaw_vox_janus_janus_select_3",
+              "sgr_eaw_vox_janus_janus_select_4",
+              "sgr_eaw_vox_janus_janus_select_5"
+            ]
+          },
+          "selected": {
+            "neutral": [
+              "sgr_eaw_vox_atlantis_woolsey_select_1",
+              "sgr_eaw_vox_atlantis_woolsey_select_2",
+              "sgr_eaw_vox_atlantis_woolsey_select_3",
+              "sgr_eaw_vox_janus_janus_select_1",
+              "sgr_eaw_vox_janus_janus_select_2",
+              "sgr_eaw_vox_janus_janus_select_3",
+              "sgr_eaw_vox_janus_janus_select_4",
+              "sgr_eaw_vox_janus_janus_select_5"
+            ],
+            "scared": [
+              "sgr_eaw_vox_atlantis_woolsey_select_1",
+              "sgr_eaw_vox_atlantis_woolsey_select_2",
+              "sgr_eaw_vox_atlantis_woolsey_select_3",
+              "sgr_eaw_vox_janus_janus_select_1",
+              "sgr_eaw_vox_janus_janus_select_2",
+              "sgr_eaw_vox_janus_janus_select_3",
+              "sgr_eaw_vox_janus_janus_select_4",
+              "sgr_eaw_vox_janus_janus_select_5"
+            ]
+          },
+          "order_issued": {
+            "neutral": [
+              "sgr_eaw_vox_atlantis_woolsey_move_1",
+              "sgr_eaw_vox_atlantis_woolsey_move_2",
+              "sgr_eaw_vox_janus_janus_move_1",
+              "sgr_eaw_vox_janus_janus_move_2",
+              "sgr_eaw_vox_janus_janus_move_3",
+              "sgr_eaw_vox_janus_janus_move_4",
+              "sgr_eaw_vox_janus_janus_move_5"
+            ],
+            "scared": [
+              "sgr_eaw_vox_atlantis_woolsey_move_1",
+              "sgr_eaw_vox_atlantis_woolsey_move_2",
+              "sgr_eaw_vox_janus_janus_move_1",
+              "sgr_eaw_vox_janus_janus_move_2",
+              "sgr_eaw_vox_janus_janus_move_3",
+              "sgr_eaw_vox_janus_janus_move_4",
+              "sgr_eaw_vox_janus_janus_move_5"
+            ],
+            "smug": [
+              "sgr_eaw_vox_atlantis_woolsey_move_1",
+              "sgr_eaw_vox_atlantis_woolsey_move_2",
+              "sgr_eaw_vox_janus_janus_move_1",
+              "sgr_eaw_vox_janus_janus_move_2",
+              "sgr_eaw_vox_janus_janus_move_3",
+              "sgr_eaw_vox_janus_janus_move_4",
+              "sgr_eaw_vox_janus_janus_move_5"
+            ]
+          },
+          "attack_order_issued": {
+            "neutral": [
+              "sgr_eaw_vox_atlantis_woolsey_attack_1",
+              "sgr_eaw_vox_atlantis_woolsey_attack_2",
+              "sgr_eaw_vox_atlantis_woolsey_attack_3",
+              "sgr_eaw_vox_janus_janus_attack_1",
+              "sgr_eaw_vox_janus_janus_attack_2",
+              "sgr_eaw_vox_janus_janus_attack_3"
+            ],
+            "scared": [
+              "sgr_eaw_vox_atlantis_woolsey_attack_1",
+              "sgr_eaw_vox_atlantis_woolsey_attack_2",
+              "sgr_eaw_vox_atlantis_woolsey_attack_3",
+              "sgr_eaw_vox_janus_janus_attack_1",
+              "sgr_eaw_vox_janus_janus_attack_2",
+              "sgr_eaw_vox_janus_janus_attack_3"
+            ],
+            "smug": [
+              "sgr_eaw_vox_atlantis_woolsey_attack_1",
+              "sgr_eaw_vox_atlantis_woolsey_attack_2",
+              "sgr_eaw_vox_atlantis_woolsey_attack_3",
+              "sgr_eaw_vox_janus_janus_attack_1",
+              "sgr_eaw_vox_janus_janus_attack_2",
+              "sgr_eaw_vox_janus_janus_attack_3"
+            ]
+          },
+          "hyperspace_charge_started": {
+            "neutral": [
+              "sgr_eaw_vox_atlantis_woolsey_move_1",
+              "sgr_eaw_vox_atlantis_woolsey_move_2",
+              "sgr_eaw_vox_janus_janus_move_1",
+              "sgr_eaw_vox_janus_janus_move_2",
+              "sgr_eaw_vox_janus_janus_move_3",
+              "sgr_eaw_vox_janus_janus_move_4",
+              "sgr_eaw_vox_janus_janus_move_5"
+            ]
+          },
+          "retreat": {
+            "neutral": [
+              "sgr_eaw_vox_atlantis_woolsey_move_1",
+              "sgr_eaw_vox_atlantis_woolsey_move_2",
+              "sgr_eaw_vox_janus_janus_move_1",
+              "sgr_eaw_vox_janus_janus_move_2",
+              "sgr_eaw_vox_janus_janus_move_3",
+              "sgr_eaw_vox_janus_janus_move_4",
+              "sgr_eaw_vox_janus_janus_move_5"
+            ],
+            "scared": [
+              "sgr_eaw_vox_atlantis_woolsey_move_1",
+              "sgr_eaw_vox_atlantis_woolsey_move_2",
+              "sgr_eaw_vox_janus_janus_move_1",
+              "sgr_eaw_vox_janus_janus_move_2",
+              "sgr_eaw_vox_janus_janus_move_3",
+              "sgr_eaw_vox_janus_janus_move_4",
+              "sgr_eaw_vox_janus_janus_move_5"
+            ]
+          },
+          "shields_down": {
+            "neutral": [
+              "sgr_eaw_vox_atlantis_woolsey_attack_1",
+              "sgr_eaw_vox_atlantis_woolsey_attack_2",
+              "sgr_eaw_vox_atlantis_woolsey_attack_3",
+              "sgr_eaw_vox_atlantis_woolsey_lost_weapon",
+              "sgr_eaw_vox_atlantis_woolsey_move_1",
+              "sgr_eaw_vox_atlantis_woolsey_move_2",
+              "sgr_eaw_vox_janus_janus_defeat"
+            ],
+            "scared": [
+              "sgr_eaw_vox_atlantis_woolsey_attack_1",
+              "sgr_eaw_vox_atlantis_woolsey_attack_2",
+              "sgr_eaw_vox_atlantis_woolsey_attack_3",
+              "sgr_eaw_vox_atlantis_woolsey_lost_weapon",
+              "sgr_eaw_vox_atlantis_woolsey_move_1",
+              "sgr_eaw_vox_atlantis_woolsey_move_2",
+              "sgr_eaw_vox_janus_janus_defeat"
+            ]
+          },
+          "armor_down": {
+            "neutral": [
+              "sgr_eaw_vox_atlantis_woolsey_attack_1",
+              "sgr_eaw_vox_atlantis_woolsey_attack_2",
+              "sgr_eaw_vox_atlantis_woolsey_attack_3",
+              "sgr_eaw_vox_atlantis_woolsey_lost_weapon",
+              "sgr_eaw_vox_atlantis_woolsey_move_1",
+              "sgr_eaw_vox_atlantis_woolsey_move_2",
+              "sgr_eaw_vox_janus_janus_defeat"
+            ],
+            "scared": [
+              "sgr_eaw_vox_atlantis_woolsey_attack_1",
+              "sgr_eaw_vox_atlantis_woolsey_attack_2",
+              "sgr_eaw_vox_atlantis_woolsey_attack_3",
+              "sgr_eaw_vox_atlantis_woolsey_lost_weapon",
+              "sgr_eaw_vox_atlantis_woolsey_move_1",
+              "sgr_eaw_vox_atlantis_woolsey_move_2",
+              "sgr_eaw_vox_janus_janus_defeat"
+            ]
+          },
+          "became_crippled": {
+            "neutral": [
+              "sgr_eaw_vox_atlantis_woolsey_attack_1",
+              "sgr_eaw_vox_atlantis_woolsey_attack_2",
+              "sgr_eaw_vox_atlantis_woolsey_attack_3",
+              "sgr_eaw_vox_atlantis_woolsey_lost_weapon",
+              "sgr_eaw_vox_atlantis_woolsey_move_1",
+              "sgr_eaw_vox_atlantis_woolsey_move_2",
+              "sgr_eaw_vox_janus_janus_defeat"
+            ],
+            "scared": [
+              "sgr_eaw_vox_atlantis_woolsey_attack_1",
+              "sgr_eaw_vox_atlantis_woolsey_attack_2",
+              "sgr_eaw_vox_atlantis_woolsey_attack_3",
+              "sgr_eaw_vox_atlantis_woolsey_lost_weapon",
+              "sgr_eaw_vox_atlantis_woolsey_move_1",
+              "sgr_eaw_vox_atlantis_woolsey_move_2",
+              "sgr_eaw_vox_janus_janus_defeat"
+            ]
+          },
+          "destroyed": {
+            "neutral": [
+              "sgr_eaw_vox_atlantis_woolsey_attack_1",
+              "sgr_eaw_vox_atlantis_woolsey_attack_2",
+              "sgr_eaw_vox_atlantis_woolsey_attack_3",
+              "sgr_eaw_vox_atlantis_woolsey_lost_weapon",
+              "sgr_eaw_vox_atlantis_woolsey_move_1",
+              "sgr_eaw_vox_atlantis_woolsey_move_2",
+              "sgr_eaw_vox_janus_janus_defeat"
+            ],
+            "scared": [
+              "sgr_eaw_vox_atlantis_woolsey_attack_1",
+              "sgr_eaw_vox_atlantis_woolsey_attack_2",
+              "sgr_eaw_vox_atlantis_woolsey_attack_3",
+              "sgr_eaw_vox_atlantis_woolsey_lost_weapon",
+              "sgr_eaw_vox_atlantis_woolsey_move_1",
+              "sgr_eaw_vox_atlantis_woolsey_move_2",
+              "sgr_eaw_vox_janus_janus_defeat"
+            ]
+          },
+          "cannot_hyperspace": {
+            "neutral": [
+              "sgr_eaw_vox_atlantis_woolsey_attack_1",
+              "sgr_eaw_vox_atlantis_woolsey_attack_2",
+              "sgr_eaw_vox_atlantis_woolsey_attack_3",
+              "sgr_eaw_vox_atlantis_woolsey_lost_weapon",
+              "sgr_eaw_vox_atlantis_woolsey_move_1",
+              "sgr_eaw_vox_atlantis_woolsey_move_2",
+              "sgr_eaw_vox_janus_janus_attack_1",
+              "sgr_eaw_vox_janus_janus_attack_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_atlantis_woolsey_attack_1",
+              "sgr_eaw_vox_atlantis_woolsey_attack_2",
+              "sgr_eaw_vox_atlantis_woolsey_attack_3",
+              "sgr_eaw_vox_atlantis_woolsey_lost_weapon",
+              "sgr_eaw_vox_atlantis_woolsey_move_1",
+              "sgr_eaw_vox_atlantis_woolsey_move_2",
+              "sgr_eaw_vox_janus_janus_attack_1",
+              "sgr_eaw_vox_janus_janus_attack_2"
+            ]
+          }
+        }
+      },
+      "death_sequence_group": "trader_titan"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "version": 0,
+  "item_type": "ship_component",
+  "hud_icon": "sgr97_asgard_starbase_civilian_research_lab_hud_icon",
+  "tooltip_picture": "sgr97_asgard_starbase_civilian_research_lab_tooltip_picture",
+  "name": "asgard_starbase_civilian_research_lab_name",
+  "description": "asgard_starbase_civilian_research_lab_description",
+  "build_time": 60,
+  "price": {
+    "credits": 700,
+    "metal": 200,
+    "crystal": 300
+  },
+  "required_unit_tags": [
+    "starbase"
+  ],
+  "exotic_price": [
+    {
+      "exotic_type": "utility",
+      "count": 1
+    }
+  ],
+  "max_count_on_unit": 1,
+  "build_group_id": "utility",
+  "player_modifiers": {
+    "empire_modifiers": [
+      {
+        "modifier_type": "civilian_research_rate",
+        "value_behavior": "scalar",
+        "value": 0.2
+      }
+    ]
+  },
+  "unit_modifiers": [
+    {
+      "modifier_type": "civilian_research_points",
+      "value_behavior": "additive",
+      "values": [
+        2
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "version": 0,
+  "level_count": 1,
+  "action_values": [
+    {
+      "action_value_id": "range",
+      "action_value": {
+        "values": [
+          12000
+        ]
+      }
+    },
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          70
+        ]
+      }
+    },
+    {
+      "action_value_id": "damage",
+      "action_value": {
+        "values": [
+          1400
+        ]
+      }
+    },
+    {
+      "action_value_id": "pen",
+      "action_value": {
+        "values": [
+          800
+        ]
+      }
+    }
+  ],
+  "target_filters": [
+    {
+      "target_filter_id": "blocks",
+      "target_filter": {
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "composite_or",
+            "constraints": [
+              {
+                "constraint_type": "composite_or",
+                "constraints": [
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "asurans_replicator_cruiser"
+                  },
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "asurans_replicator_battlecruiser"
+                  },
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "asurans_replicator_swarm"
+                  },
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "asurans_replicator_corvette"
+                  }
+                ]
+              },
+              {
+                "constraint_type": "composite_or",
+                "constraints": [
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "asurans_replicator_hatak"
+                  },
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "asurans_replicator_beliskner"
+                  },
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "asurans_replicator_battleship"
+                  },
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "asurans_replicator_spider"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "sgr94_orilla_wave",
+      "alias_binding": {
+        "particle_effect": "asgard_capital_oneill_annihilate_swarm_activate"
+      }
+    }
+  ]
+}

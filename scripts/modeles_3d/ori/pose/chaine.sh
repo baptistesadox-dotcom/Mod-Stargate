@@ -1,0 +1,2 @@
+S="$1"; shift; B="/c/Program Files/Blender Foundation/Blender 5.2/blender.exe"; cd "$S"
+for x in "$@"; do IFS=: read n t f <<< "$x"; "$B" -b --factory-startup -P kit/essai.py -- "$S/forme" $n 2>&1 | grep -E "FORME|Error|refus|line |appui"; "$B" -b --factory-startup -P kit/habiller.py -- "$S/forme/$n.blend" "$S/cuit" $t $f 2>&1 | grep -E "clr|orm|FINI|Error:|line [0-9]"; "$B" -b "$S/cuit/$n.blend" -P kit/rendre.py -- "$S/rs" a,z 2>&1 | grep -E "Error:|line [0-9]"; echo "OK $n"; done

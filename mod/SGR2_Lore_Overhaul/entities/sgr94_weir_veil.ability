@@ -1,0 +1,62 @@
+{
+  "version": 0,
+  "action_data_source": "sgr94_weir_veil",
+  "gui": {
+    "hud_icon": "sgr_sgf_asurans_research_aurora_vanish_hud_icon",
+    "tooltip_picture": "sgr_sgf_asurans_research_aurora_vanish_tooltip_picture",
+    "name": "sgr94_weir_veil_name",
+    "description": "sgr94_weir_veil_description"
+  },
+  "active_actions": {
+    "cooldown_time": "cd",
+    "actions": {
+      "actions": [
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "current_spawner"
+          },
+          "operators": [
+            {
+              "operator_type": "apply_buff",
+              "buff": "sgr94_weir_veil_quiet"
+            },
+            {
+              "operator_type": "apply_buff",
+              "buff": "sgr94_weir_veil_cloak"
+            }
+          ]
+        }
+      ]
+    },
+    "auto_cast": {
+      "enabled_by_default_behavior": "always",
+      "caster_constraint": {
+        "constraint_type": "composite_and",
+        "constraints": [
+          {
+            "constraint_type": "has_valid_targets_in_radius",
+            "radius_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "radius_value": "alert",
+            "target_count_value": "fixed_one",
+            "target_filter_id": "foe"
+          },
+          {
+            "constraint_type": "unit_passes_unit_constraint",
+            "unit": {
+              "unit_type": "current_spawner"
+            },
+            "unit_constraint": {
+              "constraint_type": "has_missing_hull",
+              "percentage_missing_threshold": 0.5
+            }
+          }
+        ]
+      }
+    },
+    "stop_use_type": "on_spawned_buff_removed",
+    "watched_buff": "sgr94_weir_veil_quiet"
+  }
+}

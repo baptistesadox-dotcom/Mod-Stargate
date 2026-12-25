@@ -1,0 +1,49 @@
+{
+  "version": 0,
+  "item_type": "ship_component",
+  "hud_icon": "sgr97_ancients_item_tactical_operations_center_hud_icon",
+  "name": "ancients_item_tactical_operations_center_name",
+  "description": "ancients_item_tactical_operations_center_description",
+  "build_time": 30,
+  "price": {
+    "credits": 120,
+    "metal": 200,
+    "crystal": 175
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "offense",
+      "count": 1
+    },
+    {
+      "exotic_type": "utility",
+      "count": 1
+    }
+  ],
+  "required_unit_tags": [
+    "mem_superheavy_cruiser",
+    "mem_supercapital",
+    "titan"
+  ],
+  "build_prerequisites": [
+    [
+      "ancients_research_unlock_item_tactical_operations_center"
+    ]
+  ],
+  "owner_constraint": {
+    "constraint_type": "is_carrier"
+  },
+  "max_count_on_unit": 1,
+  "build_group_id": "offense",
+  "unit_modifiers": [
+    {
+      "modifier_type": "strikecraft_build_time",
+      "value_behavior": "scalar",
+      "values": [
+        -0.3
+      ]
+    }
+  ],
+  "ability": "ancients_item_tactical_operations_center",
+  "tooltip_picture": "sgr97_ancients_item_tactical_operations_center_tooltip_picture"
+}

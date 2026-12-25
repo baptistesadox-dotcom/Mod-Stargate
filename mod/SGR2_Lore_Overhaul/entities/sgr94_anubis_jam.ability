@@ -1,0 +1,34 @@
+{
+  "version": 0,
+  "action_data_source": "sgr94_anubis_jam",
+  "gui": {
+    "hud_icon": "goauld_titan_anubis_hud_icon",
+    "tooltip_picture": "goauld_titan_anubis_tooltip_picture",
+    "name": "sgr94_anubis_jam_name",
+    "description": "sgr94_anubis_jam_description"
+  },
+  "active_actions": {
+    "cooldown_time": "cd",
+    "actions": {
+      "actions": [
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "current_spawner"
+          },
+          "operators": [
+            {
+              "operator_type": "apply_buff",
+              "buff": "sgr94_anubis_jam"
+            }
+          ]
+        }
+      ]
+    },
+    "auto_cast": {
+      "enabled_by_default_behavior": "never"
+    },
+    "stop_use_type": "on_spawned_buff_removed",
+    "watched_buff": "sgr94_anubis_jam"
+  }
+}

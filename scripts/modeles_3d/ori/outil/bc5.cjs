@@ -1,0 +1,9 @@
+// node bc5.cjs <dossier textures> [motif] : moyenne et ecart des deux axes du relief, lus directement dans les blocs BC5 (sans convertisseur). Un relief sain a une moyenne proche de 0.
+const fs=require('fs'),path=require('path'),[,,D,mo]=process.argv;const r=[];
+for(const f of fs.readdirSync(D).filter(f=>/_nrm\.dds$/i.test(f)&&(!mo||new RegExp(mo).test(f)))){const h=fs.openSync(path.join(D,f),'r'),H=Buffer.alloc(148);fs.readSync(h,H,0,148,0);const ht=H.readUInt32LE(12),w=H.readUInt32LE(16),cc=H.toString('latin1',84,88),dx=cc==='DX10'?H.readUInt32LE(128):0,off=cc==='DX10'?148:128;
+ const sn=dx===84||cc==='BC5S',un=dx===83||cc==='ATI2'||cc==='BC5U';if(!sn&&!un){r.push([f,w,'format '+cc+' '+dx]);fs.closeSync(h);continue}
+ const nb=(w>>2)*(ht>>2),B=Buffer.alloc(nb*16);fs.readSync(h,B,0,B.length,off);fs.closeSync(h);const s=[0,0],s2=[0,0];let n=0;const pas=Math.max(1,Math.floor(nb/4000));
+ for(let b=0;b<nb;b+=pas){for(const c of[0,1]){const o=b*16+8*c;let a,z;if(sn){a=Math.max(-1,B.readInt8(o)/127);z=Math.max(-1,B.readInt8(o+1)/127)}else{a=B[o]/127.5-1;z=B[o+1]/127.5-1}const T=[a,z];if(a>z)for(let i=1;i<7;i++)T.push(((7-i)*a+i*z)/7);else{for(let i=1;i<5;i++)T.push(((5-i)*a+i*z)/5);T.push(-1,1)}let bits=B.readUIntLE(o+2,6);for(let i=0;i<16;i++){const k=Math.floor(bits/2**(3*i))%8,v=T[k];s[c]+=v;s2[c]+=v*v}}n+=16}
+ const m=s.map(x=>x/n),e=s2.map((x,i)=>Math.sqrt(Math.max(0,x/n-m[i]*m[i])));r.push([f,w,sn?'SNORM':'UNORM',...m.map(x=>x.toFixed(2)),...e.map(x=>x.toFixed(3))])}
+const mauvais=r.filter(x=>x.length<5||Math.abs(x[3])>.25||Math.abs(x[4])>.25),plats=r.filter(x=>x.length>5&&(+x[5]<.004)!==(+x[6]<.004));
+console.log(r.length,'reliefs,',mauvais.length,'decentres,',plats.length,'avec un axe vide');for(const x of mauvais)console.log('DECENTRE',x.join(' '));for(const x of plats)if(!mauvais.includes(x))console.log('AXE VIDE',x.join(' '));

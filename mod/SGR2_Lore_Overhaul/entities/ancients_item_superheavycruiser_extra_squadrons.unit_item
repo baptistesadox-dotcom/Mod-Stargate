@@ -1,0 +1,54 @@
+{
+  "version": 0,
+  "item_type": "ship_component",
+  "hud_icon": "sgr97_ancients_item_supercapital_extra_squadrons_hud_icon",
+  "tooltip_icon": "sgr97_ancients_item_supercapital_extra_squadrons_hud_icon",
+  "name": "ancients_item_supercapital_extra_squadrons_name",
+  "description": "ancients_item_supercapital_extra_squadrons_description",
+  "build_time": 40,
+  "price": {
+    "credits": 1000,
+    "metal": 150,
+    "crystal": 200
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "offense",
+      "count": 1
+    },
+    {
+      "exotic_type": "defense",
+      "count": 1
+    }
+  ],
+  "required_unit_tags": [
+    "mem_superheavy_cruiser"
+  ],
+  "build_prerequisites": [
+    [
+      "ancients_research_unlock_item_extra_squadrons"
+    ]
+  ],
+  "owner_constraint": {
+    "constraint_type": "is_carrier"
+  },
+  "max_count_on_unit": 1,
+  "build_group_id": "offense",
+  "unit_modifiers": [
+    {
+      "modifier_type": "max_squadron_capacity",
+      "value_behavior": "additive",
+      "values": [
+        2
+      ]
+    },
+    {
+      "modifier_type": "strikecraft_build_time",
+      "value_behavior": "scalar",
+      "values": [
+        -0.2
+      ]
+    }
+  ],
+  "tooltip_picture": "sgr97_ancients_item_supercapital_extra_squadrons_tooltip_picture"
+}

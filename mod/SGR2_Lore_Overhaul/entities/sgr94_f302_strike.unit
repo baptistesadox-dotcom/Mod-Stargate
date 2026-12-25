@@ -1,0 +1,227 @@
+{
+  "version": 0,
+  "spatial": {
+    "radius": 6.12,
+    "box": {
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "extents": [
+        5.64,
+        1.26,
+        3.4
+      ]
+    },
+    "collision_rank": 0
+  },
+  "physics": {
+    "can_move_linear": true,
+    "max_linear_speed": 1750,
+    "time_to_max_linear_speed": 5,
+    "arrival_tolerance_spatial_radius_scalar": 2,
+    "death_linear_speed_range": [
+      1,
+      2
+    ],
+    "can_move_angular": true,
+    "max_angular_speed": 120,
+    "time_to_max_angular_speed": 1.5,
+    "max_bank_angle": 89,
+    "death_angular_speed_range": [
+      5,
+      10
+    ],
+    "linear_acceleration_angle": 180,
+    "can_strafe_linear": true,
+    "strafe_max_linear_speed": 675,
+    "time_to_strafe_max_linear_speed": 21.6,
+    "strafe_max_linear_distance_spatial_radius_scalar": 10,
+    "strafe_start_angle": 0,
+    "strafe_stop_angle": 180,
+    "strafe_speed_start_angle": 10,
+    "strafe_max_start_turning_angle": 170
+  },
+  "move": {
+    "follow_distance": 31.82601
+  },
+  "attack": {
+    "attack_pattern": {
+      "type": "strafe_and_pull_away",
+      "use_weapon_cooldown": true,
+      "weapon_cooldown_percent_to_start_strafe": 0.8,
+      "pull_away_angle_range": 45
+    }
+  },
+  "ai": {
+    "attack_target_type_groups": [
+      "heavy_capital",
+      "defense"
+    ],
+    "attack_target_type_groups_to_ignore": [
+      "torpedo_strikecraft"
+    ],
+    "attack_target_type_groups_matching_weapon": "sgr94_f302_hull",
+    "auto_follow_target_priority": -1,
+    "pursuit": {
+      "min_target_speed": 500,
+      "min_distance_to_target": 500
+    },
+    "attack_target_type_range_scalar": 2,
+    "ignore_target_engagement_mode": true
+  },
+  "ai_attack_target": {
+    "attack_priority": 50,
+    "is_always_a_threat": true,
+    "attack_target_type": "strikecraft"
+  },
+  "user_interface": {
+    "pip_type": "strikecraft",
+    "can_ever_be_selected": true,
+    "selection_priority": 5,
+    "has_sub_selection_grouping": true,
+    "selection_group_unit_type": "strikecraft",
+    "can_move": true,
+    "can_rotate": true,
+    "can_attack": true,
+    "can_show_distance_to_plane_line": true,
+    "skip_as_zoom_target_when_zooming_in_from_far": true
+  },
+  "weapons": {
+    "weapons": [
+      {
+        "weapon": "sgr94_f302_hull",
+        "mesh_point": "weapon.0.front",
+        "weapon_position": [
+          0,
+          -0.12,
+          2.09
+        ],
+        "non_turret_muzzle_positions": [
+          [
+            0,
+            -0.12,
+            2.09
+          ]
+        ],
+        "forward": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "yaw_arc": {
+          "min_angle": -18,
+          "max_angle": 18
+        },
+        "pitch_arc": {
+          "min_angle": -35,
+          "max_angle": 35
+        }
+      },
+      {
+        "weapon": "sgr94_f302_hull",
+        "mesh_point": "weapon.1.front",
+        "weapon_position": [
+          0,
+          -0.78,
+          -0.48
+        ],
+        "non_turret_muzzle_positions": [
+          [
+            2.59,
+            -0.78,
+            -0.48
+          ],
+          [
+            -2.59,
+            -0.78,
+            -0.48
+          ]
+        ],
+        "forward": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "yaw_arc": {
+          "min_angle": -18,
+          "max_angle": 18
+        },
+        "pitch_arc": {
+          "min_angle": -35,
+          "max_angle": 35
+        }
+      }
+    ],
+    "max_range_weapon_index": 0
+  },
+  "formation": {
+    "leader_priority": 0,
+    "offsets_per_formation_type": {
+      "ships_and_structures": {
+        "rank": 1,
+        "group": 4
+      }
+    }
+  },
+  "health": {
+    "release_time_after_death": 5,
+    "can_collide_duration_after_death": 0.1,
+    "round_max_points_up_to_5": false,
+    "levels": [
+      {
+        "max_hull_points": 65,
+        "hull_point_restore_rate": 0.5,
+        "hull_point_restore_cooldown_duration_after_damage_taken": 30,
+        "max_armor_points": 45,
+        "armor_point_restore_rate": 0.5,
+        "armor_point_restore_cooldown_duration_after_damage_taken": 30,
+        "armor_strength": 30,
+        "max_shield_points": 0,
+        "experience_given_on_death": 6,
+        "hull_point_restore_scalar_after_damage_taken": 0,
+        "armor_point_restore_scalar_after_damage_taken": 0,
+        "shield_point_restore_scalar_after_damage_taken": 0
+      }
+    ],
+    "durability": 40
+  },
+  "strikecraft": {
+    "kind": "mem_custom_strikecraft2",
+    "build_time": 40,
+    "squadron_size": 4,
+    "launch_destination_formation_offset": {
+      "rank": 0,
+      "group": 0
+    },
+    "required_research_prerequisites": [
+      [
+        "sgr94_f302_jump"
+      ]
+    ]
+  },
+  "target_filter_unit_type": "strikecraft",
+  "tags": [
+    "strikecraft"
+  ],
+  "virtual_supply_cost": 1,
+  "skin_groups": [
+    {
+      "skins": [
+        "sgr94_f302_strike"
+      ]
+    }
+  ],
+  "action_effect_size": "small_unit"
+}

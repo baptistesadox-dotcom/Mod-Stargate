@@ -1,0 +1,47 @@
+{
+  "version": 0,
+  "item_type": "ship_component",
+  "hud_icon": "sgr97_wraith_item_ambassador_hud_icon",
+  "tooltip_picture": "sgr97_wraith_item_ambassador_tooltip_picture",
+  "name": "wraith_item_ambassador_name",
+  "description": "wraith_item_ambassador_description",
+  "build_time": 30,
+  "price": {
+    "credits": 1000,
+    "metal": 150,
+    "crystal": 200
+  },
+  "required_unit_tags": [
+    "starbase"
+  ],
+  "exotic_price": [
+    {
+      "exotic_type": "utility",
+      "count": 1
+    }
+  ],
+  "build_prerequisites": [
+    [
+      "wraith_research_unlock_item_ambassador"
+    ]
+  ],
+  "max_count_on_unit": 1,
+  "build_group_id": "infrastructure",
+  "player_modifiers": {
+    "empire_modifiers": [
+      {
+        "modifier_type": "max_influence_points",
+        "value_behavior": "additive",
+        "value": 1
+      },
+      {
+        "modifier_type": "influence_points_recharge_rate",
+        "value_behavior": "scalar",
+        "value": 0.1
+      }
+    ]
+  },
+  "npc_range_origin": {
+    "between_gravity_well_range": 15
+  }
+}

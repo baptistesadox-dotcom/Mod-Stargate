@@ -1,0 +1,38 @@
+{
+  "version": 0,
+  "item_type": "ship_component",
+  "hud_icon": "sgr97_ancients_item_penetrating_drones_hud_icon",
+  "tooltip_picture": "sgr97_ancients_item_penetrating_drones_tooltip_picture",
+  "name": "ancients_item_penetrating_drones_name",
+  "description": "ancients_item_penetrating_drones_description",
+  "build_time": 30,
+  "price": {
+    "credits": 1800,
+    "metal": 450,
+    "crystal": 350
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "offense",
+      "count": 3
+    }
+  ],
+  "required_unit_tags": [
+    "mem_superheavy_cruiser",
+    "mem_supercapital",
+    "titan",
+    "starbase"
+  ],
+  "build_prerequisites": [
+    [
+      "ancients_research_unlock_item_penetrating_drones"
+    ]
+  ],
+  "owner_constraint": {
+    "constraint_type": "has_weapon",
+    "weapon_tag": "mem_drone"
+  },
+  "max_count_on_unit": 1,
+  "build_group_id": "offense",
+  "ability": "ancients_item_penetrating_drones"
+}

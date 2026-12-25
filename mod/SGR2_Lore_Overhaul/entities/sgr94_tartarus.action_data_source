@@ -1,0 +1,65 @@
+{
+  "version": 0,
+  "level_count": 1,
+  "action_values": [
+    {
+      "action_value_id": "reserve",
+      "action_value": {
+        "values": [
+          120
+        ]
+      }
+    },
+    {
+      "action_value_id": "life",
+      "action_value": {
+        "values": [
+          90
+        ]
+      }
+    },
+    {
+      "action_value_id": "watch",
+      "action_value": {
+        "values": [
+          22000
+        ]
+      }
+    },
+    {
+      "action_value_id": "exit",
+      "action_value": {
+        "transform_type": "surface_radius",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          1.7
+        ]
+      }
+    }
+  ],
+  "target_filters": [
+    {
+      "target_filter_id": "raid",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_bombing_planet"
+          }
+        ]
+      }
+    }
+  ]
+}

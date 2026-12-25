@@ -1,0 +1,62 @@
+=== SGR2 Lore & Balance Overhaul — Simulateur Multi-Cœurs ===
+Couche primaire L1 : C:/Users/baptiste/AppData/Local/Temp/claude/22e6d21f34a60c6c/d37aa509-2eb2-4454-8e20-6f774429bcf2/scratchpad/sim/avant/mod/SGR2_Lore_Overhaul
+Tailles de cartes  : 20p, 40p, 70p, 100p, 150p, 200p planètes
+Chargement des 4 couches du mod...
+Données chargées en 1018 ms (8 factions).
+Lancement de 11320 simulations sur 14 threads (4200 1v1 + 400 FFA-8J + 6720 duels tactiques)...
+Terminé : 11320 simulations en 131.37s (86 sim/s) !
+
+Résultats bruts exportés -> C:/Users/baptiste/AppData/Local/Temp/claude/22e6d21f34a60c6c/d37aa509-2eb2-4454-8e20-6f774429bcf2/scratchpad/sim/avant.json
+
+=== 1. CLASSEMENT 1v1 COMPLET (4200 parties, 20.7% par élimination) ===
+  Asurans    | WR:  58.9% [55.9-61.8%] | K/D:  7.99 | PkPls: 56.5 | Tech: 53.9 (T3.88) | Titan: 72.6%
+  Goa'uld    | WR:    53% [49.9-56%] | K/D:  7.96 | PkPls: 56.0 | Tech: 48.9 (T3.86) | Titan: 83.0%
+  Ba'al      | WR:    52% [49-55%] | K/D:  7.52 | PkPls: 55.4 | Tech: 49.0 (T3.84) | Titan: 85.0%
+  Ori        | WR:  50.5% [47.5-53.5%] | K/D: 10.33 | PkPls: 54.8 | Tech: 47.9 (T3.88) | Titan: 81.1%
+  Anciens    | WR:  49.8% [46.8-52.8%] | K/D:  7.31 | PkPls: 55.4 | Tech: 41.2 (T3.76) | Titan: 78.9%
+  Wraith     | WR:  46.6% [43.6-49.6%] | K/D:  8.89 | PkPls: 53.7 | Tech: 55.1 (T3.96) | Titan: 84.0%
+  Asgard     | WR:    46% [43-49%] | K/D: 11.45 | PkPls: 53.4 | Tech: 55.9 (T3.85) | Titan: 82.1%
+  Tau'ri     | WR:  43.3% [40.4-46.3%] | K/D:  8.00 | PkPls: 53.0 | Tech: 49.9 (T3.84) | Titan: 77.0%
+
+=== 1B. WINRATE 1v1 PAR TAILLE DE CARTE (ET PIC RAVITAILLEMENT MOYEN) ===
+  Faction    |           20p |           40p |           70p |          100p |          150p |          200p |   Global
+  Asurans    |  48.0% (1380) |  41.7% (1646) |  59.4% (1703) |  67.4% (1800) |  68.6% (1800) |  68.0% (1800) |    58.9%
+  Goa'uld    |  62.3% (1437) |  68.6% (1981) |  66.3% (2100) |  49.1% (2100) |  38.3% (2100) |  33.1% (2100) |    53.0%
+  Ba'al      |  58.9% (1484) |  66.3% (2010) |  61.7% (2100) |  44.6% (2100) |  45.1% (2100) |  35.4% (2100) |    52.0%
+  Ori        |  34.9% (1198) |  45.1% (1621) |  41.7% (1666) |  54.3% (1700) |  61.7% (1700) |  65.1% (1700) |    50.5%
+  Anciens    |  37.1% (1652) |  66.3% (1915) |  62.9% (1981) |  54.9% (2140) |  42.9% (2140) |  34.9% (2140) |    49.8%
+  Wraith     |  85.7% (1856) |  36.6% (2010) |  31.4% (2103) |  42.3% (2178) |  37.7% (2262) |  45.7% (2342) |    46.6%
+  Asgard     |  49.1% (1797) |  56.0% (2072) |  49.1% (2115) |  40.6% (2120) |  38.9% (2120) |  42.3% (2120) |    46.0%
+  Tau'ri     |  24.0% (1467) |  19.4% (1904) |  27.4% (2050) |  46.9% (2070) |  66.9% (2070) |  75.4% (2070) |    43.3%
+
+=== 2. CLASSEMENT FFA 8 JOUEURS (400 parties, baseline équilibre = 12.5%) ===
+  Wraith     | Victoires:  31.0% | Survie:  99.8% | PkPls: 19.1 | K/D:  1.68 | Titan:  67.3%
+  Asgard     | Victoires:  18.0% | Survie: 100.0% | PkPls: 16.1 | K/D:  2.49 | Titan:  59.5%
+  Anciens    | Victoires:  17.0% | Survie: 100.0% | PkPls: 18.4 | K/D:  1.00 | Titan:  60.8%
+  Goa'uld    | Victoires:   8.8% | Survie:  99.5% | PkPls: 17.0 | K/D:  1.01 | Titan:  56.3%
+  Tau'ri     | Victoires:   8.8% | Survie:  99.8% | PkPls: 16.2 | K/D:  1.31 | Titan:  56.8%
+  Ba'al      | Victoires:   7.2% | Survie: 100.0% | PkPls: 16.9 | K/D:  1.04 | Titan:  56.5%
+  Asurans    | Victoires:   5.8% | Survie:  99.8% | PkPls: 16.3 | K/D:  0.94 | Titan:  47.3%
+  Ori        | Victoires:   3.5% | Survie: 100.0% | PkPls: 15.1 | K/D:  1.02 | Titan:  56.3%
+
+=== 2B. WINRATE FFA PAR TAILLE DE CARTE (ET PIC PLANÈTES MOYEN) ===
+  Faction    |           20p |           40p |           70p |          100p |          150p |          200p |   Global
+  Wraith     |   22.4% (6.1) |  25.4% (10.2) |  38.8% (15.0) |  23.9% (20.2) |  36.4% (27.0) |  39.4% (36.7) |    31.0%
+  Asgard     |   19.4% (4.5) |   19.4% (7.9) |  26.9% (12.3) |  17.9% (17.7) |  16.7% (24.1) |   7.6% (30.5) |    18.0%
+  Anciens    |   34.3% (4.6) |   13.4% (7.1) |  17.9% (14.1) |  19.4% (20.8) |   4.5% (27.5) |  12.1% (36.3) |    17.0%
+  Goa'uld    |    4.5% (3.7) |   13.4% (7.4) |   7.5% (11.9) |  11.9% (18.9) |   7.6% (26.3) |   7.6% (34.1) |     8.8%
+  Tau'ri     |    3.0% (4.3) |   11.9% (7.8) |   3.0% (10.7) |   9.0% (18.6) |  12.1% (24.5) |  13.6% (31.9) |     8.8%
+  Ba'al      |    0.0% (3.6) |    7.5% (6.6) |   6.0% (11.5) |  11.9% (19.0) |  12.1% (26.4) |   6.1% (34.4) |     7.2%
+  Asurans    |    9.0% (4.6) |    6.0% (7.1) |   0.0% (12.2) |   6.0% (17.6) |   7.6% (24.4) |   6.1% (32.6) |     5.8%
+  Ori        |    7.5% (4.2) |    3.0% (6.7) |   0.0% (10.7) |   0.0% (16.6) |   3.0% (22.8) |   7.6% (30.1) |     3.5%
+
+=== 3. ARÈNE TACTIQUE PURE À RAVITAILLEMENT ÉGAL (6720 duels) ===
+  Faction    |   T1 (300) |   T2 (700) |  T3 (1300) |  T4 (2000+Tit) | Moyenne
+  Anciens    |      44.8% |      51.9% |        25% |          32.6% |   38.6%
+  Asgard     |      60.2% |      65.7% |      92.6% |          80.2% |   74.7%
+  Goa'uld    |      34.3% |        59% |      47.1% |          33.3% |   43.4%
+  Ba'al      |        35% |      58.6% |      33.8% |          42.6% |   42.5%
+  Wraith     |      86.4% |        44% |      68.3% |          56.9% |   63.9%
+  Tau'ri     |      48.8% |      28.6% |      44.3% |          36.4% |   39.5%
+  Asurans    |      32.9% |      23.6% |      38.3% |            34% |   32.2%
+  Ori        |      38.6% |      37.6% |      27.4% |          51.4% |   38.8%

@@ -1,0 +1,58 @@
+{
+  "version": 0,
+  "level_count": 1,
+  "action_values": [
+    {
+      "action_value_id": "radius",
+      "action_value": {
+        "values": [
+          12000
+        ]
+      }
+    },
+    {
+      "action_value_id": "quality",
+      "action_value": {
+        "values": [
+          4
+        ]
+      }
+    },
+    {
+      "action_value_id": "duration",
+      "action_value": {
+        "values": [
+          5
+        ]
+      }
+    },
+    {
+      "action_value_id": "interval",
+      "action_value": {
+        "values": [
+          3
+        ]
+      }
+    }
+  ],
+  "target_filters": [
+    {
+      "target_filter_id": "yards",
+      "target_filter": {
+        "unit_types": [
+          "structure",
+          "starbase"
+        ],
+        "ownerships": [
+          "self",
+          "ally"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_unit_factory"
+          }
+        ]
+      }
+    }
+  ]
+}
