@@ -1,0 +1,94 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": 1,
+      "name": "N1",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    }
+  ],
+  "emitters": [
+    {
+      "id": 10,
+      "name": "Egide",
+      "type": "point",
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          1,
+          1
+        ]
+      },
+      "forward_velocity": [
+        0,
+        0
+      ],
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "color": "ffffffff",
+        "fade_in_time": [
+          0.55,
+          0.55
+        ],
+        "fade_out_time": [
+          0.35,
+          0.35
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr99_heruur_dome"
+        }
+      }
+    }
+  ],
+  "modifiers": [],
+  "emitter_to_node_attachments": [
+    {
+      "attacher_id": 10,
+      "attachee_id": 1
+    }
+  ],
+  "modifier_to_emitter_attachments": [],
+  "max_effect_radius_scalar": 1
+}

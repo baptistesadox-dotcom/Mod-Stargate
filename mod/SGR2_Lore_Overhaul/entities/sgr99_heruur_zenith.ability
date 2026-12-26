@@ -1,0 +1,230 @@
+{
+  "version": 0,
+  "action_data_source": "sgr99_heruur_zenith",
+  "level_source": "internal_level",
+  "min_required_unit_levels": [
+    5,
+    9
+  ],
+  "is_ultimate_ability": true,
+  "active_actions": {
+    "cooldown_time": "cd",
+    "antimatter_cost": "am",
+    "actions": {
+      "actions": [
+        {
+          "constraint": {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "unit_passes_unit_constraint",
+              "unit": {
+                "unit_type": "current_spawner"
+              },
+              "unit_constraint": {
+                "constraint_type": "has_buff",
+                "buff": "sgr99_heruur_egide",
+                "include_pending_buffs": true
+              }
+            }
+          },
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "current_spawner"
+          },
+          "operators": [
+            {
+              "operator_type": "apply_buff",
+              "buff": "sgr99_heruur_zenith_or"
+            }
+          ]
+        },
+        {
+          "constraint": {
+            "constraint_type": "unit_passes_unit_constraint",
+            "unit": {
+              "unit_type": "current_spawner"
+            },
+            "unit_constraint": {
+              "constraint_type": "has_buff",
+              "buff": "sgr99_heruur_egide",
+              "include_pending_buffs": true
+            }
+          },
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "current_spawner"
+          },
+          "operators": [
+            {
+              "operator_type": "play_point_effect",
+              "effect_definition": {
+                "binding": "unit_skin",
+                "mesh_point": "ability.1",
+                "effect": "sgr99_heruur_zenith_bleu"
+              }
+            }
+          ]
+        },
+        {
+          "constraint": {
+            "constraint_type": "unit_passes_unit_constraint",
+            "unit": {
+              "unit_type": "current_spawner"
+            },
+            "unit_constraint": {
+              "constraint_type": "has_buff",
+              "buff": "sgr99_heruur_egide",
+              "include_pending_buffs": true
+            }
+          },
+          "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+          "radius_origin_unit": {
+            "unit_type": "current_spawner"
+          },
+          "radius_value": "rayon_bleu",
+          "operators_constraint": {
+            "constraint_type": "unit_passes_target_filter",
+            "unit": {
+              "unit_type": "operand_destination"
+            },
+            "target_filter_id": "allies"
+          },
+          "operators": [
+            {
+              "operator_type": "apply_buff",
+              "buff": "sgr99_heruur_zenith_bleu"
+            }
+          ]
+        }
+      ]
+    },
+    "auto_cast": {
+      "enabled_by_default_behavior": "always",
+      "caster_constraint": {
+        "constraint_type": "composite_or",
+        "constraints": [
+          {
+            "constraint_type": "composite_and",
+            "constraints": [
+              {
+                "constraint_type": "composite_not",
+                "constraint": {
+                  "constraint_type": "unit_passes_unit_constraint",
+                  "unit": {
+                    "unit_type": "current_spawner"
+                  },
+                  "unit_constraint": {
+                    "constraint_type": "has_buff",
+                    "buff": "sgr99_heruur_egide",
+                    "include_pending_buffs": true
+                  }
+                }
+              },
+              {
+                "constraint_type": "has_valid_targets_in_radius",
+                "radius_origin_unit": {
+                  "unit_type": "current_spawner"
+                },
+                "target_filter_id": "ennemis",
+                "radius_value": "rayon",
+                "target_count_value": "trois"
+              }
+            ]
+          },
+          {
+            "constraint_type": "composite_and",
+            "constraints": [
+              {
+                "constraint_type": "unit_passes_unit_constraint",
+                "unit": {
+                  "unit_type": "current_spawner"
+                },
+                "unit_constraint": {
+                  "constraint_type": "has_buff",
+                  "buff": "sgr99_heruur_egide",
+                  "include_pending_buffs": true
+                }
+              },
+              {
+                "constraint_type": "has_valid_targets_in_radius",
+                "radius_origin_unit": {
+                  "unit_type": "current_spawner"
+                },
+                "target_filter_id": "blesses",
+                "radius_value": "rayon_bleu",
+                "target_count_value": "trois"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "gui": {
+    "hud_icon": "sgr99_heruur_zenith_hud_icon",
+    "tooltip_picture": "sgr99_heruur_zenith_tooltip_picture",
+    "name": "sgr99_heruur_zenith_name",
+    "description": "sgr99_heruur_zenith_description",
+    "targeting": {
+      "targeting_type": "radius",
+      "values": {
+        "radius": "rayon"
+      }
+    },
+    "tooltip_line_groups": [
+      {
+        "header_text": "sgr99_heruur_en_attaque",
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.damage",
+            "value_id": "degats"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.armor_penetration",
+            "value_id": "percee"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr99_heruur_vagues",
+            "value_id": "vagues"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.radius",
+            "value_id": "rayon"
+          }
+        ]
+      },
+      {
+        "header_text": "sgr99_heruur_en_defense_flotte",
+        "lines": [
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "garde"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.shield_restore_rate",
+            "value_id": "soin",
+            "value_float_format": "percentage_one_decimal_place",
+            "value_color": "positive",
+            "value_suffix": "per_second"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.duration",
+            "value_id": "duree",
+            "value_suffix": "seconds"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.radius",
+            "value_id": "rayon_bleu"
+          }
+        ]
+      }
+    ]
+  }
+}

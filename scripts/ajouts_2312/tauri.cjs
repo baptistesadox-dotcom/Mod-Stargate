@@ -1,5 +1,5 @@
 'use strict';
-const { get,copy,unit,revise,create,full,ship,shipItem,skill,tag,add,translate,localized,hint,spell,filter,byId,units,friends,majors,self,target,first,test,has,not,buffed,when,single,op,apply,buff,event,pulse,expire }=require('./core.cjs');
+const { get,copy,unit,revise,create,full,ship,shipItem,skill,tag,add,translate,localized,hint,spell,filter,byId,units,friends,majors,self,target,first,test,has,not,buffed,when,single,op,or,area,nearby,apply,buff,event,pulse,expire }=require('./core.cjs');
 
 // 01 et 06. Les types supplémentaires sont déclarés dans M.E.M.
 // Le joueur choisit comment employer ses emplacements de hangar existants.
@@ -41,12 +41,17 @@ wing(full('f302_strike'),'tauri_f302','mem_custom_strikecraft2',skip,['tauri_car
 
 // 02. La transformation est un équipement exclusif du BC-304 standard.
 // Cela conserve son expérience, son nom de joueur et son décompte de ravitaillement.
-const kor=full('korolev');
+// Refait le 26/12/2026 (« la conversion ne fonctionne pas ») : pièce visible sur la coque (scripts/retours_2612), deux escadrilles de plus,
+// et réarmement automatique de tous les porte-chasseurs proches, lui compris. Avant, il ne visait qu'un autre vaisseau ayant déjà subi des pertes.
+const kor=full('korolev'), pertes=has('has_missing_strikecraft',{amount_missing_threshold:1});
 spell(kor,'tauri_bc304',
-  ['Conversion BC-304 · Korolev','BC-304 refit · Korolev','Transforme un BC-304 de série en poste de réarmement. Désignez un porte-chasseurs allié pour remplacer les appareils perdus.','Refits a standard BC-304 for squadron support. Target a friendly carrier to replace missing craft.'],
-  {item:true,values:{cd:55,range:7200,craft:4},filters:{carrier:filter([...units,'starbase','structure'],friends,{constraints:[has('is_carrier'),has('has_missing_strikecraft',{amount_missing_threshold:1})]})},
-   aim:'carrier',cast:true,actions:single(target,op('build_instant_strikecraft',{build_strikecraft_count:'craft'}))});
-shipItem('tauri',kor,'tauri_bc304','utility',[tag('serial304',['tauri_bc304'],'tauri_bc304_name')],'tauri_research_era2_bc304_program',kor);
+  ['Conversion BC-304 · Korolev','BC-304 refit · Korolev','Transforme un BC-304 de série en Korolev, poste de réarmement de la flotte : nom et couleurs russes sur la coque, 2 escadrilles de plus, chasseurs reconstruits 25 % plus vite. Toutes les 40 s, remplace jusqu’à 4 appareils perdus sur chaque porte-chasseurs allié proche, lui compris.','Refits a standard BC-304 as the Korolev, a fleet rearming post: Russian name and colors on the hull, 2 more squadrons, strikecraft rebuilt 25% faster. Every 40 s, replaces up to 4 lost craft on each nearby friendly carrier, itself included.'],
+  {item:true,values:{cd:40,range:7200,craft:4},filters:{carrier:filter([...units,'starbase','structure'],friends,{constraints:[has('is_carrier'),pertes]})},
+   ads:{effect_alias_bindings:[{alias_name:kor+'_plein',alias_binding:{particle_effect:'self_repairing_armor_activate_medium'}}]},
+   cast:or(nearby('carrier'),test(self,pertes)),
+   actions:area('range','carrier',[op('build_instant_strikecraft',{build_strikecraft_count:'craft'}),op('play_point_effect',{effect_definition:{binding:'action_data_source',mesh_point:'center',effect:kor+'_plein'}})],{include_radius_origin_unit:true})});
+shipItem('tauri',kor,'tauri_bc304','utility',[tag('serial304',['tauri_bc304'],'tauri_bc304_name')],'tauri_research_era2_bc304_program',kor,
+  {unit_modifiers:[{modifier_type:'max_squadron_capacity',value_behavior:'additive',values:[2]},{modifier_type:'strikecraft_build_time',value_behavior:'scalar',values:[-0.25]}]});
 hint('tauri_research_era2_bc304_program',kor);
 
 // 03. Même catégorie et même coque que le modèle de série. Conserver les

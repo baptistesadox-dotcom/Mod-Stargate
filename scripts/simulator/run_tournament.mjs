@@ -15,8 +15,14 @@ function parseArgs(argv) {
     arenaPerPairTier: 20,  // 28 pairs * 4 tiers * 20 = 2,240 pure tactical arena duels
     threads: Math.max(1, Math.min(20, os.cpus().length - 2)),
     seed: 20260401,
+    startMode: 'normal',
     marketsEnabled: true,
     raidsEnabled: true,
+    multiFleet: true,
+    useItems: true,
+    useAbilities: true,
+    useStrikecraft: true,
+    useFiringArcs: true,
     matchup: null,
     mapSizes: [...MAP_SIZES],
     outJson: path.join(__dirname, 'simulation_results.json')
@@ -28,8 +34,12 @@ function parseArgs(argv) {
     else if (a === '--arena' && argv[i + 1]) opts.arenaPerPairTier = parseInt(argv[++i], 10);
     else if (a === '--threads' && argv[i + 1]) opts.threads = Math.max(1, parseInt(argv[++i], 10));
     else if (a === '--seed' && argv[i + 1]) opts.seed = parseInt(argv[++i], 10);
+    else if (a === '--start-mode' && argv[i + 1]) opts.startMode = argv[++i];
     else if (a === '--no-markets') opts.marketsEnabled = false;
     else if (a === '--no-raids') opts.raidsEnabled = false;
+    else if (a === '--no-multifleet') opts.multiFleet = false;
+    else if (a === '--no-items') opts.useItems = false;
+    else if (a === '--no-arcs') opts.useFiringArcs = false;
     else if (a === '--matchup' && argv[i + 1]) opts.matchup = argv[++i].split(',');
     else if (a === '--map-sizes' && argv[i + 1]) opts.mapSizes = argv[++i].split(',').filter(m => MAP_SIZES.includes(m));
     else if (a === '--out' && argv[i + 1]) opts.outJson = argv[++i];
@@ -108,12 +118,18 @@ async function main() {
         kind: '1v1',
         fA: swap ? fB : fA,
         fB: swap ? fA : fB,
+        startMode: opts.startMode,
         mapSize,
         ecoBias,
         militiaMult,
         doctrines: swap ? [docB, docA] : [docA, docB],
         marketsEnabled: opts.marketsEnabled,
         raidsEnabled: opts.raidsEnabled,
+        multiFleet: opts.multiFleet,
+        useItems: opts.useItems,
+        useAbilities: opts.useAbilities,
+        useStrikecraft: opts.useStrikecraft,
+        useFiringArcs: opts.useFiringArcs,
         seed: seedCur++
       });
     }
@@ -133,11 +149,17 @@ async function main() {
       jobs.push({
         kind: 'ffa',
         factions: seats,
+        startMode: opts.startMode,
         mapSize: activeSizes[k % activeSizes.length],
         ecoBias: ecoBiases[Math.floor(k / activeSizes.length) % ecoBiases.length],
         militiaMult: 0.85 + ((k % 7) * 0.05),
         marketsEnabled: opts.marketsEnabled,
         raidsEnabled: opts.raidsEnabled,
+        multiFleet: opts.multiFleet,
+        useItems: opts.useItems,
+        useAbilities: opts.useAbilities,
+        useStrikecraft: opts.useStrikecraft,
+        useFiringArcs: opts.useFiringArcs,
         seed: seedCur++
       });
     }
@@ -160,6 +182,12 @@ async function main() {
           fB: swap ? fA : fB,
           tier: at.tier,
           supply: at.supply,
+          opts: {
+            useItems: opts.useItems,
+            useAbilities: opts.useAbilities,
+            useStrikecraft: opts.useStrikecraft,
+            useFiringArcs: opts.useFiringArcs
+          },
           seed: seedCur++
         });
       }

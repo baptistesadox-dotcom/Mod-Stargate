@@ -1,0 +1,108 @@
+{
+  "version": 0,
+  "action_data_source": "sgr99_heruur_lance",
+  "level_source": "internal_level",
+  "min_required_unit_levels": [
+    0,
+    2,
+    4,
+    6,
+    8
+  ],
+  "active_actions": {
+    "cooldown_time": "cd",
+    "antimatter_cost": "am",
+    "actions": {
+      "constraint": {
+        "constraint_type": "composite_not",
+        "constraint": {
+          "constraint_type": "unit_passes_unit_constraint",
+          "unit": {
+            "unit_type": "current_spawner"
+          },
+          "unit_constraint": {
+            "constraint_type": "has_buff",
+            "buff": "sgr99_heruur_egide",
+            "include_pending_buffs": true
+          }
+        }
+      },
+      "actions": [
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "current_spawner"
+          },
+          "operators": [
+            {
+              "operator_type": "apply_buff",
+              "buff": "sgr99_heruur_lance_tir"
+            }
+          ]
+        }
+      ]
+    },
+    "targeting_type": "unit_targeted",
+    "target_filters": [
+      "cible"
+    ],
+    "range": "range",
+    "auto_cast": {
+      "enabled_by_default_behavior": "always",
+      "caster_constraint": {
+        "constraint_type": "composite_not",
+        "constraint": {
+          "constraint_type": "unit_passes_unit_constraint",
+          "unit": {
+            "unit_type": "current_spawner"
+          },
+          "unit_constraint": {
+            "constraint_type": "has_buff",
+            "buff": "sgr99_heruur_egide",
+            "include_pending_buffs": true
+          }
+        }
+      },
+      "target_definitions": [
+        {
+          "target_filter": "forte"
+        }
+      ]
+    }
+  },
+  "gui": {
+    "hud_icon": "sgr99_heruur_lance_hud_icon",
+    "tooltip_picture": "sgr99_heruur_lance_tooltip_picture",
+    "name": "sgr99_heruur_lance_name",
+    "description": "sgr99_heruur_lance_description",
+    "targeting": {
+      "targeting_type": "range",
+      "values": {
+        "range": "range"
+      }
+    },
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.damage",
+            "value_id": "degats",
+            "value_suffix": "per_second"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.armor_penetration",
+            "value_id": "percee"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.duration",
+            "value_id": "duree",
+            "value_suffix": "seconds"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "restart_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "make_dead_on_all_finite_time_actions_done": true,
+  "time_actions": [
+    {
+      "execution_interval_value": "ecart",
+      "execution_interval_count_value": "vagues",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "play_point_effect",
+                "effect_definition": {
+                  "binding": "unit_skin",
+                  "mesh_point": "ability.1",
+                  "effect": "sgr99_heruur_zenith_or"
+                }
+              }
+            ]
+          },
+          {
+            "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+            "radius_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "radius_value": "rayon",
+            "operators_constraint": {
+              "constraint_type": "unit_passes_target_filter",
+              "unit": {
+                "unit_type": "operand_destination"
+              },
+              "target_filter_id": "ennemis"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_damage",
+                "damage_source": "ability",
+                "damage_affect_type": "hull_and_armor_and_shields",
+                "damage_value": "degats",
+                "penetration_value": "percee"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

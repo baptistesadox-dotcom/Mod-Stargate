@@ -1,4 +1,11 @@
-import { computeFactionModifiers, buildCombatUnitInstance, resolveTacticalBattle } from './combat_engine.mjs';
+import {
+  computeFactionModifiers,
+  getUnitModPair,
+  getWeaponModPair,
+  selectBestShipItems,
+  buildCombatUnitInstance,
+  resolveTacticalBattle
+} from './combat_engine.mjs';
 
 // Deterministic fast PRNG (Mulberry32)
 export function createRng(seed) {
@@ -43,8 +50,35 @@ function pickBiome(rng, ecoBias) {
   return BIOME_KEYS[Math.floor(rng() * BIOME_KEYS.length)];
 }
 
-// Generate a strictly symmetric 1v1 galaxy graph for 20, 40, 70, 100, 150, or 200 planets.
-// Uses a symmetric concentric multi-arm web above 40 planets so frontier hop distance stays 5-7 hops.
+function makeBasePlanet(id, owner, isHome, sp) {
+  return {
+    id,
+    owner,
+    isHome,
+    homeOf: isHome ? owner : -1,
+    type: sp.type,
+    pop: isHome ? 180 : 40,
+    popCap: sp.popCap,
+    metalAst: sp.metalAst,
+    crysAst: sp.crysAst,
+    metalExt: 0,
+    crysExt: 0,
+    commLv: isHome ? 1 : 0,
+    mineLv: isHome ? 1 : 0,
+    defLv: isHome ? 1 : 0,
+    logLv: isHome ? 1 : 0,
+    hp: isHome ? 5000 : BIOME_PROFILES[sp.type].baseHp,
+    maxHp: isHome ? 5000 : BIOME_PROFILES[sp.type].baseHp,
+    shield: 0,
+    maxShield: 0,
+    militiaSup: sp.militiaSup,
+    neighbors: [],
+    structures: [], // [{ uid, role, items: [] }]
+    starbase: false,
+    planetItems: [] // item ids
+  };
+}
+
 export function generateSymmetric1v1Map(size, rng, ecoBias, militiaMult) {
   const norm = normalizeMapSize(size);
   const total = MAP_PLANET_COUNTS.v1[norm] || 70;
@@ -52,13 +86,12 @@ export function generateSymmetric1v1Map(size, rng, ecoBias, militiaMult) {
   const planets = [];
   const isRingWeb = halfCount >= 20;
 
-  // Exact concentric ring layouts summing to halfCount - 1 (plus Homeworld 0)
   const webRingMap = {
-    20:  [3, 7, 9],             // 40p total (20/half)
-    35:  [3, 7, 12, 12],        // 70p total (35/half)
-    50:  [4, 10, 16, 19],       // 100p total (50/half)
-    75:  [4, 10, 18, 22, 20],   // 150p total (75/half)
-    100: [4, 12, 24, 32, 27]    // 200p total (100/half)
+    20:  [3, 7, 9],
+    35:  [3, 7, 12, 12],
+    50:  [4, 10, 16, 19],
+    75:  [4, 10, 18, 22, 20],
+    100: [4, 12, 24, 32, 27]
   };
   const webRings = isRingWeb ? (webRingMap[halfCount] || [4, 10, 16, Math.max(4, halfCount - 31)]) : null;
   const ringOfIdx = i => {
@@ -71,7 +104,6 @@ export function generateSymmetric1v1Map(size, rng, ecoBias, militiaMult) {
     return webRings.length;
   };
 
-  // Mirror planets: 0..halfCount-1 belong to side 0 half, halfCount..2*halfCount-1 mirror side 1
   const halfSpecs = [];
   for (let i = 0; i < halfCount; i++) {
     let type, tierDist;
@@ -96,32 +128,7 @@ export function generateSymmetric1v1Map(size, rng, ecoBias, militiaMult) {
 
   for (let side = 0; side < 2; side++) {
     for (let i = 0; i < halfCount; i++) {
-      const sp = halfSpecs[i];
-      const id = side * halfCount + i;
-      planets.push({
-        id,
-        owner: i === 0 ? side : -1,
-        isHome: i === 0,
-        homeOf: i === 0 ? side : -1,
-        type: sp.type,
-        pop: i === 0 ? 180 : 40,
-        popCap: sp.popCap,
-        metalAst: sp.metalAst,
-        crysAst: sp.crysAst,
-        metalExt: 0,
-        crysExt: 0,
-        commLv: i === 0 ? 1 : 0,
-        mineLv: i === 0 ? 1 : 0,
-        defLv: i === 0 ? 1 : 0,
-        logLv: i === 0 ? 1 : 0,
-        hp: i === 0 ? 5000 : BIOME_PROFILES[sp.type].baseHp,
-        maxHp: i === 0 ? 5000 : BIOME_PROFILES[sp.type].baseHp,
-        militiaSup: sp.militiaSup,
-        neighbors: [],
-        structures: [], // [{ uid, role }]
-        starbase: false,
-        planetItems: []
-      });
+      planets.push(makeBasePlanet(side * halfCount + i, i === 0 ? side : -1, i === 0, halfSpecs[i]));
     }
   }
 
@@ -132,11 +139,9 @@ export function generateSymmetric1v1Map(size, rng, ecoBias, militiaMult) {
   };
 
   if (isRingWeb) {
-    // Build strictly mirrored concentric multi-arm sector per half
     const ringStarts = [];
     let acc = 1;
     for (const sz of webRings) { ringStarts.push(acc); acc += sz; }
-
     for (let side = 0; side < 2; side++) {
       const off = side * halfCount;
       for (let k = 0; k < webRings[0]; k++) {
@@ -145,10 +150,8 @@ export function generateSymmetric1v1Map(size, rng, ecoBias, militiaMult) {
         link(cur, off + ringStarts[0] + ((k + 1) % webRings[0]));
       }
       for (let r = 1; r < webRings.length; r++) {
-        const curLen = webRings[r];
-        const prevLen = webRings[r - 1];
-        const curStart = ringStarts[r];
-        const prevStart = ringStarts[r - 1];
+        const curLen = webRings[r], prevLen = webRings[r - 1];
+        const curStart = ringStarts[r], prevStart = ringStarts[r - 1];
         for (let k = 0; k < curLen; k++) {
           const cur = off + curStart + k;
           const par = off + prevStart + Math.floor((k * prevLen) / curLen);
@@ -157,8 +160,6 @@ export function generateSymmetric1v1Map(size, rng, ecoBias, militiaMult) {
         }
       }
     }
-
-    // Symmetric frontier rim bridges + 2 deep star-lane bridges
     const rimStart = ringStarts[webRings.length - 1];
     const rimLen = webRings[webRings.length - 1];
     const nBridges = halfCount >= 75 ? 6 : 4;
@@ -172,7 +173,6 @@ export function generateSymmetric1v1Map(size, rng, ecoBias, militiaMult) {
     link(midStart, halfCount + midStart);
     link(midStart + Math.floor(midLen / 2), halfCount + midStart + Math.floor(midLen / 2));
   } else {
-    // Build symmetric lane graph within each half + 2 frontier chokepoint bridges between halves
     for (let side = 0; side < 2; side++) {
       const off = side * halfCount;
       link(off + 0, off + 1);
@@ -186,11 +186,9 @@ export function generateSymmetric1v1Map(size, rng, ecoBias, militiaMult) {
     link(halfCount - 1, 2 * halfCount - 1);
     if (halfCount >= 6) link(halfCount - 2, 2 * halfCount - 2);
   }
-
   return planets;
 }
 
-// Generate an N-player strictly symmetric FFA galaxy with exact planet counts: 20, 40, 70, 100, 150, 200
 export function generateFfaMap(numPlayers, rng, ecoBias, militiaMult, size = '70p') {
   const norm = normalizeMapSize(size);
   const total = MAP_PLANET_COUNTS.ffa[norm] || 70;
@@ -204,9 +202,7 @@ export function generateFfaMap(numPlayers, rng, ecoBias, militiaMult, size = '70
     const type = i === 0 ? 'terran' : ((isRingWeb ? i <= 3 : i === 1) ? 'asteroid' : pickBiome(rng, ecoBias));
     const prof = BIOME_PROFILES[type];
     const milScale = i === 0 ? 0
-      : (isRingWeb
-        ? (i <= 3 ? 0.65 : (i <= 9 ? 0.90 : 1.12))
-        : (i === 1 ? 0.65 : 1.05));
+      : (isRingWeb ? (i <= 3 ? 0.65 : (i <= 9 ? 0.90 : 1.12)) : (i === 1 ? 0.65 : 1.05));
     sliceSpecs.push({
       type,
       popCap: prof.popCap,
@@ -216,49 +212,20 @@ export function generateFfaMap(numPlayers, rng, ecoBias, militiaMult, size = '70
     });
   }
 
-  const makePlanet = (id, owner, isHome, sp) => ({
-    id,
-    owner,
-    isHome,
-    homeOf: isHome ? owner : -1,
-    type: sp.type,
-    pop: isHome ? 180 : 40,
-    popCap: sp.popCap,
-    metalAst: sp.metalAst,
-    crysAst: sp.crysAst,
-    metalExt: 0,
-    crysExt: 0,
-    commLv: isHome ? 1 : 0,
-    mineLv: isHome ? 1 : 0,
-    defLv: isHome ? 1 : 0,
-    logLv: isHome ? 1 : 0,
-    hp: isHome ? 5000 : BIOME_PROFILES[sp.type].baseHp,
-    maxHp: isHome ? 5000 : BIOME_PROFILES[sp.type].baseHp,
-    militiaSup: sp.militiaSup,
-    neighbors: [],
-    structures: [],
-    starbase: false,
-    planetItems: []
-  });
-
   for (let p = 0; p < numPlayers; p++) {
     for (let i = 0; i < perPlayer; i++) {
-      planets.push(makePlanet(p * perPlayer + i, i === 0 ? p : -1, i === 0, sliceSpecs[i]));
+      planets.push(makeBasePlanet(p * perPlayer + i, i === 0 ? p : -1, i === 0, sliceSpecs[i]));
     }
   }
 
-  // Symmetric shared central hubs when total is not divisible by numPlayers (e.g. 20=16+4, 70=64+6, 100=96+4, 150=144+6)
   const hubStart = planets.length;
   const hubRingCount = Math.min(4, rem);
   const coreCount = Math.max(0, rem - hubRingCount);
   const hubBiome = pickBiome(rng, ecoBias);
   const hubProf = BIOME_PROFILES[hubBiome];
   for (let h = 0; h < hubRingCount; h++) {
-    planets.push(makePlanet(hubStart + h, -1, false, {
-      type: hubBiome,
-      popCap: hubProf.popCap,
-      metalAst: hubProf.metalAst,
-      crysAst: hubProf.crysAst,
+    planets.push(makeBasePlanet(hubStart + h, -1, false, {
+      type: hubBiome, popCap: hubProf.popCap, metalAst: hubProf.metalAst, crysAst: hubProf.crysAst,
       militiaSup: Math.round(hubProf.militiaSup * 1.15 * militiaMult)
     }));
   }
@@ -266,11 +233,8 @@ export function generateFfaMap(numPlayers, rng, ecoBias, militiaMult, size = '70
   const coreBiome = pickBiome(rng, ecoBias);
   const coreProf = BIOME_PROFILES[coreBiome];
   for (let c = 0; c < coreCount; c++) {
-    planets.push(makePlanet(coreStart + c, -1, false, {
-      type: coreBiome,
-      popCap: coreProf.popCap,
-      metalAst: coreProf.metalAst,
-      crysAst: coreProf.crysAst,
+    planets.push(makeBasePlanet(coreStart + c, -1, false, {
+      type: coreBiome, popCap: coreProf.popCap, metalAst: coreProf.metalAst, crysAst: coreProf.crysAst,
       militiaSup: Math.round(coreProf.militiaSup * 1.25 * militiaMult)
     }));
   }
@@ -291,7 +255,6 @@ export function generateFfaMap(numPlayers, rng, ecoBias, militiaMult, size = '70
       link(off + 0, off + 1);
       link(off + 1, nextOff + 1);
     } else if (isRingWeb) {
-      // Concentric multi-ring sector (perPlayer = 12 for 100p, 18 for 150p, 25 for 200p)
       const rSizes = perPlayer === 12 ? [3, 5, 3]
         : (perPlayer === 18 ? [3, 5, 6, 3] : [3, 6, 9, perPlayer - 19]);
       const rStarts = [];
@@ -308,7 +271,6 @@ export function generateFfaMap(numPlayers, rng, ecoBias, militiaMult, size = '70
           if (k < rSizes[r] - 1) link(off + rStarts[r] + k, off + rStarts[r] + k + 1);
         }
       }
-      // Inter-sector symmetric borders + central core ring + cross-galaxy star lane
       const lastR = rSizes.length - 1;
       for (let r = 1; r < lastR; r++) {
         link(off + rStarts[r] + rSizes[r] - 1, nextOff + rStarts[r]);
@@ -319,7 +281,6 @@ export function generateFfaMap(numPlayers, rng, ecoBias, militiaMult, size = '70
       link(off + hubA, nextOff + hubA);
       if (numPlayers >= 4 && rem === 0) link(off + hubB, oppOff + hubB);
     } else {
-      // Two-branch symmetric sector+ring+hub graph (perPlayer = 5, 8, 12)
       link(off + 0, off + 1);
       link(off + 0, off + 2);
       for (let i = 3; i < fin; i++) link(off + i - 2, off + i);
@@ -329,17 +290,10 @@ export function generateFfaMap(numPlayers, rng, ecoBias, militiaMult, size = '70
       link(off + fin, nextOff + fin);
       if (numPlayers >= 4 && rem === 0) link(off + fin, oppOff + fin);
     }
-
-    // Connect each player's rim symmetrically to the shared central hubs & universal core
-    if (hubRingCount > 0) {
-      link(off + fin, hubStart + (p % hubRingCount));
-    }
-    for (let c = 0; c < coreCount; c++) {
-      link(off + fin, coreStart + c);
-    }
+    if (hubRingCount > 0) link(off + fin, hubStart + (p % hubRingCount));
+    for (let c = 0; c < coreCount; c++) link(off + fin, coreStart + c);
   }
 
-  // Ring-connect the central hub ring + link universal cores
   if (hubRingCount > 1) {
     for (let h = 0; h < hubRingCount; h++) link(hubStart + h, hubStart + ((h + 1) % hubRingCount));
   }
@@ -349,21 +303,23 @@ export function generateFfaMap(numPlayers, rng, ecoBias, militiaMult, size = '70
   if (hubRingCount > 0 && coreCount > 0) {
     for (let h = 0; h < hubRingCount; h++) link(hubStart + h, coreStart + (h % coreCount));
   }
-
   return planets;
-}
-
-// Firepower without the weapons still locked behind a research.
-export function activeDps(u, techs) {
-  let d = u.totalBaseDps;
-  for (const w of u.weapons) if (w.gate && !w.isBombing && !hasPrereqs(w.gate, techs)) d -= w.baseDps * w.count * (w.isPD ? 0.6 : 1);
-  return d;
 }
 
 export function hasPrereqs(prereqs, techSet) {
   if (!prereqs || !prereqs.length) return true;
-  // Exact Sins II semantics: outer array is OR, inner group is AND
   return prereqs.some(grp => grp.every(rId => techSet.has(rId)));
+}
+
+export function activeDps(u, techs, equippedItemIds = null) {
+  let d = 0;
+  for (const w of (u.weapons || [])) {
+    if (w.isBombing) continue;
+    if (w.reqItem && (!equippedItemIds || !equippedItemIds.has(w.reqItem))) continue;
+    if (w.gate && !hasPrereqs(w.gate, techs)) continue;
+    d += w.baseDps * w.count * (w.isPD ? 0.5 : 1);
+  }
+  return d;
 }
 
 function canAfford(pState, price, exotics = null) {
@@ -389,11 +345,55 @@ function spend(pState, price, exotics = null) {
   }
 }
 
+function scalePrice(price, mult) {
+  const m = Math.max(0.4, mult);
+  return {
+    credits: Math.round((price.credits || 0) * m),
+    metal: Math.round((price.metal || 0) * m),
+    crystal: Math.round((price.crystal || 0) * m)
+  };
+}
+
+function getPlanetTypeDef(faction, plType) {
+  return faction.planetTypes[plType] || faction.planetTypes.terran || Object.values(faction.planetTypes)[0] || null;
+}
+
+function syncPlanetTrackCaps(pState, pl) {
+  const pt = getPlanetTypeDef(pState.faction, pl.type);
+  const emp = pState.mods.emp;
+  const prof = BIOME_PROFILES[pl.type] || BIOME_PROFILES.terran;
+  const defLv = pt && pt.defense[Math.min(pl.defLv, pt.defense.length - 1)] || {};
+  const baseHp = (pl.isHome ? 5000 : prof.baseHp) + (defLv.max_health_points || 0);
+  const baseSh = defLv.max_shield_points || 0;
+  if (baseHp > pl.maxHp) { pl.hp += (baseHp - pl.maxHp); pl.maxHp = baseHp; }
+  if (baseSh > pl.maxShield) { pl.shield += (baseSh - pl.maxShield); pl.maxShield = baseSh; }
+  pl.effPopCap = Math.max(pl.pop, Math.round((pl.popCap + emp.pop_max_add) * (1 + emp.pop_max_scalar)));
+}
+
+function getPlanetSlots(pState, pl) {
+  const pt = getPlanetTypeDef(pState.faction, pl.type);
+  const emp = pState.mods.emp;
+  const logLv = pt && pt.logistics[Math.min(pl.logLv, pt.logistics.length - 1)] || {};
+  const defLv = pt && pt.defense[Math.min(pl.defLv, pt.defense.length - 1)] || {};
+  const maxCiv = Math.max(pl.isHome ? 10 : 4, (logLv.max_civilian_structure_slots || 0) + Math.round(emp.civ_slots_add));
+  const maxMil = Math.max(pl.isHome ? 8 : 3, (defLv.max_military_structure_slots || 0) + Math.round(emp.mil_slots_add));
+  const maxItems = Math.max(1, (logLv.max_planet_component_slots || 2) + Math.round(emp.planet_item_slots_add));
+  let usedCiv = 0, usedMil = 0;
+  for (const s of pl.structures) {
+    const u = pState.faction.units[s.uid];
+    const sr = u && u.slotsRequired;
+    if (sr && sr.type === 'military') usedMil += sr.count;
+    else if (sr && sr.type === 'civilian') usedCiv += sr.count;
+    else if (['defense', 'starbase', 'inhibitor', 'repair_bay'].includes(s.role)) usedMil += 1;
+    else usedCiv += 1;
+  }
+  return { maxCiv, maxMil, usedCiv, usedMil, maxItems };
+}
+
 function computeMaxSupply(pState, planets) {
   const f = pState.faction;
   const emp = pState.mods.emp;
   if (f.isWraithSupply) {
-    // Real Wraith mechanic read dynamically from JSON: base + origin_planet + pop * wraith_colonize + planet items + additive techs, scaled by scalar techs
     let baseSup = (f.supplyLevels[0] && f.supplyLevels[0].maxSupply) || 100;
     baseSup += (f.startPlanetSupplyAdd || 0);
     const popFactor = typeof f.wraithPopSupplyFactor === 'number' ? f.wraithPopSupplyFactor : 0.25;
@@ -415,6 +415,7 @@ function computeMaxSupply(pState, planets) {
   return Math.round((cap + emp.max_supply_add) * (1 + emp.max_supply_scalar));
 }
 
+// Accurate scoped economy: separates commerce, mining, extractors, trade, and real planet_components!
 function computePlanetIncome(pState, pl) {
   const f = pState.faction;
   const emp = pState.mods.emp;
@@ -426,21 +427,46 @@ function computePlanetIncome(pState, pl) {
     c += f.homeIncome.crystal || 0;
   }
 
-  const pt = f.planetTypes[pl.type] || f.planetTypes.terran || Object.values(f.planetTypes)[0];
-  if (pt) {
-    const cLv = pt.commerce[Math.min(pl.commLv, pt.commerce.length - 1)] || {};
-    cr += (cLv.credits_income_rate || 0) + (cLv.credits_income_rate_per_population || 0) * pl.pop;
-    const mLv = pt.mining[Math.min(pl.mineLv, pt.mining.length - 1)] || {};
-    m += (mLv.metal_income_rate || 0) + (mLv.metal_income_rate_per_population || 0) * pl.pop;
-    c += (mLv.crystal_income_rate || 0) + (mLv.crystal_income_rate_per_population || 0) * pl.pop;
+  // Per-planet component modifiers (real JSON modifiers, no flat +8% hack!)
+  let pCrScalar = 0, pMScalar = 0, pCScalar = 0;
+  let pCrAdd = 0, pMAdd = 0, pCAdd = 0;
+  let extraTradePts = 0;
+  const piById = pState.planetItemById;
+  for (const piId of pl.planetItems) {
+    const it = piById.get(piId);
+    if (!it) continue;
+    for (const pm of (it.planetMods || [])) {
+      const val = pm.value || 0;
+      const mt = pm.modifier_type || '';
+      if (/credit.*income/i.test(mt)) { if (pm.value_behavior === 'scalar') pCrScalar += val; else pCrAdd += val; }
+      else if (/metal.*income/i.test(mt)) { if (pm.value_behavior === 'scalar') pMScalar += val; else pMAdd += val; }
+      else if (/crystal.*income/i.test(mt)) { if (pm.value_behavior === 'scalar') pCScalar += val; else pCAdd += val; }
+    }
+    if (it.tradeCapacity) {
+      const ep = it.tradeCapacity.export_points || {};
+      extraTradePts += (ep.credits || 0) + (ep.metal || 0) + (ep.crystal || 0) + (it.tradeCapacity.import_points || 0) * 0.5;
+    }
   }
 
-  // Orbital extractors
-  m += pl.metalExt * (f.asteroidRates.metal || 0.3);
-  c += pl.crysExt * (f.asteroidRates.crystal || 0.3);
+  const pt = getPlanetTypeDef(f, pl.type);
+  if (pt) {
+    const cLv = pt.commerce[Math.min(pl.commLv, pt.commerce.length - 1)] || {};
+    cr += (cLv.credits_income_rate || 0) * (1 + emp.commerce_credits_rate + pCrScalar)
+        + (cLv.credits_income_rate_per_population || 0) * pl.pop * (1 + emp.commerce_credits_per_pop_rate + pCrScalar);
 
-  // Trade ports
-  const tradePorts = pl.structures.filter(s => s.role === 'trade_port').length;
+    const mLv = pt.mining[Math.min(pl.mineLv, pt.mining.length - 1)] || {};
+    m += (mLv.metal_income_rate || 0) * (1 + emp.mining_metal_rate + pMScalar)
+       + (mLv.metal_income_rate_per_population || 0) * pl.pop * (1 + emp.mining_metal_per_pop_rate + pMScalar);
+    c += (mLv.crystal_income_rate || 0) * (1 + emp.mining_crystal_rate + pCScalar)
+       + (mLv.crystal_income_rate_per_population || 0) * pl.pop * (1 + emp.mining_crystal_per_pop_rate + pCScalar);
+  }
+
+  // Orbital extractors (with dedicated orbital extraction modifiers!)
+  m += pl.metalExt * (f.asteroidRates.metal || 0.3) * (1 + emp.orbital_metal_rate + pMScalar);
+  c += pl.crysExt * (f.asteroidRates.crystal || 0.3) * (1 + emp.orbital_crystal_rate + pCScalar);
+
+  // Trade ports + planet item trade capacity
+  const tradePorts = pl.structures.filter(s => s.role === 'trade_port').length + extraTradePts * 0.35;
   if (tradePorts > 0) {
     cr += tradePorts * (f.tradeRates.credits || 1.2) * (1 + emp.trade_credits_income_rate);
     m += tradePorts * (f.tradeRates.metal || 0.6) * 0.5 * (1 + emp.trade_metal_income_rate);
@@ -451,7 +477,7 @@ function computePlanetIncome(pState, pl) {
   if (pl.isHome) {
     for (const comp of f.startPlanetComps) {
       for (const pm of (comp.planetMods || [])) {
-        const val = Array.isArray(pm.values) ? (pm.values[0] || 0) : (pm.value || 0);
+        const val = pm.value || 0;
         if (/credit.*income/i.test(pm.modifier_type) && pm.value_behavior !== 'scalar') cr += val;
         if (/metal.*income/i.test(pm.modifier_type) && pm.value_behavior !== 'scalar') m += val;
         if (/crystal.*income/i.test(pm.modifier_type) && pm.value_behavior !== 'scalar') c += val;
@@ -459,23 +485,11 @@ function computePlanetIncome(pState, pl) {
     }
   }
 
-  // Planet items bonus
-  if (pl.planetItems.length > 0) {
-    cr *= (1 + 0.08 * pl.planetItems.length);
-    m *= (1 + 0.08 * pl.planetItems.length);
-    c *= (1 + 0.08 * pl.planetItems.length);
-  }
-
-  // Apply research economy scalars
-  cr *= (1 + emp.credits_income_rate);
-  m *= (1 + emp.metal_income_rate);
-  c *= (1 + emp.crystal_income_rate);
-
-  return { cr, m, c };
+  cr += pCrAdd; m += pMAdd; c += pCAdd;
+  return { cr: Math.max(0, cr), m: Math.max(0, m), c: Math.max(0, c) };
 }
 
 function buildMilitiaUnits(supplyBudget, rng) {
-  // Neutral militia defense fleet (balanced frigate/cruiser mix proportional to planet tier)
   const units = [];
   let rem = supplyBudget;
   while (rem >= 8) {
@@ -486,22 +500,30 @@ function buildMilitiaUnits(supplyBudget, rng) {
     const maxShield = isCruiser ? 1100 : 450;
     units.push({
       uid: isCruiser ? 'militia_cruiser' : 'militia_frigate',
+      targetType: isCruiser ? 'cruiser' : 'frigate',
       role: isCruiser ? 'cruiser' : 'frigate',
       kind: isCruiser ? 'cruiser' : 'frigate',
       durability: isCruiser ? 220 : 100,
       isStructure: false, isInhibitor: false, isRepairBay: false,
-      supply: sup, level: 1, side: 1, x: 10800,
-      speed: 750, hyperCharge: 10,
+      supply: sup, level: 1, side: 1, x: 10800, y: 0, angle: Math.PI,
+      speed: 750, turnSpeed: 0.7, preferBroadside: false, hyperCharge: 10,
       hull: maxHull, maxHull, armor: maxArmor, maxArmor, armorStr: 150,
       shield: maxShield, maxShield,
       hullRegen: 1, armorRegen: 0.5, shieldRegen: 2,
       burstPct: 0, burstCd: 30, burstCdLeft: 0,
-      weapons: [{ dps: isCruiser ? 22 : 11, pen: 220, range: 5500, bypass: 0, isMissile: false, isDrone: false, isPD: false, validTargets: null }],
-      maxRange: 5500, rangeIndex: 5500, pdDps: isCruiser ? 4 : 1, bombDps: 0, totalEstDps: isCruiser ? 22 : 11,
-      squadrons: [], am: 0, maxAm: 0, amRegen: 0, abilities: [],
-      dpsBuffMult: 1, dpsBuffTimer: 0, jamDebuffMult: 1, jamDebuffTimer: 0,
+      weapons: [{
+        id: 'militia_gun', tags: ['energy'], dps: isCruiser ? 22 : 11, pen: 220, range: 5500, bypass: 0,
+        damageAffectType: 'hull_and_armor_and_shields', isMissile: false, isDrone: false, isPD: false,
+        yawSpan: 360, azimuthRad: 0, yawSpeed: 80, torpHpPerSec: 0, torpSpeed: 0, validTargets: null
+      }],
+      maxRange: 5500, rangeIndex: 5500, pdDps: isCruiser ? 4 : 1, pdRange: 3500, pdRemaining: isCruiser ? 4 : 1,
+      bombDps: 0, totalEstDps: isCruiser ? 22 : 11,
+      squadrons: [], am: 0, maxAm: 0, amRegen: 0, abilities: [], passiveAuras: [],
+      mitigations: [], augments: [], onDamagedStacker: null, onDeathRestore: null,
+      tempBuffs: new Map(),
+      effDmgMult: 1, effCdMult: 1, effRngMult: 1, effDmgTakenMult: 1, effArmorStrAdd: 0, effSpeedMult: 1, effEvasion: 0, weaponsDisabled: false,
       retreating: false, retreatTimer: 0, alive: true, escaped: false,
-      dmgDealt: 0, scDmgDealt: 0, abDmgDealt: 0, abHealDone: 0
+      dmgDealt: 0, scDmgDealt: 0, abDmgDealt: 0, abHealDone: 0, dmgTaken: 0, kills: 0
     });
     rem -= sup;
   }
@@ -512,21 +534,37 @@ function getStructureByRole(factionData, role) {
   return Object.values(factionData.units).find(u => u.role === role) || null;
 }
 
+function getAllFleetShips(pState) {
+  return pState.defFleet ? [...pState.fleet, ...pState.defFleet] : pState.fleet;
+}
+
 function getUsedSupply(pState) {
-  let s = pState.faction.extraSupply || 0;
+  let s = pState.extraSupply || 0;
   for (const sh of pState.fleet) s += sh.supply;
+  if (pState.defFleet) for (const sh of pState.defFleet) s += sh.supply;
   for (const q of pState.shipQueue) s += q.supply;
   return s;
 }
 
-function canBuildLimitedUnit(pState, unitDef) {
-  const limits = pState.faction.globalLimits;
-  for (const tag of unitDef.tags) {
-    if (limits[tag] !== undefined) {
+// Checks global AND star limits for ships (and planet limits when planet is given)
+function canBuildLimitedUnit(pState, unitDef, planet = null) {
+  const gLim = pState.faction.globalLimits || {};
+  const sLim = pState.faction.starLimits || {};
+  const pLim = pState.faction.planetLimits || {};
+  const allShips = getAllFleetShips(pState);
+
+  for (const tag of (unitDef.tags || [])) {
+    const cap = gLim[tag] !== undefined ? gLim[tag] : (sLim[tag] !== undefined ? sLim[tag] : undefined);
+    if (cap !== undefined) {
       let count = 0;
-      for (const sh of pState.fleet) if (pState.faction.units[sh.uid].tags.includes(tag)) count++;
+      for (const sh of allShips) if (pState.faction.units[sh.uid].tags.includes(tag)) count++;
       for (const q of pState.shipQueue) if (pState.faction.units[q.uid].tags.includes(tag)) count++;
-      if (count >= limits[tag]) return false;
+      if (count >= cap) return false;
+    }
+    if (planet && pLim[tag] !== undefined) {
+      let pCount = 0;
+      for (const st of planet.structures) if (pState.faction.units[st.uid]?.tags.includes(tag)) pCount++;
+      if (pCount >= pLim[tag]) return false;
     }
   }
   return true;
@@ -542,6 +580,54 @@ function getDoctrineWeights(doctrine) {
   }
 }
 
+// Fixed bug #1: uses exact w.baseDps * w.count, !w.isBombing, unlocked gates, equipped items & research modifiers!
+function estimateFleetStrength(fleet, factionData, mods) {
+  let str = 0;
+  for (const sh of fleet) {
+    const u = factionData.units[sh.uid];
+    if (!u) continue;
+    const lv = u.levels[Math.min((sh.level || 1) - 1, u.levels.length - 1)];
+    const hm = getUnitModPair(mods, u, 'max_hull_points');
+    const am = getUnitModPair(mods, u, 'max_armor_points');
+    const sm = getUnitModPair(mods, u, 'max_shield_points');
+    const hp = (lv.hull + hm.add) * (1 + hm.scalar)
+      + (lv.armor + am.add) * (1 + am.scalar)
+      + (lv.shield + sm.add) * (1 + sm.scalar);
+    const eqSet = sh.items && sh.items.length ? new Set(sh.items) : null;
+    let gunDps = 0;
+    for (const w of (u.weapons || [])) {
+      if (w.isBombing) continue;
+      if (w.reqItem && (!eqSet || !eqSet.has(w.reqItem))) continue;
+      if (w.gate && !hasPrereqs(w.gate, mods.unlocked)) continue;
+      const dm = getWeaponModPair(mods, u, w, 'damage');
+      const cm = getWeaponModPair(mods, u, w, 'cooldown_duration');
+      const eff = (w.baseDps * w.count * Math.max(0.2, 1 + dm.scalar)) / Math.max(0.45, 1 + cm.scalar);
+      gunDps += w.isPD ? eff * 0.45 : eff;
+    }
+    const itemMult = eqSet ? (1 + eqSet.size * 0.08) : 1;
+    const dps = (gunDps + u.squadCap * 32 + (u.abilities.length + (u.passiveAbilities?.length || 0)) * 10) * itemMult;
+    str += Math.sqrt(Math.max(1, hp * itemMult) * Math.max(5, dps));
+  }
+  return str;
+}
+
+function fleetTransitTime(fleet, factionData, mods, isEnemy) {
+  let slowestHyp = 220000;
+  let maxCharge = 6;
+  const hSpeedMult = Math.max(0.3, 1 + getUnitModPair(mods, { id: '', tags: [], targetType: '' }, 'hyperspace_speed').scalar);
+  const hChgMult = Math.max(0.25, 1 + getUnitModPair(mods, { id: '', tags: [], targetType: '' }, 'hyperspace_charge_time').scalar);
+  for (const sh of fleet) {
+    const u = factionData.units[sh.uid];
+    if (!u) continue;
+    if (u.hyperSpeed > 0 && u.hyperSpeed < slowestHyp) slowestHyp = u.hyperSpeed;
+    if (u.hyperCharge > maxCharge) maxCharge = u.hyperCharge;
+  }
+  const jumpTime = (155000 / Math.max(60000, slowestHyp)) * (isEnemy ? 20 : 18) / hSpeedMult;
+  const chargeTime = maxCharge * hChgMult;
+  const wellCross = isEnemy ? 22 : 19;
+  return Math.max(12, Math.min(95, wellCross + chargeTime + jumpTime));
+}
+
 function scoreUnitForBuild(unitDef, pState, dw, timeSec, rng) {
   if (!['corvette', 'frigate', 'cruiser', 'superheavy', 'capital', 'titan'].includes(unitDef.role)) return -1;
   if (unitDef.isScout || unitDef.isColonyShip) return -1;
@@ -549,24 +635,21 @@ function scoreUnitForBuild(unitDef, pState, dw, timeSec, rng) {
   if (!hasPrereqs(unitDef.prereqs, pState.techs)) return -1;
   if (!canBuildLimitedUnit(pState, unitDef)) return -1;
 
-  // Check factory requirement
   if (unitDef.role === 'titan' && !pState.hasTitanFactory) return -1;
   if (unitDef.role === 'capital' && !pState.hasCapFactory) return -1;
   if (!['titan', 'capital'].includes(unitDef.role) && !pState.hasFrigFactory) return -1;
 
   const lv0 = unitDef.levels[0];
   const ehp = lv0.hull + lv0.armor + lv0.shield;
-  const estDps = activeDps(unitDef, pState.techs) + unitDef.squadCap * 32 + unitDef.abilities.length * 12;
+  const estDps = activeDps(unitDef, pState.techs) + unitDef.squadCap * 32 + (unitDef.abilities.length + (unitDef.passiveAbilities?.length || 0)) * 12;
   const sup = Math.max(1, unitDef.supply);
   const eqCost = unitDef.price.credits + unitDef.price.metal * 2.5 + unitDef.price.crystal * 3.5 + 1;
 
-  // Base combat value per supply & cost
   let score = (estDps / sup) * 1.4 + (ehp / sup) * 0.004 + (estDps / (eqCost / 1000)) * 0.15;
 
-  // Phase & composition shaping
   if (unitDef.role === 'titan') score *= (timeSec >= dw.titanMinTime ? 4.5 : 0.1);
   else if (unitDef.role === 'capital') {
-    const capSup = pState.fleet.filter(s => s.role === 'capital').reduce((a, b) => a + b.supply, 0);
+    const capSup = getAllFleetShips(pState).filter(s => s.role === 'capital').reduce((a, b) => a + b.supply, 0);
     const totalSup = Math.max(1, getUsedSupply(pState));
     score *= (capSup / totalSup < 0.42 ? 1.85 : 0.75);
     if (unitDef.isHero) score *= 1.3;
@@ -579,13 +662,11 @@ function scoreUnitForBuild(unitDef, pState, dw, timeSec, rng) {
   }
 
   if (unitDef.squadCap >= 2) score *= dw.carrierBias;
-  // Ensure fleets include enough real planet-bombing ships (~60 bomb DPS to capture planets cleanly)
   if (unitDef.totalBombDps > 0 && timeSec > 300) {
     let curBomb = 0;
-    for (const sh of pState.fleet) curBomb += (pState.faction.units[sh.uid].totalBombDps || 0);
+    for (const sh of getAllFleetShips(pState)) curBomb += (pState.faction.units[sh.uid].totalBombDps || 0);
     if (curBomb < 60) score *= 1.55;
   }
-  // Slight stochastic variety so AI explores full roster across thousands of runs
   score *= (0.85 + rng() * 0.30);
   return score;
 }
@@ -598,7 +679,7 @@ function computeMaxUnlockedTier(points, tierThresholds) {
   return maxT;
 }
 
-function pickNextResearch(pState, dw, timeSec, rng) {
+function pickNextResearch(pState, dw, timeSec, wantedColonyTechs, rng) {
   const f = pState.faction;
   const maxCivTier = computeMaxUnlockedTier(pState.civLabs, f.researchTiers.civilian);
   const maxMilTier = computeMaxUnlockedTier(pState.milLabs, f.researchTiers.military);
@@ -613,8 +694,8 @@ function pickNextResearch(pState, dw, timeSec, rng) {
     if (rs.tier > maxT) continue;
     if (!hasPrereqs(rs.prereqs, pState.techs)) continue;
 
-    // Slight preference for newly unlocked higher tiers + critical strategic techs
     let priority = 8 + rs.tier * 1.6;
+    if (wantedColonyTechs && wantedColonyTechs.has(rs.id)) priority += 22;
     if (pState.exoticFactories === 0 && timeSec >= 180 && efPrereqs.includes(rs.id)) priority += 20;
     if (f.aiResearchPriorities.includes(rs.id)) priority += 6;
     if (f.ultimateChain && f.ultimateChain.includes(rs.id) && timeSec > dw.titanMinTime - 900) priority += 16;
@@ -626,13 +707,12 @@ function pickNextResearch(pState, dw, timeSec, rng) {
     if (/titan/i.test(rs.id) && timeSec > dw.titanMinTime - 700) priority += 18;
     if (/starbase/i.test(rs.id) && timeSec > 600) priority += 7 * dw.fortressBias;
     if (/unlock_ship|unlock_unit|unlock_orbital|capital|cruiser|battlecruiser|battleship|mothership|hiveship/i.test(rs.id)) priority += 6;
-    if (rs.weaponMods.length > 0 || rs.unitMods.length > 0) priority += 4.5 * dw.shipAggro;
+    if (rs.weaponMods.length > 0 || rs.unitMods.length > 0 || (rs.specialBuffs && rs.specialBuffs.length > 0)) priority += 4.5 * dw.shipAggro;
     if (rs.planetMods.length > 0 || rs.empireMods.length > 0) priority += 4 * dw.ecoShare * 2;
     priority += rng() * 3.0;
     candidates.push({ rs, priority });
   }
   candidates.sort((a, b) => b.priority - a.priority);
-  // Pick the highest-priority affordable tech among top 24 so exotic-locked T4 techs never stall the tree
   for (let i = 0; i < Math.min(24, candidates.length); i++) {
     const c = candidates[i].rs;
     if (canAfford(pState, c.price, c.exotics)) return c;
@@ -640,65 +720,86 @@ function pickNextResearch(pState, dw, timeSec, rng) {
   return null;
 }
 
-function getShipItemBonus(pState, unitDef) {
-  if (!unitDef.itemSlots || unitDef.itemSlots <= 0) return null;
-  const unlocked = pState.faction.shipItems.filter(it => hasPrereqs(it.prereqs, pState.techs));
-  if (!unlocked.length) return null;
-  const slots = Math.min(unitDef.itemSlots, unlocked.length, pState.equippedItemTier);
-  if (slots <= 0) return null;
-  // Realistic aggregate combat value of equipped ship components (parsed from real item modifiers)
-  let hullMult = 0, armorMult = 0, shieldMult = 0, armorStr = 0, dmgMult = 0;
-  for (let i = 0; i < slots; i++) {
-    const it = unlocked[i % unlocked.length];
-    for (const m of it.unitMods) {
-      if (m.modifier_type === 'max_hull_points' && m.value_behavior === 'scalar') hullMult += Math.min(0.2, m.value || 0);
-      if (m.modifier_type === 'max_armor_points' && m.value_behavior === 'scalar') armorMult += Math.min(0.2, m.value || 0);
-      if (m.modifier_type === 'max_shield_points' && m.value_behavior === 'scalar') shieldMult += Math.min(0.2, m.value || 0);
-      if (m.modifier_type === 'armor_strength') armorStr += Math.min(30, m.value || 0);
+// Recomputes live labs & factory booleans from actual surviving planet structures (labs are now destructible!)
+function syncPlayerStructures(pState, myPlanets) {
+  let civ = 0, mil = 0, ef = 0, ff = false, cf = false, tf = false;
+  for (const pl of myPlanets) {
+    for (const s of pl.structures) {
+      const u = pState.faction.units[s.uid];
+      if (s.role === 'civ_lab') civ += (u?.researchPoints?.civilian || 1);
+      else if (s.role === 'mil_lab') mil += (u?.researchPoints?.military || 1);
+      else if (s.role === 'exotic_factory') ef++;
+      else if (s.role === 'frigate_factory') ff = true;
+      else if (s.role === 'capital_factory') cf = true;
+      else if (s.role === 'titan_factory') tf = true;
     }
-    for (const m of it.weaponMods) {
-      if (m.modifier_type === 'damage' && m.value_behavior === 'scalar') dmgMult += Math.min(0.15, m.value || 0);
-    }
-    // Baseline floor for utility/active components not captured in raw scalar fields
-    if (hullMult + shieldMult + dmgMult === 0) { hullMult += 0.04; shieldMult += 0.04; }
   }
-  return { hullMult: Math.min(0.45, hullMult), armorMult: Math.min(0.45, armorMult), shieldMult: Math.min(0.45, shieldMult), armorStr: Math.min(60, armorStr), dmgMult: Math.min(0.35, dmgMult) };
+  pState.civLabs = civ;
+  pState.milLabs = mil;
+  pState.exoticFactories = ef;
+  pState.hasFrigFactory = ff;
+  pState.hasCapFactory = cf;
+  pState.hasTitanFactory = tf;
 }
 
-function sumEstTagMod(modMap, entityTags, key) {
-  let total = (modMap.ALL && modMap.ALL[key]) || 0;
-  let bestSpecific = 0;
-  for (const t of (entityTags || [])) {
-    const v = modMap[t] && modMap[t][key];
-    if (v && v > bestSpecific) bestSpecific = v;
+// Equip real ship/titan/starbase components paying real price & exotics
+function tryEquipRealComponent(pState, targetUnitObj, unitDef, level = 1) {
+  const slotsArr = unitDef.itemSlotsByLevel || [unitDef.itemSlots || 0];
+  const maxSlots = slotsArr[Math.min(Math.max(0, level - 1), slotsArr.length - 1)] || unitDef.itemSlots || 0;
+  if (maxSlots <= 0) return false;
+  const cur = (targetUnitObj.items ??= []);
+  if (cur.length >= maxSlots) return false;
+  const bestList = selectBestShipItems(pState.faction, unitDef, pState.techs, maxSlots + 4);
+  for (const it of bestList) {
+    const existingCount = cur.filter(id => id === it.id).length;
+    if (existingCount >= (it.maxCount || 1)) continue;
+    if (!canAfford(pState, it.price, it.exotics)) continue;
+    spend(pState, it.price, it.exotics);
+    cur.push(it.id);
+    return true;
   }
-  return total + bestSpecific;
+  return false;
 }
 
-function estimateFleetStrength(fleet, factionData, mods) {
-  let str = 0;
-  for (const sh of fleet) {
-    const u = factionData.units[sh.uid];
-    if (!u) continue;
-    const lv = u.levels[Math.min(sh.level - 1, u.levels.length - 1)];
-    const hp = lv.hull * (1 + sumEstTagMod(mods.unitByTag, u.tags, 'max_hull_points'))
-      + lv.armor * (1 + sumEstTagMod(mods.unitByTag, u.tags, 'max_armor_points'))
-      + lv.shield * (1 + sumEstTagMod(mods.unitByTag, u.tags, 'max_shield_points'));
-    let gunDps = 0;
-    for (const w of (u.weapons || [])) {
-      if (w.isPD || w.isBomb) continue;
-      const wMult = 1 + sumEstTagMod(mods.wpnByTag, w.tags, 'damage');
-      gunDps += (w.dps || 0) * wMult;
-    }
-    const dps = (gunDps > 0 ? gunDps : u.totalBaseDps) + u.squadCap * 32 + u.abilities.length * 10;
-    str += Math.sqrt(Math.max(1, hp) * Math.max(5, dps));
+function applyPostBattleFleetUpdate(pState, fleetRef, unitInstances, res, side, enemyInstances) {
+  pState.totalDamageDealt += res.stats.gunDmg[side];
+  pState.totalScDamage += res.stats.scDmg[side];
+  pState.totalAbDamage += res.stats.abDmg[side];
+  pState.totalAbHeal += res.stats.abHeal[side];
+  pState.supplyKilled += res.stats.supplyLost[1 - side];
+  pState.supplyLost += res.stats.supplyLost[side];
+
+  // Exact XP from real experience_given_on_death of dead enemies * (1 + xp_gain_scalar)
+  let totalXp = 0;
+  for (const e of (enemyInstances || [])) {
+    if (!e.alive) totalXp += (e.xpGiven || Math.max(15, e.supply * 14));
   }
-  return str;
+  totalXp *= (1 + (pState.mods.emp?.xp_gain_scalar || 0));
+  const survivingCaps = unitInstances.filter(u => u.alive && !u.isStructure && (u.role === 'capital' || u.role === 'titan'));
+  const xpShare = survivingCaps.length > 0 ? totalXp / survivingCaps.length : 0;
+
+  const newFleet = [];
+  for (let i = 0; i < unitInstances.length; i++) {
+    const inst = unitInstances[i];
+    if (!inst.alive || inst.isStructure) continue;
+    const orig = fleetRef[i] || { uid: inst.uid, role: inst.role, supply: inst.supply, level: inst.level, xp: 0, items: [] };
+    const uDef = pState.faction.units[orig.uid];
+    let xp = (orig.xp || 0) + ((inst.role === 'capital' || inst.role === 'titan') ? xpShare : 0);
+    let lv = orig.level || 1;
+    while (lv < 10) {
+      const amLv = uDef && uDef.amLevels[Math.min(lv - 1, uDef.amLevels.length - 1)];
+      const need = (amLv && amLv.xpNext > 0) ? amLv.xpNext : lv * 350;
+      if (xp < need) break;
+      xp -= need;
+      lv++;
+    }
+    newFleet.push({ uid: orig.uid, role: orig.role, supply: orig.supply, level: lv, xp, items: orig.items || [] });
+  }
+  return newFleet;
 }
 
 /**
- * Simulates a complete match from t=0 to maxTimeSec (default 5400s = 90 min).
- * Supports 1v1 or N-player FFA with randomized map, economy bias, militia, markets, raids, and AI doctrines.
+ * Simulates a complete match from t=0 to maxTimeSec (supports 1v1 or 2..8 player FFA).
  */
 export function simulateFullMatch(gameData, factionIds, opts = {}) {
   const seed = opts.seed || 12345;
@@ -711,13 +812,22 @@ export function simulateFullMatch(gameData, factionIds, opts = {}) {
     }
     return arr;
   };
+  const startMode = ['normal', 'quick', 'advanced', 'basic'].includes(opts.startMode) ? opts.startMode : 'normal';
   const mapSize = normalizeMapSize(opts.mapSize || MAP_SIZES[Math.floor(rng() * MAP_SIZES.length)]);
-  const maxTimeSec = opts.maxTimeSec || (['100p', '150p', '200p'].includes(mapSize) ? 7200 : 5400); // 120m on 100-200p maps, 90m otherwise
+  const maxTimeSec = opts.maxTimeSec || (['100p', '150p', '200p'].includes(mapSize) ? 7200 : 5400);
   const ecoBiases = ['balanced', 'metal_rich', 'crystal_rich', 'commerce_rich'];
   const ecoBias = opts.ecoBias || ecoBiases[Math.floor(rng() * ecoBiases.length)];
-  const militiaMult = opts.militiaMult || (0.8 + rng() * 0.45);
+  const militiaMult = opts.militiaMult ?? (0.8 + rng() * 0.45);
   const marketsEnabled = opts.marketsEnabled !== false;
   const raidsEnabled = opts.raidsEnabled !== false;
+  const multiFleet = opts.multiFleet !== false;
+  const useItems = opts.useItems !== false;
+  const combatOptsBase = {
+    useAbilities: opts.useAbilities !== false,
+    useStrikecraft: opts.useStrikecraft !== false,
+    useFiringArcs: opts.useFiringArcs !== false
+  };
+  const recordTimeline = !!opts.recordTimeline;
 
   const planets = factionIds.length === 2
     ? generateSymmetric1v1Map(mapSize, rng, ecoBias, militiaMult)
@@ -725,32 +835,38 @@ export function simulateFullMatch(gameData, factionIds, opts = {}) {
 
   const players = factionIds.map((fId, idx) => {
     const faction = gameData.factions[fId];
+    const smCfg = (faction.startModes && faction.startModes[startMode]) || faction;
     const doctrine = (opts.doctrines && opts.doctrines[idx]) || DOCTRINES[Math.floor(rng() * DOCTRINES.length)];
     const homePl = planets.find(p => p.homeOf === idx);
-    if (faction.initial) {
-      Object.assign(homePl, faction.initial);
+    if (smCfg.initial) {
+      Object.assign(homePl, smCfg.initial);
       homePl.popCap = Math.max(homePl.popCap, homePl.pop);
     }
     const pState = {
       idx,
       factionId: fId,
       faction,
+      planetItemById: new Map((faction.planetItems || []).map(x => [x.id, x])),
       doctrine,
       alive: true,
       homePlanetId: homePl.id,
-      credits: faction.startAssets.credits,
-      metal: faction.startAssets.metal,
-      crystal: faction.startAssets.crystal,
-      exotics: faction.initExo
-        ? { defense: 0, offense: 0, utility: 0, economic: 0, ultimate: 0, ...faction.initExo }
+      credits: smCfg.startAssets.credits,
+      metal: smCfg.startAssets.metal,
+      crystal: smCfg.startAssets.crystal,
+      exotics: smCfg.initExo
+        ? { defense: 0, offense: 0, utility: 0, economic: 0, ultimate: 0, ...smCfg.initExo }
         : { defense: 1, offense: 1, utility: 1, economic: 1, ultimate: 0 },
-      techs: new Set(faction.starterTech || []),
+      extraSupply: smCfg.extraSupply || 0,
+      techs: new Set(smCfg.starterTech || []),
       mods: null,
       researchQueue: [],
       exoticQueue: [],
       shipQueue: [],
-      fleet: [], // [{ uid, role, supply, level, xp }]
+      fleet: [],        // main offensive fleet: [{ uid, role, supply, level, xp, items: [] }]
+      defFleet: [],     // optional defense reserve fleet (when multiFleet enabled)
       fleetPlanetId: homePl.id,
+      defPlanetId: homePl.id,
+      siegePlanetId: -1,
       travelTarget: -1,
       travelEta: 0,
       travelCarry: 0,
@@ -763,7 +879,6 @@ export function simulateFullMatch(gameData, factionIds, opts = {}) {
       mobileOrdered: 0,
       mobileInstalled: false,
       maxSupply: 120,
-      equippedItemTier: 0,
       // Telemetry
       totalDamageDealt: 0,
       totalScDamage: 0,
@@ -781,33 +896,34 @@ export function simulateFullMatch(gameData, factionIds, opts = {}) {
       eliminatedAt: -1
     };
     pState.mods = computeFactionModifiers(faction, pState.techs);
+    syncPlanetTrackCaps(pState, homePl);
     pState.maxSupply = computeMaxSupply(pState, planets);
     pState.peakMaxSupply = pState.maxSupply;
 
-    // Spawn starting structures, instant starting ships & delayed arrivals (hyperspace / free capital build)
-    for (const st of (faction.startStructures || [])) {
-      homePl.structures.push({ uid: st.uid, role: st.role });
-      if (st.role === 'frigate_factory') pState.hasFrigFactory = true;
-      if (st.role === 'capital_factory') pState.hasCapFactory = true;
-      if (st.role === 'civ_lab') pState.civLabs++;
-      if (st.role === 'mil_lab') pState.milLabs++;
+    for (const st of (smCfg.startStructures || [])) {
+      homePl.structures.push({ uid: st.uid, role: st.role, items: [] });
     }
-    for (const suId of faction.startCapUnits) {
+    syncPlayerStructures(pState, [homePl]);
+
+    for (const suId of (smCfg.startCapUnits || [])) {
       const u = faction.units[suId];
-      if (u) pState.fleet.push({ uid: suId, role: u.role, supply: u.supply, level: 1, xp: 0 });
+      if (u) pState.fleet.push({ uid: suId, role: u.role, supply: u.supply, level: 1, xp: 0, items: [] });
     }
-    for (const arr of (faction.arrivals || [])) {
+    for (const arr of (smCfg.arrivals || [])) {
       const u = faction.units[arr.uid];
       if (u) pState.shipQueue.push({ uid: u.id, role: u.role, supply: u.supply, rem: arr.rem, initial: true });
     }
     return pState;
   });
 
+  const timeline = recordTimeline ? [] : null;
+  const battleLog = recordTimeline ? [] : null;
+
   let winnerIdx = -1;
   let winReason = 'timeout_score';
   let endTime = maxTimeSec;
 
-  const DT = 10; // 10-second strategic ticks
+  const DT = 10;
 
   for (let t = DT; t <= maxTimeSec; t += DT) {
     const alivePlayers = players.filter(p => p.alive);
@@ -817,29 +933,32 @@ export function simulateFullMatch(gameData, factionIds, opts = {}) {
       endTime = t;
       break;
     }
-    // Shuffle player turn order deterministically each tick to eliminate seat-order bias
     shuffleOrder(alivePlayers);
 
-    // 1. Economy, population growth, queues & AI macro decisions for each alive player
     for (const p of alivePlayers) {
       const f = p.faction;
+      const emp = p.mods.emp;
       const dw = getDoctrineWeights(p.doctrine);
       const myPlanets = planets.filter(pl => pl.owner === p.idx);
       const homeOff = myPlanets.findIndex(q => q.id >= p.homePlanetId);
       if (homeOff > 0) myPlanets.push(...myPlanets.splice(0, homeOff));
       if (myPlanets.length === 0 || !planets[p.homePlanetId] || planets[p.homePlanetId].owner !== p.idx) {
-        // Home planet lost -> eliminated! (standard Sins II Home Planet Victory!)
         p.alive = false;
         p.eliminatedAt = t;
         continue;
       }
       if (myPlanets.length > p.peakPlanets) p.peakPlanets = myPlanets.length;
+      syncPlayerStructures(p, myPlanets);
 
-      // Income & Planet growth
+      // Income, population growth & planet repair
+      const popRate = 0.35 * Math.max(0.2, 1 + emp.pop_growth_rate);
+      const hpRegen = 4 + emp.planet_hp_restore_rate;
       let crInc = 0, mInc = 0, cInc = 0;
       for (const pl of myPlanets) {
-        if (pl.pop < pl.popCap) pl.pop = Math.min(pl.popCap, pl.pop + 0.35 * DT);
-        if (pl.hp < pl.maxHp) pl.hp = Math.min(pl.maxHp, pl.hp + 4 * DT);
+        syncPlanetTrackCaps(p, pl);
+        if (pl.pop < pl.effPopCap) pl.pop = Math.min(pl.effPopCap, pl.pop + popRate * DT);
+        if (pl.hp < pl.maxHp) pl.hp = Math.min(pl.maxHp, pl.hp + hpRegen * DT);
+        if (pl.shield < pl.maxShield) pl.shield = Math.min(pl.maxShield, pl.shield + 6 * DT);
         const inc = computePlanetIncome(p, pl);
         crInc += inc.cr; mInc += inc.m; cInc += inc.c;
       }
@@ -847,7 +966,7 @@ export function simulateFullMatch(gameData, factionIds, opts = {}) {
       p.metal += mInc * DT;
       p.crystal += cInc * DT;
 
-      // NPC Market rebalancing (rebalance excess resources every 40s at realistic market rates)
+      // NPC Market rebalancing
       if (marketsEnabled && t % 40 === 0) {
         if (p.metal > 1200 && p.credits < 800) { p.metal -= 300; p.credits += 450; }
         if (p.crystal > 1200 && p.credits < 800) { p.crystal -= 300; p.credits += 450; }
@@ -858,7 +977,7 @@ export function simulateFullMatch(gameData, factionIds, opts = {}) {
       // Advance Research Queue
       for (let i = p.researchQueue.length - 1; i >= 0; i--) {
         const q = p.researchQueue[i];
-        const rate = 1 + (q.domain === 'civilian' ? p.mods.emp.civilian_research_rate : p.mods.emp.military_research_rate);
+        const rate = Math.max(0.25, 1 + (q.domain === 'civilian' ? emp.civilian_research_rate : emp.military_research_rate));
         q.rem -= DT * rate;
         if (q.rem <= 0) {
           p.techs.add(q.id);
@@ -873,111 +992,176 @@ export function simulateFullMatch(gameData, factionIds, opts = {}) {
       p.maxSupply = computeMaxSupply(p, planets);
       if (p.maxSupply > p.peakMaxSupply) p.peakMaxSupply = p.maxSupply;
 
-      // Advance Exotic Queue
+      // Advance Exotic Queue (with real exotic_factory_modifiers build_time!)
+      const exoSpeedMult = 1 / Math.max(0.35, 1 + p.mods.emp.exotic_build_time);
       for (let i = p.exoticQueue.length - 1; i >= 0; i--) {
         const q = p.exoticQueue[i];
-        q.rem -= DT * Math.max(1, p.exoticFactories);
+        q.rem -= DT * Math.max(1, p.exoticFactories) * exoSpeedMult;
         if (q.rem <= 0) {
           p.exotics[q.type] = (p.exotics[q.type] || 0) + 1;
           p.exoticQueue.splice(i, 1);
         }
       }
 
-      // Advance Ship Production Queue
-      const shipBuildSpeed = Math.min(5, 1 + 0.35 * Math.max(0, myPlanets.length - 1));
+      // Advance Ship Production Queue (with real factory_unit_build_time!)
+      const facTimeMult = 1 / Math.max(0.35, 1 + p.mods.emp.factory_build_time);
+      const shipBuildSpeed = Math.min(5, 1 + 0.35 * Math.max(0, myPlanets.length - 1)) * facTimeMult;
       for (let i = p.shipQueue.length - 1; i >= 0; i--) {
         const q = p.shipQueue[i];
         q.rem -= DT * (q.initial ? 1 : shipBuildSpeed);
         if (q.rem <= 0) {
-          p.fleet.push({ uid: q.uid, role: q.role, supply: q.supply, level: 1, xp: 0 });
+          const newShip = { uid: q.uid, role: q.role, supply: q.supply, level: 1, xp: 0, items: [] };
+          // Multi-fleet allocation: when defense reserve is active & under 28% supply, reinforce defense fleet
+          const mainSup = p.fleet.reduce((a, b) => a + b.supply, 0);
+          const defSup = p.defFleet.reduce((a, b) => a + b.supply, 0);
+          if (multiFleet && myPlanets.length >= 4 && (mainSup + defSup) >= 650 && defSup < (mainSup + defSup) * 0.28 && q.role !== 'titan') {
+            p.defFleet.push(newShip);
+          } else {
+            p.fleet.push(newShip);
+          }
           if (q.role === 'titan' && p.titanBuiltAt < 0) p.titanBuiltAt = t;
           p.shipQueue.splice(i, 1);
         }
       }
 
       // === AI MACRO SPENDING ===
-      // (a) Core factories first (Frigate -> Capital -> Exotic -> Titan)
+      const homePl = planets[p.homePlanetId];
+      // (a) Core factories (placed on homeworld or an interior planet with free military/civilian slots)
+      const placeStruct = (unitDef, role, preferPl = homePl) => {
+        const list = preferPl ? [preferPl, ...myPlanets.filter(x => x !== preferPl)] : myPlanets;
+        for (const pl of list) {
+          if (!canBuildLimitedUnit(p, unitDef, pl)) continue;
+          const sl = getPlanetSlots(p, pl);
+          const isMil = unitDef.slotsRequired ? unitDef.slotsRequired.type === 'military' : ['defense', 'starbase', 'inhibitor', 'repair_bay', 'titan_factory'].includes(role);
+          const need = unitDef.slotsRequired ? unitDef.slotsRequired.count : 1;
+          if (isMil ? (sl.usedMil + need <= sl.maxMil) : (sl.usedCiv + need <= sl.maxCiv)) {
+            pl.structures.push({ uid: unitDef.id, role, items: [] });
+            return pl;
+          }
+        }
+        return null;
+      };
+
       if (!p.hasFrigFactory) {
         const ff = getStructureByRole(f, 'frigate_factory');
-        if (ff && canAfford(p, ff.price)) {
-          spend(p, ff.price);
-          planets[p.homePlanetId].structures.push({ uid: ff.id, role: 'frigate_factory' });
-          p.hasFrigFactory = true;
+        if (ff && canAfford(p, ff.price) && placeStruct(ff, 'frigate_factory')) {
+          spend(p, ff.price); p.hasFrigFactory = true;
         }
       }
       if (!p.hasCapFactory && t >= 60) {
         const cf = getStructureByRole(f, 'capital_factory');
-        if (cf && canAfford(p, cf.price)) {
-          spend(p, cf.price);
-          planets[p.homePlanetId].structures.push({ uid: cf.id, role: 'capital_factory' });
-          p.hasCapFactory = true;
+        if (cf && canAfford(p, cf.price) && placeStruct(cf, 'capital_factory')) {
+          spend(p, cf.price); p.hasCapFactory = true;
         }
       }
       if (p.exoticFactories < (t > 1200 ? 2 : 1) && t >= 240) {
         const ef = getStructureByRole(f, 'exotic_factory');
-        if (ef && hasPrereqs(ef.prereqs, p.techs) && canAfford(p, ef.price)) {
-          spend(p, ef.price);
-          planets[p.homePlanetId].structures.push({ uid: ef.id, role: 'exotic_factory' });
-          p.exoticFactories++;
+        if (ef && hasPrereqs(ef.prereqs, p.techs) && canAfford(p, ef.price) && placeStruct(ef, 'exotic_factory')) {
+          spend(p, ef.price); p.exoticFactories++;
         }
       }
       if (!p.hasTitanFactory && t >= dw.titanMinTime - 300) {
         const tf = getStructureByRole(f, 'titan_factory');
-        if (tf && hasPrereqs(tf.prereqs, p.techs) && canAfford(p, tf.price, tf.exotics)) {
-          spend(p, tf.price, tf.exotics);
-          planets[p.homePlanetId].structures.push({ uid: tf.id, role: 'titan_factory' });
-          p.hasTitanFactory = true;
+        if (tf && hasPrereqs(tf.prereqs, p.techs) && canAfford(p, tf.price, tf.exotics) && placeStruct(tf, 'titan_factory')) {
+          spend(p, tf.price, tf.exotics); p.hasTitanFactory = true;
         }
       }
 
-      // (b) Build orbital extractors & planet track upgrades (scales cleanly on massive 200-planet maps)
+      // (b) Orbital extractors & real planet track upgrades (using real JSON track prices & extractor prices!)
+      const mExtDef = getStructureByRole(f, 'metal_extractor');
+      const cExtDef = getStructureByRole(f, 'crystal_extractor');
+      const mExtPrice = (mExtDef && mExtDef.price.credits > 0) ? mExtDef.price : { credits: 200, metal: 0, crystal: 0 };
+      const cExtPrice = (cExtDef && cExtDef.price.credits > 0) ? cExtDef.price : { credits: 200, metal: 0, crystal: 0 };
+
       const fleetFillRatio = getUsedSupply(p) / Math.max(1, p.maxSupply);
       const ecoBudgetScale = fleetFillRatio < 0.55 ? 0.35 : 1.0;
       let ecoActions = 0;
       const maxEcoActions = fleetFillRatio < 0.55 ? 1 : Math.min(8, 2 + Math.floor(myPlanets.length / 4));
       for (const pl of myPlanets) {
         if (ecoActions >= maxEcoActions) break;
-        if (pl.metalExt < pl.metalAst && canAfford(p, { credits: 200, metal: 0, crystal: 0 })) {
-          spend(p, { credits: 200, metal: 0, crystal: 0 }); pl.metalExt++; ecoActions++; continue;
+        if (pl.metalExt < pl.metalAst && canAfford(p, mExtPrice)) {
+          spend(p, mExtPrice); pl.metalExt++; ecoActions++; continue;
         }
-        if (pl.crysExt < pl.crysAst && canAfford(p, { credits: 200, metal: 0, crystal: 0 })) {
-          spend(p, { credits: 200, metal: 0, crystal: 0 }); pl.crysExt++; ecoActions++; continue;
+        if (pl.crysExt < pl.crysAst && canAfford(p, cExtPrice)) {
+          spend(p, cExtPrice); pl.crysExt++; ecoActions++; continue;
+        }
+        const ptEarly = getPlanetTypeDef(f, pl.type);
+        const slEarly = getPlanetSlots(p, pl);
+        if (ptEarly && pl.logLv + 1 < ptEarly.logistics.length && slEarly.usedCiv >= slEarly.maxCiv - 1) {
+          const lp = ptEarly.logistics[pl.logLv + 1]?.price || { credits: 350 + pl.logLv * 250, metal: 80, crystal: 60 };
+          if (canAfford(p, lp)) { spend(p, lp); pl.logLv++; ecoActions++; continue; }
         }
         if (rng() < dw.ecoShare * 0.25 * ecoBudgetScale) {
-          if (pl.commLv < 4 && canAfford(p, { credits: 350 + pl.commLv * 250, metal: 80, crystal: 40 })) {
-            spend(p, { credits: 350 + pl.commLv * 250, metal: 80, crystal: 40 }); pl.commLv++; ecoActions++;
-          } else if (pl.mineLv < 3 && canAfford(p, { credits: 300 + pl.mineLv * 220, metal: 60, crystal: 60 })) {
-            spend(p, { credits: 300 + pl.mineLv * 220, metal: 60, crystal: 60 }); pl.mineLv++; ecoActions++;
-          } else if (pl.planetItems.length < 2 && t > 480 && f.planetItems.length > 0 && canAfford(p, { credits: 600, metal: 150, crystal: 150 })) {
-            const availPi = f.planetItems.filter(pi => hasPrereqs(pi.prereqs, p.techs) && !pl.planetItems.includes(pi.id));
+          const pt = getPlanetTypeDef(f, pl.type);
+          const sl = getPlanetSlots(p, pl);
+          // Upgrade logistics if running out of civilian/item slots
+          if (pt && pl.logLv + 1 < pt.logistics.length && (sl.usedCiv >= sl.maxCiv - 1 || pl.logLv < 2)) {
+            const lp = pt.logistics[pl.logLv + 1]?.price || { credits: 350 + pl.logLv * 250, metal: 80, crystal: 60 };
+            if (canAfford(p, lp)) { spend(p, lp); pl.logLv++; ecoActions++; continue; }
+          }
+          if (pt && pl.commLv + 1 < Math.min(5, pt.commerce.length)) {
+            const cp = pt.commerce[pl.commLv + 1]?.price || { credits: 350 + pl.commLv * 250, metal: 80, crystal: 40 };
+            if (canAfford(p, cp)) { spend(p, cp); pl.commLv++; ecoActions++; continue; }
+          }
+          if (pt && pl.mineLv + 1 < Math.min(4, pt.mining.length)) {
+            const mp = pt.mining[pl.mineLv + 1]?.price || { credits: 300 + pl.mineLv * 220, metal: 60, crystal: 60 };
+            if (canAfford(p, mp)) { spend(p, mp); pl.mineLv++; ecoActions++; continue; }
+          }
+          if (useItems && pl.planetItems.length < sl.maxItems && t > 420 && f.planetItems.length > 0) {
+            const availPi = f.planetItems.filter(pi =>
+              hasPrereqs(pi.prereqs, p.techs)
+              && !pl.planetItems.includes(pi.id)
+              && (!pi.planetTypes.length || pi.planetTypes.includes(pl.type))
+              && canAfford(p, pi.price, pi.exotics)
+            );
             if (availPi.length) {
-              spend(p, { credits: 600, metal: 150, crystal: 150 });
-              pl.planetItems.push(availPi[Math.floor(rng() * availPi.length)].id);
+              const chosen = availPi[Math.floor(rng() * availPi.length)];
+              spend(p, chosen.price, chosen.exotics);
+              pl.planetItems.push(chosen.id);
               ecoActions++;
             }
           }
         }
       }
 
-      // (c) Build Civilian & Military Labs using real faction lab costs & tier curves!
-      // Orbital labs + planet research tracks scale with empire size (up to ~3.5 research pts per owned planet)
+      // (c) Build Civilian & Military Labs on planets (boost civ labs if adjacent biomes need higher civilian tier!)
+      let minCivForColony = 0;
+      for (const pl of myPlanets) {
+        for (const nid of pl.neighbors) {
+          const np = planets[nid];
+          if (np.owner !== -1) continue;
+          const pt = getPlanetTypeDef(f, np.type);
+          if (pt && pt.colonizePrereqs.length && !hasPrereqs(pt.colonizePrereqs, p.techs)) {
+            for (const g of pt.colonizePrereqs) for (const rid of g) {
+              const rs = f.research[rid];
+              if (rs && rs.domain === 'civilian') {
+                const needPts = f.researchTiers.civilian[Math.min(rs.tier, f.researchTiers.civilian.length - 1)] || 1;
+                if (needPts > minCivForColony) minCivForColony = needPts;
+              }
+            }
+          }
+        }
+      }
       const milMaxNeeded = f.researchTiers.military[f.researchTiers.military.length - 1] || 25;
       const civMaxNeeded = f.researchTiers.civilian[f.researchTiers.civilian.length - 1] || 25;
       const empireLabCap = Math.max(4, Math.floor(myPlanets.length * 3.5));
       const timeLabTarget = Math.max(1, Math.floor((t / 130) * dw.labRamp));
       const desiredMil = Math.min(milMaxNeeded, empireLabCap, timeLabTarget);
-      const desiredCiv = Math.min(civMaxNeeded, empireLabCap, Math.ceil(timeLabTarget * 0.9));
+      const desiredCiv = Math.min(civMaxNeeded, Math.max(empireLabCap, minCivForColony), Math.max(Math.ceil(timeLabTarget * 0.9), minCivForColony));
 
       const milLabDef = getStructureByRole(f, 'mil_lab');
       const civLabDef = getStructureByRole(f, 'civ_lab');
-      const milLabPrice = (milLabDef && milLabDef.price) || { credits: 350, metal: 100, crystal: 100 };
-      const civLabPrice = (civLabDef && civLabDef.price) || { credits: 350, metal: 100, crystal: 100 };
-
-      if (p.milLabs < desiredMil && canAfford(p, milLabPrice)) {
-        spend(p, milLabPrice); p.milLabs++;
+      if (p.milLabs < desiredMil && milLabDef && canAfford(p, milLabDef.price)) {
+        if (placeStruct(milLabDef, 'mil_lab', null)) {
+          spend(p, milLabDef.price);
+          p.milLabs += (milLabDef.researchPoints?.military || 1);
+        }
       }
-      if (p.civLabs < desiredCiv && canAfford(p, civLabPrice)) {
-        spend(p, civLabPrice); p.civLabs++;
+      if (p.civLabs < desiredCiv && civLabDef && canAfford(p, civLabDef.price)) {
+        if (placeStruct(civLabDef, 'civ_lab', null)) {
+          spend(p, civLabDef.price);
+          p.civLabs += (civLabDef.researchPoints?.civilian || 1);
+        }
       }
 
       // (d) Queue Trade Ports on interior planets
@@ -985,27 +1169,47 @@ export function simulateFullMatch(gameData, factionIds, opts = {}) {
         const tp = getStructureByRole(f, 'trade_port');
         if (tp && hasPrereqs(tp.prereqs, p.techs) && canAfford(p, tp.price)) {
           const pl = myPlanets[Math.floor(rng() * myPlanets.length)];
-          if (pl.structures.filter(s => s.role === 'trade_port').length < 1) {
+          if (pl.structures.filter(s => s.role === 'trade_port').length < 1 && placeStruct(tp, 'trade_port', pl)) {
             spend(p, tp.price);
-            pl.structures.push({ uid: tp.id, role: 'trade_port' });
           }
         }
       }
 
-      // (e) Queue Research (up to 2 concurrent: 1 civ + 1 mil)
+      // Identify full prerequisite chain of colonization techs needed for adjacent neutral biomes
+      const wantedColonyTechs = new Set();
+      const addTechChain = (rId) => {
+        if (!rId || wantedColonyTechs.has(rId) || p.techs.has(rId)) return;
+        const rs = f.research[rId];
+        if (!rs) return;
+        wantedColonyTechs.add(rId);
+        if (rs.prereqs && rs.prereqs.length) {
+          for (const pre of rs.prereqs[0]) addTechChain(pre);
+        }
+      };
+      for (const pl of myPlanets) {
+        for (const nid of pl.neighbors) {
+          const np = planets[nid];
+          if (np.owner !== -1) continue;
+          const pt = getPlanetTypeDef(f, np.type);
+          if (pt && pt.colonizePrereqs.length && !hasPrereqs(pt.colonizePrereqs, p.techs)) {
+            for (const g of pt.colonizePrereqs) for (const rid of g) addTechChain(rid);
+          }
+        }
+      }
+
+      // (e) Queue Research (up to 2 concurrent)
       if (p.researchQueue.length < 2) {
-        const nextRs = pickNextResearch(p, dw, t, rng);
+        const nextRs = pickNextResearch(p, dw, t, wantedColonyTechs, rng);
         if (nextRs && canAfford(p, nextRs.price, nextRs.exotics)) {
           spend(p, nextRs.price, nextRs.exotics);
           p.researchQueue.push({ id: nextRs.id, domain: nextRs.domain, tier: nextRs.tier, rem: nextRs.time });
         }
       }
 
-      // (f) Queue Exotics when factory exists & pool is low (respecting ultimateTech + Wraith mobile refinery!)
-      const hasHiveship = p.fleet.some(s =>
-        s.uid === 'wraith_capital_hiveship' ||
-        s.uid === 'wraith_cruiser_todd_hive' ||
-        s.uid === 'wraith_capital_hiveship_kamikaze'
+      // (f) Queue Exotics
+      const allShipsNow = getAllFleetShips(p);
+      const hasHiveship = allShipsNow.some(s =>
+        s.uid === 'wraith_capital_hiveship' || s.uid === 'wraith_cruiser_todd_hive' || s.uid === 'wraith_capital_hiveship_kamikaze'
       );
       if (f.isWraithSupply && p.techs.has('wraith_research_unlock_item_mobile_exotic_factory') && !p.mobileOrdered && hasHiveship && canAfford(p, { credits: 1200, metal: 375, crystal: 250 })) {
         spend(p, { credits: 1200, metal: 375, crystal: 250 });
@@ -1014,7 +1218,7 @@ export function simulateFullMatch(gameData, factionIds, opts = {}) {
       if (p.mobileOrdered && p.mobileOrdered <= t) p.mobileInstalled = true;
       const hasExoCap = p.exoticFactories > 0 || (f.isWraithSupply && p.mobileInstalled && hasHiveship);
       if (hasExoCap && p.exoticQueue.length < 2) {
-        const titDef = getStructureByRole(f, 'titan') || Object.values(f.units).find(u => u.role === 'titan');
+        const titDef = Object.values(f.units).find(u => u.role === 'titan');
         const titEx = (titDef && titDef.exotics) || {};
         const exoTypes = t > dw.titanMinTime - 700
           ? ['ultimate', 'offense', 'defense', 'utility', 'economic']
@@ -1030,57 +1234,60 @@ export function simulateFullMatch(gameData, factionIds, opts = {}) {
         }
       }
 
-      // (g) Upgrade ship component tier on capitals/titans over time
-      if (t > 600 && p.equippedItemTier < 4 && canAfford(p, { credits: 650, metal: 180, crystal: 180 })) {
-        if (rng() < 0.08) {
-          spend(p, { credits: 650, metal: 180, crystal: 180 });
-          p.equippedItemTier++;
+      // (g) Equip REAL ship / Titan / Starbase components (paying actual item prices & exotics!)
+      if (useItems && t > 360 && rng() < 0.22) {
+        const upgradables = allShipsNow.filter(s => s.role === 'titan' || s.role === 'capital');
+        if (upgradables.length) {
+          // Prioritize Titan weapon unlocks first, then capitals
+          upgradables.sort((a, b) => (b.role === 'titan' ? 1 : 0) - (a.role === 'titan' ? 1 : 0) || (a.items?.length || 0) - (b.items?.length || 0));
+          const targetSh = upgradables[0];
+          tryEquipRealComponent(p, targetSh, f.units[targetSh.uid], targetSh.level);
         }
       }
 
-      // (h) Fortify frontier planets with Defense Turrets, Repair Bays, Jump Inhibitors & Starbases!
+      // (h) Fortify frontier planets (Defense track upgrades + Starbase with real components + Turrets + Repair Bay + Inhibitor)
       const frontierPlanets = myPlanets.filter(pl => pl.neighbors.some(nid => planets[nid].owner !== p.idx && planets[nid].owner !== -1));
       if (frontierPlanets.length > 0 && rng() < 0.25 * dw.fortressBias) {
         const fpl = frontierPlanets[Math.floor(rng() * frontierPlanets.length)];
-        // Starbase first on key chokepoint
+        const pt = getPlanetTypeDef(f, fpl.type);
+        if (pt && fpl.defLv + 1 < Math.min(4, pt.defense.length)) {
+          const dp = pt.defense[fpl.defLv + 1]?.price || { credits: 350, metal: 120, crystal: 80 };
+          if (canAfford(p, dp)) { spend(p, dp); fpl.defLv++; syncPlanetTrackCaps(p, fpl); }
+        }
         if (!fpl.starbase && t > 720) {
           const sb = getStructureByRole(f, 'starbase');
-          if (sb && hasPrereqs(sb.prereqs, p.techs) && canAfford(p, sb.price, sb.exotics)) {
+          if (sb && hasPrereqs(sb.prereqs, p.techs) && canAfford(p, sb.price, sb.exotics) && canBuildLimitedUnit(p, sb, fpl)) {
             spend(p, sb.price, sb.exotics);
-            fpl.structures.push({ uid: sb.id, role: 'starbase' });
+            fpl.structures.push({ uid: sb.id, role: 'starbase', items: [] });
             fpl.starbase = true;
             p.starbasesBuilt++;
           }
+        } else if (useItems && fpl.starbase) {
+          const sbObj = fpl.structures.find(s => s.role === 'starbase');
+          if (sbObj && f.units[sbObj.uid]) tryEquipRealComponent(p, sbObj, f.units[sbObj.uid], 1);
         }
-        // Defense platforms & repair bay & inhibitor
         const defCount = fpl.structures.filter(s => s.role === 'defense').length;
         if (defCount < Math.round(4 * dw.fortressBias)) {
           const defs = Object.values(f.units).filter(u => u.role === 'defense' && hasPrereqs(u.prereqs, p.techs));
           if (defs.length) {
             const dUnit = defs[Math.floor(rng() * defs.length)];
-            if (canAfford(p, dUnit.price, dUnit.exotics)) {
+            if (canAfford(p, dUnit.price, dUnit.exotics) && placeStruct(dUnit, 'defense', fpl)) {
               spend(p, dUnit.price, dUnit.exotics);
-              fpl.structures.push({ uid: dUnit.id, role: 'defense' });
             }
           }
         }
         if (!fpl.structures.some(s => s.role === 'repair_bay')) {
           const rb = getStructureByRole(f, 'repair_bay');
-          if (rb && hasPrereqs(rb.prereqs, p.techs) && canAfford(p, rb.price)) {
-            spend(p, rb.price);
-            fpl.structures.push({ uid: rb.id, role: 'repair_bay' });
-          }
+          if (rb && hasPrereqs(rb.prereqs, p.techs) && canAfford(p, rb.price) && placeStruct(rb, 'repair_bay', fpl)) spend(p, rb.price);
         }
         if (t > 1200 && !fpl.structures.some(s => s.role === 'inhibitor')) {
           const inh = getStructureByRole(f, 'inhibitor');
-          if (inh && hasPrereqs(inh.prereqs, p.techs) && canAfford(p, inh.price)) {
-            spend(p, inh.price);
-            fpl.structures.push({ uid: inh.id, role: 'inhibitor' });
-          }
+          if (inh && hasPrereqs(inh.prereqs, p.techs) && canAfford(p, inh.price) && placeStruct(inh, 'inhibitor', fpl)) spend(p, inh.price);
         }
       }
 
-      // (i) Build Ships up to maxSupply! (Reserve supply/resources for Titan once Titan Factory is ready!)
+      // (i) Build Ships (using real factory_unit_build_price modifier!)
+      const priceMult = Math.max(0.5, 1 + p.mods.emp.factory_build_price);
       const titDefReady = p.hasTitanFactory && p.titanBuiltAt < 0
         ? Object.values(f.units).find(u => u.role === 'titan' && hasPrereqs(u.prereqs, p.techs) && canBuildLimitedUnit(p, u))
         : null;
@@ -1092,103 +1299,177 @@ export function simulateFullMatch(gameData, factionIds, opts = {}) {
         const freeSup = p.maxSupply - usedSup;
         if (freeSup < 6) break;
 
-        // If Titan is ready & affordable, build it immediately!
-        if (titDefReady && titDefReady.supply <= freeSup && canAfford(p, titDefReady.price, titDefReady.exotics)) {
-          spend(p, titDefReady.price, titDefReady.exotics);
-          p.shipQueue.push({ uid: titDefReady.id, role: 'titan', supply: titDefReady.supply, rem: titDefReady.buildTime });
-          buildsThisTick++;
-          break;
+        if (titDefReady && titDefReady.supply <= freeSup) {
+          const tPrice = scalePrice(titDefReady.price, priceMult);
+          if (canAfford(p, tPrice, titDefReady.exotics)) {
+            spend(p, tPrice, titDefReady.exotics);
+            p.shipQueue.push({ uid: titDefReady.id, role: 'titan', supply: titDefReady.supply, rem: titDefReady.buildTime });
+            buildsThisTick++;
+            break;
+          }
         }
-        // Hold supply buffer if saving for Titan and we already have a decent standing fleet
         if (titanReserveSup > 0 && freeSup <= titanReserveSup + 30 && usedSup > 400) break;
 
-        let bestUnit = null, bestScore = -1;
+        let bestUnit = null, bestScore = -1, bestPrice = null;
         for (const u of Object.values(f.units)) {
           if (u.supply > freeSup) continue;
-          if (!canAfford(p, u.price, u.exotics)) continue;
+          const uPrice = scalePrice(u.price, priceMult);
+          if (!canAfford(p, uPrice, u.exotics)) continue;
           const sc = scoreUnitForBuild(u, p, dw, t, rng);
-          if (sc > bestScore) { bestScore = sc; bestUnit = u; }
+          if (sc > bestScore) { bestScore = sc; bestUnit = u; bestPrice = uPrice; }
         }
         if (!bestUnit) break;
-        spend(p, bestUnit.price, bestUnit.exotics);
+        spend(p, bestPrice, bestUnit.exotics);
         p.shipQueue.push({ uid: bestUnit.id, role: bestUnit.role, supply: bestUnit.supply, rem: bestUnit.buildTime });
         buildsThisTick++;
       }
 
-      // (j) Fleet movement, homeworld defense, neutral expansion & enemy attacks!
+      // Keep defense reserve positioned on most threatened frontier or homeworld
+      if (multiFleet && p.defFleet.length > 0) {
+        const threatPl = frontierPlanets[0] || homePl;
+        p.defPlanetId = threatPl.id;
+      }
+
+      // (j) Fleet movement, continuous siege, homeworld defense, neutral expansion & enemy attacks
       const homeUnderThreat = players.some(ep =>
         ep.alive && ep.idx !== p.idx && (
           ep.travelTarget === p.homePlanetId ||
+          ep.siegePlanetId === p.homePlanetId ||
           planets[p.homePlanetId].neighbors.some(nid => planets[nid].owner === ep.idx)
         )
       );
-      if (homeUnderThreat && p.travelEta > 0 && p.travelTarget !== p.homePlanetId && p.fleetPlanetId !== p.homePlanetId) {
-        // Emergency recall to defend Homeworld!
-        p.travelTarget = p.homePlanetId;
-        p.travelEta = Math.min(p.travelEta, 20);
+      if (homeUnderThreat && p.fleetPlanetId !== p.homePlanetId) {
+        if (p.siegePlanetId >= 0) p.siegePlanetId = -1;
+        if (p.travelEta > 0 && p.travelTarget !== p.homePlanetId) {
+          p.travelTarget = p.homePlanetId;
+          p.travelEta = Math.min(p.travelEta, 20);
+        }
       }
 
-      if (p.travelEta > 0) {
+      // Helper to resolve orbital bombardment over one tick (or initial capture burst)
+      const bombardPlanet = (targetPl, secs) => {
+        const bMult = Math.max(0.2, 1 + p.mods.emp.bomb_dmg_scalar) / Math.max(0.45, 1 + p.mods.emp.bomb_cd_scalar);
+        let bombDps = 0;
+        for (const sh of p.fleet) bombDps += (f.units[sh.uid].totalBombDps || 0) * bMult;
+        if (bombDps <= 0) return false;
+        const defP = targetPl.owner >= 0 ? players[targetPl.owner] : null;
+        const defScale = defP ? Math.max(0.3, 1 + (defP.mods.emp.bombing_taken_scalar || 0)) : 1;
+        let dmg = bombDps * secs * defScale;
+        if (targetPl.shield > 0) {
+          const abs = Math.min(targetPl.shield, dmg);
+          targetPl.shield -= abs;
+          dmg -= abs;
+        }
+        targetPl.hp -= dmg;
+        if (targetPl.hp <= 0) {
+          targetPl.owner = p.idx;
+          targetPl.hp = targetPl.maxHp * 0.4;
+          targetPl.shield = 0;
+          targetPl.structures = [];
+          targetPl.starbase = false;
+          targetPl.planetItems = [];
+          targetPl.commLv = Math.max(0, targetPl.commLv - 1);
+          targetPl.mineLv = Math.max(0, targetPl.mineLv - 1);
+          p.siegePlanetId = -1;
+          return true;
+        }
+        return false;
+      };
+
+      // Active ongoing siege from previous tick
+      if (p.siegePlanetId >= 0 && p.travelEta <= 0) {
+        const sPl = planets[p.siegePlanetId];
+        if (!sPl || sPl.owner === p.idx || p.fleet.length === 0) {
+          p.siegePlanetId = -1;
+        } else {
+          // If enemy reinforced or has defenses remaining, fight; else continue bombarding!
+          const defPlayer = sPl.owner >= 0 ? players[sPl.owner] : null;
+          const defMainHere = defPlayer && defPlayer.alive && defPlayer.fleetPlanetId === sPl.id && defPlayer.travelEta <= 0 && defPlayer.fleet.length > 0;
+          const defResHere = defPlayer && defPlayer.alive && defPlayer.defPlanetId === sPl.id && defPlayer.defFleet.length > 0;
+          if (!defMainHere && !defResHere) {
+            bombardPlanet(sPl, DT * 3); // 30s effective siege progress per strategic tick
+          } else {
+            p.siegePlanetId = -1;
+          }
+        }
+      } else if (p.travelEta > 0) {
         p.travelEta -= DT;
         if (p.travelEta <= 0) {
           p.travelCarry = Math.min(DT, Math.max(0, -p.travelEta));
           p.travelEta = 0;
           p.fleetPlanetId = p.travelTarget;
           p.travelTarget = -1;
-          // Resolve arrival!
           const targetPl = planets[p.fleetPlanetId];
+
           if (targetPl.owner === -1) {
-            // Fight neutral militia & colonize!
+            // Check colonization prerequisites!
+            const pt = getPlanetTypeDef(f, targetPl.type);
+            const canCol = !pt || (pt.canColonize && hasPrereqs(pt.colonizePrereqs, p.techs));
             const mil = buildMilitiaUnits(targetPl.militiaSup, rng);
             if (mil.length > 0 && p.fleet.length > 0) {
-              const attInst = p.fleet.map(sh => buildCombatUnitInstance(f.units[sh.uid], f, p.mods, sh.level, getShipItemBonus(p, f.units[sh.uid]), 0, 500));
-              const res = resolveTacticalBattle(attInst, mil, { rng, allowRetreatB: false });
-              applyPostBattleFleetUpdate(p, attInst, res, 0);
+              const attInst = p.fleet.map(sh => buildCombatUnitInstance(f.units[sh.uid], f, p.mods, sh.level, useItems ? sh.items : null, 0, 500, 0, combatOptsBase));
+              const res = resolveTacticalBattle(attInst, mil, { ...combatOptsBase, rng, allowRetreatB: false });
+              p.fleet = applyPostBattleFleetUpdate(p, p.fleet, attInst, res, 0, mil);
               if (res.winner === 0) {
                 targetPl.militiaSup = 0;
-                targetPl.owner = p.idx;
+                if (canCol) targetPl.owner = p.idx;
               } else {
                 p.fleetPlanetId = p.homePlanetId;
               }
             } else {
               targetPl.militiaSup = 0;
-              targetPl.owner = p.idx;
+              if (canCol) targetPl.owner = p.idx;
             }
           } else if (targetPl.owner !== p.idx) {
-            // FULL FLEET BATTLE vs ENEMY PLAYER + ORBITAL DEFENSES + STARBASE!
             const defPlayer = players[targetPl.owner];
-            const attInst = p.fleet.map(sh => buildCombatUnitInstance(f.units[sh.uid], f, p.mods, sh.level, getShipItemBonus(p, f.units[sh.uid]), 0, 500));
+            const attInst = p.fleet.map(sh => buildCombatUnitInstance(f.units[sh.uid], f, p.mods, sh.level, useItems ? sh.items : null, 0, 500, 0, combatOptsBase));
             const defInst = [];
             const defFleetHere = defPlayer && defPlayer.alive && (
               (defPlayer.fleetPlanetId === targetPl.id && defPlayer.travelEta <= 0) ||
               (targetPl.isHome && defPlayer.travelTarget === targetPl.id && defPlayer.travelEta <= 30)
+            );
+            const defReserveHere = defPlayer && defPlayer.alive && defPlayer.defFleet.length > 0 && (
+              defPlayer.defPlanetId === targetPl.id || targetPl.isHome
             );
             if (defFleetHere && defPlayer.travelEta > 0) {
               defPlayer.fleetPlanetId = targetPl.id;
               defPlayer.travelTarget = -1;
               defPlayer.travelEta = 0;
             }
+            let defMainCount = 0, defResCount = 0;
             if (defFleetHere) {
               for (const sh of defPlayer.fleet) {
                 const uDef = defPlayer.faction.units[sh.uid];
-                defInst.push(buildCombatUnitInstance(uDef, defPlayer.faction, defPlayer.mods, sh.level, getShipItemBonus(defPlayer, uDef), 1, 10500));
+                defInst.push(buildCombatUnitInstance(uDef, defPlayer.faction, defPlayer.mods, sh.level, useItems ? sh.items : null, 1, 10500, 0, combatOptsBase));
+                defMainCount++;
+              }
+            }
+            if (defReserveHere) {
+              for (const sh of defPlayer.defFleet) {
+                const uDef = defPlayer.faction.units[sh.uid];
+                defInst.push(buildCombatUnitInstance(uDef, defPlayer.faction, defPlayer.mods, sh.level, useItems ? sh.items : null, 1, 10700, 0, combatOptsBase));
+                defResCount++;
               }
             }
             for (const st of targetPl.structures) {
               if (['starbase', 'defense', 'inhibitor', 'repair_bay'].includes(st.role)) {
                 const sDef = defPlayer.faction.units[st.uid];
-                if (sDef) defInst.push(buildCombatUnitInstance(sDef, defPlayer.faction, defPlayer.mods, 1, null, 1, 11300));
+                if (sDef) defInst.push(buildCombatUnitInstance(sDef, defPlayer.faction, defPlayer.mods, 1, useItems ? st.items : null, 1, 11300, 0, combatOptsBase));
               }
             }
 
             let attackerHolds = true;
             if (defInst.length > 0 && attInst.length > 0) {
               const isDefHome = targetPl.isHome;
-              const res = resolveTacticalBattle(attInst, defInst, { rng, allowRetreatA: true, allowRetreatB: !isDefHome });
-              applyPostBattleFleetUpdate(p, attInst, res, 0);
-              if (defFleetHere) applyPostBattleFleetUpdate(defPlayer, defInst.filter(u => !u.isStructure), res, 1);
+              const res = resolveTacticalBattle(attInst, defInst, { ...combatOptsBase, rng, allowRetreatA: true, allowRetreatB: !isDefHome });
+              p.fleet = applyPostBattleFleetUpdate(p, p.fleet, attInst, res, 0, defInst);
+              if (defFleetHere) {
+                defPlayer.fleet = applyPostBattleFleetUpdate(defPlayer, defPlayer.fleet, defInst.slice(0, defMainCount), res, 1, attInst);
+              }
+              if (defReserveHere) {
+                defPlayer.defFleet = applyPostBattleFleetUpdate(defPlayer, defPlayer.defFleet, defInst.slice(defMainCount, defMainCount + defResCount), res, 1, attInst);
+              }
 
-              // Update surviving orbital structures on targetPl
               const aliveStructCounts = {};
               for (const su of defInst) if (su.isStructure && su.alive) aliveStructCounts[su.uid] = (aliveStructCounts[su.uid] || 0) + 1;
               targetPl.structures = targetPl.structures.filter(st => {
@@ -1201,24 +1482,29 @@ export function simulateFullMatch(gameData, factionIds, opts = {}) {
               attackerHolds = (res.winner === 0);
               if (attackerHolds) { p.battlesWon++; if (defPlayer) defPlayer.battlesLost++; }
               else if (res.winner === 1) { p.battlesLost++; if (defPlayer) defPlayer.battlesWon++; }
+
+              if (recordTimeline && (res.stats.supplyLost[0] + res.stats.supplyLost[1] >= 80 || targetPl.isHome)) {
+                battleLog.push({
+                  t,
+                  planetId: targetPl.id,
+                  isHome: targetPl.isHome,
+                  att: p.factionId,
+                  def: defPlayer.factionId,
+                  winner: attackerHolds ? p.factionId : (res.winner === 1 ? defPlayer.factionId : 'draw'),
+                  lostAtt: Math.round(res.stats.supplyLost[0]),
+                  lostDef: Math.round(res.stats.supplyLost[1]),
+                  dur: res.stats.duration
+                });
+              }
             }
 
             if (attackerHolds && p.fleet.length > 0) {
-              // Orbital bombardment using real totalBombDps only (no phantom +12 DPS per non-bombing ship)
-              let bombDps = 0;
-              for (const sh of p.fleet) bombDps += (f.units[sh.uid].totalBombDps || 0);
-              const bombDuration = 90; // realistic uncontested siege window before reinforcements arrive
-              targetPl.hp -= bombDps * bombDuration;
-              if (targetPl.hp <= 0) {
-                targetPl.owner = p.idx;
-                targetPl.hp = targetPl.maxHp * 0.4;
-                targetPl.structures = [];
-                targetPl.starbase = false;
-                targetPl.planetItems = [];
-                targetPl.commLv = Math.max(0, targetPl.commLv - 1);
-                targetPl.mineLv = Math.max(0, targetPl.mineLv - 1);
-              } else {
-                p.fleetPlanetId = p.homePlanetId;
+              // Initial 60s bombardment; if planet survives and we have bombDps, stay in siege!
+              const captured = bombardPlanet(targetPl, 60);
+              if (!captured) {
+                const hasBomb = p.fleet.some(sh => (f.units[sh.uid].totalBombDps || 0) > 0);
+                if (hasBomb) p.siegePlanetId = targetPl.id;
+                else p.fleetPlanetId = p.homePlanetId;
               }
             } else {
               p.fleetPlanetId = p.homePlanetId;
@@ -1226,60 +1512,61 @@ export function simulateFullMatch(gameData, factionIds, opts = {}) {
           }
         }
       } else if (p.fleet.length > 0) {
-        // Choose next strategic mission: defend endangered homeworld -> expand neutral -> attack enemy frontier
         const myStr = estimateFleetStrength(p.fleet, f, p.mods);
         const adjNeutral = [];
         const adjEnemy = [];
         for (const pl of myPlanets) {
           for (const nid of pl.neighbors) {
             const np = planets[nid];
-            if (np.owner === -1 && !adjNeutral.includes(np)) adjNeutral.push(np);
-            else if (np.owner !== p.idx && np.owner !== -1 && !adjEnemy.includes(np)) adjEnemy.push(np);
+            if (np.owner === -1 && !adjNeutral.includes(np)) {
+              const pt = getPlanetTypeDef(f, np.type);
+              if (!pt || (pt.canColonize && hasPrereqs(pt.colonizePrereqs, p.techs))) adjNeutral.push(np);
+            } else if (np.owner !== p.idx && np.owner !== -1 && !adjEnemy.includes(np)) {
+              adjEnemy.push(np);
+            }
           }
         }
 
-        // Priority 0: Defend Homeworld if an enemy is inbound or directly adjacent to Homeworld
         adjNeutral.sort((a, b) => a.militiaSup - b.militiaSup);
-        const enemyInboundHome = players.some(ep => ep.alive && ep.idx !== p.idx && ep.travelTarget === p.homePlanetId);
+        const enemyInboundHome = players.some(ep => ep.alive && ep.idx !== p.idx && (ep.travelTarget === p.homePlanetId || ep.siegePlanetId === p.homePlanetId));
         if (enemyInboundHome) {
           if (p.fleetPlanetId !== p.homePlanetId) {
             p.travelTarget = p.homePlanetId;
             p.travelEta = 20;
           }
         } else if (adjNeutral.length > 0 && myStr > adjNeutral[0].militiaSup * 17.5) {
-          // Priority 1: expand to adjacent neutral planet once fleet comfortably beats militia strength (~16/sup)
-          // Realistic Sins II transit = gravity-well crossing/colonization (27s) + phase-lane jump (18s / hSpeed), with sub-tick carry
           p.travelTarget = adjNeutral[0].id;
-          const hSpeed = 1 + ((p.mods.unitByTag.ALL && p.mods.unitByTag.ALL.hyperspace_speed) || 0);
-          p.travelEta = Math.max(15, (27 + 18 / hSpeed) - (p.travelCarry || 0));
+          p.travelEta = Math.max(12, fleetTransitTime(p.fleet, f, p.mods, false) - (p.travelCarry || 0));
           p.travelCarry = 0;
         } else if (adjEnemy.length > 0 && t > (p.doctrine === 'rush' ? 300 : 600)) {
-          // Priority 2: pick weakest adjacent enemy planet and attack if strong enough
           let bestTarget = null, bestRatio = 0;
           for (const ep of adjEnemy) {
             const enemyP = players[ep.owner];
-            let defStr = ep.structures.filter(s => s.role === 'defense').length * 140 + (ep.starbase ? 950 : 0) + 80;
-            if (enemyP && enemyP.alive && (enemyP.fleetPlanetId === ep.id || ep.isHome)) {
-              defStr += estimateFleetStrength(enemyP.fleet, enemyP.faction, enemyP.mods) * (enemyP.fleetPlanetId === ep.id ? 1.0 : 0.65);
+            let defStr = ep.structures.filter(s => s.role === 'defense').length * 140 + (ep.starbase ? 1100 : 0) + 80;
+            if (enemyP && enemyP.alive) {
+              if (enemyP.fleetPlanetId === ep.id || ep.isHome) {
+                defStr += estimateFleetStrength(enemyP.fleet, enemyP.faction, enemyP.mods) * (enemyP.fleetPlanetId === ep.id ? 1.0 : 0.65);
+              }
+              if (enemyP.defFleet.length > 0 && (enemyP.defPlanetId === ep.id || ep.isHome)) {
+                defStr += estimateFleetStrength(enemyP.defFleet, enemyP.faction, enemyP.mods);
+              }
             }
             const ratio = myStr / Math.max(1, defStr);
             if (ratio > bestRatio) { bestRatio = ratio; bestTarget = ep; }
           }
           if (bestTarget && bestRatio >= dw.attackThresh) {
             p.travelTarget = bestTarget.id;
-            const hSpeed = 1 + ((p.mods.unitByTag.ALL && p.mods.unitByTag.ALL.hyperspace_speed) || 0);
-            p.travelEta = Math.max(15, (30 + 20 / hSpeed) - (p.travelCarry || 0));
+            p.travelEta = Math.max(12, fleetTransitTime(p.fleet, f, p.mods, true) - (p.travelCarry || 0));
             p.travelCarry = 0;
           } else if (frontierPlanets.length > 0 && p.fleetPlanetId !== frontierPlanets[0].id) {
-            // Stage fleet on frontier chokepoint to defend!
             p.travelTarget = frontierPlanets[0].id;
-            p.travelEta = 30;
+            p.travelEta = 25;
           }
         }
       }
     }
 
-    // Periodic Pirate / Hostile NPC Raid event (every 12 min after t=15 min on a random player's frontier)
+    // Periodic Pirate / Hostile NPC Raid event
     if (raidsEnabled && t >= 900 && t % 720 === 0) {
       const raidSup = Math.min(280, Math.round(40 + (t / 60) * 3.5));
       for (const p of alivePlayers) {
@@ -1288,32 +1575,57 @@ export function simulateFullMatch(gameData, factionIds, opts = {}) {
         const targetPl = myPls[Math.floor(rng() * myPls.length)];
         const raidUnits = buildMilitiaUnits(raidSup, rng);
         const defInst = [];
-        for (const st of targetPl.structures) {
-          if (['starbase', 'defense', 'inhibitor', 'repair_bay'].includes(st.role)) {
-            const sDef = p.faction.units[st.uid];
-            if (sDef) defInst.push(buildCombatUnitInstance(sDef, p.faction, p.mods, 1, null, 1, 11200));
-          }
-        }
         const fleetHere = p.fleetPlanetId === targetPl.id && p.travelEta <= 0;
+        const resHere = p.defPlanetId === targetPl.id && p.defFleet.length > 0;
+        let mc = 0, rc = 0;
         if (fleetHere) {
           for (const sh of p.fleet) {
             const uDef = p.faction.units[sh.uid];
-            defInst.push(buildCombatUnitInstance(uDef, p.faction, p.mods, sh.level, getShipItemBonus(p, uDef), 1, 10500));
+            defInst.push(buildCombatUnitInstance(uDef, p.faction, p.mods, sh.level, useItems ? sh.items : null, 1, 10500, 0, combatOptsBase));
+            mc++;
+          }
+        }
+        if (resHere) {
+          for (const sh of p.defFleet) {
+            const uDef = p.faction.units[sh.uid];
+            defInst.push(buildCombatUnitInstance(uDef, p.faction, p.mods, sh.level, useItems ? sh.items : null, 1, 10700, 0, combatOptsBase));
+            rc++;
+          }
+        }
+        for (const st of targetPl.structures) {
+          if (['starbase', 'defense', 'inhibitor', 'repair_bay'].includes(st.role)) {
+            const sDef = p.faction.units[st.uid];
+            if (sDef) defInst.push(buildCombatUnitInstance(sDef, p.faction, p.mods, 1, useItems ? st.items : null, 1, 11200, 0, combatOptsBase));
           }
         }
         if (defInst.length > 0) {
-          const res = resolveTacticalBattle(raidUnits, defInst, { rng, allowRetreatA: false, allowRetreatB: false, maxSeconds: 90 });
-          if (fleetHere) applyPostBattleFleetUpdate(p, defInst.filter(u => !u.isStructure), res, 1);
+          const res = resolveTacticalBattle(raidUnits, defInst, { ...combatOptsBase, rng, allowRetreatA: false, allowRetreatB: false, maxSeconds: 90 });
+          if (fleetHere) p.fleet = applyPostBattleFleetUpdate(p, p.fleet, defInst.slice(0, mc), res, 1, raidUnits);
+          if (resHere) p.defFleet = applyPostBattleFleetUpdate(p, p.defFleet, defInst.slice(mc, mc + rc), res, 1, raidUnits);
         } else {
-          // Unprotected planet loses an extractor
           if (targetPl.metalExt > 0) targetPl.metalExt--;
           else if (targetPl.crysExt > 0) targetPl.crysExt--;
         }
       }
     }
+
+    // Record minute-by-minute timeline snapshot for UI match viewer
+    if (recordTimeline && t % 120 === 0) {
+      timeline.push({
+        t,
+        players: players.map(p => ({
+          factionId: p.factionId,
+          alive: p.alive,
+          planets: planets.filter(pl => pl.owner === p.idx).length,
+          supply: getUsedSupply(p),
+          maxSupply: p.maxSupply,
+          techs: p.techs.size,
+          power: Math.round(estimateFleetStrength(getAllFleetShips(p), p.faction, p.mods))
+        }))
+      });
+    }
   }
 
-  // Timeout score resolution if no elimination by maxTimeSec
   if (winnerIdx < 0) {
     let bestScore = -1;
     for (const p of players) {
@@ -1330,6 +1642,7 @@ export function simulateFullMatch(gameData, factionIds, opts = {}) {
     winnerFaction: winnerIdx >= 0 ? players[winnerIdx].factionId : null,
     winReason,
     durationSec: endTime,
+    startMode,
     mapSize,
     nWorlds: planets.length,
     ecoBias,
@@ -1353,42 +1666,33 @@ export function simulateFullMatch(gameData, factionIds, opts = {}) {
       scDmg: Math.round(p.totalScDamage),
       abDmg: Math.round(p.totalAbDamage),
       abHeal: Math.round(p.totalAbHeal)
-    }))
+    })),
+    timeline,
+    battleLog
   };
 }
 
-function applyPostBattleFleetUpdate(pState, unitInstances, res, side) {
-  pState.totalDamageDealt += res.stats.gunDmg[side];
-  pState.totalScDamage += res.stats.scDmg[side];
-  pState.totalAbDamage += res.stats.abDmg[side];
-  pState.totalAbHeal += res.stats.abHeal[side];
-  pState.supplyKilled += res.stats.supplyLost[1 - side];
-  pState.supplyLost += res.stats.supplyLost[side];
-
-  // Rebuild pState.fleet from surviving instances & grant XP to surviving Capitals/Titans!
-  const killedSup = res.stats.supplyLost[1 - side];
-  const survivingCaps = unitInstances.filter(u => u.alive && !u.isStructure && (u.role === 'capital' || u.role === 'titan'));
-  const xpShare = survivingCaps.length > 0 ? (killedSup * 14) / survivingCaps.length : 0;
-
-  const newFleet = [];
-  for (let i = 0; i < unitInstances.length; i++) {
-    const inst = unitInstances[i];
-    if (!inst.alive || inst.isStructure) continue;
-    const orig = pState.fleet[i] || { uid: inst.uid, role: inst.role, supply: inst.supply, level: inst.level, xp: 0 };
-    let xp = orig.xp + ((inst.role === 'capital' || inst.role === 'titan') ? xpShare : 0);
-    let lv = orig.level;
-    while (lv < 10 && xp >= lv * 350) { xp -= lv * 350; lv++; }
-    newFleet.push({ uid: inst.uid, role: inst.role, supply: inst.supply, level: lv, xp });
-  }
-  pState.fleet = newFleet;
-}
-
 /**
- * Pure Equal-Supply Tactical Fleet Arena Duel at a given Tech Tier (1, 2, 3, 4)
- * Isolates pure combat efficiency from macro/economic differences!
+ * Pure Equal-Supply or Equal-Cost Tactical Fleet Arena Duel at a given Tech Tier (0..4)
  */
-export function simulateArenaDuel(gameData, fIdA, fIdB, tier, supplyBudget, seed) {
+export function simulateArenaDuel(gameData, fIdA, fIdB, tier, supplyBudget, seed, opts = {}) {
   const rng = createRng(seed);
+  const useItems = opts.useItems !== false;
+  const useTitans = opts.useTitans !== false;
+  const budgetMode = opts.budgetMode === 'cost' ? 'cost' : 'supply';
+  const combatOpts = {
+    useAbilities: opts.useAbilities !== false,
+    useStrikecraft: opts.useStrikecraft !== false,
+    useFiringArcs: opts.useFiringArcs !== false,
+    allowRetreatA: false,
+    allowRetreatB: false,
+    maxSeconds: opts.maxSeconds || 480,
+    recordTimeline: !!opts.recordTimeline,
+    rng
+  };
+
+  const unitCostVal = u => (u.price.credits || 0) + (u.price.metal || 0) * 2.5 + (u.price.crystal || 0) * 3.5;
+
   const buildFleet = (fId, side) => {
     const f = gameData.factions[fId];
     const techSet = new Set();
@@ -1403,42 +1707,42 @@ export function simulateArenaDuel(gameData, fIdA, fIdB, tier, supplyBudget, seed
       hasPrereqs(u.prereqs, techSet)
     );
 
-    // Realistic balanced fleet composition for the tier
     const ships = [];
-    let rem = supplyBudget;
+    let rem = budgetMode === 'cost' ? supplyBudget * 125 : supplyBudget;
     const usedTags = {};
     const addUnit = u => {
-      if (u.supply > rem) return false;
+      const cost = budgetMode === 'cost' ? Math.max(50, unitCostVal(u)) : Math.max(1, u.supply);
+      if (cost > rem) return false;
       for (const tag of u.tags) {
         if (f.globalLimits[tag] !== undefined && (usedTags[tag] || 0) >= f.globalLimits[tag]) return false;
       }
       for (const tag of u.tags) usedTags[tag] = (usedTags[tag] || 0) + 1;
       const lv = (u.role === 'capital' || u.role === 'titan') ? Math.min(10, 1 + tier * 2) : 1;
-      ships.push(buildCombatUnitInstance(u, f, mods, lv, null, side, side === 0 ? 500 : 10500));
-      rem -= u.supply;
+      const maxSlots = (u.itemSlotsByLevel && u.itemSlotsByLevel[Math.min(lv - 1, u.itemSlotsByLevel.length - 1)]) || u.itemSlots || 0;
+      const eqSlots = useItems && (u.role === 'capital' || u.role === 'titan') ? Math.min(maxSlots, Math.max(1, tier)) : 0;
+      const eqItems = eqSlots > 0 ? selectBestShipItems(f, u, techSet, eqSlots) : null;
+      ships.push(buildCombatUnitInstance(u, f, mods, lv, eqItems, side, side === 0 ? 500 : 10500, 0, combatOpts));
+      rem -= cost;
       return true;
     };
 
-    // Tier 4: include 1 Titan if available
-    if (tier >= 4) {
+    if (tier >= 4 && useTitans) {
       const titans = eligible.filter(u => u.role === 'titan');
       if (titans.length) addUnit(titans[Math.floor(rng() * titans.length)]);
     }
-    // ~35% supply in Capitals
     const caps = eligible.filter(u => u.role === 'capital');
-    let capTarget = supplyBudget * (tier >= 3 ? 0.36 : 0.28);
+    let capTarget = rem * (tier >= 3 ? 0.36 : 0.28);
     let tries = 0;
     while (capTarget > 40 && caps.length && tries++ < 25) {
       const u = caps[Math.floor(rng() * caps.length)];
-      if (addUnit(u)) capTarget -= u.supply;
+      const c = budgetMode === 'cost' ? unitCostVal(u) : u.supply;
+      if (addUnit(u)) capTarget -= c;
     }
-    // Fill rest with Superheavy/Cruisers/Frigates/Corvettes weighted by tier
     const lineUnits = eligible.filter(u => ['superheavy', 'cruiser', 'frigate', 'corvette'].includes(u.role));
     tries = 0;
-    while (rem >= 10 && lineUnits.length && tries++ < 200) {
-      const pool = tier >= 2
-        ? lineUnits.filter(u => u.role !== 'corvette' || rng() < 0.25)
-        : lineUnits;
+    const minRem = budgetMode === 'cost' ? 400 : 10;
+    while (rem >= minRem && lineUnits.length && tries++ < 200) {
+      const pool = tier >= 2 ? lineUnits.filter(u => u.role !== 'corvette' || rng() < 0.25) : lineUnits;
       const u = (pool.length ? pool : lineUnits)[Math.floor(rng() * (pool.length ? pool.length : lineUnits.length))];
       addUnit(u);
     }
@@ -1447,7 +1751,7 @@ export function simulateArenaDuel(gameData, fIdA, fIdB, tier, supplyBudget, seed
 
   const fleetA = buildFleet(fIdA, 0);
   const fleetB = buildFleet(fIdB, 1);
-  const res = resolveTacticalBattle(fleetA, fleetB, { rng, allowRetreatA: false, allowRetreatB: false, maxSeconds: 300 });
+  const res = resolveTacticalBattle(fleetA, fleetB, combatOpts);
   return {
     winner: res.winner,
     duration: res.stats.duration,
@@ -1456,6 +1760,167 @@ export function simulateArenaDuel(gameData, fIdA, fIdB, tier, supplyBudget, seed
     gunDmgA: res.stats.gunDmg[0], gunDmgB: res.stats.gunDmg[1],
     scDmgA: res.stats.scDmg[0], scDmgB: res.stats.scDmg[1],
     abDmgA: res.stats.abDmg[0], abDmgB: res.stats.abDmg[1],
-    abHealA: res.stats.abHeal[0], abHealB: res.stats.abHeal[1]
+    abHealA: res.stats.abHeal[0], abHealB: res.stats.abHeal[1],
+    byUnitA: res.byUnitA,
+    byUnitB: res.byUnitB,
+    timeline: res.timeline
+  };
+}
+
+/**
+ * Custom Fleet-vs-Fleet / Ship-vs-Ship Duel Simulator (powers the Encyclopédie Duel tab!)
+ * sideCfg: { factionId, tier (0..4 or -1 none), techs?: string[], autoItems?: boolean, units: [{ uid, count, level, items?: string[] }] }
+ */
+export function simulateCustomDuel(gameData, sideA, sideB, opts = {}) {
+  const reps = Math.max(1, Math.min(500, opts.repetitions || 20));
+  const baseSeed = opts.seed || 20260401;
+  const combatOpts = {
+    startDistance: opts.startDistance || 10000,
+    maxSeconds: opts.maxSeconds || 480,
+    allowRetreatA: !!opts.allowRetreatA,
+    allowRetreatB: !!opts.allowRetreatB,
+    useFiringArcs: opts.useFiringArcs !== false,
+    useAbilities: opts.useAbilities !== false,
+    useStrikecraft: opts.useStrikecraft !== false
+  };
+
+  const prepSide = (cfg, sideIdx) => {
+    const f = gameData.factions[cfg.factionId];
+    if (!f) throw new Error(`Unknown faction: ${cfg.factionId}`);
+    const techSet = new Set();
+    if (Array.isArray(cfg.techs)) {
+      for (const tid of cfg.techs) if (f.research[tid]) techSet.add(tid);
+    } else if (typeof cfg.tier === 'number' && cfg.tier >= 0) {
+      for (const rs of Object.values(f.research)) if (rs.tier <= cfg.tier) techSet.add(rs.id);
+    }
+    const mods = computeFactionModifiers(f, techSet);
+    const roster = [];
+    let totalSupply = 0, totalCredits = 0, totalMetal = 0, totalCrystal = 0;
+    for (const entry of (cfg.units || [])) {
+      const u = f.units[entry.uid];
+      if (!u) continue;
+      const cnt = Math.max(1, Math.min(200, Math.round(entry.count || 1)));
+      const lv = Math.max(1, Math.min(u.levels.length || 1, Math.round(entry.level || 1)));
+      let items = Array.isArray(entry.items) && entry.items.length ? entry.items : null;
+      if (!items && cfg.autoItems) {
+        const maxSlots = (u.itemSlotsByLevel && u.itemSlotsByLevel[Math.min(lv - 1, u.itemSlotsByLevel.length - 1)]) || u.itemSlots || 0;
+        if (maxSlots > 0) items = selectBestShipItems(f, u, techSet, maxSlots);
+      }
+      totalSupply += (u.supply || 0) * cnt;
+      totalCredits += (u.price.credits || 0) * cnt;
+      totalMetal += (u.price.metal || 0) * cnt;
+      totalCrystal += (u.price.crystal || 0) * cnt;
+      roster.push({ u, cnt, lv, items });
+    }
+    return {
+      f, mods, roster, sideIdx,
+      summary: { supply: totalSupply, credits: totalCredits, metal: totalMetal, crystal: totalCrystal, eqCost: Math.round(totalCredits + totalMetal * 2.5 + totalCrystal * 3.5), techsCount: techSet.size }
+    };
+  };
+
+  const pA = prepSide(sideA, 0);
+  const pB = prepSide(sideB, 1);
+
+  let winsA = 0, winsB = 0, draws = 0;
+  let sumDur = 0, sumSupLostA = 0, sumSupLostB = 0;
+  let sumGunA = 0, sumGunB = 0, sumScA = 0, sumScB = 0, sumAbA = 0, sumAbB = 0, sumHealA = 0, sumHealB = 0;
+  let sumIntA = 0, sumIntB = 0;
+  const aggUnits = [new Map(), new Map()];
+  let sampleTimeline = null;
+
+  const mergeByUnit = (list, map) => {
+    for (const r of list) {
+      let cur = map.get(r.uid);
+      if (!cur) {
+        cur = { uid: r.uid, role: r.role, supply: r.supply, count: r.count, survived: 0, escaped: 0, lost: 0, kills: 0, dmgGun: 0, dmgSc: 0, dmgAb: 0, healAb: 0, dmgTaken: 0 };
+        map.set(r.uid, cur);
+      }
+      cur.survived += r.survived;
+      cur.escaped += r.escaped;
+      cur.lost += r.lost;
+      cur.kills += r.kills;
+      cur.dmgGun += r.dmgGun;
+      cur.dmgSc += r.dmgSc;
+      cur.dmgAb += r.dmgAb;
+      cur.healAb += r.healAb;
+      cur.dmgTaken += r.dmgTaken;
+    }
+  };
+
+  for (let k = 0; k < reps; k++) {
+    const rng = createRng(baseSeed + k * 9973);
+    const buildInst = (p) => {
+      const arr = [];
+      for (const { u, cnt, lv, items } of p.roster) {
+        for (let i = 0; i < cnt; i++) {
+          arr.push(buildCombatUnitInstance(u, p.f, p.mods, lv, items, p.sideIdx, 0, 0, combatOpts));
+        }
+      }
+      return arr;
+    };
+    const instA = buildInst(pA);
+    const instB = buildInst(pB);
+    const res = resolveTacticalBattle(instA, instB, { ...combatOpts, rng, recordTimeline: k === 0 });
+    if (k === 0) sampleTimeline = res.timeline;
+
+    if (res.winner === 0) winsA++;
+    else if (res.winner === 1) winsB++;
+    else draws++;
+
+    sumDur += res.stats.duration;
+    sumSupLostA += res.stats.supplyLost[0];
+    sumSupLostB += res.stats.supplyLost[1];
+    sumGunA += res.stats.gunDmg[0]; sumGunB += res.stats.gunDmg[1];
+    sumScA += res.stats.scDmg[0]; sumScB += res.stats.scDmg[1];
+    sumAbA += res.stats.abDmg[0]; sumAbB += res.stats.abDmg[1];
+    sumHealA += res.stats.abHeal[0]; sumHealB += res.stats.abHeal[1];
+    sumIntA += res.stats.missileIntercepted[0]; sumIntB += res.stats.missileIntercepted[1];
+    mergeByUnit(res.byUnitA, aggUnits[0]);
+    mergeByUnit(res.byUnitB, aggUnits[1]);
+  }
+
+  const finalizeUnits = map => [...map.values()].map(u => ({
+    ...u,
+    survived: +(u.survived / reps).toFixed(2),
+    escaped: +(u.escaped / reps).toFixed(2),
+    lost: +(u.lost / reps).toFixed(2),
+    kills: +(u.kills / reps).toFixed(2),
+    dmgGun: Math.round(u.dmgGun / reps),
+    dmgSc: Math.round(u.dmgSc / reps),
+    dmgAb: Math.round(u.dmgAb / reps),
+    healAb: Math.round(u.healAb / reps),
+    dmgTaken: Math.round(u.dmgTaken / reps)
+  })).sort((a, b) => (b.dmgGun + b.dmgSc + b.dmgAb) - (a.dmgGun + a.dmgSc + a.dmgAb));
+
+  return {
+    repetitions: reps,
+    winsA, winsB, draws,
+    winRateA: +((winsA / reps) * 100).toFixed(1),
+    winRateB: +((winsB / reps) * 100).toFixed(1),
+    drawRate: +((draws / reps) * 100).toFixed(1),
+    avgDuration: +(sumDur / reps).toFixed(1),
+    sideA: {
+      factionId: sideA.factionId,
+      ...pA.summary,
+      avgSupplyLost: +(sumSupLostA / reps).toFixed(1),
+      avgGunDmg: Math.round(sumGunA / reps),
+      avgScDmg: Math.round(sumScA / reps),
+      avgAbDmg: Math.round(sumAbA / reps),
+      avgAbHeal: Math.round(sumHealA / reps),
+      avgIntercepted: Math.round(sumIntA / reps),
+      byUnit: finalizeUnits(aggUnits[0])
+    },
+    sideB: {
+      factionId: sideB.factionId,
+      ...pB.summary,
+      avgSupplyLost: +(sumSupLostB / reps).toFixed(1),
+      avgGunDmg: Math.round(sumGunB / reps),
+      avgScDmg: Math.round(sumScB / reps),
+      avgAbDmg: Math.round(sumAbB / reps),
+      avgAbHeal: Math.round(sumHealB / reps),
+      avgIntercepted: Math.round(sumIntB / reps),
+      byUnit: finalizeUnits(aggUnits[1])
+    },
+    timeline: sampleTimeline
   };
 }

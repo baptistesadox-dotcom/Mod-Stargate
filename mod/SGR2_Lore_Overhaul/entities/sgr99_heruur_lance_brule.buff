@@ -1,0 +1,51 @@
+{
+  "version": 0,
+  "make_dead_on_parent_buff_made_dead": true,
+  "make_dead_on_all_finite_time_actions_done": true,
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "time_actions": [
+    {
+      "execution_interval_value": "fixed_one",
+      "execution_interval_count_value": "duree",
+      "action_group": {
+        "constraint": {
+          "constraint_type": "composite_not",
+          "constraint": {
+            "constraint_type": "unit_passes_unit_constraint",
+            "unit": {
+              "unit_type": "first_spawner"
+            },
+            "unit_constraint": {
+              "constraint_type": "has_buff",
+              "buff": "sgr99_heruur_egide",
+              "include_pending_buffs": true
+            }
+          }
+        },
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_damage",
+                "damage_source": "ability",
+                "damage_affect_type": "hull_and_armor_and_shields",
+                "damage_value": "degats",
+                "penetration_value": "percee"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "gui": {
+    "hud_icon": "sgr99_heruur_lance_hud_icon",
+    "name": "sgr99_heruur_lance_name",
+    "visibility_scope": "negative"
+  }
+}

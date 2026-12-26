@@ -21,5 +21,21 @@
   ],
   "max_count_on_unit": 1,
   "build_group_id": "utility",
-  "ability": "sgr94_korolev"
+  "ability": "sgr94_korolev",
+  "unit_modifiers": [
+    {
+      "modifier_type": "max_squadron_capacity",
+      "value_behavior": "additive",
+      "values": [
+        2
+      ]
+    },
+    {
+      "modifier_type": "strikecraft_build_time",
+      "value_behavior": "scalar",
+      "values": [
+        -0.25
+      ]
+    }
+  ]
 }

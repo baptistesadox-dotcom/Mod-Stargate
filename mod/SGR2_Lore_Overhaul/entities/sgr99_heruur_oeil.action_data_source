@@ -1,0 +1,190 @@
+{
+  "version": 0,
+  "level_count": 1,
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          12
+        ]
+      }
+    },
+    {
+      "action_value_id": "abri_rayon",
+      "action_value": {
+        "values": [
+          7000
+        ]
+      }
+    },
+    {
+      "action_value_id": "abri",
+      "action_value": {
+        "values": [
+          -0.12
+        ]
+      }
+    },
+    {
+      "action_value_id": "abri_soin",
+      "action_value": {
+        "values": [
+          7
+        ]
+      }
+    },
+    {
+      "action_value_id": "abri_niveau",
+      "action_value": {
+        "transform_type": "per_unit_level",
+        "transform_unit": {
+          "unit_type": "first_spawner"
+        },
+        "values": [
+          1.8
+        ]
+      }
+    },
+    {
+      "action_value_id": "abri_tenue",
+      "action_value": {
+        "values": [
+          2.4
+        ]
+      }
+    },
+    {
+      "action_value_id": "coque",
+      "action_value": {
+        "values": [
+          -0.2
+        ]
+      }
+    },
+    {
+      "action_value_id": "lent",
+      "action_value": {
+        "values": [
+          -0.3
+        ]
+      }
+    },
+    {
+      "action_value_id": "muet",
+      "action_value": {
+        "values": [
+          5000
+        ]
+      }
+    },
+    {
+      "action_value_id": "quart",
+      "action_value": {
+        "values": [
+          0.25
+        ]
+      }
+    },
+    {
+      "action_value_id": "signal",
+      "action_value": {
+        "values": [
+          0.9
+        ]
+      }
+    },
+    {
+      "action_value_id": "abri_gain",
+      "action_value": {
+        "values": [
+          1.8
+        ]
+      }
+    },
+    {
+      "action_value_id": "veille",
+      "action_value": {
+        "values": [
+          9500
+        ]
+      }
+    }
+  ],
+  "target_filters": [
+    {
+      "target_filter_id": "allies",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "self",
+          "ally"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "ennemis",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan",
+          "starbase",
+          "structure"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "abri",
+      "buff_unit_modifier": {
+        "modifier_type": "damage_taken",
+        "value_behavior": "scalar",
+        "value_id": "abri"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "coque",
+      "buff_unit_modifier": {
+        "modifier_type": "damage_taken",
+        "value_behavior": "scalar",
+        "value_id": "coque"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "lent",
+      "buff_unit_modifier": {
+        "modifier_type": "max_linear_speed",
+        "value_behavior": "scalar",
+        "value_id": "lent"
+      }
+    }
+  ],
+  "buff_weapon_modifiers": [
+    {
+      "buff_weapon_modifier_id": "muet",
+      "buff_weapon_modifier": {
+        "modifier_type": "cooldown_duration",
+        "value_behavior": "scalar",
+        "value_id": "muet",
+        "tags": [
+          "beam"
+        ]
+      }
+    }
+  ]
+}

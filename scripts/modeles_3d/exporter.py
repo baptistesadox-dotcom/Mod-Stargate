@@ -21,7 +21,7 @@ if not os.path.isfile(f) or os.path.getsize(f) < 1000: print('ECHEC meshbuilder'
 shutil.copy2(f, os.path.join(D, 'meshes', nom + '.mesh')); print('MESH', os.path.getsize(f) // 1024, 'Ko', 'matiere', 'ok' if (nom + '_0').encode() in open(f, 'rb').read() else 'NOM INATTENDU')
 # Textures : relief en convention du jeu (vert inverse, comme les fichiers d'origine).
 for cle, fmt in (('clr', 'BC7_UNORM'), ('orm', 'BC7_UNORM'), ('msk', 'BC7_UNORM'), ('nrm', 'BC5_SNORM')):
-    src = os.path.join(G['cuit'], f"{G['vaisseau']}_{cle}.png"); i = bpy.data.images.load(src); i.colorspace_settings.name = 'Non-Color'; w, h = i.size; px = np.empty(w * h * 4, np.float32); i.pixels.foreach_get(px); px = px.reshape(h, w, 4)[::-1]
+    src = os.path.join(G['cuit'], f"{G['vaisseau']}{'_' + G['variante'] if G.get('variante') and cle != 'nrm' else ''}_{cle}.png"); i = bpy.data.images.load(src); i.colorspace_settings.name = 'Non-Color'; w, h = i.size; px = np.empty(w * h * 4, np.float32); i.pixels.foreach_get(px); px = px.reshape(h, w, 4)[::-1]
     t = G.get('taille_' + cle, w)
     if t < w: q = w // t; px = px.reshape(h // q, q, w // q, q, 4).mean((1, 3)); w = h = t
     if cle == 'nrm': px[..., 1] = 1 - px[..., 1]
@@ -32,5 +32,5 @@ for cle, fmt in (('clr', 'BC7_UNORM'), ('orm', 'BC7_UNORM'), ('msk', 'BC7_UNORM'
         if bon: break
         import time; time.sleep(5)
     print('TEXTURE', cle, w, 'ok' if bon else 'ECHEC ' + e.stdout[-200:].replace('\n', ' '))
-json.dump({'version': 1, 'base_color_texture': nom + '_clr', 'occlusion_roughness_metallic_texture': nom + '_orm', 'normal_texture': nom + '_nrm', 'mask_texture': nom + '_msk', 'base_color_factor': [1, 1, 1, 1], 'roughness_factor': 1, 'metallic_factor': 1, 'emissive_factor': G.get('eclat', 1.5), 'emissive_hue_strength': 0.5}, open(os.path.join(D, 'mesh_materials', nom + '_0.mesh_material'), 'w', encoding='utf-8'), indent=4)
+json.dump({'version': 1, 'base_color_texture': nom + '_clr', 'occlusion_roughness_metallic_texture': nom + '_orm', 'normal_texture': nom + '_nrm', 'mask_texture': nom + '_msk', 'base_color_factor': [1, 1, 1, 1], 'roughness_factor': 1, 'metallic_factor': 1, 'emissive_factor': G.get('eclat', 1.5), 'emissive_hue_strength': G.get('teinte', 0.5)}, open(os.path.join(D, 'mesh_materials', nom + '_0.mesh_material'), 'w', encoding='utf-8'), indent=4)
 print('POINTS', json.dumps({c: [[round(v, 2) for v in P(p)] for p in l] for c, l in G['points'].items()})); shutil.rmtree(T, ignore_errors=True)

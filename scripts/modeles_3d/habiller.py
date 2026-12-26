@@ -1,9 +1,10 @@
 # blender -b -P habiller.py -- <vaisseau> <dossier> <taille> : deplie, peint et cuit les textures, puis enregistre <dossier>/<vaisseau>.blend (un seul maillage, une matiere).
+# Options : SGR_CPU=1 (variable d'environnement) cuit au processeur, pour laisser la carte graphique au jeu ; forme.COPIES = matrices des copies de la moitie (par defaut un reflet) ; forme.SPECIAL = {matiere: fonction} remplace la peinture d'une matiere ; forme.OCCULTANT = True : les pieces uniques font de l'ombre sans etre cuites ; HABIT['variantes'] = {nom: {matiere: fonction}} cuit d'autres peintures dans <vaisseau>_<nom>_*.png.
 import bpy, sys, os, math, time, random
 import numpy as np
 ICI = os.path.dirname(os.path.abspath(__file__)); a = sys.argv[sys.argv.index('--') + 1:]; NOM, DOS, N = a[0], a[1], int(a[2]); sys.path.insert(0, ICI); sys.path.insert(0, os.path.join(ICI, NOM)); os.makedirs(DOS, exist_ok=True)
 bpy.ops.wm.read_factory_settings(use_empty=True); import formes, forme; T0 = time.time(); dit = lambda *x: print('ETAPE', *x, round(time.time() - T0, 1), 's', flush=True)
-S = bpy.context.scene; A = forme.construire(); d, s = formes.objets(A, NOM); L = [d, s]
+S = bpy.context.scene; A = forme.construire(); d, s = formes.objets(A, NOM); L = [d, s]; from mathutils import Matrix; COP = getattr(forme, 'COPIES', [Matrix.Diagonal((1, -1, 1, 1))]); CPU = bool(os.environ.get('SGR_CPU'))
 P = {'tuile': 620, 'teintes': {}, 'hublots': True}; P.update(getattr(forme, 'HABIT', {}))
 
 # ---- 0. Faces cachees : aucune ligne de vue vers l'exterieur, donc inutiles
@@ -15,8 +16,8 @@ def semis(f, no, g=random.Random(1)):
     return r
 def nettoyer():
     V, F = [], []
-    for o, sy in ((d, 1), (d, -1), (s, 1)):
-        b = len(V); V += [Vector((v.co.x, v.co.y * sy, v.co.z)) for v in o.data.vertices]; F += [[b + i for i in p.vertices] for p in o.data.polygons]
+    for o, q in [(d, Matrix.Identity(4))] + [(d, q) for q in COP] + [(s, Matrix.Identity(4))]:
+        b = len(V); V += [q @ v.co for v in o.data.vertices]; F += [[b + i for i in p.vertices] for p in o.data.polygons]
     arbre = BVHTree.FromPolygons(V, F); n = 90; R = [Vector((math.sqrt(1 - z * z) * math.cos(t), math.sqrt(1 - z * z) * math.sin(t), z)) for z, t in ((1 - 2 * (i + .5) / n, i * 2.39996) for i in range(n))]; ote = 0
     for o in L:
         me = o.data; bm = bmesh.new(); bm.from_mesh(me); mort = []
@@ -26,6 +27,9 @@ def nettoyer():
         ote += len(mort); bmesh.ops.delete(bm, geom=mort, context='FACES'); bm.to_mesh(me); bm.free()
     return ote
 dit('faces cachees retirees', nettoyer())
+L = [o for o in L if len(o.data.polygons)]   # l'ensemble des pieces uniques peut etre vide
+OCC = getattr(forme, 'OCCULTANT', False)      # les pieces uniques font seulement de l'ombre
+if OCC: L = [d]
 
 # ---- 1. Normales lisses ponderees, puis depliage commun des deux ensembles
 for o in L:
@@ -90,9 +94,10 @@ def rayures(n=2048, graine=8):
 if P.get('brosse'): r_ = rayures(); IB = image('rayures', (r_, r_, r_), 2048); dit('rayures')
 
 # ---- 2 bis. Un seul objet cuit (deux cuissons separees deborderaient l'une sur l'autre), puis projection des plans s'il y en a
-S.render.engine = 'CYCLES'; pr = bpy.context.preferences.addons['cycles'].preferences; pr.compute_device_type = 'OPTIX'; pr.get_devices(); [setattr(x, 'use', x.type != 'CPU') for x in pr.devices]; S.cycles.device = 'GPU'; S.cycles.use_denoising = False
-r = d.copy(); r.data = d.data.copy(); r.scale = (1, -1, 1); r.name = 'reflet'; S.collection.objects.link(r); IM = {}
-bpy.ops.object.select_all(action='DESELECT'); d.select_set(True); s.select_set(True); bpy.context.view_layer.objects.active = d; bpy.ops.object.join(); L = [d]
+S.render.engine = 'CYCLES'; pr = bpy.context.preferences.addons['cycles'].preferences; pr.compute_device_type = 'OPTIX'; pr.get_devices(); [setattr(x, 'use', x.type != 'CPU') for x in pr.devices]; S.cycles.device = 'CPU' if CPU else 'GPU'; S.cycles.use_denoising = False
+RF = []; IM = {}
+for q in COP: r = d.copy(); r.data = d.data.copy(); r.matrix_world = q; r.name = 'reflet'; S.collection.objects.link(r); RF.append(r)
+bpy.ops.object.select_all(action='DESELECT'); d.select_set(True); s.select_set(not OCC); bpy.context.view_layer.objects.active = d; bpy.ops.object.join(); L = [d]
 PL = getattr(forme, 'PLANS', None)
 if PL:
     import projection; a4, c3 = projection.projeter(S, d, N, PL, dit); IP = bpy.data.images.new('projete', N, N, alpha=True, float_buffer=True, is_data=True); IP.pixels.foreach_set(a4.ravel()); IP.update(); IL = bpy.data.images.new('lueurs', N, N, alpha=True, float_buffer=True); IL.colorspace_settings.name = 'Non-Color'; z = np.ones((N, N, 4), np.float32); z[..., :3] = c3; IL.pixels.foreach_set(z.ravel()); IL.update(); IP.pack(); IL.pack(); del a4, c3, z
@@ -100,7 +105,7 @@ if PL:
 # ---- 3. Peinture procedurale : (couleur, rugosite, metal, relief des panneaux, hublots, eclat)
 def srgb(*c): return tuple((v / 255 / 12.92) if v <= 10 else ((v / 255 + .055) / 1.055) ** 2.4 for v in c)
 Q = {'clair': (srgb(166, 171, 178), .5, .38, 1, 1, 0), 'moyen': (srgb(131, 136, 144), .54, .4, .9, .7, 0), 'fonce': (srgb(70, 75, 83), .5, .45, .5, 0, 0), 'sombre': (srgb(36, 38, 43), .66, .4, .7, 0, 0), 'metal': (srgb(118, 119, 122), .34, .85, .1, 0, 0), 'rouge': (srgb(255, 42, 16), .5, 0, 0, 0, .8), 'bleu': (srgb(70, 178, 255), .4, 0, 0, 0, .85), 'jaune': (srgb(255, 214, 120), .5, 0, 0, 0, 1), 'orange': (srgb(255, 140, 30), .5, 0, 0, 0, 1), 'vert': (srgb(60, 255, 90), .5, 0, 0, 0, .9), 'vitre': (srgb(255, 226, 170), .3, 0, 0, 0, .75), 'blanc': (srgb(226, 228, 230), .5, .1, .15, 0, 0)}
-Q.update(P['teintes']); SORTIES = {}; GEO = bpy.data.images.new('geo', N, N, alpha=False, float_buffer=True); GEO.colorspace_settings.name = 'Non-Color'
+Q.update(P['teintes']); SORTIES = {}; OUTILS = {}; GEO = bpy.data.images.new('geo', N, N, alpha=False, float_buffer=True); GEO.colorspace_settings.name = 'Non-Color'
 for nom, (coul, rug, met, rel, hub, ecl) in Q.items():
     m = bpy.data.materials['at_' + nom]; m.use_nodes = True; nt = m.node_tree; nt.nodes.clear(); X = lambda t, **k: noeud(nt, t, k)
     def noeud(nt, t, k):
@@ -143,12 +148,16 @@ for nom, (coul, rug, met, rel, hub, ecl) in Q.items():
     orm = X('CombineColor'); lie(M('ADD', .12, M('MULTIPLY', M('MULTIPLY', AO, M('ADD', .35, M('MULTIPLY', AF, .65))), .88)), orm.inputs[0]); lie(ro, orm.inputs[1]); lie(me, orm.inputs[2])
     msk = X('CombineColor'); msk.inputs[0].default_value = 0; msk.inputs[1].default_value = 0; lie(M('ADD', M('ADD', M('MULTIPLY', feu, .8), M('MULTIPLY', eclair, .8) if PL else 0.0), ecl, borne=True), msk.inputs[2])
     bu = X('Bump'); bu.inputs['Strength'].default_value = min(1, .85 * rel) if rel else 0; bu.inputs['Distance'].default_value = 1.15 * P.get('grain', 1); lie(haut, bu.inputs['Height']); ar = X('Bevel', samples=4); ar.inputs['Radius'].default_value = 1.1; lie(ar.outputs[0], bu.inputs['Normal']); bs = X('BsdfPrincipled'); lie(bu.outputs[0], bs.inputs['Normal'])
-    em = X('Emission'); out = X('OutputMaterial'); SORTIES[nom] = (nt, em, out, bs, {'geo': gc.outputs[0], 'clr': c2.outputs[2], 'orm': orm.outputs[0], 'msk': msk.outputs[0]})
+    em = X('Emission'); out = X('OutputMaterial'); so = {'geo': gc.outputs[0], 'clr': c2.outputs[2], 'orm': orm.outputs[0], 'msk': msk.outputs[0]}; OUTILS[nom] = dict(nt=nt, X=X, M=M, lie=lie, co=co, AO=AO, AF=AF, arete=arete, srgb=srgb, bs=bs, noeud=noeud); nom in getattr(forme, 'SPECIAL', {}) and so.update(forme.SPECIAL[nom](OUTILS[nom])); SORTIES[nom] = (nt, em, out, bs, so)
 dit('matieres')
 
 # ---- 4. Cuisson
-for cle, esp in (('geo', 'Non-Color'), ('clr', 'sRGB'), ('orm', 'Non-Color'), ('msk', 'Non-Color'), ('nrm', 'Non-Color')):
-    i = GEO if cle == 'geo' else bpy.data.images.new(NOM + '_' + cle, N, N, alpha=False, float_buffer=cle == 'nrm'); i.colorspace_settings.name = esp; IM[cle] = i
+CARTES = [('geo', 'Non-Color', ''), ('clr', 'sRGB', ''), ('orm', 'Non-Color', ''), ('msk', 'Non-Color', ''), ('nrm', 'Non-Color', '')] + [(c, e, '_' + v) for v in P.get('variantes', {}) for c, e in (('clr', 'sRGB'), ('orm', 'Non-Color'), ('msk', 'Non-Color'))]
+for cle, esp, var in CARTES:
+    if var and cle == 'clr':
+        for k, g in P['variantes'][var[1:]].items(): nt = OUTILS[k]['nt']; SORTIES[k][4].update(g(OUTILS[k]))   # nt : les outils de dessin ecrivent dans l'arbre courant
+    i = GEO if cle == 'geo' else bpy.data.images.new(NOM + var + '_' + cle, N, N, alpha=False, float_buffer=cle == 'nrm'); i.colorspace_settings.name = esp
+    if not var: IM[cle] = i
     for nom, (nt, em, out, bs, so) in SORTIES.items():
         for l in list(out.inputs[0].links): nt.links.remove(l)
         if cle == 'nrm': nt.links.new(bs.outputs[0], out.inputs[0])
@@ -159,14 +168,20 @@ for cle, esp in (('geo', 'Non-Color'), ('clr', 'sRGB'), ('orm', 'Non-Color'), ('
         bpy.ops.object.select_all(action='DESELECT'); o.select_set(True); bpy.context.view_layer.objects.active = o
         bpy.ops.object.bake(type='NORMAL' if cle == 'nrm' else 'EMIT', margin=max(2, N // 680), margin_type='EXTEND', use_clear=k == 0, **({'normal_space': 'TANGENT', 'normal_r': 'POS_X', 'normal_g': 'POS_Y', 'normal_b': 'POS_Z'} if cle == 'nrm' else {}))
     if cle == 'geo': i.update(); i.pack(); dit('cuisson geo'); continue
-    i.filepath_raw = os.path.join(DOS, f'{NOM}_{cle}.png'); i.file_format = 'PNG'; i.save(); dit('cuisson', cle)
+    i.filepath_raw = os.path.join(DOS, f'{NOM}{var}_{cle}.png'); i.file_format = 'PNG'; i.save(); dit('cuisson', cle + var)
 
 # ---- 5. Maillage final : moitie, reflet et pieces uniques, une seule matiere
 f = bpy.data.materials.new(NOM); f.use_nodes = True; nt = f.node_tree; b = next(x for x in nt.nodes if x.type == 'BSDF_PRINCIPLED'); t = {}
 for cle in ('clr', 'orm', 'msk', 'nrm'): t[cle] = nt.nodes.new('ShaderNodeTexImage'); t[cle].image = IM[cle]
 nt.links.new(t['clr'].outputs[0], b.inputs['Base Color']); x = nt.nodes.new('ShaderNodeSeparateColor'); nt.links.new(t['orm'].outputs[0], x.inputs[0]); nt.links.new(x.outputs[1], b.inputs['Roughness']); nt.links.new(x.outputs[2], b.inputs['Metallic']); k = nt.nodes.new('ShaderNodeNormalMap'); nt.links.new(t['nrm'].outputs[0], k.inputs[1]); nt.links.new(k.outputs[0], b.inputs['Normal']); y = nt.nodes.new('ShaderNodeSeparateColor'); nt.links.new(t['msk'].outputs[0], y.inputs[0]); z = nt.nodes.new('ShaderNodeMath'); z.operation = 'MULTIPLY'; z.inputs[1].default_value = 4; nt.links.new(y.outputs[2], z.inputs[0]); nt.links.new(z.outputs[0], b.inputs['Emission Strength']); nt.links.new(t['clr'].outputs[0], b.inputs['Emission Color'])
-bpy.ops.object.select_all(action='DESELECT'); r.select_set(True); bpy.context.view_layer.objects.active = r; bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
-bpy.ops.object.mode_set(mode='EDIT'); bpy.ops.mesh.select_all(action='SELECT'); bpy.ops.mesh.flip_normals() if sum(p.normal.z * (p.center.z - 20) for p in r.data.polygons) < 0 else None; bpy.ops.object.mode_set(mode='OBJECT')
-for o in (d, r): o.data.materials.clear(); o.data.materials.append(f); o.data.polygons.foreach_set('material_index', [0] * len(o.data.polygons)); o.select_set(True)
-bpy.context.view_layer.objects.active = d; bpy.ops.object.join(); d.name = NOM; [d.data.materials.pop() for _ in range(len(d.data.materials) - 1)]
+bpy.ops.object.select_all(action='DESELECT')
+for r, q in zip(RF, COP):
+    r.matrix_world = Matrix.Identity(4); r.data.transform(q)
+    if q.determinant() < 0: r.data.flip_normals()
+for o in [d] + RF: o.data.materials.clear(); o.data.materials.append(f); o.data.polygons.foreach_set('material_index', [0] * len(o.data.polygons)); o.select_set(True)
+bpy.context.view_layer.objects.active = d; bpy.ops.object.join()
+if hasattr(forme, 'COPIES'):   # soude les coutures entre secteurs, pour une lumiere continue
+    bm = bmesh.new(); bm.from_mesh(d.data); B = [v for v in bm.verts if v.is_boundary]; bmesh.ops.remove_doubles(bm, verts=B, dist=.02); bm.to_mesh(d.data); bm.free(); m = d.modifiers.new('n', 'WEIGHTED_NORMAL'); m.keep_sharp = True; m.weight = 75; bpy.ops.object.modifier_apply(modifier='n')
+d.name = NOM; [d.data.materials.pop() for _ in range(len(d.data.materials) - 1)]
+OCC and bpy.data.objects.remove(s); [bpy.data.objects.remove(x) for x in list(S.objects) if x.type == 'MESH' and not len(x.data.polygons)]
 [bpy.data.materials.remove(m) for m in list(bpy.data.materials) if m.name.startswith('at_')]; print('FINAL triangles', sum(len(p.vertices) - 2 for p in d.data.polygons), 'sommets', len(d.data.vertices), 'matieres', len(d.data.materials)); bpy.ops.wm.save_as_mainfile(filepath=os.path.join(DOS, NOM + '.blend')); dit('fini')

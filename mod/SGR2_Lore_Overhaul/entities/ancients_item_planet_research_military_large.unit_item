@@ -1,0 +1,57 @@
+{
+  "version": 0,
+  "item_type": "planet_component",
+  "build_group_id": "utility",
+  "hud_icon": "enc_Janus_27_research_outpost_9d5b",
+  "tooltip_icon": "enc_Janus_27_research_outpost_9d5b",
+  "tooltip_picture": "enc_Janus_27_research_outpost_6b02",
+  "name": "trader_surface_military_research_lab_unit_item_name",
+  "description": "trader_surface_military_research_lab_unit_item_description",
+  "build_time": 120,
+  "price": {
+    "credits": 1000,
+    "metal": 150,
+    "crystal": 250
+  },
+  "max_count_on_unit": 1,
+  "required_planet_level": 5,
+  "planet_type_groups": [
+    {
+      "planet_types": [
+        "barren",
+        "city",
+        "crystalline",
+        "desert",
+        "ferrous",
+        "ice",
+        "irradiated",
+        "magnetic",
+        "oceanic",
+        "swamp",
+        "terran",
+        "volcanic"
+      ]
+    }
+  ],
+  "other_item_requirements": {
+    "mutually_exclusive_items": [
+      "ancients_item_planet_research_civilian_large"
+    ]
+  },
+  "planet_modifiers": [
+    {
+      "modifier_type": "military_research_points",
+      "value_behavior": "additive",
+      "values": [
+        2
+      ]
+    },
+    {
+      "modifier_type": "factory_unit_build_time",
+      "value_behavior": "scalar",
+      "values": [
+        -0.05
+      ]
+    }
+  ]
+}

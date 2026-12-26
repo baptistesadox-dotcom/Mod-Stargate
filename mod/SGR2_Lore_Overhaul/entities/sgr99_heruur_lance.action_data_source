@@ -1,0 +1,188 @@
+{
+  "version": 0,
+  "level_count": 5,
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          70,
+          66,
+          62,
+          58,
+          54
+        ]
+      }
+    },
+    {
+      "action_value_id": "am",
+      "action_value": {
+        "values": [
+          110,
+          110,
+          110,
+          110,
+          110
+        ]
+      }
+    },
+    {
+      "action_value_id": "quart",
+      "action_value": {
+        "values": [
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ]
+      }
+    },
+    {
+      "action_value_id": "charge",
+      "action_value": {
+        "values": [
+          1.6,
+          1.6,
+          1.6,
+          1.6,
+          1.6
+        ]
+      }
+    },
+    {
+      "action_value_id": "duree",
+      "action_value": {
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      }
+    },
+    {
+      "action_value_id": "cadence",
+      "action_value": {
+        "values": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "action_value_id": "segment",
+      "action_value": {
+        "values": [
+          0.55,
+          0.55,
+          0.55,
+          0.55,
+          0.55
+        ]
+      }
+    },
+    {
+      "action_value_id": "segments",
+      "action_value": {
+        "values": [
+          14,
+          14,
+          14,
+          14,
+          14
+        ]
+      }
+    },
+    {
+      "action_value_id": "degats",
+      "action_value": {
+        "values": [
+          170,
+          225,
+          280,
+          335,
+          390
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.85,
+            1.1,
+            1.4,
+            1.65,
+            1.95
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "percee",
+      "action_value": {
+        "values": [
+          750,
+          800,
+          850,
+          900,
+          950
+        ]
+      }
+    },
+    {
+      "action_value_id": "range",
+      "action_value": {
+        "values": [
+          9000,
+          9000,
+          9000,
+          9000,
+          9000
+        ]
+      }
+    }
+  ],
+  "target_filters": [
+    {
+      "target_filter_id": "cible",
+      "target_filter": {
+        "unit_types": [
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan",
+          "starbase",
+          "structure"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "forte",
+      "target_filter": {
+        "unit_types": [
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan",
+          "starbase",
+          "structure"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_always_a_threat"
+          }
+        ]
+      }
+    }
+  ]
+}
