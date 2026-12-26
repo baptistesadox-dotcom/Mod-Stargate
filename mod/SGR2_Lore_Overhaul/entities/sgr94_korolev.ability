@@ -5,13 +5,7 @@
     "hud_icon": "sgr97_sgr94_korolev_hud_icon",
     "tooltip_picture": "sgr97_sgr94_korolev_tooltip_picture",
     "name": "sgr94_korolev_name",
-    "description": "sgr94_korolev_description",
-    "targeting": {
-      "targeting_type": "range",
-      "values": {
-        "range": "range"
-      }
-    }
+    "description": "sgr94_korolev_description"
   },
   "level_source": "unit_item",
   "active_actions": {
@@ -19,31 +13,62 @@
     "actions": {
       "actions": [
         {
-          "action_type": "use_unit_operators_on_single_unit",
-          "destination_unit": {
-            "unit_type": "target"
+          "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+          "radius_origin_unit": {
+            "unit_type": "current_spawner"
+          },
+          "radius_value": "range",
+          "operators_constraint": {
+            "constraint_type": "unit_passes_target_filter",
+            "unit": {
+              "unit_type": "operand_destination"
+            },
+            "target_filter_id": "carrier"
           },
           "operators": [
             {
               "operator_type": "build_instant_strikecraft",
               "build_strikecraft_count": "craft"
+            },
+            {
+              "operator_type": "play_point_effect",
+              "effect_definition": {
+                "binding": "action_data_source",
+                "mesh_point": "center",
+                "effect": "sgr94_korolev_plein"
+              }
             }
-          ]
+          ],
+          "include_radius_origin_unit": true
         }
       ]
     },
     "auto_cast": {
       "enabled_by_default_behavior": "always",
-      "target_definitions": [
-        {
-          "target_filter": "carrier"
-        }
-      ]
-    },
-    "targeting_type": "unit_targeted",
-    "target_filters": [
-      "carrier"
-    ],
-    "range": "range"
+      "caster_constraint": {
+        "constraint_type": "composite_or",
+        "constraints": [
+          {
+            "constraint_type": "has_valid_targets_in_radius",
+            "radius_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "radius_value": "range",
+            "target_count_value": "fixed_one",
+            "target_filter_id": "carrier"
+          },
+          {
+            "constraint_type": "unit_passes_unit_constraint",
+            "unit": {
+              "unit_type": "current_spawner"
+            },
+            "unit_constraint": {
+              "constraint_type": "has_missing_strikecraft",
+              "amount_missing_threshold": 1
+            }
+          }
+        ]
+      }
+    }
   }
 }

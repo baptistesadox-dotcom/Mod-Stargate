@@ -1,0 +1,358 @@
+{
+  "version": 0,
+  "level_count": 5,
+  "action_values": [
+    {
+      "action_value_id": "abri_rayon",
+      "action_value": {
+        "values": [
+          7000,
+          7000,
+          7000,
+          7000,
+          7000
+        ]
+      }
+    },
+    {
+      "action_value_id": "abri",
+      "action_value": {
+        "values": [
+          -0.12,
+          -0.12,
+          -0.12,
+          -0.12,
+          -0.12
+        ]
+      }
+    },
+    {
+      "action_value_id": "abri_soin",
+      "action_value": {
+        "values": [
+          7,
+          7,
+          7,
+          7,
+          7
+        ]
+      }
+    },
+    {
+      "action_value_id": "abri_niveau",
+      "action_value": {
+        "transform_type": "per_unit_level",
+        "transform_unit": {
+          "unit_type": "first_spawner"
+        },
+        "values": [
+          1.8,
+          1.8,
+          1.8,
+          1.8,
+          1.8
+        ]
+      }
+    },
+    {
+      "action_value_id": "abri_tenue",
+      "action_value": {
+        "values": [
+          2.4,
+          2.4,
+          2.4,
+          2.4,
+          2.4
+        ]
+      }
+    },
+    {
+      "action_value_id": "coque",
+      "action_value": {
+        "values": [
+          -0.2,
+          -0.2,
+          -0.2,
+          -0.2,
+          -0.2
+        ]
+      }
+    },
+    {
+      "action_value_id": "lent",
+      "action_value": {
+        "values": [
+          -0.3,
+          -0.3,
+          -0.3,
+          -0.3,
+          -0.3
+        ]
+      }
+    },
+    {
+      "action_value_id": "muet",
+      "action_value": {
+        "values": [
+          5000,
+          5000,
+          5000,
+          5000,
+          5000
+        ]
+      }
+    },
+    {
+      "action_value_id": "quart",
+      "action_value": {
+        "values": [
+          0.25,
+          0.25,
+          0.25,
+          0.25,
+          0.25
+        ]
+      }
+    },
+    {
+      "action_value_id": "signal",
+      "action_value": {
+        "values": [
+          0.9,
+          0.9,
+          0.9,
+          0.9,
+          0.9
+        ]
+      }
+    },
+    {
+      "action_value_id": "abri_gain",
+      "action_value": {
+        "values": [
+          1.8,
+          1.8,
+          1.8,
+          1.8,
+          1.8
+        ]
+      }
+    },
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          90,
+          85,
+          80,
+          75,
+          70
+        ]
+      }
+    },
+    {
+      "action_value_id": "am",
+      "action_value": {
+        "values": [
+          130,
+          130,
+          130,
+          130,
+          130
+        ]
+      }
+    },
+    {
+      "action_value_id": "rayon",
+      "action_value": {
+        "values": [
+          7000,
+          7000,
+          7000,
+          7000,
+          7000
+        ]
+      }
+    },
+    {
+      "action_value_id": "duree",
+      "action_value": {
+        "values": [
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      }
+    },
+    {
+      "action_value_id": "garde",
+      "action_value": {
+        "values": [
+          -0.25,
+          -0.3,
+          -0.35,
+          -0.4,
+          -0.45
+        ]
+      }
+    },
+    {
+      "action_value_id": "soin",
+      "action_value": {
+        "values": [
+          350,
+          500,
+          650,
+          800,
+          950
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            1.75,
+            2.5,
+            3.25,
+            4,
+            4.75
+          ]
+        }
+      }
+    }
+  ],
+  "target_filters": [
+    {
+      "target_filter_id": "allies",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "self",
+          "ally"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "grand",
+      "target_filter": {
+        "unit_types": [
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "self",
+          "ally"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_definition",
+              "unit_definition": "sgr99_heruur"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "blesses",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "self",
+          "ally"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "has_missing_shields",
+            "percentage_missing_threshold": 0.4
+          }
+        ]
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "garde",
+      "buff_unit_modifier": {
+        "modifier_type": "damage_taken",
+        "value_behavior": "scalar",
+        "value_id": "garde"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "abri",
+      "buff_unit_modifier": {
+        "modifier_type": "damage_taken",
+        "value_behavior": "scalar",
+        "value_id": "abri"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "coque",
+      "buff_unit_modifier": {
+        "modifier_type": "damage_taken",
+        "value_behavior": "scalar",
+        "value_id": "coque"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "lent",
+      "buff_unit_modifier": {
+        "modifier_type": "max_linear_speed",
+        "value_behavior": "scalar",
+        "value_id": "lent"
+      }
+    }
+  ],
+  "buff_weapon_modifiers": [
+    {
+      "buff_weapon_modifier_id": "muet",
+      "buff_weapon_modifier": {
+        "modifier_type": "cooldown_duration",
+        "value_behavior": "scalar",
+        "value_id": "muet",
+        "tags": [
+          "beam"
+        ]
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "bulle_small",
+      "alias_binding": {
+        "particle_effect": "sgr99_heruur_bulle_small"
+      }
+    },
+    {
+      "alias_name": "bulle_medium",
+      "alias_binding": {
+        "particle_effect": "sgr99_heruur_bulle_medium"
+      }
+    },
+    {
+      "alias_name": "bulle_large",
+      "alias_binding": {
+        "particle_effect": "sgr99_heruur_bulle_large"
+      }
+    }
+  ]
+}

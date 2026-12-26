@@ -1,0 +1,180 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": 1,
+      "name": "N1",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    }
+  ],
+  "emitters": [
+    {
+      "id": 10,
+      "name": "Charge",
+      "type": "point",
+      "emit_max_particle_count": [
+        14,
+        14
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          5,
+          5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.9,
+          1.2
+        ],
+        "color": "ffffaa2e",
+        "fade_in_time": [
+          0.3,
+          0.4
+        ],
+        "fade_out_time": [
+          0.8,
+          1
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            420,
+            620
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2.6,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {},
+        "light": {
+          "type": "point_finite",
+          "color": "ffffaa2e",
+          "intensity": 1600,
+          "surface_radius": 60
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Coeur",
+      "type": "point",
+      "emit_max_particle_count": [
+        22,
+        22
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          8,
+          8
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.4,
+          0.6
+        ],
+        "color": "ffffecbe",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0.8,
+          1
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            180,
+            260
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 3.2,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    }
+  ],
+  "modifiers": [],
+  "emitter_to_node_attachments": [
+    {
+      "attacher_id": 10,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 11,
+      "attachee_id": 1
+    }
+  ],
+  "modifier_to_emitter_attachments": [],
+  "max_effect_radius_scalar": 1
+}

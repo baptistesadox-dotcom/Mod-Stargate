@@ -1,0 +1,60 @@
+{
+  "version": 0,
+  "name": "weapon_name.heavy_plasma",
+  "pitch_speed": 35,
+  "yaw_speed": 35,
+  "pitch_firing_tolerance": 3,
+  "yaw_firing_tolerance": 3,
+  "range": 8000,
+  "cooldown_duration": 5,
+  "uniforms_target_filter_id": "common_weapon_no_corvette_weapon",
+  "attack_target_type_groups": [
+    "capital_supercapital_heavy",
+    "defense"
+  ],
+  "weapon_type": "normal",
+  "damage_affect_type": "hull_and_armor_and_shields",
+  "damage": 40,
+  "penetration": 760,
+  "tags": [
+    "plasma",
+    "energy"
+  ],
+  "always_check_is_dead_soon": false,
+  "acquire_target_logic": "order_target_or_best_target_in_range",
+  "target_acquired_duration_required_to_fire": 0.5,
+  "firing": {
+    "firing_type": "projectile",
+    "travel_speed": 10000
+  },
+  "effects": {
+    "muzzle_effect": "goauld_plasma_heavy_muzzle",
+    "projectile_travel_effect": "goauld_plasma_heavy_travel",
+    "hit_hull_effect": "goauld_plasma_heavy_hit_hull",
+    "hit_shield_effect": "goauld_plasma_heavy_hit_shield",
+    "hit_shield_impact_radius_t": 0.6,
+    "muzzle_picking_behavior": "sequential"
+  },
+  "turret": {
+    "type": "biaxial",
+    "biaxial_base_mesh": "sgr99_heruur_tourelle_mount",
+    "biaxial_barrel_mesh": "sgr99_heruur_tourelle_barrel",
+    "barrel_position": [
+      0,
+      13.5,
+      3
+    ],
+    "muzzle_positions": [
+      [
+        4.75,
+        0,
+        57
+      ],
+      [
+        -4.75,
+        0,
+        57
+      ]
+    ]
+  }
+}

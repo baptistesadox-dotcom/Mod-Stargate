@@ -1,0 +1,78 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "restart_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "active_duration": "duree",
+  "unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "garde"
+    }
+  ],
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_buff_started",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "repair_damage",
+                "affect_type": "shields_only",
+                "repair_value": "soin"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "trigger_event_type": "on_buff_started",
+      "action_group": {
+        "constraint": {
+          "constraint_type": "unit_passes_target_filter",
+          "unit": {
+            "unit_type": "current_spawner"
+          },
+          "target_filter_id": "grand"
+        },
+        "actions": [
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "center",
+              "effect_by_size": {
+                "small_unit": "bulle_small",
+                "medium_unit": "bulle_medium",
+                "large_unit": "bulle_large"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "gui": {
+    "hud_icon": "sgr99_heruur_rempart_hud_icon",
+    "name": "sgr99_heruur_rempart_name",
+    "visibility_scope": "positive",
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "garde"
+          }
+        ]
+      }
+    ]
+  }
+}

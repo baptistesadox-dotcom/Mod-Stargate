@@ -1,0 +1,65 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "restart_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "active_duration": "abri_tenue",
+  "unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "abri"
+    }
+  ],
+  "time_actions": [
+    {
+      "execution_interval_value": "fixed_one",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "repair_damage",
+                "affect_type": "shields_only",
+                "repair_value": "abri_soin"
+              },
+              {
+                "operator_type": "repair_damage",
+                "affect_type": "shields_only",
+                "repair_value": "abri_niveau"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "gui": {
+    "hud_icon": "sgr99_heruur_oeil_hud_icon",
+    "name": "sgr99_heruur_oeil_name",
+    "visibility_scope": "positive",
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "abri"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.shield_restore_rate",
+            "value_id": "abri_soin",
+            "value_float_format": "one_decimal_place",
+            "value_color": "positive",
+            "value_suffix": "per_second"
+          }
+        ]
+      }
+    ]
+  }
+}

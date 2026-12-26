@@ -1,0 +1,151 @@
+{
+  "version": 0,
+  "make_dead_when_no_child_buffs_exist": true,
+  "make_dead_when_no_child_buffs_exist_delay_time": "charge",
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "restart_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "time_actions": [
+    {
+      "execution_interval_value": "quart",
+      "action_group": {
+        "constraint": {
+          "constraint_type": "unit_passes_unit_constraint",
+          "unit": {
+            "unit_type": "current_spawner"
+          },
+          "unit_constraint": {
+            "constraint_type": "has_buff",
+            "buff": "sgr99_heruur_egide",
+            "include_pending_buffs": true
+          }
+        },
+        "actions": [
+          {
+            "action_type": "make_buff_dead",
+            "buff": "current_buff"
+          }
+        ]
+      }
+    },
+    {
+      "first_action_delay_time_value": "charge",
+      "execution_interval_value": "cadence",
+      "execution_interval_count_value": "segments",
+      "action_group": {
+        "constraint": {
+          "constraint_type": "composite_not",
+          "constraint": {
+            "constraint_type": "unit_passes_unit_constraint",
+            "unit": {
+              "unit_type": "current_spawner"
+            },
+            "unit_constraint": {
+              "constraint_type": "has_buff",
+              "buff": "sgr99_heruur_egide",
+              "include_pending_buffs": true
+            }
+          }
+        },
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "target"
+            },
+            "operators": [
+              {
+                "operator_type": "play_weapon_effects",
+                "effect_alias_binding": "unit_skin",
+                "mesh_point": "ability.0",
+                "effects": {
+                  "beam_effect": "sgr99_heruur_lance_beam"
+                },
+                "charge_duration": "fixed_zero",
+                "beam_duration": "segment"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "first_action_delay_time_value": "charge",
+      "execution_interval_count_value": "fixed_one",
+      "action_group": {
+        "constraint": {
+          "constraint_type": "composite_not",
+          "constraint": {
+            "constraint_type": "unit_passes_unit_constraint",
+            "unit": {
+              "unit_type": "current_spawner"
+            },
+            "unit_constraint": {
+              "constraint_type": "has_buff",
+              "buff": "sgr99_heruur_egide",
+              "include_pending_buffs": true
+            }
+          }
+        },
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "target"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr99_heruur_lance_brule"
+              },
+              {
+                "operator_type": "play_point_effect",
+                "effect_definition": {
+                  "binding": "unit_skin",
+                  "mesh_point": "center",
+                  "effect": "sgr99_heruur_lance_impact"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_buff_started",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "play_point_effect",
+                "effect_definition": {
+                  "binding": "unit_skin",
+                  "mesh_point": "ability.0",
+                  "effect": "sgr99_heruur_lance_charge"
+                }
+              }
+            ]
+          },
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "unit_skin",
+              "mesh_point": "ability.0",
+              "effect": "sgr99_heruur_lance_muzzle"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "version": 0,
+  "level_count": 2,
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          150,
+          130
+        ]
+      }
+    },
+    {
+      "action_value_id": "am",
+      "action_value": {
+        "values": [
+          200,
+          200
+        ]
+      }
+    },
+    {
+      "action_value_id": "rayon",
+      "action_value": {
+        "values": [
+          6000,
+          6000
+        ]
+      }
+    },
+    {
+      "action_value_id": "vagues",
+      "action_value": {
+        "values": [
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "action_value_id": "ecart",
+      "action_value": {
+        "values": [
+          1.3,
+          1.3
+        ]
+      }
+    },
+    {
+      "action_value_id": "degats",
+      "action_value": {
+        "values": [
+          420,
+          700
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            2.1,
+            3.5
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "percee",
+      "action_value": {
+        "values": [
+          800,
+          900
+        ]
+      }
+    },
+    {
+      "action_value_id": "rayon_bleu",
+      "action_value": {
+        "values": [
+          7000,
+          7000
+        ]
+      }
+    },
+    {
+      "action_value_id": "duree",
+      "action_value": {
+        "values": [
+          7,
+          10
+        ]
+      }
+    },
+    {
+      "action_value_id": "garde",
+      "action_value": {
+        "values": [
+          -0.75,
+          -0.85
+        ]
+      }
+    },
+    {
+      "action_value_id": "soin",
+      "action_value": {
+        "transform_type": "per_max_shield_points",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          0.045,
+          0.06
+        ]
+      }
+    },
+    {
+      "action_value_id": "trois",
+      "action_value": {
+        "values": [
+          3,
+          3
+        ]
+      }
+    }
+  ],
+  "target_filters": [
+    {
+      "target_filter_id": "ennemis",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan",
+          "starbase",
+          "structure"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "allies",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "self",
+          "ally"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "grand",
+      "target_filter": {
+        "unit_types": [
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "self",
+          "ally"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_definition",
+              "unit_definition": "sgr99_heruur"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "blesses",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "self",
+          "ally"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "has_missing_shields",
+            "percentage_missing_threshold": 0.5
+          }
+        ]
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "garde",
+      "buff_unit_modifier": {
+        "modifier_type": "damage_taken",
+        "value_behavior": "scalar",
+        "value_id": "garde"
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "bulle_small",
+      "alias_binding": {
+        "particle_effect": "sgr99_heruur_bulle_small"
+      }
+    },
+    {
+      "alias_name": "bulle_medium",
+      "alias_binding": {
+        "particle_effect": "sgr99_heruur_bulle_medium"
+      }
+    },
+    {
+      "alias_name": "bulle_large",
+      "alias_binding": {
+        "particle_effect": "sgr99_heruur_bulle_large"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2588 @@
+{
+  "version": 0,
+  "spatial": {
+    "radius": 786.89,
+    "box": {
+      "center": [
+        0,
+        41.334,
+        -4.507
+      ],
+      "extents": [
+        719.781,
+        268.238,
+        702.359
+      ]
+    },
+    "collision_rank": 2
+  },
+  "physics": {
+    "can_move_linear": true,
+    "max_linear_speed": 600,
+    "time_to_max_linear_speed": 9,
+    "arrival_tolerance_spatial_radius_scalar": 0.25,
+    "death_linear_speed_range": [
+      0.75,
+      1.25
+    ],
+    "can_move_angular": true,
+    "max_angular_speed": 20,
+    "time_to_max_angular_speed": 11,
+    "max_bank_angle": 35,
+    "death_angular_speed_range": [
+      3,
+      6
+    ],
+    "linear_acceleration_angle": 90,
+    "can_strafe_linear": true,
+    "strafe_max_linear_speed": 200,
+    "time_to_strafe_max_linear_speed": 12.5,
+    "strafe_max_linear_distance_spatial_radius_scalar": 8,
+    "strafe_start_angle": 0,
+    "strafe_stop_angle": 180,
+    "strafe_speed_start_angle": 10,
+    "strafe_max_start_turning_angle": 170
+  },
+  "hyperspace": {
+    "speed": 219000,
+    "speed_between_stars": 732000,
+    "charge_time": 7.2,
+    "charge_time_variance": 1,
+    "min_charge_angle": 10,
+    "max_charge_angle": 45
+  },
+  "move": {
+    "follow_distance": 1648.876
+  },
+  "attack": {
+    "attack_pattern": {
+      "type": "stop_and_fire"
+    }
+  },
+  "ai": {
+    "attack_target_type_groups": [
+      "capital_supercapital_heavy",
+      "defense"
+    ],
+    "attack_target_type_groups_to_ignore": [
+      "torpedo_strikecraft_corvette"
+    ],
+    "attack_target_type_groups_matching_weapon": "sgr99_heruur_plasma_heavy",
+    "auto_follow_target_priority": 5,
+    "pursuit": {
+      "min_distance_to_target": 5000
+    },
+    "attack_target_type_range_scalar": 1.5
+  },
+  "ai_attack_target": {
+    "attack_priority": 50,
+    "is_always_a_threat": true,
+    "attack_target_type": "supercapital"
+  },
+  "user_interface": {
+    "pip_type": "super_capital_ship",
+    "can_ever_be_selected": true,
+    "selection_priority": 450,
+    "selection_group_unit_type": "combat_ship",
+    "can_move": true,
+    "can_rotate": true,
+    "can_attack": true,
+    "can_show_max_weapon_range_in_tactical_view": true,
+    "can_show_distance_to_plane_line": true,
+    "bar_size": "large"
+  },
+  "weapons": {
+    "weapons": [
+      {
+        "weapon": "sgr99_heruur_rayon",
+        "mesh_point": "weapon.rayon",
+        "weapon_position": [
+          0,
+          311,
+          0
+        ],
+        "non_turret_muzzle_positions": [
+          [
+            0,
+            311,
+            0
+          ]
+        ],
+        "forward": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "yaw_arc": {
+          "min_angle": -180,
+          "max_angle": 180
+        },
+        "pitch_arc": {
+          "min_angle": -80,
+          "max_angle": 24
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_heavy",
+        "mesh_point": "child.sgr99_heruur_tourelle_mount_00",
+        "weapon_position": [
+          109.968,
+          123.164,
+          509.402
+        ],
+        "forward": [
+          0.188555,
+          -0.448955,
+          0.873434
+        ],
+        "up": [
+          0.094737,
+          0.893554,
+          0.438846
+        ],
+        "yaw_arc": {
+          "min_angle": -130,
+          "max_angle": 130
+        },
+        "pitch_arc": {
+          "min_angle": -80,
+          "max_angle": 14
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_heavy",
+        "mesh_point": "child.sgr99_heruur_tourelle_mount_01",
+        "weapon_position": [
+          -109.968,
+          123.164,
+          509.402
+        ],
+        "forward": [
+          -0.188555,
+          -0.448955,
+          0.873434
+        ],
+        "up": [
+          -0.094737,
+          0.893554,
+          0.438846
+        ],
+        "yaw_arc": {
+          "min_angle": -130,
+          "max_angle": 130
+        },
+        "pitch_arc": {
+          "min_angle": -80,
+          "max_angle": 14
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_heavy",
+        "mesh_point": "child.sgr99_heruur_tourelle_mount_02",
+        "weapon_position": [
+          386.171,
+          123.164,
+          -349.937
+        ],
+        "forward": [
+          0.662138,
+          -0.448955,
+          -0.60001
+        ],
+        "up": [
+          0.332683,
+          0.893554,
+          -0.301467
+        ],
+        "yaw_arc": {
+          "min_angle": -130,
+          "max_angle": 130
+        },
+        "pitch_arc": {
+          "min_angle": -80,
+          "max_angle": 14
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_heavy",
+        "mesh_point": "child.sgr99_heruur_tourelle_mount_03",
+        "weapon_position": [
+          496.139,
+          123.164,
+          -159.466
+        ],
+        "forward": [
+          0.850693,
+          -0.448955,
+          -0.273424
+        ],
+        "up": [
+          0.42742,
+          0.893554,
+          -0.137378
+        ],
+        "yaw_arc": {
+          "min_angle": -130,
+          "max_angle": 130
+        },
+        "pitch_arc": {
+          "min_angle": -80,
+          "max_angle": 14
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_heavy",
+        "mesh_point": "child.sgr99_heruur_tourelle_mount_04",
+        "weapon_position": [
+          -496.139,
+          123.164,
+          -159.466
+        ],
+        "forward": [
+          -0.850693,
+          -0.448955,
+          -0.273424
+        ],
+        "up": [
+          -0.42742,
+          0.893554,
+          -0.137378
+        ],
+        "yaw_arc": {
+          "min_angle": -130,
+          "max_angle": 130
+        },
+        "pitch_arc": {
+          "min_angle": -80,
+          "max_angle": 14
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_heavy",
+        "mesh_point": "child.sgr99_heruur_tourelle_mount_05",
+        "weapon_position": [
+          -386.171,
+          123.164,
+          -349.937
+        ],
+        "forward": [
+          -0.662138,
+          -0.448955,
+          -0.60001
+        ],
+        "up": [
+          -0.332683,
+          0.893554,
+          -0.301467
+        ],
+        "yaw_arc": {
+          "min_angle": -130,
+          "max_angle": 130
+        },
+        "pitch_arc": {
+          "min_angle": -80,
+          "max_angle": 14
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_heavy",
+        "mesh_point": "child.sgr99_heruur_tourelle_mount_06",
+        "weapon_position": [
+          115.423,
+          -77.722,
+          502.511
+        ],
+        "forward": [
+          0.219059,
+          0.206054,
+          0.953706
+        ],
+        "up": [
+          0.046128,
+          -0.978541,
+          0.200825
+        ],
+        "yaw_arc": {
+          "min_angle": -130,
+          "max_angle": 130
+        },
+        "pitch_arc": {
+          "min_angle": -80,
+          "max_angle": 14
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_heavy",
+        "mesh_point": "child.sgr99_heruur_tourelle_mount_07",
+        "weapon_position": [
+          -115.423,
+          -77.722,
+          502.511
+        ],
+        "forward": [
+          -0.219059,
+          0.206054,
+          0.953706
+        ],
+        "up": [
+          -0.046128,
+          -0.978541,
+          0.200825
+        ],
+        "yaw_arc": {
+          "min_angle": -130,
+          "max_angle": 130
+        },
+        "pitch_arc": {
+          "min_angle": -80,
+          "max_angle": 14
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_heavy",
+        "mesh_point": "child.sgr99_heruur_tourelle_mount_08",
+        "weapon_position": [
+          377.476,
+          -77.722,
+          -351.215
+        ],
+        "forward": [
+          0.716404,
+          0.206054,
+          -0.666563
+        ],
+        "up": [
+          0.150855,
+          -0.978541,
+          -0.14036
+        ],
+        "yaw_arc": {
+          "min_angle": -130,
+          "max_angle": 130
+        },
+        "pitch_arc": {
+          "min_angle": -80,
+          "max_angle": 14
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_heavy",
+        "mesh_point": "child.sgr99_heruur_tourelle_mount_09",
+        "weapon_position": [
+          492.899,
+          -77.722,
+          -151.297
+        ],
+        "forward": [
+          0.935463,
+          0.206054,
+          -0.287143
+        ],
+        "up": [
+          0.196983,
+          -0.978541,
+          -0.060465
+        ],
+        "yaw_arc": {
+          "min_angle": -130,
+          "max_angle": 130
+        },
+        "pitch_arc": {
+          "min_angle": -80,
+          "max_angle": 14
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_heavy",
+        "mesh_point": "child.sgr99_heruur_tourelle_mount_10",
+        "weapon_position": [
+          -492.899,
+          -77.722,
+          -151.297
+        ],
+        "forward": [
+          -0.935463,
+          0.206054,
+          -0.287143
+        ],
+        "up": [
+          -0.196983,
+          -0.978541,
+          -0.060465
+        ],
+        "yaw_arc": {
+          "min_angle": -130,
+          "max_angle": 130
+        },
+        "pitch_arc": {
+          "min_angle": -80,
+          "max_angle": 14
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_heavy",
+        "mesh_point": "child.sgr99_heruur_tourelle_mount_11",
+        "weapon_position": [
+          -377.476,
+          -77.722,
+          -351.215
+        ],
+        "forward": [
+          -0.716404,
+          0.206054,
+          -0.666563
+        ],
+        "up": [
+          -0.150855,
+          -0.978541,
+          -0.14036
+        ],
+        "yaw_arc": {
+          "min_angle": -130,
+          "max_angle": 130
+        },
+        "pitch_arc": {
+          "min_angle": -80,
+          "max_angle": 14
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_medium",
+        "mesh_point": "child.goauld_turret_plasma_medium_mount_00",
+        "weapon_position": [
+          446.576,
+          47.143,
+          488.134
+        ],
+        "forward": [
+          0.608473,
+          -0.432904,
+          0.665098
+        ],
+        "up": [
+          0.292211,
+          0.90144,
+          0.319404
+        ],
+        "yaw_arc": {
+          "min_angle": -120,
+          "max_angle": 120
+        },
+        "pitch_arc": {
+          "min_angle": -75,
+          "max_angle": 10
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_medium",
+        "mesh_point": "child.goauld_turret_plasma_medium_mount_01",
+        "weapon_position": [
+          -446.576,
+          47.143,
+          488.134
+        ],
+        "forward": [
+          -0.608473,
+          -0.432904,
+          0.665098
+        ],
+        "up": [
+          -0.292211,
+          0.90144,
+          0.319404
+        ],
+        "yaw_arc": {
+          "min_angle": -120,
+          "max_angle": 120
+        },
+        "pitch_arc": {
+          "min_angle": -75,
+          "max_angle": 10
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_medium",
+        "mesh_point": "child.goauld_turret_plasma_medium_mount_02",
+        "weapon_position": [
+          199.449,
+          47.143,
+          -630.813
+        ],
+        "forward": [
+          0.271755,
+          -0.432904,
+          -0.859502
+        ],
+        "up": [
+          0.130506,
+          0.90144,
+          -0.412764
+        ],
+        "yaw_arc": {
+          "min_angle": -120,
+          "max_angle": 120
+        },
+        "pitch_arc": {
+          "min_angle": -75,
+          "max_angle": 10
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_medium",
+        "mesh_point": "child.goauld_turret_plasma_medium_mount_03",
+        "weapon_position": [
+          646.025,
+          47.143,
+          142.679
+        ],
+        "forward": [
+          0.880228,
+          -0.432904,
+          0.194404
+        ],
+        "up": [
+          0.422717,
+          0.90144,
+          0.09336
+        ],
+        "yaw_arc": {
+          "min_angle": -120,
+          "max_angle": 120
+        },
+        "pitch_arc": {
+          "min_angle": -75,
+          "max_angle": 10
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_medium",
+        "mesh_point": "child.goauld_turret_plasma_medium_mount_04",
+        "weapon_position": [
+          -646.025,
+          47.143,
+          142.679
+        ],
+        "forward": [
+          -0.880228,
+          -0.432904,
+          0.194404
+        ],
+        "up": [
+          -0.422717,
+          0.90144,
+          0.09336
+        ],
+        "yaw_arc": {
+          "min_angle": -120,
+          "max_angle": 120
+        },
+        "pitch_arc": {
+          "min_angle": -75,
+          "max_angle": 10
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_medium",
+        "mesh_point": "child.goauld_turret_plasma_medium_mount_05",
+        "weapon_position": [
+          -199.449,
+          47.143,
+          -630.813
+        ],
+        "forward": [
+          -0.271755,
+          -0.432904,
+          -0.859502
+        ],
+        "up": [
+          -0.130506,
+          0.90144,
+          -0.412764
+        ],
+        "yaw_arc": {
+          "min_angle": -120,
+          "max_angle": 120
+        },
+        "pitch_arc": {
+          "min_angle": -75,
+          "max_angle": 10
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_medium",
+        "mesh_point": "child.goauld_turret_plasma_medium_mount_06",
+        "weapon_position": [
+          444.334,
+          -47.427,
+          485.684
+        ],
+        "forward": [
+          0.669982,
+          0.121719,
+          0.732331
+        ],
+        "up": [
+          0.082161,
+          -0.992565,
+          0.089806
+        ],
+        "yaw_arc": {
+          "min_angle": -120,
+          "max_angle": 120
+        },
+        "pitch_arc": {
+          "min_angle": -75,
+          "max_angle": 10
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_medium",
+        "mesh_point": "child.goauld_turret_plasma_medium_mount_07",
+        "weapon_position": [
+          -444.334,
+          -47.427,
+          485.684
+        ],
+        "forward": [
+          -0.669982,
+          0.121719,
+          0.732331
+        ],
+        "up": [
+          -0.082161,
+          -0.992565,
+          0.089806
+        ],
+        "yaw_arc": {
+          "min_angle": -120,
+          "max_angle": 120
+        },
+        "pitch_arc": {
+          "min_angle": -75,
+          "max_angle": 10
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_medium",
+        "mesh_point": "child.goauld_turret_plasma_medium_mount_08",
+        "weapon_position": [
+          198.447,
+          -47.427,
+          -627.646
+        ],
+        "forward": [
+          0.299226,
+          0.121719,
+          -0.946387
+        ],
+        "up": [
+          0.036694,
+          -0.992565,
+          -0.116056
+        ],
+        "yaw_arc": {
+          "min_angle": -120,
+          "max_angle": 120
+        },
+        "pitch_arc": {
+          "min_angle": -75,
+          "max_angle": 10
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_medium",
+        "mesh_point": "child.goauld_turret_plasma_medium_mount_09",
+        "weapon_position": [
+          642.781,
+          -47.427,
+          141.963
+        ],
+        "forward": [
+          0.969208,
+          0.121719,
+          0.214056
+        ],
+        "up": [
+          0.118855,
+          -0.992565,
+          0.02625
+        ],
+        "yaw_arc": {
+          "min_angle": -120,
+          "max_angle": 120
+        },
+        "pitch_arc": {
+          "min_angle": -75,
+          "max_angle": 10
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_medium",
+        "mesh_point": "child.goauld_turret_plasma_medium_mount_10",
+        "weapon_position": [
+          -642.781,
+          -47.427,
+          141.963
+        ],
+        "forward": [
+          -0.969208,
+          0.121719,
+          0.214056
+        ],
+        "up": [
+          -0.118855,
+          -0.992565,
+          0.02625
+        ],
+        "yaw_arc": {
+          "min_angle": -120,
+          "max_angle": 120
+        },
+        "pitch_arc": {
+          "min_angle": -75,
+          "max_angle": 10
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_medium",
+        "mesh_point": "child.goauld_turret_plasma_medium_mount_11",
+        "weapon_position": [
+          -198.447,
+          -47.427,
+          -627.646
+        ],
+        "forward": [
+          -0.299226,
+          0.121719,
+          -0.946387
+        ],
+        "up": [
+          -0.036694,
+          -0.992565,
+          -0.116056
+        ],
+        "yaw_arc": {
+          "min_angle": -120,
+          "max_angle": 120
+        },
+        "pitch_arc": {
+          "min_angle": -75,
+          "max_angle": 10
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_medium",
+        "mesh_point": "child.goauld_turret_plasma_medium_mount_12",
+        "weapon_position": [
+          0,
+          63.95,
+          632.467
+        ],
+        "forward": [
+          0,
+          -0.43895,
+          0.898512
+        ],
+        "up": [
+          0,
+          0.898512,
+          0.43895
+        ],
+        "yaw_arc": {
+          "min_angle": -120,
+          "max_angle": 120
+        },
+        "pitch_arc": {
+          "min_angle": -75,
+          "max_angle": 10
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_medium",
+        "mesh_point": "child.goauld_turret_plasma_medium_mount_13",
+        "weapon_position": [
+          547.733,
+          63.95,
+          -316.234
+        ],
+        "forward": [
+          0.778134,
+          -0.43895,
+          -0.449256
+        ],
+        "up": [
+          0.380142,
+          0.898512,
+          -0.219475
+        ],
+        "yaw_arc": {
+          "min_angle": -120,
+          "max_angle": 120
+        },
+        "pitch_arc": {
+          "min_angle": -75,
+          "max_angle": 10
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_medium",
+        "mesh_point": "child.goauld_turret_plasma_medium_mount_14",
+        "weapon_position": [
+          -547.733,
+          63.95,
+          -316.234
+        ],
+        "forward": [
+          -0.778134,
+          -0.43895,
+          -0.449256
+        ],
+        "up": [
+          -0.380142,
+          0.898512,
+          -0.219475
+        ],
+        "yaw_arc": {
+          "min_angle": -120,
+          "max_angle": 120
+        },
+        "pitch_arc": {
+          "min_angle": -75,
+          "max_angle": 10
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_medium",
+        "mesh_point": "child.goauld_turret_plasma_medium_mount_15",
+        "weapon_position": [
+          0,
+          -56.683,
+          603.231
+        ],
+        "forward": [
+          0,
+          0.144795,
+          0.989462
+        ],
+        "up": [
+          0,
+          -0.989462,
+          0.144795
+        ],
+        "yaw_arc": {
+          "min_angle": -120,
+          "max_angle": 120
+        },
+        "pitch_arc": {
+          "min_angle": -75,
+          "max_angle": 10
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_medium",
+        "mesh_point": "child.goauld_turret_plasma_medium_mount_16",
+        "weapon_position": [
+          522.413,
+          -56.683,
+          -301.615
+        ],
+        "forward": [
+          0.856899,
+          0.144795,
+          -0.494731
+        ],
+        "up": [
+          0.125397,
+          -0.989462,
+          -0.072398
+        ],
+        "yaw_arc": {
+          "min_angle": -120,
+          "max_angle": 120
+        },
+        "pitch_arc": {
+          "min_angle": -75,
+          "max_angle": 10
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_medium",
+        "mesh_point": "child.goauld_turret_plasma_medium_mount_17",
+        "weapon_position": [
+          -522.413,
+          -56.683,
+          -301.615
+        ],
+        "forward": [
+          -0.856899,
+          0.144795,
+          -0.494731
+        ],
+        "up": [
+          -0.125397,
+          -0.989462,
+          -0.072398
+        ],
+        "yaw_arc": {
+          "min_angle": -120,
+          "max_angle": 120
+        },
+        "pitch_arc": {
+          "min_angle": -75,
+          "max_angle": 10
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_light",
+        "mesh_point": "child.goauld_turret_plasma_light_mount_00",
+        "weapon_position": [
+          79.577,
+          208.298,
+          301.255
+        ],
+        "forward": [
+          0.240054,
+          -0.341327,
+          0.908774
+        ],
+        "up": [
+          0.087172,
+          0.939945,
+          0.330008
+        ],
+        "yaw_arc": {
+          "min_angle": -140,
+          "max_angle": 140
+        },
+        "pitch_arc": {
+          "min_angle": -85,
+          "max_angle": 6
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_light",
+        "mesh_point": "child.goauld_turret_plasma_light_mount_01",
+        "weapon_position": [
+          -79.577,
+          208.298,
+          301.255
+        ],
+        "forward": [
+          -0.240054,
+          -0.341327,
+          0.908774
+        ],
+        "up": [
+          -0.087172,
+          0.939945,
+          0.330008
+        ],
+        "yaw_arc": {
+          "min_angle": -140,
+          "max_angle": 140
+        },
+        "pitch_arc": {
+          "min_angle": -85,
+          "max_angle": 6
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_light",
+        "mesh_point": "child.goauld_turret_plasma_light_mount_02",
+        "weapon_position": [
+          221.106,
+          208.298,
+          -219.543
+        ],
+        "forward": [
+          0.666995,
+          -0.341327,
+          -0.66228
+        ],
+        "up": [
+          0.242209,
+          0.939945,
+          -0.240497
+        ],
+        "yaw_arc": {
+          "min_angle": -140,
+          "max_angle": 140
+        },
+        "pitch_arc": {
+          "min_angle": -85,
+          "max_angle": 6
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_light",
+        "mesh_point": "child.goauld_turret_plasma_light_mount_03",
+        "weapon_position": [
+          300.683,
+          208.298,
+          -81.712
+        ],
+        "forward": [
+          0.907048,
+          -0.341327,
+          -0.246495
+        ],
+        "up": [
+          0.329381,
+          0.939945,
+          -0.089511
+        ],
+        "yaw_arc": {
+          "min_angle": -140,
+          "max_angle": 140
+        },
+        "pitch_arc": {
+          "min_angle": -85,
+          "max_angle": 6
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_light",
+        "mesh_point": "child.goauld_turret_plasma_light_mount_04",
+        "weapon_position": [
+          -300.683,
+          208.298,
+          -81.712
+        ],
+        "forward": [
+          -0.907048,
+          -0.341327,
+          -0.246495
+        ],
+        "up": [
+          -0.329381,
+          0.939945,
+          -0.089511
+        ],
+        "yaw_arc": {
+          "min_angle": -140,
+          "max_angle": 140
+        },
+        "pitch_arc": {
+          "min_angle": -85,
+          "max_angle": 6
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_light",
+        "mesh_point": "child.goauld_turret_plasma_light_mount_05",
+        "weapon_position": [
+          -221.106,
+          208.298,
+          -219.543
+        ],
+        "forward": [
+          -0.666995,
+          -0.341327,
+          -0.66228
+        ],
+        "up": [
+          -0.242209,
+          0.939945,
+          -0.240497
+        ],
+        "yaw_arc": {
+          "min_angle": -140,
+          "max_angle": 140
+        },
+        "pitch_arc": {
+          "min_angle": -85,
+          "max_angle": 6
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_light",
+        "mesh_point": "child.goauld_turret_plasma_light_mount_06",
+        "weapon_position": [
+          170.457,
+          181.538,
+          348.017
+        ],
+        "forward": [
+          0.410308,
+          -0.360396,
+          0.837712
+        ],
+        "up": [
+          0.158526,
+          0.9328,
+          0.323658
+        ],
+        "yaw_arc": {
+          "min_angle": -140,
+          "max_angle": 140
+        },
+        "pitch_arc": {
+          "min_angle": -85,
+          "max_angle": 6
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_light",
+        "mesh_point": "child.goauld_turret_plasma_light_mount_07",
+        "weapon_position": [
+          -170.457,
+          181.538,
+          348.017
+        ],
+        "forward": [
+          -0.410308,
+          -0.360396,
+          0.837712
+        ],
+        "up": [
+          -0.158526,
+          0.9328,
+          0.323658
+        ],
+        "yaw_arc": {
+          "min_angle": -140,
+          "max_angle": 140
+        },
+        "pitch_arc": {
+          "min_angle": -85,
+          "max_angle": 6
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_light",
+        "mesh_point": "child.goauld_turret_plasma_light_mount_08",
+        "weapon_position": [
+          216.163,
+          181.538,
+          -321.629
+        ],
+        "forward": [
+          0.520326,
+          -0.360396,
+          -0.774193
+        ],
+        "up": [
+          0.201033,
+          0.9328,
+          -0.299117
+        ],
+        "yaw_arc": {
+          "min_angle": -140,
+          "max_angle": 140
+        },
+        "pitch_arc": {
+          "min_angle": -85,
+          "max_angle": 6
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_light",
+        "mesh_point": "child.goauld_turret_plasma_light_mount_09",
+        "weapon_position": [
+          386.62,
+          181.538,
+          -26.388
+        ],
+        "forward": [
+          0.930634,
+          -0.360396,
+          -0.063519
+        ],
+        "up": [
+          0.359559,
+          0.9328,
+          -0.024541
+        ],
+        "yaw_arc": {
+          "min_angle": -140,
+          "max_angle": 140
+        },
+        "pitch_arc": {
+          "min_angle": -85,
+          "max_angle": 6
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_light",
+        "mesh_point": "child.goauld_turret_plasma_light_mount_10",
+        "weapon_position": [
+          -386.62,
+          181.538,
+          -26.388
+        ],
+        "forward": [
+          -0.930634,
+          -0.360396,
+          -0.063519
+        ],
+        "up": [
+          -0.359559,
+          0.9328,
+          -0.024541
+        ],
+        "yaw_arc": {
+          "min_angle": -140,
+          "max_angle": 140
+        },
+        "pitch_arc": {
+          "min_angle": -85,
+          "max_angle": 6
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_light",
+        "mesh_point": "child.goauld_turret_plasma_light_mount_11",
+        "weapon_position": [
+          -216.163,
+          181.538,
+          -321.629
+        ],
+        "forward": [
+          -0.520326,
+          -0.360396,
+          -0.774193
+        ],
+        "up": [
+          -0.201033,
+          0.9328,
+          -0.299117
+        ],
+        "yaw_arc": {
+          "min_angle": -140,
+          "max_angle": 140
+        },
+        "pitch_arc": {
+          "min_angle": -85,
+          "max_angle": 6
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_light",
+        "mesh_point": "child.goauld_turret_plasma_light_mount_12",
+        "weapon_position": [
+          126.709,
+          -118.197,
+          295.653
+        ],
+        "forward": [
+          0.378535,
+          0.276736,
+          0.883249
+        ],
+        "up": [
+          0.109012,
+          -0.960946,
+          0.254361
+        ],
+        "yaw_arc": {
+          "min_angle": -140,
+          "max_angle": 140
+        },
+        "pitch_arc": {
+          "min_angle": -85,
+          "max_angle": 6
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_light",
+        "mesh_point": "child.goauld_turret_plasma_light_mount_13",
+        "weapon_position": [
+          -126.709,
+          -118.197,
+          295.653
+        ],
+        "forward": [
+          -0.378535,
+          0.276736,
+          0.883249
+        ],
+        "up": [
+          -0.109012,
+          -0.960946,
+          0.254361
+        ],
+        "yaw_arc": {
+          "min_angle": -140,
+          "max_angle": 140
+        },
+        "pitch_arc": {
+          "min_angle": -85,
+          "max_angle": 6
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_light",
+        "mesh_point": "child.goauld_turret_plasma_light_mount_14",
+        "weapon_position": [
+          192.689,
+          -118.197,
+          -257.56
+        ],
+        "forward": [
+          0.575648,
+          0.276736,
+          -0.769445
+        ],
+        "up": [
+          0.165777,
+          -0.960946,
+          -0.221587
+        ],
+        "yaw_arc": {
+          "min_angle": -140,
+          "max_angle": 140
+        },
+        "pitch_arc": {
+          "min_angle": -85,
+          "max_angle": 6
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_light",
+        "mesh_point": "child.goauld_turret_plasma_light_mount_15",
+        "weapon_position": [
+          319.398,
+          -118.197,
+          -38.094
+        ],
+        "forward": [
+          0.954183,
+          0.276736,
+          -0.113803
+        ],
+        "up": [
+          0.274789,
+          -0.960946,
+          -0.032773
+        ],
+        "yaw_arc": {
+          "min_angle": -140,
+          "max_angle": 140
+        },
+        "pitch_arc": {
+          "min_angle": -85,
+          "max_angle": 6
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_light",
+        "mesh_point": "child.goauld_turret_plasma_light_mount_16",
+        "weapon_position": [
+          -319.398,
+          -118.197,
+          -38.094
+        ],
+        "forward": [
+          -0.954183,
+          0.276736,
+          -0.113803
+        ],
+        "up": [
+          -0.274789,
+          -0.960946,
+          -0.032773
+        ],
+        "yaw_arc": {
+          "min_angle": -140,
+          "max_angle": 140
+        },
+        "pitch_arc": {
+          "min_angle": -85,
+          "max_angle": 6
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_light",
+        "mesh_point": "child.goauld_turret_plasma_light_mount_17",
+        "weapon_position": [
+          -192.689,
+          -118.197,
+          -257.56
+        ],
+        "forward": [
+          -0.575648,
+          0.276736,
+          -0.769445
+        ],
+        "up": [
+          -0.165777,
+          -0.960946,
+          -0.221587
+        ],
+        "yaw_arc": {
+          "min_angle": -140,
+          "max_angle": 140
+        },
+        "pitch_arc": {
+          "min_angle": -85,
+          "max_angle": 6
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_pd",
+        "mesh_point": "child.goauld_turret_plasma_pd_mount_00",
+        "weapon_position": [
+          138.287,
+          84.021,
+          571.494
+        ],
+        "forward": [
+          0.211161,
+          -0.440326,
+          0.872654
+        ],
+        "up": [
+          0.103559,
+          0.897838,
+          0.427975
+        ],
+        "yaw_arc": {
+          "min_angle": -150,
+          "max_angle": 150
+        },
+        "pitch_arc": {
+          "min_angle": -90,
+          "max_angle": 10
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_pd",
+        "mesh_point": "child.goauld_turret_plasma_pd_mount_01",
+        "weapon_position": [
+          -138.287,
+          84.021,
+          571.494
+        ],
+        "forward": [
+          -0.211161,
+          -0.440326,
+          0.872654
+        ],
+        "up": [
+          -0.103559,
+          0.897838,
+          0.427975
+        ],
+        "yaw_arc": {
+          "min_angle": -150,
+          "max_angle": 150
+        },
+        "pitch_arc": {
+          "min_angle": -90,
+          "max_angle": 10
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_pd",
+        "mesh_point": "child.goauld_turret_plasma_pd_mount_02",
+        "weapon_position": [
+          425.784,
+          84.021,
+          -405.507
+        ],
+        "forward": [
+          0.65016,
+          -0.440326,
+          -0.619197
+        ],
+        "up": [
+          0.318857,
+          0.897838,
+          -0.303672
+        ],
+        "yaw_arc": {
+          "min_angle": -150,
+          "max_angle": 150
+        },
+        "pitch_arc": {
+          "min_angle": -90,
+          "max_angle": 10
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_pd",
+        "mesh_point": "child.goauld_turret_plasma_pd_mount_03",
+        "weapon_position": [
+          564.072,
+          84.021,
+          -165.986
+        ],
+        "forward": [
+          0.861321,
+          -0.440326,
+          -0.253456
+        ],
+        "up": [
+          0.422417,
+          0.897838,
+          -0.124302
+        ],
+        "yaw_arc": {
+          "min_angle": -150,
+          "max_angle": 150
+        },
+        "pitch_arc": {
+          "min_angle": -90,
+          "max_angle": 10
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_pd",
+        "mesh_point": "child.goauld_turret_plasma_pd_mount_04",
+        "weapon_position": [
+          -564.072,
+          84.021,
+          -165.986
+        ],
+        "forward": [
+          -0.861321,
+          -0.440326,
+          -0.253456
+        ],
+        "up": [
+          -0.422417,
+          0.897838,
+          -0.124302
+        ],
+        "yaw_arc": {
+          "min_angle": -150,
+          "max_angle": 150
+        },
+        "pitch_arc": {
+          "min_angle": -90,
+          "max_angle": 10
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_pd",
+        "mesh_point": "child.goauld_turret_plasma_pd_mount_05",
+        "weapon_position": [
+          -425.784,
+          84.021,
+          -405.507
+        ],
+        "forward": [
+          -0.65016,
+          -0.440326,
+          -0.619197
+        ],
+        "up": [
+          -0.318857,
+          0.897838,
+          -0.303672
+        ],
+        "yaw_arc": {
+          "min_angle": -150,
+          "max_angle": 150
+        },
+        "pitch_arc": {
+          "min_angle": -90,
+          "max_angle": 10
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_pd",
+        "mesh_point": "child.goauld_turret_plasma_pd_mount_06",
+        "weapon_position": [
+          247.138,
+          223.666,
+          142.685
+        ],
+        "forward": [
+          0.834225,
+          -0.268498,
+          0.48164
+        ],
+        "up": [
+          0.232526,
+          0.96328,
+          0.134249
+        ],
+        "yaw_arc": {
+          "min_angle": -150,
+          "max_angle": 150
+        },
+        "pitch_arc": {
+          "min_angle": -90,
+          "max_angle": 10
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_pd",
+        "mesh_point": "child.goauld_turret_plasma_pd_mount_07",
+        "weapon_position": [
+          -247.138,
+          223.666,
+          142.685
+        ],
+        "forward": [
+          -0.834225,
+          -0.268498,
+          0.48164
+        ],
+        "up": [
+          -0.232526,
+          0.96328,
+          0.134249
+        ],
+        "yaw_arc": {
+          "min_angle": -150,
+          "max_angle": 150
+        },
+        "pitch_arc": {
+          "min_angle": -90,
+          "max_angle": 10
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_pd",
+        "mesh_point": "child.goauld_turret_plasma_pd_mount_08",
+        "weapon_position": [
+          0,
+          223.666,
+          -285.37
+        ],
+        "forward": [
+          0,
+          -0.268498,
+          -0.96328
+        ],
+        "up": [
+          0,
+          0.96328,
+          -0.268498
+        ],
+        "yaw_arc": {
+          "min_angle": -150,
+          "max_angle": 150
+        },
+        "pitch_arc": {
+          "min_angle": -90,
+          "max_angle": 10
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_pd",
+        "mesh_point": "child.goauld_turret_plasma_pd_mount_09",
+        "weapon_position": [
+          247.138,
+          223.666,
+          142.685
+        ],
+        "forward": [
+          0.834225,
+          -0.268498,
+          0.48164
+        ],
+        "up": [
+          0.232526,
+          0.96328,
+          0.134249
+        ],
+        "yaw_arc": {
+          "min_angle": -150,
+          "max_angle": 150
+        },
+        "pitch_arc": {
+          "min_angle": -90,
+          "max_angle": 10
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_pd",
+        "mesh_point": "child.goauld_turret_plasma_pd_mount_10",
+        "weapon_position": [
+          -247.138,
+          223.666,
+          142.685
+        ],
+        "forward": [
+          -0.834225,
+          -0.268498,
+          0.48164
+        ],
+        "up": [
+          -0.232526,
+          0.96328,
+          0.134249
+        ],
+        "yaw_arc": {
+          "min_angle": -150,
+          "max_angle": 150
+        },
+        "pitch_arc": {
+          "min_angle": -90,
+          "max_angle": 10
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_pd",
+        "mesh_point": "child.goauld_turret_plasma_pd_mount_11",
+        "weapon_position": [
+          0,
+          223.666,
+          -285.37
+        ],
+        "forward": [
+          0,
+          -0.268498,
+          -0.96328
+        ],
+        "up": [
+          0,
+          0.96328,
+          -0.268498
+        ],
+        "yaw_arc": {
+          "min_angle": -150,
+          "max_angle": 150
+        },
+        "pitch_arc": {
+          "min_angle": -90,
+          "max_angle": 10
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_pd",
+        "mesh_point": "child.goauld_turret_plasma_pd_mount_12",
+        "weapon_position": [
+          0,
+          -149.612,
+          211.832
+        ],
+        "forward": [
+          0,
+          0.192854,
+          0.981227
+        ],
+        "up": [
+          0,
+          -0.981227,
+          0.192854
+        ],
+        "yaw_arc": {
+          "min_angle": -150,
+          "max_angle": 150
+        },
+        "pitch_arc": {
+          "min_angle": -90,
+          "max_angle": 10
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_pd",
+        "mesh_point": "child.goauld_turret_plasma_pd_mount_13",
+        "weapon_position": [
+          183.452,
+          -149.612,
+          -105.916
+        ],
+        "forward": [
+          0.849768,
+          0.192854,
+          -0.490614
+        ],
+        "up": [
+          0.167017,
+          -0.981227,
+          -0.096427
+        ],
+        "yaw_arc": {
+          "min_angle": -150,
+          "max_angle": 150
+        },
+        "pitch_arc": {
+          "min_angle": -90,
+          "max_angle": 10
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_plasma_pd",
+        "mesh_point": "child.goauld_turret_plasma_pd_mount_14",
+        "weapon_position": [
+          -183.452,
+          -149.612,
+          -105.916
+        ],
+        "forward": [
+          -0.849768,
+          0.192854,
+          -0.490614
+        ],
+        "up": [
+          -0.167017,
+          -0.981227,
+          -0.096427
+        ],
+        "yaw_arc": {
+          "min_angle": -150,
+          "max_angle": 150
+        },
+        "pitch_arc": {
+          "min_angle": -90,
+          "max_angle": 10
+        }
+      },
+      {
+        "weapon": "sgr99_heruur_planet_bombing",
+        "mesh_point": "bomb",
+        "weapon_position": [
+          0,
+          -6,
+          694
+        ],
+        "non_turret_muzzle_positions": [
+          [
+            0,
+            -6,
+            694
+          ]
+        ],
+        "forward": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "yaw_arc": {
+          "min_angle": -10,
+          "max_angle": 10
+        },
+        "pitch_arc": {
+          "min_angle": -10,
+          "max_angle": 10
+        }
+      }
+    ],
+    "max_range_weapon_index": 1
+  },
+  "formation": {
+    "leader_priority": 3,
+    "offsets_per_formation_type": {
+      "ships_and_structures": {
+        "rank": 1,
+        "group": 2
+      }
+    }
+  },
+  "spawn_debris": {
+    "spawn_debris_time": 6.5,
+    "generic_group_name": "trader",
+    "generic_counts": {
+      "small_debris": [
+        25,
+        30
+      ],
+      "large_debris": [
+        25,
+        30
+      ]
+    },
+    "spawn_loot": {
+      "loot_unit": "ship_loot_trader",
+      "loot_name": "sgr99_heruur_loot_name",
+      "loot_level": 1,
+      "experience_given": 600,
+      "exotics": [
+        {
+          "bundles": [
+            {
+              "types": [
+                "defense"
+              ],
+              "counts": [
+                0,
+                1
+              ]
+            },
+            {
+              "types": [
+                "offense"
+              ],
+              "counts": [
+                1,
+                2
+              ]
+            },
+            {
+              "types": [
+                "utility"
+              ],
+              "counts": [
+                0,
+                1
+              ]
+            }
+          ],
+          "weight": 1
+        }
+      ],
+      "assets": {
+        "credits": [
+          750,
+          2000
+        ],
+        "metal": [
+          200,
+          650
+        ],
+        "crystal": [
+          150,
+          450
+        ]
+      }
+    }
+  },
+  "health": {
+    "release_time_after_death": 60,
+    "can_collide_duration_after_death": 6,
+    "durability": 720,
+    "can_ever_be_resurrected": true,
+    "levels": [
+      {
+        "max_hull_points": 10549,
+        "hull_point_restore_rate": 4.5,
+        "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+        "hull_crippled_percentage": 0.55,
+        "max_armor_points": 4766,
+        "armor_point_restore_rate": 6,
+        "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+        "armor_strength": 126,
+        "max_shield_points": 11006,
+        "shield_point_restore_rate": 13.65,
+        "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+        "shield_burst_restore": {
+          "cooldown_duration": 60,
+          "restore_percentage": 0.3
+        },
+        "experience_given_on_death": 288
+      },
+      {
+        "max_hull_points": 11392,
+        "hull_point_restore_rate": 4.95,
+        "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+        "hull_crippled_percentage": 0.6,
+        "max_armor_points": 5148,
+        "armor_point_restore_rate": 6.9,
+        "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+        "armor_strength": 131,
+        "max_shield_points": 12113,
+        "shield_point_restore_rate": 17.07,
+        "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+        "shield_burst_restore": {
+          "cooldown_duration": 58,
+          "restore_percentage": 0.32
+        },
+        "experience_given_on_death": 345
+      },
+      {
+        "max_hull_points": 12241,
+        "hull_point_restore_rate": 5.4,
+        "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+        "hull_crippled_percentage": 0.65,
+        "max_armor_points": 5530,
+        "armor_point_restore_rate": 7.8,
+        "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+        "armor_strength": 136,
+        "max_shield_points": 13205,
+        "shield_point_restore_rate": 20.48,
+        "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+        "shield_burst_restore": {
+          "cooldown_duration": 56,
+          "restore_percentage": 0.34
+        },
+        "experience_given_on_death": 431
+      },
+      {
+        "max_hull_points": 13083,
+        "hull_point_restore_rate": 5.85,
+        "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+        "hull_crippled_percentage": 0.7,
+        "max_armor_points": 5911,
+        "armor_point_restore_rate": 8.7,
+        "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+        "armor_strength": 141,
+        "max_shield_points": 14313,
+        "shield_point_restore_rate": 23.89,
+        "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+        "shield_burst_restore": {
+          "cooldown_duration": 54,
+          "restore_percentage": 0.36
+        },
+        "experience_given_on_death": 546
+      },
+      {
+        "max_hull_points": 13932,
+        "hull_point_restore_rate": 6.3,
+        "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+        "hull_crippled_percentage": 0.75,
+        "max_armor_points": 6293,
+        "armor_point_restore_rate": 9.6,
+        "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+        "armor_strength": 146,
+        "max_shield_points": 15405,
+        "shield_point_restore_rate": 27.3,
+        "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+        "shield_burst_restore": {
+          "cooldown_duration": 52,
+          "restore_percentage": 0.38
+        },
+        "experience_given_on_death": 690
+      },
+      {
+        "max_hull_points": 14774,
+        "hull_point_restore_rate": 6.75,
+        "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+        "hull_crippled_percentage": 0.8,
+        "max_armor_points": 6674,
+        "armor_point_restore_rate": 10.5,
+        "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+        "armor_strength": 151,
+        "max_shield_points": 16513,
+        "shield_point_restore_rate": 30.72,
+        "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+        "shield_burst_restore": {
+          "cooldown_duration": 50,
+          "restore_percentage": 0.4
+        },
+        "experience_given_on_death": 862
+      },
+      {
+        "max_hull_points": 15617,
+        "hull_point_restore_rate": 7.2,
+        "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+        "hull_crippled_percentage": 0.85,
+        "max_armor_points": 7056,
+        "armor_point_restore_rate": 11.4,
+        "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+        "armor_strength": 156,
+        "max_shield_points": 17620,
+        "shield_point_restore_rate": 34.13,
+        "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+        "shield_burst_restore": {
+          "cooldown_duration": 48,
+          "restore_percentage": 0.42
+        },
+        "experience_given_on_death": 1064
+      },
+      {
+        "max_hull_points": 16466,
+        "hull_point_restore_rate": 7.65,
+        "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+        "hull_crippled_percentage": 0.9,
+        "max_armor_points": 7438,
+        "armor_point_restore_rate": 12.3,
+        "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+        "armor_strength": 161,
+        "max_shield_points": 18712,
+        "shield_point_restore_rate": 37.53,
+        "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+        "shield_burst_restore": {
+          "cooldown_duration": 46,
+          "restore_percentage": 0.44
+        },
+        "experience_given_on_death": 1294
+      },
+      {
+        "max_hull_points": 17302,
+        "hull_point_restore_rate": 8.1,
+        "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+        "hull_crippled_percentage": 0.95,
+        "max_armor_points": 7819,
+        "armor_point_restore_rate": 13.2,
+        "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+        "armor_strength": 166,
+        "max_shield_points": 19820,
+        "shield_point_restore_rate": 40.95,
+        "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+        "shield_burst_restore": {
+          "cooldown_duration": 43,
+          "restore_percentage": 0.47
+        },
+        "experience_given_on_death": 1552
+      },
+      {
+        "max_hull_points": 18150,
+        "hull_point_restore_rate": 8.55,
+        "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+        "hull_crippled_percentage": 1,
+        "max_armor_points": 8201,
+        "armor_point_restore_rate": 14.1,
+        "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+        "armor_strength": 171,
+        "max_shield_points": 20912,
+        "shield_point_restore_rate": 44.37,
+        "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+        "shield_burst_restore": {
+          "cooldown_duration": 40,
+          "restore_percentage": 0.5
+        },
+        "experience_given_on_death": 1840
+      }
+    ]
+  },
+  "corruption": {
+    "max_corruption": 6000,
+    "corruption_decay_rate": 30,
+    "corruption_decay_delay_duration_after_gain": 60
+  },
+  "antimatter": {
+    "max_antimatter": 0,
+    "antimatter_restore_rate": 0
+  },
+  "levels": {
+    "type": "experience",
+    "levels": [
+      {
+        "experience_to_next_level": 350,
+        "unit_modifiers": {
+          "additive_values": {
+            "max_antimatter": 300,
+            "antimatter_restore_rate": 1,
+            "max_squadron_capacity": 4
+          },
+          "scalar_values": {}
+        }
+      },
+      {
+        "experience_to_next_level": 875,
+        "unit_modifiers": {
+          "additive_values": {
+            "max_antimatter": 325,
+            "antimatter_restore_rate": 1.1,
+            "max_squadron_capacity": 4
+          },
+          "scalar_values": {}
+        },
+        "weapon_modifiers": {
+          "additive_values": {},
+          "scalar_values": {
+            "damage": 0.05,
+            "cooldown_duration": -0.01
+          }
+        }
+      },
+      {
+        "experience_to_next_level": 1575,
+        "unit_modifiers": {
+          "additive_values": {
+            "max_antimatter": 350,
+            "antimatter_restore_rate": 1.2,
+            "max_squadron_capacity": 4
+          },
+          "scalar_values": {}
+        },
+        "weapon_modifiers": {
+          "additive_values": {},
+          "scalar_values": {
+            "damage": 0.1,
+            "cooldown_duration": -0.02
+          }
+        }
+      },
+      {
+        "experience_to_next_level": 2625,
+        "unit_modifiers": {
+          "additive_values": {
+            "max_antimatter": 375,
+            "antimatter_restore_rate": 1.3,
+            "max_squadron_capacity": 5
+          },
+          "scalar_values": {}
+        },
+        "weapon_modifiers": {
+          "additive_values": {},
+          "scalar_values": {
+            "damage": 0.15,
+            "cooldown_duration": -0.03
+          }
+        }
+      },
+      {
+        "experience_to_next_level": 4025,
+        "unit_modifiers": {
+          "additive_values": {
+            "max_antimatter": 400,
+            "antimatter_restore_rate": 1.4,
+            "max_squadron_capacity": 5
+          },
+          "scalar_values": {}
+        },
+        "weapon_modifiers": {
+          "additive_values": {},
+          "scalar_values": {
+            "damage": 0.2,
+            "cooldown_duration": -0.04
+          }
+        }
+      },
+      {
+        "experience_to_next_level": 5775,
+        "unit_modifiers": {
+          "additive_values": {
+            "max_antimatter": 425,
+            "antimatter_restore_rate": 1.5,
+            "max_squadron_capacity": 6
+          },
+          "scalar_values": {}
+        },
+        "weapon_modifiers": {
+          "additive_values": {},
+          "scalar_values": {
+            "damage": 0.25,
+            "cooldown_duration": -0.05
+          }
+        }
+      },
+      {
+        "experience_to_next_level": 7875,
+        "unit_modifiers": {
+          "additive_values": {
+            "max_antimatter": 450,
+            "antimatter_restore_rate": 1.6,
+            "max_squadron_capacity": 6
+          },
+          "scalar_values": {}
+        },
+        "weapon_modifiers": {
+          "additive_values": {},
+          "scalar_values": {
+            "damage": 0.3,
+            "cooldown_duration": -0.06
+          }
+        }
+      },
+      {
+        "experience_to_next_level": 10500,
+        "unit_modifiers": {
+          "additive_values": {
+            "max_antimatter": 475,
+            "antimatter_restore_rate": 1.7,
+            "max_squadron_capacity": 6
+          },
+          "scalar_values": {}
+        },
+        "weapon_modifiers": {
+          "additive_values": {},
+          "scalar_values": {
+            "damage": 0.35,
+            "cooldown_duration": -0.07
+          }
+        }
+      },
+      {
+        "experience_to_next_level": 13650,
+        "unit_modifiers": {
+          "additive_values": {
+            "max_antimatter": 500,
+            "antimatter_restore_rate": 1.8,
+            "max_squadron_capacity": 7
+          },
+          "scalar_values": {}
+        },
+        "weapon_modifiers": {
+          "additive_values": {},
+          "scalar_values": {
+            "damage": 0.4,
+            "cooldown_duration": -0.08
+          }
+        }
+      },
+      {
+        "unit_modifiers": {
+          "additive_values": {
+            "max_antimatter": 525,
+            "antimatter_restore_rate": 1.9,
+            "max_squadron_capacity": 7
+          },
+          "scalar_values": {}
+        },
+        "weapon_modifiers": {
+          "additive_values": {},
+          "scalar_values": {
+            "damage": 0.45,
+            "cooldown_duration": -0.09
+          }
+        }
+      }
+    ]
+  },
+  "build": {
+    "build_time": 230,
+    "price": {
+      "credits": 9600,
+      "metal": 2550,
+      "crystal": 2050
+    },
+    "prerequisites": [
+      [
+        "sgr99_heruur_recherche"
+      ]
+    ],
+    "exotic_price": [
+      {
+        "exotic_type": "offense",
+        "count": 2
+      },
+      {
+        "exotic_type": "defense",
+        "count": 2
+      },
+      {
+        "exotic_type": "utility",
+        "count": 1
+      }
+    ],
+    "build_kind": "capital_ship",
+    "supply_cost": 126,
+    "build_group_id": "mem_supercapital"
+  },
+  "carrier": {
+    "base_max_squadron_capacity": 0,
+    "strikecraft_kinds": [
+      "interceptor"
+    ],
+    "launch_destination_formation": "titan_strikecraft",
+    "launch_destination_formation_offset": {
+      "rank": 3,
+      "group": 2
+    },
+    "hangar_data": [
+      {
+        "launch_basis": {
+          "position": [
+            363.731,
+            20,
+            210
+          ],
+          "rotation": [
+            0.5,
+            0,
+            -0.866025,
+            0,
+            1,
+            0,
+            0.866025,
+            0,
+            0.5
+          ]
+        },
+        "land_basis": {
+          "position": [
+            363.731,
+            20,
+            210
+          ],
+          "rotation": [
+            0.5,
+            0,
+            -0.866025,
+            0,
+            1,
+            0,
+            0.866025,
+            0,
+            0.5
+          ]
+        }
+      },
+      {
+        "launch_basis": {
+          "position": [
+            0,
+            20,
+            -420
+          ],
+          "rotation": [
+            -1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            -1
+          ]
+        },
+        "land_basis": {
+          "position": [
+            0,
+            20,
+            -420
+          ],
+          "rotation": [
+            -1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            -1
+          ]
+        }
+      },
+      {
+        "launch_basis": {
+          "position": [
+            -363.73,
+            20,
+            210
+          ],
+          "rotation": [
+            0.5,
+            0,
+            0.866025,
+            0,
+            1,
+            0,
+            -0.866025,
+            0,
+            0.5
+          ]
+        },
+        "land_basis": {
+          "position": [
+            -363.73,
+            20,
+            210
+          ],
+          "rotation": [
+            0.5,
+            0,
+            0.866025,
+            0,
+            1,
+            0,
+            -0.866025,
+            0,
+            0.5
+          ]
+        }
+      }
+    ]
+  },
+  "items": {
+    "levels": [
+      {
+        "max_ship_component_count": 6
+      }
+    ]
+  },
+  "item_builds": [
+    {
+      "weight": 10,
+      "build_group": [
+        "goauld_item_control_crystal_shield",
+        "goauld_item_control_crystal_weapon",
+        "goauld_item_additional_armor"
+      ]
+    },
+    {
+      "weight": 8,
+      "build_group": [
+        "goauld_item_control_crystal_generator",
+        "goauld_item_control_crystal_operations",
+        "goauld_item_emergency_shield_storage"
+      ]
+    },
+    {
+      "weight": 5,
+      "build_group": [
+        "goauld_item_control_crystal_engine",
+        "goauld_item_hangar_expansion_capital"
+      ]
+    },
+    {
+      "weight": 2,
+      "build_group": [
+        "goauld_item_control_crystal_hyperdrive",
+        "goauld_item_throne_room"
+      ]
+    }
+  ],
+  "target_filter_unit_type": "capital_ship",
+  "tags": [
+    "capital_ship",
+    "mem_supercapital",
+    "mem_hero5"
+  ],
+  "is_loot_collector": true,
+  "abilities": [
+    {
+      "abilities": [
+        "sgr99_heruur_oeil",
+        "sgr99_heruur_lance",
+        "sgr99_heruur_rempart",
+        "sgr99_heruur_zenith"
+      ]
+    }
+  ],
+  "ship_roles": [
+    "attack_ship",
+    "bomb_planet"
+  ],
+  "skin_groups": [
+    {
+      "skins": [
+        "sgr99_heruur"
+      ]
+    }
+  ],
+  "action_effect_size": "large_unit",
+  "can_join_fleet": true,
+  "capture_points": 10,
+  "child_meshes": [
+    {
+      "mesh_alias_name": "sgr99_heruur_soleil",
+      "mesh_point": "child.sgr99_heruur_soleil",
+      "is_weapon_effects_destination": false,
+      "rotation_axis": [
+        0,
+        1,
+        0
+      ],
+      "rotation_speed": 0.06,
+      "rotation_origin_mesh_point": "child.sgr99_heruur_soleil",
+      "rotation_condition": "always",
+      "hidden_by_unit_item": "sgr99_heruur_marqueur"
+    },
+    {
+      "mesh_alias_name": "sgr99_heruur_azur",
+      "mesh_point": "child.sgr99_heruur_azur",
+      "is_weapon_effects_destination": false,
+      "rotation_axis": [
+        0,
+        1,
+        0
+      ],
+      "rotation_speed": 0.06,
+      "rotation_origin_mesh_point": "child.sgr99_heruur_azur",
+      "rotation_condition": "always",
+      "required_unit_item": "sgr99_heruur_marqueur"
+    },
+    {
+      "mesh_alias_name": "sgr99_heruur_flux_or",
+      "mesh_point": "child.sgr99_heruur_flux_or",
+      "is_weapon_effects_destination": false,
+      "hidden_by_unit_item": "sgr99_heruur_marqueur"
+    },
+    {
+      "mesh_alias_name": "sgr99_heruur_flux_bleu",
+      "mesh_point": "child.sgr99_heruur_flux_bleu",
+      "is_weapon_effects_destination": false,
+      "required_unit_item": "sgr99_heruur_marqueur"
+    }
+  ]
+}

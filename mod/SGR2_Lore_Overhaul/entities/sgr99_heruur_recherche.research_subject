@@ -1,0 +1,53 @@
+{
+  "version": 0,
+  "domain": "military",
+  "tier": 3,
+  "field": "military_engineering",
+  "field_coord": [
+    6,
+    10
+  ],
+  "research_time": 290,
+  "price": {
+    "credits": 2300,
+    "metal": 450,
+    "crystal": 550
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "offense",
+      "count": 1
+    }
+  ],
+  "prerequisites": [
+    [
+      "goauld_research_unlock_ship_supercapital_apophis"
+    ]
+  ],
+  "buff_providers": [
+    {
+      "scope": "all_owned_units",
+      "all_owned_units_target_filter": {
+        "unit_types": [
+          "capital_ship"
+        ],
+        "ownerships": [
+          "self"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "has_definition",
+            "unit_definition": "sgr99_heruur"
+          }
+        ]
+      },
+      "action_data_source": "sgr_mutation_is_supercapital",
+      "buff": "sgr_mutation_is_supercapital"
+    }
+  ],
+  "name": "sgr99_heruur_recherche_name",
+  "name_uppercase": "sgr99_heruur_recherche_name_uppercase",
+  "description": "sgr99_heruur_recherche_description",
+  "hud_icon": "sgr99_heruur_hud_icon",
+  "tooltip_picture": "sgr99_heruur_tooltip_picture"
+}
