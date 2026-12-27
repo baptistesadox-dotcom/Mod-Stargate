@@ -1,0 +1,380 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": 1,
+      "name": "Centre",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    }
+  ],
+  "emitters": [
+    {
+      "id": 2,
+      "name": "Sparks",
+      "type": "sphere",
+      "emit_rate": {
+        "primary_emit_rate": [
+          1.3,
+          5.2
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": -1,
+        "max_duration": [
+          0.25,
+          0.45
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0.2,
+          0.2
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "shader_type": "uber_multiply_color",
+          "width": [
+            25,
+            35
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "gradient_texture": "gradient_neutron_star",
+          "distortion_texture": "t_uvdist_003",
+          "erosion_texture": "t_noise_001",
+          "initial_erosion_noise_offset_u": [
+            0,
+            10
+          ],
+          "texture_animation": "lightning_04",
+          "texture_animation_first_frame": "random",
+          "texture_animation_next_frame": "random",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 0.5,
+              "alpha_ramp_steepness": 1.5,
+              "alpha_ramp_growth_delay": 1
+            },
+            "erosion_constants": {
+              "noise_constants_0": {
+                "u_pan_speed": -0.021,
+                "v_pan_speed": 0.031
+              },
+              "noise_constants_1": {
+                "u_pan_speed": 0.042,
+                "v_pan_speed": -0.052
+              },
+              "erosion_test": 0.1,
+              "erosion_softness": 0
+            },
+            "distortion_constants": {
+              "noise_constants_0": {
+                "v_pan_speed": 0.5
+              },
+              "noise_constants_1": {
+                "v_pan_speed": 1
+              },
+              "v_strength": 1.2
+            }
+          }
+        },
+        "mesh": {},
+        "light": {
+          "type": "point_finite",
+          "color": "ffff963c",
+          "intensity": 35,
+          "surface_radius": 1
+        }
+      },
+      "use_surface": false,
+      "radius_x": [
+        10,
+        10
+      ],
+      "radius_y": [
+        10,
+        10
+      ],
+      "radius_z": [
+        10,
+        10
+      ],
+      "radial_velocity": [
+        0,
+        0
+      ],
+      "azimuthal_tangential_velocity": [
+        0,
+        0
+      ],
+      "polar_tangential_velocity": [
+        5,
+        5
+      ],
+      "latitude_angle_range": [
+        0,
+        6.283185
+      ],
+      "longitude_angle_range": [
+        0,
+        6.283185
+      ]
+    },
+    {
+      "id": 6,
+      "name": "LineSparks",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          0,
+          12
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.1,
+          0.2
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0.1,
+          0.1
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "shader_type": "uber_multiply_color",
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "bottom",
+          "width": [
+            25,
+            25
+          ],
+          "height": [
+            50,
+            50
+          ],
+          "gradient_texture": "gradient_neutron_star",
+          "distortion_texture": "t_uvdist_003",
+          "erosion_texture": "t_noise_001",
+          "initial_erosion_test_base": [
+            0,
+            0.1
+          ],
+          "texture_animation": "lightning_01",
+          "texture_animation_first_frame": "random",
+          "texture_animation_next_frame": "random",
+          "uber_constants": {
+            "basic_constants": {
+              "depth_fade_opacity": 10,
+              "alpha_ramp_steepness": 1
+            },
+            "erosion_constants": {
+              "noise_constants_0": {
+                "global_scale": 2
+              }
+            },
+            "distortion_constants": {
+              "noise_constants_0": {
+                "v_pan_speed": 1,
+                "v_scale": 0.1
+              },
+              "noise_constants_1": {
+                "v_pan_speed": 0.5,
+                "global_scale": 0.2
+              },
+              "u_strength": 2
+            }
+          }
+        },
+        "mesh": {},
+        "light": {
+          "type": "point_finite",
+          "color": "ffff963c",
+          "intensity": 50,
+          "surface_radius": 1
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ],
+      "angle_variance": [
+        0,
+        6.283185
+      ]
+    }
+  ],
+  "modifiers": [
+    {
+      "id": 3,
+      "name": "DistortSparks",
+      "type": "float_property",
+      "property_type": "distortion_scalar",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "in_sine",
+        "easing_values": [
+          0.05,
+          0.1
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "name": "GetBigSmaller",
+      "type": "size",
+      "width_change_rate": [
+        10,
+        10
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Erosion",
+      "type": "float_property",
+      "property_type": "erosion_test_base",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "in_quad",
+        "easing_values": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "name": "Grad",
+      "type": "float_property",
+      "property_type": "gradient_pan_offset",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_sine",
+        "easing_values": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "name": "DistortSparks",
+      "type": "float_property",
+      "property_type": "distortion_scalar",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "in_sine",
+        "easing_values": [
+          0.05,
+          0.1
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "name": "GrowBig",
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_quad",
+        "easing_values": [
+          0.8,
+          1
+        ]
+      }
+    }
+  ],
+  "emitter_to_node_attachments": [
+    {
+      "attacher_id": 2,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 6,
+      "attachee_id": 1
+    }
+  ],
+  "modifier_to_emitter_attachments": [
+    {
+      "attacher_id": 3,
+      "attachee_id": 2
+    },
+    {
+      "attacher_id": 4,
+      "attachee_id": 2
+    },
+    {
+      "attacher_id": 5,
+      "attachee_id": 2
+    },
+    {
+      "attacher_id": 7,
+      "attachee_id": 6
+    },
+    {
+      "attacher_id": 8,
+      "attachee_id": 6
+    },
+    {
+      "attacher_id": 9,
+      "attachee_id": 6
+    }
+  ],
+  "max_effect_radius_scalar": 1
+}

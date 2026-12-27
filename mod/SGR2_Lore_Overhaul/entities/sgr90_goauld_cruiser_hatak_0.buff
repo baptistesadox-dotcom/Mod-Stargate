@@ -33,5 +33,22 @@
     {
       "buff_unit_modifier_id": "m10_0"
     }
+  ],
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_buff_started",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "center",
+              "effect": "sgr101_hatak_surcharge"
+            }
+          }
+        ]
+      }
+    }
   ]
 }

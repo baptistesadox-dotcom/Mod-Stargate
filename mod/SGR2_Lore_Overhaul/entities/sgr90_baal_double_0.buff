@@ -33,5 +33,329 @@
     {
       "buff_unit_modifier_id": "m10_0"
     }
+  ],
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_buff_started",
+      "action_group": {
+        "actions": [
+          {
+            "constraint": {
+              "constraint_type": "unit_passes_unit_constraint",
+              "unit": {
+                "unit_type": "current_spawner"
+              },
+              "unit_constraint": {
+                "constraint_type": "has_definition",
+                "unit_definition": "goauld_capital_apophis"
+              }
+            },
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "center",
+              "effect": "sgr101_leurre_goauld_capital_apophis"
+            }
+          },
+          {
+            "constraint": {
+              "constraint_type": "unit_passes_unit_constraint",
+              "unit": {
+                "unit_type": "current_spawner"
+              },
+              "unit_constraint": {
+                "constraint_type": "has_definition",
+                "unit_definition": "goauld_capital_carrier"
+              }
+            },
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "center",
+              "effect": "sgr101_leurre_goauld_capital_carrier"
+            }
+          },
+          {
+            "constraint": {
+              "constraint_type": "unit_passes_unit_constraint",
+              "unit": {
+                "unit_type": "current_spawner"
+              },
+              "unit_constraint": {
+                "constraint_type": "has_definition",
+                "unit_definition": "goauld_capital_ra"
+              }
+            },
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "center",
+              "effect": "sgr101_leurre_goauld_capital_ra"
+            }
+          },
+          {
+            "constraint": {
+              "constraint_type": "unit_passes_unit_constraint",
+              "unit": {
+                "unit_type": "current_spawner"
+              },
+              "unit_constraint": {
+                "constraint_type": "has_definition",
+                "unit_definition": "goauld_capital_sokar"
+              }
+            },
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "center",
+              "effect": "sgr101_leurre_goauld_capital_sokar"
+            }
+          },
+          {
+            "constraint": {
+              "constraint_type": "unit_passes_unit_constraint",
+              "unit": {
+                "unit_type": "current_spawner"
+              },
+              "unit_constraint": {
+                "constraint_type": "has_definition",
+                "unit_definition": "goauld_titan_anubis"
+              }
+            },
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "center",
+              "effect": "sgr101_leurre_goauld_titan_anubis"
+            }
+          },
+          {
+            "constraint": {
+              "constraint_type": "unit_passes_unit_constraint",
+              "unit": {
+                "unit_type": "current_spawner"
+              },
+              "unit_constraint": {
+                "constraint_type": "has_definition",
+                "unit_definition": "goauld_titan_baal"
+              }
+            },
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "center",
+              "effect": "sgr101_leurre_goauld_titan_baal"
+            }
+          },
+          {
+            "constraint": {
+              "constraint_type": "unit_passes_unit_constraint",
+              "unit": {
+                "unit_type": "current_spawner"
+              },
+              "unit_constraint": {
+                "constraint_type": "has_definition",
+                "unit_definition": "sgr99_heruur"
+              }
+            },
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "center",
+              "effect": "sgr101_leurre_sgr99_heruur"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "trigger_event_type": "on_buff_made_dead",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "constraint": {
+              "constraint_type": "unit_passes_unit_constraint",
+              "unit": {
+                "unit_type": "current_spawner"
+              },
+              "unit_constraint": {
+                "constraint_type": "has_definition",
+                "unit_definition": "goauld_capital_apophis"
+              }
+            },
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "play_point_effect",
+                "effect_definition": {
+                  "binding": "action_data_source",
+                  "mesh_point": "center",
+                  "effect": "sgr101_leurre_fin_goauld_capital_apophis"
+                }
+              }
+            ]
+          },
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "constraint": {
+              "constraint_type": "unit_passes_unit_constraint",
+              "unit": {
+                "unit_type": "current_spawner"
+              },
+              "unit_constraint": {
+                "constraint_type": "has_definition",
+                "unit_definition": "goauld_capital_carrier"
+              }
+            },
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "play_point_effect",
+                "effect_definition": {
+                  "binding": "action_data_source",
+                  "mesh_point": "center",
+                  "effect": "sgr101_leurre_fin_goauld_capital_carrier"
+                }
+              }
+            ]
+          },
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "constraint": {
+              "constraint_type": "unit_passes_unit_constraint",
+              "unit": {
+                "unit_type": "current_spawner"
+              },
+              "unit_constraint": {
+                "constraint_type": "has_definition",
+                "unit_definition": "goauld_capital_ra"
+              }
+            },
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "play_point_effect",
+                "effect_definition": {
+                  "binding": "action_data_source",
+                  "mesh_point": "center",
+                  "effect": "sgr101_leurre_fin_goauld_capital_ra"
+                }
+              }
+            ]
+          },
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "constraint": {
+              "constraint_type": "unit_passes_unit_constraint",
+              "unit": {
+                "unit_type": "current_spawner"
+              },
+              "unit_constraint": {
+                "constraint_type": "has_definition",
+                "unit_definition": "goauld_capital_sokar"
+              }
+            },
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "play_point_effect",
+                "effect_definition": {
+                  "binding": "action_data_source",
+                  "mesh_point": "center",
+                  "effect": "sgr101_leurre_fin_goauld_capital_sokar"
+                }
+              }
+            ]
+          },
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "constraint": {
+              "constraint_type": "unit_passes_unit_constraint",
+              "unit": {
+                "unit_type": "current_spawner"
+              },
+              "unit_constraint": {
+                "constraint_type": "has_definition",
+                "unit_definition": "goauld_titan_anubis"
+              }
+            },
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "play_point_effect",
+                "effect_definition": {
+                  "binding": "action_data_source",
+                  "mesh_point": "center",
+                  "effect": "sgr101_leurre_fin_goauld_titan_anubis"
+                }
+              }
+            ]
+          },
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "constraint": {
+              "constraint_type": "unit_passes_unit_constraint",
+              "unit": {
+                "unit_type": "current_spawner"
+              },
+              "unit_constraint": {
+                "constraint_type": "has_definition",
+                "unit_definition": "goauld_titan_baal"
+              }
+            },
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "play_point_effect",
+                "effect_definition": {
+                  "binding": "action_data_source",
+                  "mesh_point": "center",
+                  "effect": "sgr101_leurre_fin_goauld_titan_baal"
+                }
+              }
+            ]
+          },
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "constraint": {
+              "constraint_type": "unit_passes_unit_constraint",
+              "unit": {
+                "unit_type": "current_spawner"
+              },
+              "unit_constraint": {
+                "constraint_type": "has_definition",
+                "unit_definition": "sgr99_heruur"
+              }
+            },
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "play_point_effect",
+                "effect_definition": {
+                  "binding": "action_data_source",
+                  "mesh_point": "center",
+                  "effect": "sgr101_leurre_fin_sgr99_heruur"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
   ]
 }

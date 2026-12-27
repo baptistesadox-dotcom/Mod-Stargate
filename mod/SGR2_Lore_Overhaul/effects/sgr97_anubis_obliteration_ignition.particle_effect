@@ -1,0 +1,342 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": 1,
+      "name": "Foyer",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2,
+      "name": "PlanHorizontal",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        1.570796,
+        1.570796
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    }
+  ],
+  "emitters": [
+    {
+      "id": 10,
+      "name": "EclatIgnition",
+      "type": "point",
+      "emit_duration": [
+        0.25,
+        0.25
+      ],
+      "emit_max_particle_count": [
+        2,
+        2
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          20,
+          20
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.65,
+          0.85
+        ],
+        "color": "fffffcf0",
+        "fade_in_time": [
+          0.02,
+          0.02
+        ],
+        "fade_out_time": [
+          0.5,
+          0.5
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            560,
+            680
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 3.8,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {},
+        "light": {
+          "type": "point_finite",
+          "color": "fffff4d2",
+          "intensity": 3800,
+          "surface_radius": 95
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 11,
+      "name": "CouronneIgnition",
+      "type": "point",
+      "emit_duration": [
+        0.25,
+        0.25
+      ],
+      "emit_max_particle_count": [
+        2,
+        2
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          20,
+          20
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.85,
+          1.05
+        ],
+        "color": "ffffc03c",
+        "fade_in_time": [
+          0.03,
+          0.03
+        ],
+        "fade_out_time": [
+          0.65,
+          0.65
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            680,
+            820
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "rotation_speed": [
+            -1.8,
+            1.8
+          ],
+          "texture_0": "sgr_eaw_ori_corona",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2.6,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 12,
+      "name": "OndeIgnition",
+      "type": "point",
+      "emit_duration": [
+        0.2,
+        0.2
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          20,
+          20
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.85,
+          0.85
+        ],
+        "color": "fffff4d2",
+        "fade_in_time": [
+          0.03,
+          0.03
+        ],
+        "fade_out_time": [
+          0.55,
+          0.55
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_particle_direction",
+          "width": [
+            1080,
+            1080
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "a_ring_clr",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0.1,
+        0.1
+      ]
+    }
+  ],
+  "modifiers": [
+    {
+      "id": 20,
+      "name": "ExpansionOnde",
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_quad",
+        "easing_values": [
+          0.18,
+          1
+        ]
+      }
+    },
+    {
+      "id": 21,
+      "name": "ExpansionFlash",
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_quad",
+        "easing_values": [
+          0.55,
+          1.15
+        ]
+      }
+    }
+  ],
+  "emitter_to_node_attachments": [
+    {
+      "attacher_id": 10,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 11,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 12,
+      "attachee_id": 2
+    }
+  ],
+  "modifier_to_emitter_attachments": [
+    {
+      "attacher_id": 21,
+      "attachee_id": 10
+    },
+    {
+      "attacher_id": 21,
+      "attachee_id": 11
+    },
+    {
+      "attacher_id": 20,
+      "attachee_id": 12
+    }
+  ],
+  "max_effect_radius_scalar": 2
+}

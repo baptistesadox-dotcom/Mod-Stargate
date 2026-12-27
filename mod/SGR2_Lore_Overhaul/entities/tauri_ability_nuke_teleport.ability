@@ -34,6 +34,22 @@
                             }
                         }
                     ]
+                },
+                {
+                    "action_type": "use_unit_operators_on_single_unit",
+                    "destination_unit": {
+                        "unit_type": "current_spawner"
+                    },
+                    "operators": [
+                        {
+                            "operator_type": "play_point_effect",
+                            "effect_definition": {
+                                "binding": "action_data_source",
+                                "mesh_point": "center",
+                                "effect": "sgr101_depart"
+                            }
+                        }
+                    ]
                 }
             ],
             "constraint": {

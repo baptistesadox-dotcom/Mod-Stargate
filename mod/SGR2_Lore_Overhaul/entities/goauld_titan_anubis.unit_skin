@@ -452,67 +452,53 @@
           "exit_sound": "sgr_eaw_sfx_engine_hyperspace_off"
         },
         "damage_effects": {
-          "max_damage_effect_count": 100,
+          "max_damage_effect_count": 48,
           "damage_effects": [
             {
-              "max_count": 15,
-              "weight": 10,
-              "hull_percentage_threshold": 0.99,
-              "particle_effect": "damage_air_decompression",
+              "max_count": 8,
+              "weight": 6,
+              "hull_percentage_threshold": 0.85,
+              "particle_effect": "sgr101_degats_goauld_etincelles_t"
+            },
+            {
+              "max_count": 10,
+              "weight": 8,
+              "hull_percentage_threshold": 0.65,
+              "particle_effect": "sgr101_degats_goauld_fuite_t",
               "sound": "ambient_loop_airdecompression"
             },
             {
-              "max_count": 5,
-              "weight": 5,
-              "hull_percentage_threshold": 0.99,
-              "particle_effect": "damage_smoke_2"
-            },
-            {
-              "max_count": 10,
-              "weight": 5,
-              "hull_percentage_threshold": 0.75,
-              "particle_effect": "damage_smoke_3"
-            },
-            {
-              "max_count": 15,
-              "weight": 15,
-              "hull_percentage_threshold": 0.75,
-              "particle_effect": "tec_damage_escaping_gas",
-              "sound": "ambient_loop_tech_escaping_gas"
-            },
-            {
-              "max_count": 10,
-              "weight": 10,
-              "hull_percentage_threshold": 0.99,
-              "particle_effect": "damage_electricity",
-              "sound": "ambient_loop_electrical_damage"
-            },
-            {
-              "max_count": 10,
-              "weight": 10,
-              "hull_percentage_threshold": 0.75,
-              "particle_effect": "damage_electricity_2",
+              "max_count": 8,
+              "weight": 8,
+              "hull_percentage_threshold": 0.65,
+              "particle_effect": "sgr101_degats_goauld_arcs_t",
               "sound": "ambient_loop_electrical_damage_01"
             },
             {
-              "max_count": 10,
-              "weight": 10,
-              "hull_percentage_threshold": 0.99,
-              "particle_effect": "tec_damage_embers"
+              "max_count": 8,
+              "weight": 6,
+              "hull_percentage_threshold": 0.45,
+              "particle_effect": "sgr101_degats_goauld_fumee_t"
             },
             {
-              "max_count": 25,
-              "weight": 25,
-              "hull_percentage_threshold": 0.75,
-              "particle_effect": "damage_fire",
+              "max_count": 14,
+              "weight": 16,
+              "hull_percentage_threshold": 0.42,
+              "particle_effect": "sgr101_degats_goauld_incendie_t",
               "sound": "ambient_loop_firedamage"
             },
             {
-              "max_count": 15,
-              "weight": 15,
-              "hull_percentage_threshold": 0.75,
-              "particle_effect": "damage_fire_pillar",
+              "max_count": 10,
+              "weight": 18,
+              "hull_percentage_threshold": 0.25,
+              "particle_effect": "sgr101_degats_goauld_brasier_t",
               "sound": "ambient_loop_firepillar_damage"
+            },
+            {
+              "max_count": 5,
+              "weight": 18,
+              "hull_percentage_threshold": 0.22,
+              "particle_effect": "sgr101_degats_goauld_agonie_t"
             }
           ]
         },
@@ -776,6 +762,78 @@
                 "explosion_capitalshipdeath",
                 "explosion_capitalshipdeath_alt1"
               ]
+            }
+          },
+          {
+            "alias_name": "sgr97_anubis_obliteration_charge",
+            "alias_binding": {
+              "particle_effect": "sgr97_anubis_obliteration_charge",
+              "sounds": [
+                "sgr97_anubis_obliteration_charge"
+              ]
+            }
+          },
+          {
+            "alias_name": "sgr97_anubis_obliteration_converge_deploye",
+            "alias_binding": {
+              "particle_effect": "sgr97_anubis_obliteration_converge_deploye"
+            }
+          },
+          {
+            "alias_name": "sgr97_anubis_obliteration_converge_sans",
+            "alias_binding": {
+              "particle_effect": "sgr97_anubis_obliteration_converge_sans"
+            }
+          },
+          {
+            "alias_name": "sgr97_anubis_obliteration_ignition",
+            "alias_binding": {
+              "particle_effect": "sgr97_anubis_obliteration_ignition",
+              "sounds": [
+                "sgr97_anubis_obliteration_decharge"
+              ]
+            }
+          },
+          {
+            "alias_name": "sgr97_anubis_obliteration_tir",
+            "alias_binding": {
+              "particle_effect": "sgr97_anubis_obliteration_tir",
+              "sounds": [
+                "sgr97_anubis_obliteration_rayon"
+              ]
+            }
+          },
+          {
+            "alias_name": "sgr97_anubis_obliteration_rayon",
+            "alias_binding": {
+              "beam": "sgr97_anubis_obliteration_rayon"
+            }
+          },
+          {
+            "alias_name": "sgr97_anubis_obliteration_impact_initial",
+            "alias_binding": {
+              "particle_effect": "sgr97_anubis_obliteration_impact",
+              "sounds": [
+                "ability_impact_razeplanet"
+              ]
+            }
+          },
+          {
+            "alias_name": "sgr97_anubis_obliteration_impact",
+            "alias_binding": {
+              "particle_effect": "sgr97_anubis_obliteration_impact"
+            }
+          },
+          {
+            "alias_name": "sgr101_anubis_tempete_sans",
+            "alias_binding": {
+              "particle_effect": "sgr101_anubis_tempete_sans"
+            }
+          },
+          {
+            "alias_name": "sgr101_anubis_tempete_deploye",
+            "alias_binding": {
+              "particle_effect": "sgr101_anubis_tempete_deploye"
             }
           }
         ]

@@ -37,32 +37,40 @@
           "exit_sound": "sgr_eaw_sfx_engine_hyperspace_off"
         },
         "damage_effects": {
-          "max_damage_effect_count": 3,
+          "max_damage_effect_count": 4,
           "damage_effects": [
             {
               "max_count": 2,
-              "weight": 4,
-              "hull_percentage_threshold": 0.99,
-              "particle_effect": "tec_damage_embers"
-            },
-            {
-              "max_count": 2,
-              "weight": 4,
-              "hull_percentage_threshold": 0.99,
-              "particle_effect": "damage_smoke_1"
-            },
-            {
-              "max_count": 2,
-              "weight": 4,
-              "hull_percentage_threshold": 0.75,
-              "particle_effect": "tec_damage_plasma_sparks"
+              "weight": 5,
+              "hull_percentage_threshold": 0.85,
+              "particle_effect": "sgr101_degats_asurans_etincelles_p"
             },
             {
               "max_count": 1,
-              "weight": 2,
-              "hull_percentage_threshold": 0.75,
-              "particle_effect": "damage_electricity_2",
+              "weight": 3,
+              "hull_percentage_threshold": 0.65,
+              "particle_effect": "sgr101_degats_asurans_fuite_p",
+              "sound": "ambient_loop_airdecompression"
+            },
+            {
+              "max_count": 1,
+              "weight": 4,
+              "hull_percentage_threshold": 0.6,
+              "particle_effect": "sgr101_degats_asurans_arcs_p",
               "sound": "ambient_loop_electrical_damage_01"
+            },
+            {
+              "max_count": 2,
+              "weight": 4,
+              "hull_percentage_threshold": 0.45,
+              "particle_effect": "sgr101_degats_asurans_fumee_p"
+            },
+            {
+              "max_count": 1,
+              "weight": 8,
+              "hull_percentage_threshold": 0.25,
+              "particle_effect": "sgr101_degats_asurans_incendie_p",
+              "sound": "ambient_loop_firedamage"
             }
           ]
         },

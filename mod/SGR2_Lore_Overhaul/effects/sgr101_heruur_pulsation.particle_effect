@@ -1,0 +1,1264 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": 1,
+      "name": "Centre",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Plan0",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        1.570796,
+        1.570796
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Plan1",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        1.570796,
+        1.570796
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Plan2",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        1.570796,
+        1.570796
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Plan3",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        1.570796,
+        1.570796
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Plan4",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        1.570796,
+        1.570796
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 29,
+      "name": "Plan5",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        1.570796,
+        1.570796
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    }
+  ],
+  "emitters": [
+    {
+      "id": 2,
+      "name": "Pouls0",
+      "type": "point",
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          200,
+          200
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.42,
+          0.42
+        ],
+        "color": "ffffc454",
+        "fade_in_time": [
+          0.06,
+          0.06
+        ],
+        "fade_out_time": [
+          0.3,
+          0.3
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            620,
+            620
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.2,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {},
+        "light": {
+          "type": "point_finite",
+          "color": "ffffc454",
+          "intensity": 900,
+          "surface_radius": 90
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Onde0",
+      "type": "point",
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          50,
+          50
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.7,
+          0.7
+        ],
+        "color": "ffffc454",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0.48999999999999994,
+          0.48999999999999994
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_particle_direction",
+          "width": [
+            1250,
+            1250
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "T_Ring",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 0.9,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Pouls1",
+      "type": "point",
+      "emit_start_delay": [
+        0.544,
+        0.544
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          200,
+          200
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.42,
+          0.42
+        ],
+        "color": "ffffc454",
+        "fade_in_time": [
+          0.06,
+          0.06
+        ],
+        "fade_out_time": [
+          0.3,
+          0.3
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            694.4000000000001,
+            694.4000000000001
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.45,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {},
+        "light": {
+          "type": "point_finite",
+          "color": "ffffc454",
+          "intensity": 1200,
+          "surface_radius": 90
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Onde1",
+      "type": "point",
+      "emit_start_delay": [
+        0.544,
+        0.544
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          50,
+          50
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.7,
+          0.7
+        ],
+        "color": "ffffc454",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0.48999999999999994,
+          0.48999999999999994
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_particle_direction",
+          "width": [
+            1400.0000000000002,
+            1400.0000000000002
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "T_Ring",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 0.9,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Pouls2",
+      "type": "point",
+      "emit_start_delay": [
+        0.9279999999999999,
+        0.9279999999999999
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          200,
+          200
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.42,
+          0.42
+        ],
+        "color": "ffffc454",
+        "fade_in_time": [
+          0.06,
+          0.06
+        ],
+        "fade_out_time": [
+          0.3,
+          0.3
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            768.8,
+            768.8
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.7,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {},
+        "light": {
+          "type": "point_finite",
+          "color": "ffffc454",
+          "intensity": 1500,
+          "surface_radius": 90
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Onde2",
+      "type": "point",
+      "emit_start_delay": [
+        0.9279999999999999,
+        0.9279999999999999
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          50,
+          50
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.7,
+          0.7
+        ],
+        "color": "ffffc454",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0.48999999999999994,
+          0.48999999999999994
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_particle_direction",
+          "width": [
+            1550,
+            1550
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "T_Ring",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 0.9,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Pouls3",
+      "type": "point",
+      "emit_start_delay": [
+        1.2000000000000002,
+        1.2000000000000002
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          200,
+          200
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.42,
+          0.42
+        ],
+        "color": "ffffc454",
+        "fade_in_time": [
+          0.06,
+          0.06
+        ],
+        "fade_out_time": [
+          0.3,
+          0.3
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            843.1999999999999,
+            843.1999999999999
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.95,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {},
+        "light": {
+          "type": "point_finite",
+          "color": "ffffc454",
+          "intensity": 1800,
+          "surface_radius": 90
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Onde3",
+      "type": "point",
+      "emit_start_delay": [
+        1.2000000000000002,
+        1.2000000000000002
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          50,
+          50
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.7,
+          0.7
+        ],
+        "color": "ffffc454",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0.48999999999999994,
+          0.48999999999999994
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_particle_direction",
+          "width": [
+            1699.9999999999998,
+            1699.9999999999998
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "T_Ring",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 0.9,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Pouls4",
+      "type": "point",
+      "emit_start_delay": [
+        1.3920000000000001,
+        1.3920000000000001
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          200,
+          200
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.42,
+          0.42
+        ],
+        "color": "fffffaec",
+        "fade_in_time": [
+          0.06,
+          0.06
+        ],
+        "fade_out_time": [
+          0.3,
+          0.3
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            917.6,
+            917.6
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2.2,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {},
+        "light": {
+          "type": "point_finite",
+          "color": "ffffc454",
+          "intensity": 2100,
+          "surface_radius": 90
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Onde4",
+      "type": "point",
+      "emit_start_delay": [
+        1.3920000000000001,
+        1.3920000000000001
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          50,
+          50
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.7,
+          0.7
+        ],
+        "color": "ffffc454",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0.48999999999999994,
+          0.48999999999999994
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_particle_direction",
+          "width": [
+            1850,
+            1850
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "T_Ring",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 0.9,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "id": 27,
+      "name": "Pouls5",
+      "type": "point",
+      "emit_start_delay": [
+        1.52,
+        1.52
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          200,
+          200
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.42,
+          0.42
+        ],
+        "color": "fffffaec",
+        "fade_in_time": [
+          0.06,
+          0.06
+        ],
+        "fade_out_time": [
+          0.3,
+          0.3
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            992,
+            992
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2.45,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {},
+        "light": {
+          "type": "point_finite",
+          "color": "ffffc454",
+          "intensity": 2400,
+          "surface_radius": 90
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Onde5",
+      "type": "point",
+      "emit_start_delay": [
+        1.52,
+        1.52
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          50,
+          50
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.7,
+          0.7
+        ],
+        "color": "ffffc454",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0.48999999999999994,
+          0.48999999999999994
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_particle_direction",
+          "width": [
+            2000,
+            2000
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "T_Ring",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 0.9,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0.1,
+        0.1
+      ]
+    }
+  ],
+  "modifiers": [
+    {
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_quad",
+        "easing_values": [
+          0.75,
+          1.1
+        ]
+      },
+      "id": 3,
+      "name": "float_property3"
+    },
+    {
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_cubic",
+        "easing_values": [
+          0.1,
+          1
+        ]
+      },
+      "id": 6,
+      "name": "float_property6"
+    },
+    {
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_quad",
+        "easing_values": [
+          0.75,
+          1.1
+        ]
+      },
+      "id": 8,
+      "name": "float_property8"
+    },
+    {
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_cubic",
+        "easing_values": [
+          0.1,
+          1
+        ]
+      },
+      "id": 11,
+      "name": "float_property11"
+    },
+    {
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_quad",
+        "easing_values": [
+          0.75,
+          1.1
+        ]
+      },
+      "id": 13,
+      "name": "float_property13"
+    },
+    {
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_cubic",
+        "easing_values": [
+          0.1,
+          1
+        ]
+      },
+      "id": 16,
+      "name": "float_property16"
+    },
+    {
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_quad",
+        "easing_values": [
+          0.75,
+          1.1
+        ]
+      },
+      "id": 18,
+      "name": "float_property18"
+    },
+    {
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_cubic",
+        "easing_values": [
+          0.1,
+          1
+        ]
+      },
+      "id": 21,
+      "name": "float_property21"
+    },
+    {
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_quad",
+        "easing_values": [
+          0.75,
+          1.1
+        ]
+      },
+      "id": 23,
+      "name": "float_property23"
+    },
+    {
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_cubic",
+        "easing_values": [
+          0.1,
+          1
+        ]
+      },
+      "id": 26,
+      "name": "float_property26"
+    },
+    {
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_quad",
+        "easing_values": [
+          0.75,
+          1.1
+        ]
+      },
+      "id": 28,
+      "name": "float_property28"
+    },
+    {
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_cubic",
+        "easing_values": [
+          0.1,
+          1
+        ]
+      },
+      "id": 31,
+      "name": "float_property31"
+    }
+  ],
+  "emitter_to_node_attachments": [
+    {
+      "attacher_id": 2,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 5,
+      "attachee_id": 4
+    },
+    {
+      "attacher_id": 7,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 10,
+      "attachee_id": 9
+    },
+    {
+      "attacher_id": 12,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 15,
+      "attachee_id": 14
+    },
+    {
+      "attacher_id": 17,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 20,
+      "attachee_id": 19
+    },
+    {
+      "attacher_id": 22,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 25,
+      "attachee_id": 24
+    },
+    {
+      "attacher_id": 27,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 30,
+      "attachee_id": 29
+    }
+  ],
+  "modifier_to_emitter_attachments": [
+    {
+      "attacher_id": 3,
+      "attachee_id": 2
+    },
+    {
+      "attacher_id": 6,
+      "attachee_id": 5
+    },
+    {
+      "attacher_id": 8,
+      "attachee_id": 7
+    },
+    {
+      "attacher_id": 11,
+      "attachee_id": 10
+    },
+    {
+      "attacher_id": 13,
+      "attachee_id": 12
+    },
+    {
+      "attacher_id": 16,
+      "attachee_id": 15
+    },
+    {
+      "attacher_id": 18,
+      "attachee_id": 17
+    },
+    {
+      "attacher_id": 21,
+      "attachee_id": 20
+    },
+    {
+      "attacher_id": 23,
+      "attachee_id": 22
+    },
+    {
+      "attacher_id": 26,
+      "attachee_id": 25
+    },
+    {
+      "attacher_id": 28,
+      "attachee_id": 27
+    },
+    {
+      "attacher_id": 31,
+      "attachee_id": 30
+    }
+  ],
+  "max_effect_radius_scalar": 2
+}

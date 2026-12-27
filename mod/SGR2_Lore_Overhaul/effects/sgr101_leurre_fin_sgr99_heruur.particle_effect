@@ -1,0 +1,420 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": 1,
+      "name": "Centre",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Double",
+      "x": [
+        1691.485077,
+        1691.485077
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    }
+  ],
+  "emitters": [
+    {
+      "id": 3,
+      "name": "Extinction",
+      "type": "point",
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          200,
+          200
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.8,
+          0.8
+        ],
+        "color": "ffffc454",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0.7,
+          0.7
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            2056.516810825893,
+            2056.516810825893
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2.4,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {},
+        "light": {
+          "type": "point_finite",
+          "color": "ffffc454",
+          "intensity": 1508.1123279389883,
+          "surface_radius": 178.23145693824407
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Eclats",
+      "type": "sphere",
+      "emit_max_particle_count": [
+        150,
+        150
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          900,
+          900
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.9,
+          2
+        ],
+        "color": "ffffc454",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0.9,
+          0.9
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            10.968089657738096,
+            27.42022414434524
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "soft_circle",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2.2,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "use_surface": true,
+      "radius_x": [
+        205.6516810825893,
+        719.7808837890625
+      ],
+      "radius_y": [
+        27.42022414434524,
+        205.6516810825893
+      ],
+      "radius_z": [
+        205.6516810825893,
+        685.505603608631
+      ],
+      "radial_velocity": [
+        41.13033621651786,
+        287.912353515625
+      ],
+      "azimuthal_tangential_velocity": [
+        0,
+        0
+      ],
+      "polar_tangential_velocity": [
+        0,
+        0
+      ],
+      "latitude_angle_range": [
+        0,
+        6.283185
+      ],
+      "longitude_angle_range": [
+        0,
+        6.283185
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Battement",
+      "type": "point",
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          50,
+          50
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          1.5,
+          1.5
+        ],
+        "color": "ffffc454",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          1.0499999999999998,
+          1.0499999999999998
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            2604.9212937127977,
+            2604.9212937127977
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "T_Ring",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Deformation",
+      "type": "point",
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          1250,
+          1250
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          1.6,
+          1.6
+        ],
+        "color": "fff0ffff",
+        "fade_in_time": [
+          0.8,
+          0.8
+        ],
+        "fade_out_time": [
+          0.8,
+          0.8
+        ],
+        "billboard": {
+          "shader_type": "uber_multiply_color",
+          "width": [
+            3153.325777,
+            3153.325777
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "refraction_texture": "refraction_circle",
+          "refraction_mask_texture": "heat_refraction_falloff",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "refraction_constants": {
+              "u_strength": 0.0725,
+              "v_strength": 0.0725
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ],
+      "angle_variance": [
+        0,
+        3.141593
+      ]
+    }
+  ],
+  "modifiers": [
+    {
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_cubic",
+        "easing_values": [
+          0.1,
+          1
+        ]
+      },
+      "id": 6,
+      "name": "float_property6"
+    },
+    {
+      "id": 8,
+      "name": "Size",
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_quart",
+        "easing_values": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "name": "RefractionFalloff",
+      "type": "float_property",
+      "property_type": "refraction_scalar",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_quad",
+        "easing_values": [
+          1,
+          0
+        ]
+      }
+    }
+  ],
+  "emitter_to_node_attachments": [
+    {
+      "attacher_id": 3,
+      "attachee_id": 2
+    },
+    {
+      "attacher_id": 4,
+      "attachee_id": 2
+    },
+    {
+      "attacher_id": 5,
+      "attachee_id": 2
+    },
+    {
+      "attacher_id": 7,
+      "attachee_id": 2
+    }
+  ],
+  "modifier_to_emitter_attachments": [
+    {
+      "attacher_id": 6,
+      "attachee_id": 5
+    },
+    {
+      "attacher_id": 8,
+      "attachee_id": 7
+    },
+    {
+      "attacher_id": 9,
+      "attachee_id": 7
+    }
+  ],
+  "max_effect_radius_scalar": 3
+}

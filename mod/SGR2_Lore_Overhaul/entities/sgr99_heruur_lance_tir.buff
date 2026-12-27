@@ -143,6 +143,22 @@
               "mesh_point": "ability.0",
               "effect": "sgr99_heruur_lance_muzzle"
             }
+          },
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "play_point_effect",
+                "effect_definition": {
+                  "binding": "unit_skin",
+                  "mesh_point": "ability.1",
+                  "effect": "sgr101_heruur_pulsation"
+                }
+              }
+            ]
           }
         ]
       }

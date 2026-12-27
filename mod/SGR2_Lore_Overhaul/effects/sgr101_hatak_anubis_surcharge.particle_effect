@@ -1,0 +1,328 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": 1,
+      "name": "Centre",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Sommet",
+      "x": [
+        -0.000002,
+        -0.000002
+      ],
+      "y": [
+        170.861435,
+        170.861435
+      ],
+      "z": [
+        -21.669949,
+        -21.669949
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Plan",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        -20,
+        -20
+      ],
+      "z": [
+        4.445709,
+        4.445709
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        1.570796,
+        1.570796
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Base",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        20,
+        20
+      ],
+      "z": [
+        4.445709,
+        4.445709
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    }
+  ],
+  "emitters": [
+    {
+      "id": 3,
+      "name": "Sommet",
+      "type": "point",
+      "emit_start_delay": [
+        0.5,
+        0.5
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          0.7407407407407407,
+          0.7407407407407407
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.55,
+          0.55
+        ],
+        "color": "ffff4622",
+        "fade_in_time": [
+          0.12,
+          0.12
+        ],
+        "fade_out_time": [
+          0.4,
+          0.4
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            150,
+            150
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {},
+        "light": {
+          "type": "point_finite",
+          "color": "ffff4622",
+          "intensity": 620,
+          "surface_radius": 24
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Battement",
+      "type": "point",
+      "emit_start_delay": [
+        0.55,
+        0.55
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          0.7407407407407407,
+          0.7407407407407407
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          1.2,
+          1.2
+        ],
+        "color": "ffff4622",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0.84,
+          0.84
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_particle_direction",
+          "width": [
+            924.1733825683594,
+            924.1733825683594
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "T_Ring",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 0.7,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Halo",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          3,
+          3
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          1,
+          1
+        ],
+        "color": "ffff4622",
+        "fade_in_time": [
+          0.3,
+          0.3
+        ],
+        "fade_out_time": [
+          0.4,
+          0.4
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            276,
+            324
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 0.55,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    }
+  ],
+  "modifiers": [
+    {
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_cubic",
+        "easing_values": [
+          0.1,
+          1
+        ]
+      },
+      "id": 6,
+      "name": "float_property6"
+    }
+  ],
+  "emitter_to_node_attachments": [
+    {
+      "attacher_id": 3,
+      "attachee_id": 2
+    },
+    {
+      "attacher_id": 5,
+      "attachee_id": 4
+    },
+    {
+      "attacher_id": 8,
+      "attachee_id": 7
+    }
+  ],
+  "modifier_to_emitter_attachments": [
+    {
+      "attacher_id": 6,
+      "attachee_id": 5
+    }
+  ],
+  "max_effect_radius_scalar": 1.7
+}

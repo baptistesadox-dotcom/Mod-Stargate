@@ -1,0 +1,1403 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": 1,
+      "name": "Centre",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Source0",
+      "x": [
+        124.93,
+        124.93
+      ],
+      "y": [
+        37.29,
+        37.29
+      ],
+      "z": [
+        466.26,
+        466.26
+      ],
+      "yaw": [
+        2.879801,
+        2.879801
+      ],
+      "pitch": [
+        -0.077099,
+        -0.077099
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Source1",
+      "x": [
+        466.26,
+        466.26
+      ],
+      "y": [
+        37.29,
+        37.29
+      ],
+      "z": [
+        124.93,
+        124.93
+      ],
+      "yaw": [
+        1.832588,
+        1.832588
+      ],
+      "pitch": [
+        -0.077099,
+        -0.077099
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Source2",
+      "x": [
+        341.32,
+        341.32
+      ],
+      "y": [
+        37.29,
+        37.29
+      ],
+      "z": [
+        -341.32,
+        -341.32
+      ],
+      "yaw": [
+        0.785398,
+        0.785398
+      ],
+      "pitch": [
+        -0.0771,
+        -0.0771
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Source3",
+      "x": [
+        -124.93,
+        -124.93
+      ],
+      "y": [
+        37.29,
+        37.29
+      ],
+      "z": [
+        -466.26,
+        -466.26
+      ],
+      "yaw": [
+        -0.261791,
+        -0.261791
+      ],
+      "pitch": [
+        -0.077099,
+        -0.077099
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Source4",
+      "x": [
+        -466.26,
+        -466.26
+      ],
+      "y": [
+        37.29,
+        37.29
+      ],
+      "z": [
+        -124.93,
+        -124.93
+      ],
+      "yaw": [
+        -1.309005,
+        -1.309005
+      ],
+      "pitch": [
+        -0.077099,
+        -0.077099
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Source5",
+      "x": [
+        -341.32,
+        -341.32
+      ],
+      "y": [
+        37.29,
+        37.29
+      ],
+      "z": [
+        341.32,
+        341.32
+      ],
+      "yaw": [
+        -2.356194,
+        -2.356194
+      ],
+      "pitch": [
+        -0.0771,
+        -0.0771
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 27,
+      "name": "Plan",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        1.570796,
+        1.570796
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    }
+  ],
+  "emitters": [
+    {
+      "id": 3,
+      "name": "Coeur0",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          5,
+          5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.8,
+          0.8
+        ],
+        "color": "ffffc454",
+        "fade_in_time": [
+          0.2,
+          0.2
+        ],
+        "fade_out_time": [
+          0.2,
+          0.2
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "bottom",
+          "width": [
+            20,
+            20
+          ],
+          "height": [
+            484.1450573949919,
+            484.1450573949919
+          ],
+          "texture_0": "sgr101_filet_coeur",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.9,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Gaine0",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          5,
+          5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.8,
+          0.8
+        ],
+        "color": "ffff4622",
+        "fade_in_time": [
+          0.2,
+          0.2
+        ],
+        "fade_out_time": [
+          0.2,
+          0.2
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "bottom",
+          "width": [
+            85,
+            85
+          ],
+          "height": [
+            484.1450573949919,
+            484.1450573949919
+          ],
+          "texture_0": "sgr101_filet_halo",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.3,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Flux0",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          3,
+          3
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.4,
+          0.4
+        ],
+        "color": "fffffaec",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0.1,
+          0.1
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "top",
+          "width": [
+            30,
+            30
+          ],
+          "height": [
+            120,
+            120
+          ],
+          "texture_0": "sgr101_filet_coeur",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2.4,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        1075.8779053222042,
+        1075.8779053222042
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Coeur1",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          5,
+          5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.8,
+          0.8
+        ],
+        "color": "ffffc454",
+        "fade_in_time": [
+          0.2,
+          0.2
+        ],
+        "fade_out_time": [
+          0.2,
+          0.2
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "bottom",
+          "width": [
+            20,
+            20
+          ],
+          "height": [
+            484.1450573949919,
+            484.1450573949919
+          ],
+          "texture_0": "sgr101_filet_coeur",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.9,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Gaine1",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          5,
+          5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.8,
+          0.8
+        ],
+        "color": "ffff4622",
+        "fade_in_time": [
+          0.2,
+          0.2
+        ],
+        "fade_out_time": [
+          0.2,
+          0.2
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "bottom",
+          "width": [
+            85,
+            85
+          ],
+          "height": [
+            484.1450573949919,
+            484.1450573949919
+          ],
+          "texture_0": "sgr101_filet_halo",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.3,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Flux1",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          3.23,
+          3.23
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.4,
+          0.4
+        ],
+        "color": "fffffaec",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0.1,
+          0.1
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "top",
+          "width": [
+            30,
+            30
+          ],
+          "height": [
+            120,
+            120
+          ],
+          "texture_0": "sgr101_filet_coeur",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2.4,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        1075.8779053222042,
+        1075.8779053222042
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Coeur2",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          5,
+          5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.8,
+          0.8
+        ],
+        "color": "ffffc454",
+        "fade_in_time": [
+          0.2,
+          0.2
+        ],
+        "fade_out_time": [
+          0.2,
+          0.2
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "bottom",
+          "width": [
+            20,
+            20
+          ],
+          "height": [
+            484.1376135976216,
+            484.1376135976216
+          ],
+          "texture_0": "sgr101_filet_coeur",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.9,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Gaine2",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          5,
+          5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.8,
+          0.8
+        ],
+        "color": "ffff4622",
+        "fade_in_time": [
+          0.2,
+          0.2
+        ],
+        "fade_out_time": [
+          0.2,
+          0.2
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "bottom",
+          "width": [
+            85,
+            85
+          ],
+          "height": [
+            484.1376135976216,
+            484.1376135976216
+          ],
+          "texture_0": "sgr101_filet_halo",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.3,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Flux2",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          3.46,
+          3.46
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.4,
+          0.4
+        ],
+        "color": "fffffaec",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0.1,
+          0.1
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "top",
+          "width": [
+            30,
+            30
+          ],
+          "height": [
+            120,
+            120
+          ],
+          "texture_0": "sgr101_filet_coeur",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2.4,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        1075.8613635502702,
+        1075.8613635502702
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Coeur3",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          5,
+          5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.8,
+          0.8
+        ],
+        "color": "ffffc454",
+        "fade_in_time": [
+          0.2,
+          0.2
+        ],
+        "fade_out_time": [
+          0.2,
+          0.2
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "bottom",
+          "width": [
+            20,
+            20
+          ],
+          "height": [
+            484.1450573949919,
+            484.1450573949919
+          ],
+          "texture_0": "sgr101_filet_coeur",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.9,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Gaine3",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          5,
+          5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.8,
+          0.8
+        ],
+        "color": "ffff4622",
+        "fade_in_time": [
+          0.2,
+          0.2
+        ],
+        "fade_out_time": [
+          0.2,
+          0.2
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "bottom",
+          "width": [
+            85,
+            85
+          ],
+          "height": [
+            484.1450573949919,
+            484.1450573949919
+          ],
+          "texture_0": "sgr101_filet_halo",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.3,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Flux3",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          3.69,
+          3.69
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.4,
+          0.4
+        ],
+        "color": "fffffaec",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0.1,
+          0.1
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "top",
+          "width": [
+            30,
+            30
+          ],
+          "height": [
+            120,
+            120
+          ],
+          "texture_0": "sgr101_filet_coeur",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2.4,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        1075.8779053222042,
+        1075.8779053222042
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Coeur4",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          5,
+          5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.8,
+          0.8
+        ],
+        "color": "ffffc454",
+        "fade_in_time": [
+          0.2,
+          0.2
+        ],
+        "fade_out_time": [
+          0.2,
+          0.2
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "bottom",
+          "width": [
+            20,
+            20
+          ],
+          "height": [
+            484.1450573949919,
+            484.1450573949919
+          ],
+          "texture_0": "sgr101_filet_coeur",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.9,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Gaine4",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          5,
+          5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.8,
+          0.8
+        ],
+        "color": "ffff4622",
+        "fade_in_time": [
+          0.2,
+          0.2
+        ],
+        "fade_out_time": [
+          0.2,
+          0.2
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "bottom",
+          "width": [
+            85,
+            85
+          ],
+          "height": [
+            484.1450573949919,
+            484.1450573949919
+          ],
+          "texture_0": "sgr101_filet_halo",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.3,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Flux4",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          3.92,
+          3.92
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.4,
+          0.4
+        ],
+        "color": "fffffaec",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0.1,
+          0.1
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "top",
+          "width": [
+            30,
+            30
+          ],
+          "height": [
+            120,
+            120
+          ],
+          "texture_0": "sgr101_filet_coeur",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2.4,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        1075.8779053222042,
+        1075.8779053222042
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Coeur5",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          5,
+          5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.8,
+          0.8
+        ],
+        "color": "ffffc454",
+        "fade_in_time": [
+          0.2,
+          0.2
+        ],
+        "fade_out_time": [
+          0.2,
+          0.2
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "bottom",
+          "width": [
+            20,
+            20
+          ],
+          "height": [
+            484.1376135976216,
+            484.1376135976216
+          ],
+          "texture_0": "sgr101_filet_coeur",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.9,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Gaine5",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          5,
+          5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.8,
+          0.8
+        ],
+        "color": "ffff4622",
+        "fade_in_time": [
+          0.2,
+          0.2
+        ],
+        "fade_out_time": [
+          0.2,
+          0.2
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "bottom",
+          "width": [
+            85,
+            85
+          ],
+          "height": [
+            484.1376135976216,
+            484.1376135976216
+          ],
+          "texture_0": "sgr101_filet_halo",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.3,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Flux5",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          4.15,
+          4.15
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.4,
+          0.4
+        ],
+        "color": "fffffaec",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0.1,
+          0.1
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "top",
+          "width": [
+            30,
+            30
+          ],
+          "height": [
+            120,
+            120
+          ],
+          "texture_0": "sgr101_filet_coeur",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2.4,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        1075.8613635502702,
+        1075.8613635502702
+      ]
+    },
+    {
+      "id": 26,
+      "name": "Halo",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          3,
+          3
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          1,
+          1
+        ],
+        "color": "ffff4622",
+        "fade_in_time": [
+          0.3,
+          0.3
+        ],
+        "fade_out_time": [
+          0.4,
+          0.4
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            386.40000000000003,
+            453.6
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.6,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {},
+        "light": {
+          "type": "point_finite",
+          "color": "ffff4622",
+          "intensity": 1500,
+          "surface_radius": 84
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Battement",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          1.8,
+          1.8
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.9,
+          0.9
+        ],
+        "color": "ffff8428",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0.63,
+          0.63
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_particle_direction",
+          "width": [
+            1500,
+            1500
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "T_Ring",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 0.7,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0.1,
+        0.1
+      ]
+    }
+  ],
+  "modifiers": [
+    {
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_cubic",
+        "easing_values": [
+          0.1,
+          1
+        ]
+      },
+      "id": 29,
+      "name": "float_property29"
+    }
+  ],
+  "emitter_to_node_attachments": [
+    {
+      "attacher_id": 3,
+      "attachee_id": 2
+    },
+    {
+      "attacher_id": 4,
+      "attachee_id": 2
+    },
+    {
+      "attacher_id": 5,
+      "attachee_id": 2
+    },
+    {
+      "attacher_id": 7,
+      "attachee_id": 6
+    },
+    {
+      "attacher_id": 8,
+      "attachee_id": 6
+    },
+    {
+      "attacher_id": 9,
+      "attachee_id": 6
+    },
+    {
+      "attacher_id": 11,
+      "attachee_id": 10
+    },
+    {
+      "attacher_id": 12,
+      "attachee_id": 10
+    },
+    {
+      "attacher_id": 13,
+      "attachee_id": 10
+    },
+    {
+      "attacher_id": 15,
+      "attachee_id": 14
+    },
+    {
+      "attacher_id": 16,
+      "attachee_id": 14
+    },
+    {
+      "attacher_id": 17,
+      "attachee_id": 14
+    },
+    {
+      "attacher_id": 19,
+      "attachee_id": 18
+    },
+    {
+      "attacher_id": 20,
+      "attachee_id": 18
+    },
+    {
+      "attacher_id": 21,
+      "attachee_id": 18
+    },
+    {
+      "attacher_id": 23,
+      "attachee_id": 22
+    },
+    {
+      "attacher_id": 24,
+      "attachee_id": 22
+    },
+    {
+      "attacher_id": 25,
+      "attachee_id": 22
+    },
+    {
+      "attacher_id": 26,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 28,
+      "attachee_id": 27
+    }
+  ],
+  "modifier_to_emitter_attachments": [
+    {
+      "attacher_id": 29,
+      "attachee_id": 28
+    }
+  ],
+  "max_effect_radius_scalar": 2
+}

@@ -1,0 +1,548 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": 1,
+      "name": "Centre",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    }
+  ],
+  "emitters": [
+    {
+      "id": 2,
+      "name": "FlameBlasts",
+      "type": "point",
+      "emit_start_delay": [
+        0.12,
+        0.15
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          3,
+          3
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          1.5,
+          2
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          1,
+          1
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "shader_type": "uber_multiply_color",
+          "width": [
+            9,
+            18
+          ],
+          "rotation_speed": [
+            -0.087266,
+            0.087266
+          ],
+          "gradient_texture": "t_gradient_61",
+          "distortion_texture": "smoke_uv",
+          "erosion_texture": "fire_seamless_texture",
+          "initial_erosion_noise_offset_u": [
+            0,
+            10
+          ],
+          "random_flip_texture_horizontal_chance": 0.5,
+          "texture_animation": "cloud_2x2",
+          "texture_animation_first_frame": "random",
+          "uber_constants": {
+            "basic_constants": {
+              "depth_fade_distance": 10,
+              "alpha_ramp_steepness": 2,
+              "emissive_factor": 3.4
+            },
+            "erosion_constants": {
+              "noise_constants_0": {
+                "u_pan_speed": -0.05,
+                "v_pan_speed": 0.06,
+                "global_scale": 2
+              },
+              "noise_constants_1": {
+                "u_pan_speed": 0.05,
+                "v_pan_speed": 0.1,
+                "global_scale": 1.4
+              }
+            },
+            "distortion_constants": {
+              "noise_constants_0": {
+                "u_pan_speed": 0.1,
+                "v_pan_speed": 0.05
+              },
+              "noise_constants_1": {
+                "u_pan_speed": 0.03,
+                "v_pan_speed": 0.025
+              }
+            }
+          }
+        },
+        "mesh": {},
+        "light": {
+          "type": "point_finite",
+          "color": "ffffdca0",
+          "intensity": 300,
+          "surface_radius": 0.6
+        }
+      },
+      "forward_velocity": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": 7,
+      "name": "SmokeCloud",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          2,
+          2
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          3,
+          3.7
+        ],
+        "color": "ffd3c8c2",
+        "fade_in_time": [
+          0.25,
+          0.25
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "shader_type": "uber_multiply_color",
+          "width": [
+            24,
+            24
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "gradient_texture": "t_gradient_62",
+          "distortion_texture": "t_uvdist_001",
+          "erosion_texture": "smoke_noise",
+          "initial_erosion_noise_offset_u": [
+            0,
+            10
+          ],
+          "random_flip_texture_horizontal_chance": 1,
+          "random_flip_texture_vertical_chance": 1,
+          "texture_animation": "cloud_2x2",
+          "texture_animation_first_frame": "random",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 0,
+              "depth_fade_distance": 10,
+              "alpha_ramp_steepness": 1.25,
+              "alpha_ramp_growth_delay": 2
+            },
+            "erosion_constants": {
+              "noise_constants_0": {
+                "u_pan_speed": -0.02,
+                "v_pan_speed": 0.02
+              },
+              "noise_constants_1": {
+                "u_pan_speed": 0.01,
+                "v_pan_speed": -0.01
+              },
+              "erosion_test": 0.1,
+              "erosion_softness": 0.8
+            },
+            "distortion_constants": {
+              "noise_constants_1": {
+                "global_scale": 0.5
+              },
+              "u_strength": 4,
+              "v_strength": 4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        30,
+        30
+      ]
+    },
+    {
+      "id": 13,
+      "name": "HeatRefraction",
+      "type": "point",
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "behavior": "increase",
+        "primary_emit_rate": [
+          100,
+          200
+        ],
+        "primary_time": [
+          30,
+          30
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "camera_offset": [
+          -60,
+          -60
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          1,
+          1
+        ],
+        "fade_out_time": [
+          1,
+          1
+        ],
+        "billboard": {
+          "shader_type": "uber_multiply_color",
+          "width": [
+            150,
+            150
+          ],
+          "refraction_texture": "heat_refraction",
+          "refraction_mask_texture": "heat_refraction_falloff",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 0,
+              "depth_fade_distance": 20
+            },
+            "refraction_constants": {
+              "noise_constants_0": {
+                "u_pan_speed": -0.1,
+                "v_pan_speed": -0.1,
+                "global_scale": 2
+              },
+              "noise_constants_1": {
+                "u_pan_speed": 0.1,
+                "v_pan_speed": 0.1,
+                "global_scale": 2
+              },
+              "u_strength": 0.005,
+              "v_strength": 0.005
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Escarbilles",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          6,
+          6
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.8,
+          1.8
+        ],
+        "color": "ffffeec8",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0.8,
+          0.8
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            1.2,
+            3
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "soft_circle",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        12,
+        48
+      ],
+      "angle_variance": [
+        0,
+        0.9
+      ]
+    }
+  ],
+  "modifiers": [
+    {
+      "id": 3,
+      "name": "Distort",
+      "type": "float_property",
+      "property_type": "distortion_scalar",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "linear",
+        "easing_values": [
+          0,
+          0.09
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "name": "Erosion",
+      "type": "float_property",
+      "property_type": "erosion_test_base",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "in_sine",
+        "easing_values": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "name": "Grad",
+      "type": "float_property",
+      "property_type": "gradient_pan_offset",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_sine",
+        "easing_values": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "name": "GetBigSmaller",
+      "type": "size",
+      "width_change_rate": [
+        54,
+        54
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Erosion",
+      "type": "float_property",
+      "property_type": "erosion_test_base",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "in_quad",
+        "easing_values": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "name": "Distort",
+      "type": "float_property",
+      "property_type": "distortion_scalar",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "linear",
+        "easing_values": [
+          0,
+          0.09
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "name": "Grad",
+      "type": "float_property",
+      "property_type": "gradient_pan_offset",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_sine",
+        "easing_values": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "name": "Shockwave_Drag",
+      "type": "drag",
+      "coefficient_generator": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "in_sine",
+        "easing_values": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "name": "SmokeGetBig",
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_sine",
+        "easing_values": [
+          0,
+          15
+        ]
+      }
+    }
+  ],
+  "emitter_to_node_attachments": [
+    {
+      "attacher_id": 2,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 7,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 13,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 14,
+      "attachee_id": 1
+    }
+  ],
+  "modifier_to_emitter_attachments": [
+    {
+      "attacher_id": 3,
+      "attachee_id": 2
+    },
+    {
+      "attacher_id": 4,
+      "attachee_id": 2
+    },
+    {
+      "attacher_id": 5,
+      "attachee_id": 2
+    },
+    {
+      "attacher_id": 6,
+      "attachee_id": 2
+    },
+    {
+      "attacher_id": 8,
+      "attachee_id": 7
+    },
+    {
+      "attacher_id": 9,
+      "attachee_id": 7
+    },
+    {
+      "attacher_id": 10,
+      "attachee_id": 7
+    },
+    {
+      "attacher_id": 11,
+      "attachee_id": 7
+    },
+    {
+      "attacher_id": 12,
+      "attachee_id": 7
+    }
+  ],
+  "max_effect_radius_scalar": 1
+}

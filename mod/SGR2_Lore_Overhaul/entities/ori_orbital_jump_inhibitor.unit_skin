@@ -26,13 +26,40 @@
       },
       "effects": {
         "damage_effects": {
-          "max_damage_effect_count": 3,
+          "max_damage_effect_count": 4,
           "damage_effects": [
             {
-              "max_count": 5,
-              "weight": 2,
-              "hull_percentage_threshold": 0.9,
-              "particle_effect": "jump_inhibitor_damage"
+              "max_count": 2,
+              "weight": 5,
+              "hull_percentage_threshold": 0.85,
+              "particle_effect": "sgr101_degats_ori_etincelles_m"
+            },
+            {
+              "max_count": 1,
+              "weight": 3,
+              "hull_percentage_threshold": 0.65,
+              "particle_effect": "sgr101_degats_ori_fuite_m",
+              "sound": "ambient_loop_airdecompression"
+            },
+            {
+              "max_count": 1,
+              "weight": 4,
+              "hull_percentage_threshold": 0.6,
+              "particle_effect": "sgr101_degats_ori_arcs_m",
+              "sound": "ambient_loop_electrical_damage_01"
+            },
+            {
+              "max_count": 2,
+              "weight": 4,
+              "hull_percentage_threshold": 0.45,
+              "particle_effect": "sgr101_degats_ori_fumee_m"
+            },
+            {
+              "max_count": 1,
+              "weight": 8,
+              "hull_percentage_threshold": 0.25,
+              "particle_effect": "sgr101_degats_ori_incendie_m",
+              "sound": "ambient_loop_firedamage"
             }
           ]
         },

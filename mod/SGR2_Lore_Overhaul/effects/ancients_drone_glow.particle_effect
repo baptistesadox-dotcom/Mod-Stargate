@@ -1,122 +1,201 @@
 {
-    "version": 2,
-    "nodes": [
-        {
-            "id": 0,
-            "name": "(new) Ring-1",
-            "x": [
-                0,
-                0
-            ],
-            "y": [
-                0,
-                0
-            ],
-            "z": [
-                -4,
-                -4
-            ],
-            "yaw": [
-                0,
-                0
-            ],
-            "pitch": [
-                0,
-                0
-            ],
-            "roll": [
-                0,
-                0
-            ]
+  "version": 2,
+  "nodes": [
+    {
+      "id": 0,
+      "name": "Trait",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        -8.5,
+        -8.5
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Drone",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    }
+  ],
+  "emitters": [
+    {
+      "id": 0,
+      "name": "Trait",
+      "type": "ring",
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          24,
+          24
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "color": "ffffffff",
+        "fade_out_time": [
+          1,
+          1
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "width": [
+            10,
+            10
+          ],
+          "height": [
+            32,
+            32
+          ],
+          "texture_0": "aclight_clr",
+          "uber_constants": {
+            "basic_constants": {
+              "alpha_ramp_growth_delay": 5
+            }
+          }
+        },
+        "mesh": {},
+        "light": {
+          "type": "point_finite",
+          "color": "fffff0c0",
+          "intensity": 800,
+          "surface_radius": 0
         }
-    ],
-    "emitters": [
-        {
-            "id": 0,
-            "name": "(new) Ring-1",
-            "type": "ring",
-            "emit_max_particle_count": [
-                1,
-                1
-            ],
-            "emit_rate": {
-                "primary_emit_rate": [
-                    24,
-                    24
-                ]
-            },
-            "particle": {
-                "type": "billboard",
-                "render_layer": 0,
-                "color": "ffffe478",
-                "fade_out_time": [
-                    1,
-                    1
-                ],
-                "billboard": {
-                    "render_with_additive_blending": true,
-                    "facing_type": "face_camera_by_rotating_on_particle_direction",
-                    "width": [
-                        24,
-                        28
-                    ],
-                    "height": [
-                        62,
-                        70
-                    ],
-                    "texture_0": "aclight_clr",
-                    "uber_constants": {
-                        "basic_constants": {
-                            "alpha_ramp_growth_delay": 5
-                        }
-                    }
-                },
-                "mesh": {},
-                "light": {
-                    "type": "point_finite",
-                    "color": "ffffdc70",
-                    "intensity": 1600,
-                    "surface_radius": 0
-                }
-            },
-            "use_edge": false,
-            "radius_x": [
-                0,
-                0
-            ],
-            "radius_y": [
-                0,
-                0
-            ],
-            "normal_offset": [
-                0,
-                0
-            ],
-            "normal_velocity": [
-                0,
-                0
-            ],
-            "radial_velocity": [
-                0,
-                0
-            ],
-            "tangential_velocity": [
-                0,
-                0
-            ],
-            "angle_range": [
-                0,
-                0
-            ],
-            "angle_range_behavior": "random"
-        }
-    ],
-    "modifiers": [],
-    "emitter_to_node_attachments": [
-        {
-            "attacher_id": 0,
-            "attachee_id": 0
-        }
-    ],
-    "modifier_to_emitter_attachments": []
+      },
+      "use_edge": false,
+      "radius_x": [
+        0,
+        0
+      ],
+      "radius_y": [
+        0,
+        0
+      ],
+      "normal_offset": [
+        0,
+        0
+      ],
+      "normal_velocity": [
+        0,
+        0
+      ],
+      "radial_velocity": [
+        0,
+        0
+      ],
+      "tangential_velocity": [
+        0,
+        0
+      ],
+      "angle_range": [
+        0,
+        0
+      ],
+      "angle_range_behavior": "random"
+    },
+    {
+      "id": 1,
+      "name": "Halo",
+      "type": "point",
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          24,
+          24
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "camera_offset": [
+          2,
+          2
+        ],
+        "color": "80fff0c0",
+        "fade_out_time": [
+          1,
+          1
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            12,
+            12
+          ],
+          "texture_0": "radial_glow",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    }
+  ],
+  "modifiers": [],
+  "emitter_to_node_attachments": [
+    {
+      "attacher_id": 0,
+      "attachee_id": 0
+    },
+    {
+      "attacher_id": 1,
+      "attachee_id": 1
+    }
+  ],
+  "modifier_to_emitter_attachments": [],
+  "max_effect_radius_scalar": 40
 }

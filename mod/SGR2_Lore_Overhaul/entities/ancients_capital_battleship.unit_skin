@@ -70,64 +70,50 @@
           "max_damage_effect_count": 20,
           "damage_effects": [
             {
-              "max_count": 3,
-              "weight": 8,
-              "hull_percentage_threshold": 0.99,
-              "particle_effect": "damage_air_decompression",
-              "sound": "ambient_loop_airdecompression"
-            },
-            {
-              "max_count": 2,
-              "weight": 4,
-              "hull_percentage_threshold": 0.99,
-              "particle_effect": "damage_smoke_2"
-            },
-            {
-              "max_count": 2,
-              "weight": 4,
-              "hull_percentage_threshold": 0.75,
-              "particle_effect": "damage_smoke_3"
+              "max_count": 4,
+              "weight": 6,
+              "hull_percentage_threshold": 0.85,
+              "particle_effect": "sgr101_degats_ancients_etincelles_t"
             },
             {
               "max_count": 4,
-              "weight": 15,
-              "hull_percentage_threshold": 0.4,
-              "particle_effect": "tec_damage_escaping_gas",
-              "sound": "ambient_loop_tech_escaping_gas"
-            },
-            {
-              "max_count": 2,
-              "weight": 10,
-              "hull_percentage_threshold": 0.75,
-              "particle_effect": "damage_electricity",
-              "sound": "ambient_loop_electrical_damage"
-            },
-            {
-              "max_count": 2,
-              "weight": 10,
-              "hull_percentage_threshold": 0.5,
-              "particle_effect": "damage_electricity_2",
-              "sound": "ambient_loop_electrical_damage_01"
-            },
-            {
-              "max_count": 5,
-              "weight": 9,
-              "hull_percentage_threshold": 0.99,
-              "particle_effect": "tec_damage_embers"
-            },
-            {
-              "max_count": 7,
-              "weight": 25,
-              "hull_percentage_threshold": 0.35,
-              "particle_effect": "damage_fire",
-              "sound": "ambient_loop_firedamage"
+              "weight": 6,
+              "hull_percentage_threshold": 0.65,
+              "particle_effect": "sgr101_degats_ancients_fuite_t",
+              "sound": "ambient_loop_airdecompression"
             },
             {
               "max_count": 3,
-              "weight": 15,
+              "weight": 7,
+              "hull_percentage_threshold": 0.65,
+              "particle_effect": "sgr101_degats_ancients_arcs_t",
+              "sound": "ambient_loop_electrical_damage_01"
+            },
+            {
+              "max_count": 4,
+              "weight": 5,
+              "hull_percentage_threshold": 0.45,
+              "particle_effect": "sgr101_degats_ancients_fumee_t"
+            },
+            {
+              "max_count": 6,
+              "weight": 14,
+              "hull_percentage_threshold": 0.42,
+              "particle_effect": "sgr101_degats_ancients_incendie_t",
+              "sound": "ambient_loop_firedamage"
+            },
+            {
+              "max_count": 4,
+              "weight": 16,
               "hull_percentage_threshold": 0.25,
-              "particle_effect": "damage_fire_pillar",
+              "particle_effect": "sgr101_degats_ancients_brasier_t",
               "sound": "ambient_loop_firepillar_damage"
+            },
+            {
+              "max_count": 2,
+              "weight": 16,
+              "hull_percentage_threshold": 0.22,
+              "particle_effect": "sgr101_degats_ancients_agonie_t"
             }
           ]
         },
@@ -279,7 +265,7 @@
           {
             "alias_name": "vasari_battle_capital_ship_power_surge",
             "alias_binding": {
-              "particle_effect": "power_surge",
+              "particle_effect": "sgr101_imperium_surcharge",
               "sounds": [
                 "ability_activate_phase_powersurge"
               ]

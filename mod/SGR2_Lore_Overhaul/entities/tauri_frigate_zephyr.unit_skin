@@ -43,76 +43,50 @@
           "max_damage_effect_count": 20,
           "damage_effects": [
             {
-              "max_count": 5,
-              "weight": 2,
-              "hull_percentage_threshold": 0.5,
-              "particle_effect": "advent_vapor_damage",
+              "max_count": 4,
+              "weight": 6,
+              "hull_percentage_threshold": 0.85,
+              "particle_effect": "sgr101_degats_tauri_etincelles_p"
+            },
+            {
+              "max_count": 4,
+              "weight": 6,
+              "hull_percentage_threshold": 0.65,
+              "particle_effect": "sgr101_degats_tauri_fuite_p",
               "sound": "ambient_loop_airdecompression"
             },
             {
-              "max_count": 5,
-              "weight": 2,
-              "hull_percentage_threshold": 0.5,
-              "particle_effect": "advent_damage_plasma_sparks"
-            },
-            {
-              "max_count": 2,
-              "weight": 2,
-              "hull_percentage_threshold": 0.45,
-              "particle_effect": "advent_damage_smoke_1"
-            },
-            {
-              "max_count": 2,
-              "weight": 3,
-              "hull_percentage_threshold": 0.45,
-              "particle_effect": "advent_damage_smoke_2"
-            },
-            {
-              "max_count": 2,
-              "weight": 3,
-              "hull_percentage_threshold": 0.45,
-              "particle_effect": "advent_damage_smoke_3"
-            },
-            {
               "max_count": 3,
-              "weight": 3,
-              "hull_percentage_threshold": 0.42,
-              "particle_effect": "advent_vapor_pushed_out_damage",
-              "sound": "ambient_loop_tech_escaping_gas"
-            },
-            {
-              "max_count": 2,
-              "weight": 4,
-              "hull_percentage_threshold": 0.4,
-              "particle_effect": "damage_electricity",
-              "sound": "ambient_loop_electrical_damage"
-            },
-            {
-              "max_count": 2,
-              "weight": 4,
-              "hull_percentage_threshold": 0.4,
-              "particle_effect": "damage_electricity_2",
+              "weight": 7,
+              "hull_percentage_threshold": 0.65,
+              "particle_effect": "sgr101_degats_tauri_arcs_p",
               "sound": "ambient_loop_electrical_damage_01"
             },
             {
-              "max_count": 7,
-              "weight": 4,
-              "hull_percentage_threshold": 0.38,
-              "particle_effect": "advent_embers"
+              "max_count": 4,
+              "weight": 5,
+              "hull_percentage_threshold": 0.45,
+              "particle_effect": "sgr101_degats_tauri_fumee_p"
             },
             {
-              "max_count": 7,
-              "weight": 6,
-              "hull_percentage_threshold": 0.35,
-              "particle_effect": "advent_damage_fire",
+              "max_count": 6,
+              "weight": 14,
+              "hull_percentage_threshold": 0.42,
+              "particle_effect": "sgr101_degats_tauri_incendie_p",
               "sound": "ambient_loop_firedamage"
             },
             {
-              "max_count": 2,
-              "weight": 2,
-              "hull_percentage_threshold": 0.3,
-              "particle_effect": "advent_damage_fire_pillar",
+              "max_count": 4,
+              "weight": 16,
+              "hull_percentage_threshold": 0.25,
+              "particle_effect": "sgr101_degats_tauri_brasier_p",
               "sound": "ambient_loop_firepillar_damage"
+            },
+            {
+              "max_count": 2,
+              "weight": 16,
+              "hull_percentage_threshold": 0.22,
+              "particle_effect": "sgr101_degats_tauri_agonie_p"
             }
           ]
         },
@@ -971,7 +945,27 @@
           }
         }
       },
-      "death_sequence_group": "frigate0"
+      "death_sequence_group": "frigate0",
+      "child_mesh_alias_bindings": {
+        "map": [
+          {
+            "mesh_alias_name": "sgr100_tauri_zephyr_pd_mount",
+            "mesh_definition": {
+              "mesh": "sgr100_tauri_zephyr_pd_mount",
+              "shader": "ship",
+              "is_shadow_blocker": true
+            }
+          },
+          {
+            "mesh_alias_name": "sgr100_tauri_zephyr_pd_barrel",
+            "mesh_definition": {
+              "mesh": "sgr100_tauri_zephyr_pd_barrel",
+              "shader": "ship",
+              "is_shadow_blocker": true
+            }
+          }
+        ]
+      }
     }
   ]
 }

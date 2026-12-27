@@ -32,45 +32,40 @@
           ]
         },
         "damage_effects": {
-          "max_damage_effect_count": 3,
+          "max_damage_effect_count": 4,
           "damage_effects": [
             {
               "max_count": 2,
-              "weight": 2,
-              "hull_percentage_threshold": 0.5,
-              "particle_effect": "advent_damage_plasma_sparks"
-            },
-            {
-              "max_count": 1,
-              "weight": 2,
-              "hull_percentage_threshold": 0.45,
-              "particle_effect": "advent_damage_smoke_1"
+              "weight": 5,
+              "hull_percentage_threshold": 0.85,
+              "particle_effect": "sgr101_degats_asgard_etincelles_p"
             },
             {
               "max_count": 1,
               "weight": 3,
-              "hull_percentage_threshold": 0.45,
-              "particle_effect": "advent_damage_smoke_2"
-            },
-            {
-              "max_count": 1,
-              "weight": 3,
-              "hull_percentage_threshold": 0.45,
-              "particle_effect": "advent_damage_smoke_3"
+              "hull_percentage_threshold": 0.65,
+              "particle_effect": "sgr101_degats_asgard_fuite_p",
+              "sound": "ambient_loop_airdecompression"
             },
             {
               "max_count": 1,
               "weight": 4,
-              "hull_percentage_threshold": 0.4,
-              "particle_effect": "damage_electricity",
-              "sound": "ambient_loop_electrical_damage"
-            },
-            {
-              "max_count": 1,
-              "weight": 4,
-              "hull_percentage_threshold": 0.4,
-              "particle_effect": "damage_electricity_2",
+              "hull_percentage_threshold": 0.6,
+              "particle_effect": "sgr101_degats_asgard_arcs_p",
               "sound": "ambient_loop_electrical_damage_01"
+            },
+            {
+              "max_count": 2,
+              "weight": 4,
+              "hull_percentage_threshold": 0.45,
+              "particle_effect": "sgr101_degats_asgard_fumee_p"
+            },
+            {
+              "max_count": 1,
+              "weight": 8,
+              "hull_percentage_threshold": 0.25,
+              "particle_effect": "sgr101_degats_asgard_incendie_p",
+              "sound": "ambient_loop_firedamage"
             }
           ]
         },

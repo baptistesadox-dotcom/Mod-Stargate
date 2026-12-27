@@ -26,79 +26,40 @@
       },
       "effects": {
         "damage_effects": {
-          "max_damage_effect_count": 5,
+          "max_damage_effect_count": 4,
           "damage_effects": [
             {
-              "max_count": 5,
-              "weight": 2,
-              "hull_percentage_threshold": 0.5,
-              "particle_effect": "damage_air_decompression",
+              "max_count": 2,
+              "weight": 5,
+              "hull_percentage_threshold": 0.85,
+              "particle_effect": "sgr101_degats_goauld_etincelles_m"
+            },
+            {
+              "max_count": 1,
+              "weight": 3,
+              "hull_percentage_threshold": 0.65,
+              "particle_effect": "sgr101_degats_goauld_fuite_m",
               "sound": "ambient_loop_airdecompression"
             },
             {
-              "max_count": 5,
-              "weight": 2,
-              "hull_percentage_threshold": 0.5,
-              "particle_effect": "tec_damage_plasma_sparks"
-            },
-            {
-              "max_count": 2,
-              "weight": 2,
-              "hull_percentage_threshold": 0.45,
-              "particle_effect": "damage_smoke_1"
-            },
-            {
-              "max_count": 2,
-              "weight": 3,
-              "hull_percentage_threshold": 0.45,
-              "particle_effect": "damage_smoke_2"
-            },
-            {
-              "max_count": 2,
-              "weight": 3,
-              "hull_percentage_threshold": 0.45,
-              "particle_effect": "damage_smoke_3"
-            },
-            {
-              "max_count": 3,
-              "weight": 3,
-              "hull_percentage_threshold": 0.42,
-              "particle_effect": "tec_damage_escaping_gas",
-              "sound": "ambient_loop_tech_escaping_gas"
-            },
-            {
-              "max_count": 2,
+              "max_count": 1,
               "weight": 4,
-              "hull_percentage_threshold": 0.4,
-              "particle_effect": "damage_electricity",
-              "sound": "ambient_loop_electrical_damage"
-            },
-            {
-              "max_count": 2,
-              "weight": 4,
-              "hull_percentage_threshold": 0.4,
-              "particle_effect": "damage_electricity_2",
+              "hull_percentage_threshold": 0.6,
+              "particle_effect": "sgr101_degats_goauld_arcs_m",
               "sound": "ambient_loop_electrical_damage_01"
             },
             {
-              "max_count": 7,
-              "weight": 4,
-              "hull_percentage_threshold": 0.38,
-              "particle_effect": "tec_damage_embers"
-            },
-            {
-              "max_count": 7,
-              "weight": 6,
-              "hull_percentage_threshold": 0.35,
-              "particle_effect": "damage_fire",
-              "sound": "ambient_loop_firedamage"
-            },
-            {
               "max_count": 2,
-              "weight": 2,
-              "hull_percentage_threshold": 0.3,
-              "particle_effect": "damage_fire_pillar",
-              "sound": "ambient_loop_firepillar_damage"
+              "weight": 4,
+              "hull_percentage_threshold": 0.45,
+              "particle_effect": "sgr101_degats_goauld_fumee_m"
+            },
+            {
+              "max_count": 1,
+              "weight": 8,
+              "hull_percentage_threshold": 0.25,
+              "particle_effect": "sgr101_degats_goauld_incendie_m",
+              "sound": "ambient_loop_firedamage"
             }
           ]
         },

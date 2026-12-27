@@ -1,0 +1,100 @@
+{
+  "version": 0,
+  "active_duration": "primary_execution_count_value",
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "restart_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "time_actions": [
+    {
+      "first_action_delay_time_value": "ability_charge_value",
+      "execution_interval_count_value": "fixed_one",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+            "radius_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "include_radius_origin_unit": false,
+            "radius_value": "primary_range",
+            "max_target_count_value": "primary_target_limit",
+            "operators": [
+              {
+                "constraint": {
+                  "constraint_type": "unit_passes_target_filter",
+                  "unit": {
+                    "unit_type": "operand_destination"
+                  },
+                  "target_filter_id": "primary_target_filter"
+                },
+                "operator_type": "apply_buff",
+                "buff": "goauld_titan_anubis_storm_of_vengeance_on_primary_target"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_buff_started",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "unit_skin",
+              "mesh_point": "ability.1",
+              "effect": "goauld_titan_anubis_storm_of_vengeance_on_self"
+            }
+          },
+          {
+            "constraint": {
+              "constraint_type": "unit_passes_unit_constraint",
+              "unit": {
+                "unit_type": "current_spawner"
+              },
+              "unit_constraint": {
+                "constraint_type": "has_buff",
+                "buff": "sgr97_anubis_deploye",
+                "include_pending_buffs": true
+              }
+            },
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "unit_skin",
+              "mesh_point": "ability.1",
+              "effect": "sgr101_anubis_tempete_deploye"
+            }
+          },
+          {
+            "constraint": {
+              "constraint_type": "composite_not",
+              "constraint": {
+                "constraint_type": "unit_passes_unit_constraint",
+                "unit": {
+                  "unit_type": "current_spawner"
+                },
+                "unit_constraint": {
+                  "constraint_type": "has_buff",
+                  "buff": "sgr97_anubis_deploye",
+                  "include_pending_buffs": true
+                }
+              }
+            },
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "unit_skin",
+              "mesh_point": "ability.1",
+              "effect": "sgr101_anubis_tempete_sans"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

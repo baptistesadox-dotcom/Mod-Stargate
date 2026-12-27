@@ -1,0 +1,422 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": 1,
+      "name": "Foyer",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2,
+      "name": "PlanHorizontal",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        1.570796,
+        1.570796
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    }
+  ],
+  "emitters": [
+    {
+      "id": 10,
+      "name": "CompressionHalo",
+      "type": "point",
+      "emit_duration": [
+        2.6,
+        2.6
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          20,
+          20
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          2.95,
+          2.95
+        ],
+        "color": "ffffc03c",
+        "fade_in_time": [
+          0.45,
+          0.45
+        ],
+        "fade_out_time": [
+          0.3,
+          0.3
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            460,
+            460
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "rotation_speed": [
+            0.9,
+            0.9
+          ],
+          "texture_0": "sgr_eaw_ori_corona",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2.4,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 11,
+      "name": "CompressionCoeur",
+      "type": "point",
+      "emit_duration": [
+        2.6,
+        2.6
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          20,
+          20
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          2.95,
+          2.95
+        ],
+        "color": "fffffcf0",
+        "fade_in_time": [
+          0.55,
+          0.55
+        ],
+        "fade_out_time": [
+          0.25,
+          0.25
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            240,
+            240
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 3.4,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {},
+        "light": {
+          "type": "point_finite",
+          "color": "ffffc03c",
+          "intensity": 2400,
+          "surface_radius": 70
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 12,
+      "name": "AnneauContractant1",
+      "type": "point",
+      "emit_duration": [
+        2.4,
+        2.4
+      ],
+      "emit_max_particle_count": [
+        3,
+        3
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          1.15,
+          1.15
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          1.35,
+          1.35
+        ],
+        "color": "ffffc03c",
+        "fade_in_time": [
+          0.2,
+          0.2
+        ],
+        "fade_out_time": [
+          0.35,
+          0.35
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_particle_direction",
+          "width": [
+            960,
+            960
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "T_Ring",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.8,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "id": 13,
+      "name": "AnneauContractant2",
+      "type": "point",
+      "emit_start_delay": [
+        0.55,
+        0.55
+      ],
+      "emit_duration": [
+        2,
+        2
+      ],
+      "emit_max_particle_count": [
+        3,
+        3
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          1.25,
+          1.25
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          1.15,
+          1.15
+        ],
+        "color": "fffff4d2",
+        "fade_in_time": [
+          0.18,
+          0.18
+        ],
+        "fade_out_time": [
+          0.3,
+          0.3
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_particle_direction",
+          "width": [
+            820,
+            820
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "a_ring_clr",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2.2,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0.1,
+        0.1
+      ]
+    }
+  ],
+  "modifiers": [
+    {
+      "id": 20,
+      "name": "CroissanceCharge",
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "in_quad",
+        "easing_values": [
+          0.22,
+          1.18
+        ]
+      }
+    },
+    {
+      "id": 21,
+      "name": "ContractionAnneau",
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "in_quad",
+        "easing_values": [
+          1,
+          0.12
+        ]
+      }
+    }
+  ],
+  "emitter_to_node_attachments": [
+    {
+      "attacher_id": 10,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 11,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 12,
+      "attachee_id": 2
+    },
+    {
+      "attacher_id": 13,
+      "attachee_id": 2
+    }
+  ],
+  "modifier_to_emitter_attachments": [
+    {
+      "attacher_id": 20,
+      "attachee_id": 10
+    },
+    {
+      "attacher_id": 20,
+      "attachee_id": 11
+    },
+    {
+      "attacher_id": 21,
+      "attachee_id": 12
+    },
+    {
+      "attacher_id": 21,
+      "attachee_id": 13
+    }
+  ],
+  "max_effect_radius_scalar": 2
+}

@@ -1,0 +1,2052 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": 1,
+      "name": "Foyer",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Pointe_0",
+      "x": [
+        124.93,
+        124.93
+      ],
+      "y": [
+        -272.94,
+        -272.94
+      ],
+      "z": [
+        466.26,
+        466.26
+      ],
+      "yaw": [
+        2.879801,
+        2.879801
+      ],
+      "pitch": [
+        0.514617,
+        0.514617
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Pointe_1",
+      "x": [
+        466.26,
+        466.26
+      ],
+      "y": [
+        -272.94,
+        -272.94
+      ],
+      "z": [
+        124.93,
+        124.93
+      ],
+      "yaw": [
+        1.832588,
+        1.832588
+      ],
+      "pitch": [
+        0.514617,
+        0.514617
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Pointe_2",
+      "x": [
+        341.32,
+        341.32
+      ],
+      "y": [
+        -272.94,
+        -272.94
+      ],
+      "z": [
+        -341.32,
+        -341.32
+      ],
+      "yaw": [
+        0.785398,
+        0.785398
+      ],
+      "pitch": [
+        0.514624,
+        0.514624
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Pointe_3",
+      "x": [
+        -124.93,
+        -124.93
+      ],
+      "y": [
+        -272.94,
+        -272.94
+      ],
+      "z": [
+        -466.26,
+        -466.26
+      ],
+      "yaw": [
+        -0.261791,
+        -0.261791
+      ],
+      "pitch": [
+        0.514617,
+        0.514617
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Pointe_4",
+      "x": [
+        -466.26,
+        -466.26
+      ],
+      "y": [
+        -272.94,
+        -272.94
+      ],
+      "z": [
+        -124.93,
+        -124.93
+      ],
+      "yaw": [
+        -1.309005,
+        -1.309005
+      ],
+      "pitch": [
+        0.514617,
+        0.514617
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Pointe_5",
+      "x": [
+        -341.32,
+        -341.32
+      ],
+      "y": [
+        -272.94,
+        -272.94
+      ],
+      "z": [
+        341.32,
+        341.32
+      ],
+      "yaw": [
+        -2.356194,
+        -2.356194
+      ],
+      "pitch": [
+        0.514624,
+        0.514624
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2,
+      "name": "PuitsGrille",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        -220,
+        -220
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    }
+  ],
+  "emitters": [
+    {
+      "id": 100,
+      "name": "FaisceauCoeur_0",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          5,
+          5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.8,
+          0.8
+        ],
+        "color": "fffffcf0",
+        "fade_in_time": [
+          0.2,
+          0.2
+        ],
+        "fade_out_time": [
+          0.2,
+          0.2
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "bottom",
+          "width": [
+            20,
+            20
+          ],
+          "height": [
+            554.53,
+            554.53
+          ],
+          "texture_0": "sgr_eaw_ori_beam_core",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.6,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 101,
+      "name": "FaisceauHalo_0",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          5,
+          5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.8,
+          0.8
+        ],
+        "color": "ffffc03c",
+        "fade_in_time": [
+          0.2,
+          0.2
+        ],
+        "fade_out_time": [
+          0.2,
+          0.2
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "bottom",
+          "width": [
+            48,
+            48
+          ],
+          "height": [
+            554.53,
+            554.53
+          ],
+          "texture_0": "sgr_eaw_ori_beam_glow",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.03,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 102,
+      "name": "Flux_0",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          3.5,
+          3.5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.52,
+          0.52
+        ],
+        "color": "fffff4d2",
+        "fade_in_time": [
+          0.06,
+          0.06
+        ],
+        "fade_out_time": [
+          0.14,
+          0.14
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "top",
+          "width": [
+            14,
+            20
+          ],
+          "height": [
+            72,
+            104
+          ],
+          "texture_0": "sgr_eaw_ori_beam_core",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 3.2,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        990.2,
+        990.2
+      ]
+    },
+    {
+      "id": 103,
+      "name": "EclatPointe_0",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          6,
+          6
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.55,
+          0.7
+        ],
+        "color": "ffffc03c",
+        "fade_in_time": [
+          0.2,
+          0.2
+        ],
+        "fade_out_time": [
+          0.22,
+          0.22
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            88,
+            122
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2.4,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 104,
+      "name": "FaisceauCoeur_1",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          5,
+          5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.8,
+          0.8
+        ],
+        "color": "fffffcf0",
+        "fade_in_time": [
+          0.2,
+          0.2
+        ],
+        "fade_out_time": [
+          0.2,
+          0.2
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "bottom",
+          "width": [
+            20,
+            20
+          ],
+          "height": [
+            554.53,
+            554.53
+          ],
+          "texture_0": "sgr_eaw_ori_beam_core",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.6,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 105,
+      "name": "FaisceauHalo_1",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          5,
+          5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.8,
+          0.8
+        ],
+        "color": "ffffc03c",
+        "fade_in_time": [
+          0.2,
+          0.2
+        ],
+        "fade_out_time": [
+          0.2,
+          0.2
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "bottom",
+          "width": [
+            48,
+            48
+          ],
+          "height": [
+            554.53,
+            554.53
+          ],
+          "texture_0": "sgr_eaw_ori_beam_glow",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.03,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 106,
+      "name": "Flux_1",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          3.5,
+          3.5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.52,
+          0.52
+        ],
+        "color": "fffff4d2",
+        "fade_in_time": [
+          0.06,
+          0.06
+        ],
+        "fade_out_time": [
+          0.14,
+          0.14
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "top",
+          "width": [
+            14,
+            20
+          ],
+          "height": [
+            72,
+            104
+          ],
+          "texture_0": "sgr_eaw_ori_beam_core",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 3.2,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        990.2,
+        990.2
+      ]
+    },
+    {
+      "id": 107,
+      "name": "EclatPointe_1",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          6,
+          6
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.55,
+          0.7
+        ],
+        "color": "ffffc03c",
+        "fade_in_time": [
+          0.2,
+          0.2
+        ],
+        "fade_out_time": [
+          0.22,
+          0.22
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            88,
+            122
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2.4,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 108,
+      "name": "FaisceauCoeur_2",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          5,
+          5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.8,
+          0.8
+        ],
+        "color": "fffffcf0",
+        "fade_in_time": [
+          0.2,
+          0.2
+        ],
+        "fade_out_time": [
+          0.2,
+          0.2
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "bottom",
+          "width": [
+            20,
+            20
+          ],
+          "height": [
+            554.52,
+            554.52
+          ],
+          "texture_0": "sgr_eaw_ori_beam_core",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.6,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 109,
+      "name": "FaisceauHalo_2",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          5,
+          5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.8,
+          0.8
+        ],
+        "color": "ffffc03c",
+        "fade_in_time": [
+          0.2,
+          0.2
+        ],
+        "fade_out_time": [
+          0.2,
+          0.2
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "bottom",
+          "width": [
+            48,
+            48
+          ],
+          "height": [
+            554.52,
+            554.52
+          ],
+          "texture_0": "sgr_eaw_ori_beam_glow",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.03,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 110,
+      "name": "Flux_2",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          3.5,
+          3.5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.52,
+          0.52
+        ],
+        "color": "fffff4d2",
+        "fade_in_time": [
+          0.06,
+          0.06
+        ],
+        "fade_out_time": [
+          0.14,
+          0.14
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "top",
+          "width": [
+            14,
+            20
+          ],
+          "height": [
+            72,
+            104
+          ],
+          "texture_0": "sgr_eaw_ori_beam_core",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 3.2,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        990.2,
+        990.2
+      ]
+    },
+    {
+      "id": 111,
+      "name": "EclatPointe_2",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          6,
+          6
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.55,
+          0.7
+        ],
+        "color": "ffffc03c",
+        "fade_in_time": [
+          0.2,
+          0.2
+        ],
+        "fade_out_time": [
+          0.22,
+          0.22
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            88,
+            122
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2.4,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 112,
+      "name": "FaisceauCoeur_3",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          5,
+          5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.8,
+          0.8
+        ],
+        "color": "fffffcf0",
+        "fade_in_time": [
+          0.2,
+          0.2
+        ],
+        "fade_out_time": [
+          0.2,
+          0.2
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "bottom",
+          "width": [
+            20,
+            20
+          ],
+          "height": [
+            554.53,
+            554.53
+          ],
+          "texture_0": "sgr_eaw_ori_beam_core",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.6,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 113,
+      "name": "FaisceauHalo_3",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          5,
+          5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.8,
+          0.8
+        ],
+        "color": "ffffc03c",
+        "fade_in_time": [
+          0.2,
+          0.2
+        ],
+        "fade_out_time": [
+          0.2,
+          0.2
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "bottom",
+          "width": [
+            48,
+            48
+          ],
+          "height": [
+            554.53,
+            554.53
+          ],
+          "texture_0": "sgr_eaw_ori_beam_glow",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.03,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 114,
+      "name": "Flux_3",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          3.5,
+          3.5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.52,
+          0.52
+        ],
+        "color": "fffff4d2",
+        "fade_in_time": [
+          0.06,
+          0.06
+        ],
+        "fade_out_time": [
+          0.14,
+          0.14
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "top",
+          "width": [
+            14,
+            20
+          ],
+          "height": [
+            72,
+            104
+          ],
+          "texture_0": "sgr_eaw_ori_beam_core",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 3.2,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        990.2,
+        990.2
+      ]
+    },
+    {
+      "id": 115,
+      "name": "EclatPointe_3",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          6,
+          6
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.55,
+          0.7
+        ],
+        "color": "ffffc03c",
+        "fade_in_time": [
+          0.2,
+          0.2
+        ],
+        "fade_out_time": [
+          0.22,
+          0.22
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            88,
+            122
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2.4,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 116,
+      "name": "FaisceauCoeur_4",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          5,
+          5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.8,
+          0.8
+        ],
+        "color": "fffffcf0",
+        "fade_in_time": [
+          0.2,
+          0.2
+        ],
+        "fade_out_time": [
+          0.2,
+          0.2
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "bottom",
+          "width": [
+            20,
+            20
+          ],
+          "height": [
+            554.53,
+            554.53
+          ],
+          "texture_0": "sgr_eaw_ori_beam_core",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.6,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 117,
+      "name": "FaisceauHalo_4",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          5,
+          5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.8,
+          0.8
+        ],
+        "color": "ffffc03c",
+        "fade_in_time": [
+          0.2,
+          0.2
+        ],
+        "fade_out_time": [
+          0.2,
+          0.2
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "bottom",
+          "width": [
+            48,
+            48
+          ],
+          "height": [
+            554.53,
+            554.53
+          ],
+          "texture_0": "sgr_eaw_ori_beam_glow",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.03,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 118,
+      "name": "Flux_4",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          3.5,
+          3.5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.52,
+          0.52
+        ],
+        "color": "fffff4d2",
+        "fade_in_time": [
+          0.06,
+          0.06
+        ],
+        "fade_out_time": [
+          0.14,
+          0.14
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "top",
+          "width": [
+            14,
+            20
+          ],
+          "height": [
+            72,
+            104
+          ],
+          "texture_0": "sgr_eaw_ori_beam_core",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 3.2,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        990.2,
+        990.2
+      ]
+    },
+    {
+      "id": 119,
+      "name": "EclatPointe_4",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          6,
+          6
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.55,
+          0.7
+        ],
+        "color": "ffffc03c",
+        "fade_in_time": [
+          0.2,
+          0.2
+        ],
+        "fade_out_time": [
+          0.22,
+          0.22
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            88,
+            122
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2.4,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 120,
+      "name": "FaisceauCoeur_5",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          5,
+          5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.8,
+          0.8
+        ],
+        "color": "fffffcf0",
+        "fade_in_time": [
+          0.2,
+          0.2
+        ],
+        "fade_out_time": [
+          0.2,
+          0.2
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "bottom",
+          "width": [
+            20,
+            20
+          ],
+          "height": [
+            554.52,
+            554.52
+          ],
+          "texture_0": "sgr_eaw_ori_beam_core",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.6,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 121,
+      "name": "FaisceauHalo_5",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          5,
+          5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.8,
+          0.8
+        ],
+        "color": "ffffc03c",
+        "fade_in_time": [
+          0.2,
+          0.2
+        ],
+        "fade_out_time": [
+          0.2,
+          0.2
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "bottom",
+          "width": [
+            48,
+            48
+          ],
+          "height": [
+            554.52,
+            554.52
+          ],
+          "texture_0": "sgr_eaw_ori_beam_glow",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.03,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 122,
+      "name": "Flux_5",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          3.5,
+          3.5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.52,
+          0.52
+        ],
+        "color": "fffff4d2",
+        "fade_in_time": [
+          0.06,
+          0.06
+        ],
+        "fade_out_time": [
+          0.14,
+          0.14
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "top",
+          "width": [
+            14,
+            20
+          ],
+          "height": [
+            72,
+            104
+          ],
+          "texture_0": "sgr_eaw_ori_beam_core",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 3.2,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        990.2,
+        990.2
+      ]
+    },
+    {
+      "id": 123,
+      "name": "EclatPointe_5",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          6,
+          6
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.55,
+          0.7
+        ],
+        "color": "ffffc03c",
+        "fade_in_time": [
+          0.2,
+          0.2
+        ],
+        "fade_out_time": [
+          0.22,
+          0.22
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            88,
+            122
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2.4,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 124,
+      "name": "FoyerHalo",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          5,
+          5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.6,
+          0.75
+        ],
+        "color": "ffffc03c",
+        "fade_in_time": [
+          0.16,
+          0.16
+        ],
+        "fade_out_time": [
+          0.24,
+          0.24
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            280,
+            360
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2.3,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {},
+        "light": {
+          "type": "point_finite",
+          "color": "ffffc03c",
+          "intensity": 2200,
+          "surface_radius": 65
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 125,
+      "name": "FoyerCoeur",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          6,
+          6
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.5,
+          0.6
+        ],
+        "color": "fffffcf0",
+        "fade_in_time": [
+          0.16,
+          0.16
+        ],
+        "fade_out_time": [
+          0.2,
+          0.2
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            130,
+            175
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 3.4,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 126,
+      "name": "FoyerCouronne",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          4,
+          4
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.75,
+          0.9
+        ],
+        "color": "fffff4d2",
+        "fade_in_time": [
+          0.18,
+          0.18
+        ],
+        "fade_out_time": [
+          0.25,
+          0.25
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            220,
+            290
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "rotation_speed": [
+            -1.4,
+            1.4
+          ],
+          "texture_0": "sgr_eaw_ori_corona",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 127,
+      "name": "LueurPuits",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          5,
+          5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.55,
+          0.7
+        ],
+        "color": "ffff9218",
+        "fade_in_time": [
+          0.18,
+          0.18
+        ],
+        "fade_out_time": [
+          0.24,
+          0.24
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            180,
+            235
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.5,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {},
+        "light": {
+          "type": "point_finite",
+          "color": "ffff9218",
+          "intensity": 950,
+          "surface_radius": 55
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    }
+  ],
+  "modifiers": [],
+  "emitter_to_node_attachments": [
+    {
+      "attacher_id": 100,
+      "attachee_id": 10
+    },
+    {
+      "attacher_id": 101,
+      "attachee_id": 10
+    },
+    {
+      "attacher_id": 102,
+      "attachee_id": 10
+    },
+    {
+      "attacher_id": 103,
+      "attachee_id": 10
+    },
+    {
+      "attacher_id": 104,
+      "attachee_id": 11
+    },
+    {
+      "attacher_id": 105,
+      "attachee_id": 11
+    },
+    {
+      "attacher_id": 106,
+      "attachee_id": 11
+    },
+    {
+      "attacher_id": 107,
+      "attachee_id": 11
+    },
+    {
+      "attacher_id": 108,
+      "attachee_id": 12
+    },
+    {
+      "attacher_id": 109,
+      "attachee_id": 12
+    },
+    {
+      "attacher_id": 110,
+      "attachee_id": 12
+    },
+    {
+      "attacher_id": 111,
+      "attachee_id": 12
+    },
+    {
+      "attacher_id": 112,
+      "attachee_id": 13
+    },
+    {
+      "attacher_id": 113,
+      "attachee_id": 13
+    },
+    {
+      "attacher_id": 114,
+      "attachee_id": 13
+    },
+    {
+      "attacher_id": 115,
+      "attachee_id": 13
+    },
+    {
+      "attacher_id": 116,
+      "attachee_id": 14
+    },
+    {
+      "attacher_id": 117,
+      "attachee_id": 14
+    },
+    {
+      "attacher_id": 118,
+      "attachee_id": 14
+    },
+    {
+      "attacher_id": 119,
+      "attachee_id": 14
+    },
+    {
+      "attacher_id": 120,
+      "attachee_id": 15
+    },
+    {
+      "attacher_id": 121,
+      "attachee_id": 15
+    },
+    {
+      "attacher_id": 122,
+      "attachee_id": 15
+    },
+    {
+      "attacher_id": 123,
+      "attachee_id": 15
+    },
+    {
+      "attacher_id": 124,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 125,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 126,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 127,
+      "attachee_id": 2
+    }
+  ],
+  "modifier_to_emitter_attachments": [],
+  "max_effect_radius_scalar": 2
+}
