@@ -163,121 +163,121 @@
                 }
             },
             {
-                "weapon": "tauri_bc305_missile_mark9",
-                "mesh_point": "weapon.2.front",
+                "weapon": "sgr102_bc305_missile_mark9",
+                "mesh_point": "weapon.sgr102_bc305_silo_g",
                 "weapon_position": [
-                    -0.05,
-                    -5.47,
-                    273.09
+                    -5.6,
+                    3.45,
+                    322.25
                 ],
                 "non_turret_muzzle_positions": [
                     [
-                        95.38,
-                        -5.47,
-                        219.05
+                        -5.6,
+                        3.45,
+                        351
                     ],
                     [
-                        95.38,
-                        -5.47,
-                        275.04
+                        -5.6,
+                        3.45,
+                        339.5
                     ],
                     [
-                        95.38,
-                        -5.47,
-                        325.17
+                        -5.6,
+                        3.45,
+                        328
                     ],
                     [
-                        -95.47,
-                        -5.47,
-                        219.05
+                        -5.6,
+                        3.45,
+                        316.5
                     ],
                     [
-                        -95.47,
-                        -5.47,
-                        275.04
+                        -5.6,
+                        3.45,
+                        305
                     ],
                     [
-                        -95.47,
-                        -5.47,
-                        325.17
+                        -5.6,
+                        3.45,
+                        293.5
                     ]
                 ],
                 "forward": [
                     0,
-                    0,
-                    1
+                    1,
+                    0
                 ],
                 "up": [
                     0,
-                    1,
-                    0
+                    0,
+                    -1
                 ],
                 "yaw_arc": {
                     "min_angle": -180,
                     "max_angle": 180
                 },
                 "pitch_arc": {
-                    "min_angle": -35,
-                    "max_angle": 88
+                    "min_angle": -180,
+                    "max_angle": 180
                 }
             },
             {
-                "weapon": "tauri_bc305_missile_mark9",
-                "mesh_point": "weapon.2.back",
+                "weapon": "sgr102_bc305_missile_mark9",
+                "mesh_point": "weapon.sgr102_bc305_silo_d",
                 "weapon_position": [
-                    -0.05,
-                    -5.47,
-                    273.09
+                    5.6,
+                    3.45,
+                    322.25
                 ],
                 "non_turret_muzzle_positions": [
                     [
-                        95.38,
-                        -5.47,
-                        219.05
+                        5.6,
+                        3.45,
+                        351
                     ],
                     [
-                        95.38,
-                        -5.47,
-                        275.04
+                        5.6,
+                        3.45,
+                        339.5
                     ],
                     [
-                        95.38,
-                        -5.47,
-                        325.17
+                        5.6,
+                        3.45,
+                        328
                     ],
                     [
-                        -95.47,
-                        -5.47,
-                        219.05
+                        5.6,
+                        3.45,
+                        316.5
                     ],
                     [
-                        -95.47,
-                        -5.47,
-                        275.04
+                        5.6,
+                        3.45,
+                        305
                     ],
                     [
-                        -95.47,
-                        -5.47,
-                        325.17
+                        5.6,
+                        3.45,
+                        293.5
                     ]
                 ],
                 "forward": [
                     0,
-                    0,
-                    1
+                    1,
+                    0
                 ],
                 "up": [
                     0,
-                    1,
-                    0
+                    0,
+                    -1
                 ],
                 "yaw_arc": {
                     "min_angle": -180,
                     "max_angle": 180
                 },
                 "pitch_arc": {
-                    "min_angle": -35,
-                    "max_angle": 88
+                    "min_angle": -180,
+                    "max_angle": 180
                 }
             },
             {
@@ -1370,6 +1370,597 @@
                         0,
                         0.80902,
                         0.58779
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_bc305_silo_cadre",
+            "mesh_point": "child.sgr102_bc305_silo_cadre",
+            "is_weapon_effects_destination": false
+        },
+        {
+            "mesh_alias_name": "sgr102_bc305_trappe_g0",
+            "mesh_point": "child.sgr102_bc305_trappe_g0",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.1,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        0.93969,
+                        0,
+                        -0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_bc305_trappe_d0",
+            "mesh_point": "child.sgr102_bc305_trappe_d0",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.1,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        -0.93969,
+                        0,
+                        0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_bc305_trappe_g1",
+            "mesh_point": "child.sgr102_bc305_trappe_g1",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.1,
+            "transition_delay": 0.08,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        0.93969,
+                        0,
+                        -0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_bc305_trappe_d1",
+            "mesh_point": "child.sgr102_bc305_trappe_d1",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.1,
+            "transition_delay": 0.08,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        -0.93969,
+                        0,
+                        0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_bc305_trappe_g2",
+            "mesh_point": "child.sgr102_bc305_trappe_g2",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.1,
+            "transition_delay": 0.16,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        0.93969,
+                        0,
+                        -0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_bc305_trappe_d2",
+            "mesh_point": "child.sgr102_bc305_trappe_d2",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.1,
+            "transition_delay": 0.16,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        -0.93969,
+                        0,
+                        0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_bc305_trappe_g3",
+            "mesh_point": "child.sgr102_bc305_trappe_g3",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.1,
+            "transition_delay": 0.24,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        0.93969,
+                        0,
+                        -0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_bc305_trappe_d3",
+            "mesh_point": "child.sgr102_bc305_trappe_d3",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.1,
+            "transition_delay": 0.24,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        -0.93969,
+                        0,
+                        0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_bc305_trappe_g4",
+            "mesh_point": "child.sgr102_bc305_trappe_g4",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.1,
+            "transition_delay": 0.32,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        0.93969,
+                        0,
+                        -0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_bc305_trappe_d4",
+            "mesh_point": "child.sgr102_bc305_trappe_d4",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.1,
+            "transition_delay": 0.32,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        -0.93969,
+                        0,
+                        0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_bc305_trappe_g5",
+            "mesh_point": "child.sgr102_bc305_trappe_g5",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.1,
+            "transition_delay": 0.4,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        0.93969,
+                        0,
+                        -0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_bc305_trappe_d5",
+            "mesh_point": "child.sgr102_bc305_trappe_d5",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.1,
+            "transition_delay": 0.4,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        -0.93969,
+                        0,
+                        0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
                     ]
                 },
                 {
