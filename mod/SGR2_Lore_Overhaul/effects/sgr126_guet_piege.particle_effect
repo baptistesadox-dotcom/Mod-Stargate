@@ -1,0 +1,238 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": 1,
+      "name": "Centre",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Plat",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        1.570796,
+        1.570796
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    }
+  ],
+  "emitters": [
+    {
+      "id": 3,
+      "name": "Anneau",
+      "type": "point",
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          200,
+          200
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          1.4,
+          1.4
+        ],
+        "color": "e0ff3a20",
+        "fade_in_time": [
+          0.35,
+          0.35
+        ],
+        "fade_out_time": [
+          0.3,
+          0.3
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_particle_direction",
+          "width": [
+            9800,
+            9800
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "kinetic_radius",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.6,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Anneau2",
+      "type": "point",
+      "emit_start_delay": [
+        0.45,
+        0.45
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          200,
+          200
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          1.4,
+          1.4
+        ],
+        "color": "b8ff3a20",
+        "fade_in_time": [
+          0.35,
+          0.35
+        ],
+        "fade_out_time": [
+          0.3,
+          0.3
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_particle_direction",
+          "width": [
+            9800,
+            9800
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "kinetic_radius",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.6,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    }
+  ],
+  "modifiers": [
+    {
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "in_quad",
+        "easing_values": [
+          1,
+          0.16
+        ]
+      },
+      "id": 4,
+      "name": "float_property4"
+    },
+    {
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "in_quad",
+        "easing_values": [
+          1,
+          0.16
+        ]
+      },
+      "id": 6,
+      "name": "float_property6"
+    }
+  ],
+  "emitter_to_node_attachments": [
+    {
+      "attacher_id": 3,
+      "attachee_id": 2
+    },
+    {
+      "attacher_id": 5,
+      "attachee_id": 2
+    }
+  ],
+  "modifier_to_emitter_attachments": [
+    {
+      "attacher_id": 4,
+      "attachee_id": 3
+    },
+    {
+      "attacher_id": 6,
+      "attachee_id": 5
+    }
+  ],
+  "max_effect_radius_scalar": 3
+}

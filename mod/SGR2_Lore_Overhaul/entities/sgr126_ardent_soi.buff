@@ -1,0 +1,56 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "restart_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "active_duration": "duree",
+  "weapon_modifiers": [
+    {
+      "buff_weapon_modifier_id": "force"
+    }
+  ],
+  "unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "subi"
+    }
+  ],
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_buff_started",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "ability.coeur",
+              "effect": "sgr126_ardent_feu"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "gui": {
+    "hud_icon": "sgr126_ardent_hud_icon",
+    "name": "sgr126_ardent_name",
+    "visibility_scope": "positive",
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "buff_weapon_modifier",
+            "weapon_modifier_id": "force"
+          },
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "subi"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "restart_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "active_duration": "fin",
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_buff_started",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "play_point_effect",
+                "effect_definition": {
+                  "binding": "unit_skin",
+                  "mesh_point": "ability.0",
+                  "effect": "sgr125_lance_charge"
+                }
+              }
+            ]
+          },
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "target"
+            },
+            "operators": [
+              {
+                "operator_type": "play_weapon_effects",
+                "effect_alias_binding": "unit_skin",
+                "mesh_point": "ability.lance_0",
+                "effects": {
+                  "beam_effect": "sgr125_lance_son",
+                  "hit_hull_effect": "sgr125_lance_impact",
+                  "hit_shield_effect": "sgr125_lance_impact",
+                  "hit_shield_impact_radius_t": 0.6
+                },
+                "charge_duration": "charge",
+                "beam_duration": "duree"
+              },
+              {
+                "operator_type": "play_weapon_effects",
+                "effect_alias_binding": "unit_skin",
+                "mesh_point": "ability.lance_1",
+                "effects": {
+                  "beam_effect": "sgr125_lance",
+                  "hit_hull_effect": "sgr125_lance_impact",
+                  "hit_shield_effect": "sgr125_lance_impact",
+                  "hit_shield_impact_radius_t": 0.6
+                },
+                "charge_duration": "charge",
+                "beam_duration": "duree"
+              },
+              {
+                "operator_type": "play_weapon_effects",
+                "effect_alias_binding": "unit_skin",
+                "mesh_point": "ability.lance_2",
+                "effects": {
+                  "beam_effect": "sgr125_lance",
+                  "hit_hull_effect": "sgr125_lance_impact",
+                  "hit_shield_effect": "sgr125_lance_impact",
+                  "hit_shield_impact_radius_t": 0.6
+                },
+                "charge_duration": "charge",
+                "beam_duration": "duree"
+              },
+              {
+                "operator_type": "play_weapon_effects",
+                "effect_alias_binding": "unit_skin",
+                "mesh_point": "ability.lance_3",
+                "effects": {
+                  "beam_effect": "sgr125_lance",
+                  "hit_hull_effect": "sgr125_lance_impact",
+                  "hit_shield_effect": "sgr125_lance_impact",
+                  "hit_shield_impact_radius_t": 0.6
+                },
+                "charge_duration": "charge",
+                "beam_duration": "duree"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "time_actions": [
+    {
+      "first_action_delay_time_value": "charge",
+      "execution_interval_value": "fixed_one",
+      "execution_interval_count_value": "duree",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "target"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_damage",
+                "damage_source": "ability",
+                "damage_affect_type": "hull_and_armor_and_shields",
+                "damage_value": "degats",
+                "penetration_value": "percee"
+              }
+            ]
+          },
+          {
+            "action_type": "use_unit_operators_on_units_in_arc_of_unit",
+            "arc_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "arc_direction": {
+              "direction_type": "unit_forward",
+              "unit": {
+                "unit_type": "current_spawner"
+              }
+            },
+            "arc_radius_value": "longueur",
+            "arc_half_angle_value": "angle",
+            "max_target_count_value": "maximum",
+            "target_sort": {
+              "sort_steps": [
+                {
+                  "sort_type": "distance_to_unit",
+                  "sort_order": "ascending",
+                  "distance_reference_unit": {
+                    "unit_type": "current_spawner"
+                  }
+                }
+              ]
+            },
+            "operators": [
+              {
+                "operator_type": "apply_damage",
+                "damage_source": "ability",
+                "damage_affect_type": "hull_and_armor_and_shields",
+                "damage_value": "ligne",
+                "penetration_value": "percee"
+              }
+            ],
+            "operators_constraint": {
+              "constraint_type": "composite_and",
+              "constraints": [
+                {
+                  "constraint_type": "unit_passes_target_filter",
+                  "unit": {
+                    "unit_type": "operand_destination"
+                  },
+                  "target_filter_id": "ligne"
+                },
+                {
+                  "constraint_type": "composite_not",
+                  "constraint": {
+                    "constraint_type": "unit_comparison",
+                    "unit_a": {
+                      "unit_type": "operand_destination"
+                    },
+                    "unit_b": {
+                      "unit_type": "target"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "first_action_delay_time_value": "charge",
+      "execution_interval_count_value": "fixed_one",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_units_in_arc_of_unit",
+            "arc_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "arc_direction": {
+              "direction_type": "unit_forward",
+              "unit": {
+                "unit_type": "current_spawner"
+              }
+            },
+            "arc_radius_value": "longueur",
+            "arc_half_angle_value": "angle",
+            "max_target_count_value": "suite",
+            "target_sort": {
+              "sort_steps": [
+                {
+                  "sort_type": "distance_to_unit",
+                  "sort_order": "ascending",
+                  "distance_reference_unit": {
+                    "unit_type": "current_spawner"
+                  }
+                }
+              ]
+            },
+            "operators": [
+              {
+                "operator_type": "play_weapon_effects",
+                "effect_alias_binding": "unit_skin",
+                "mesh_point": "ability.0",
+                "effects": {
+                  "beam_effect": "sgr125_lance_suite",
+                  "hit_hull_effect": "sgr125_lance_impact",
+                  "hit_shield_effect": "sgr125_lance_impact",
+                  "hit_shield_impact_radius_t": 0.6
+                },
+                "charge_duration": "fixed_zero",
+                "beam_duration": "duree"
+              }
+            ],
+            "operators_constraint": {
+              "constraint_type": "composite_and",
+              "constraints": [
+                {
+                  "constraint_type": "unit_passes_target_filter",
+                  "unit": {
+                    "unit_type": "operand_destination"
+                  },
+                  "target_filter_id": "ligne"
+                },
+                {
+                  "constraint_type": "composite_not",
+                  "constraint": {
+                    "constraint_type": "unit_comparison",
+                    "unit_a": {
+                      "unit_type": "operand_destination"
+                    },
+                    "unit_b": {
+                      "unit_type": "target"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

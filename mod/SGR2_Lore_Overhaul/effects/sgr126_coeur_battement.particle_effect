@@ -1,0 +1,95 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": 1,
+      "name": "Centre",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    }
+  ],
+  "emitters": [
+    {
+      "id": 2,
+      "name": "Battement",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          0.62,
+          0.62
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          1.5,
+          1.5
+        ],
+        "color": "6aff1408",
+        "fade_in_time": [
+          0.3,
+          0.3
+        ],
+        "fade_out_time": [
+          1.1,
+          1.1
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            1050,
+            1250
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 0.9,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    }
+  ],
+  "modifiers": [],
+  "emitter_to_node_attachments": [
+    {
+      "attacher_id": 2,
+      "attachee_id": 1
+    }
+  ],
+  "modifier_to_emitter_attachments": [],
+  "max_effect_radius_scalar": 1.2
+}

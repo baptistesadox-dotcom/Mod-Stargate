@@ -10,7 +10,13 @@
         "hud_picture": "tauri_frigate_morpheus_hud_picture",
         "tooltip_picture": "tauri_frigate_morpheus_tooltip_picture",
         "name": "tauri_frigate_morpheus_name",
-        "description": "tauri_frigate_morpheus_description"
+        "description": "tauri_frigate_morpheus_description",
+        "special_operation_names": [
+          {
+            "kind": "garrison",
+            "name": "tauri_frigate_morpheus_name.garrison"
+          }
+        ]
       },
       "unit_mesh": {
         "mesh": "sgr95_tauri_frigate_morpheus",
@@ -616,13 +622,13 @@
           {
             "alias_name": "sgr105_decor_tir",
             "alias_binding": {
-              "particle_effect": "tauri_railgun_muzzle"
+              "particle_effect": "sgr119_decor_tir"
             }
           },
           {
             "alias_name": "sgr105_decor_touche",
             "alias_binding": {
-              "particle_effect": "tauri_railgun_impact"
+              "particle_effect": "sgr119_decor_touche"
             }
           }
         ],

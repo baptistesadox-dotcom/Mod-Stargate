@@ -1,0 +1,95 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "preserve_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "time_actions": [
+    {
+      "execution_interval_value": "demi",
+      "action_group": {
+        "constraint": {
+          "constraint_type": "unit_passes_unit_constraint",
+          "unit": {
+            "unit_type": "current_spawner"
+          },
+          "unit_constraint": {
+            "constraint_type": "has_missing_armor",
+            "percentage_missing_threshold": 0.98
+          }
+        },
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr126_chair_vive"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "execution_interval_value": "fixed_one",
+      "action_group": {
+        "constraint": {
+          "constraint_type": "unit_passes_unit_constraint",
+          "unit": {
+            "unit_type": "current_spawner"
+          },
+          "unit_constraint": {
+            "constraint_type": "has_missing_armor",
+            "percentage_missing_threshold": 0.98
+          }
+        },
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "repair_damage",
+                "affect_type": "hull_only",
+                "repair_value": "soin"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "gui": {
+    "hud_icon": "sgr126_chair_hud_icon",
+    "name": "sgr126_chair_name",
+    "visibility_scope": "positive",
+    "is_visible_within_unit_tooltip": true,
+    "tooltip_line_groups": [
+      {
+        "header_text": "sgr126_chair_etat",
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr126_chair_soin",
+            "value_id": "taux",
+            "value_float_format": "percentage_one_decimal_place",
+            "value_color": "positive",
+            "value_suffix": "per_second"
+          },
+          {
+            "rendering_type": "buff_weapon_modifier",
+            "weapon_modifier_id": "force"
+          }
+        ]
+      }
+    ]
+  }
+}

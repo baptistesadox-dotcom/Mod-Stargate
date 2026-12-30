@@ -33,7 +33,7 @@
   "emitters": [
     {
       "id": 0,
-      "name": "halo",
+      "name": "diffusion",
       "type": "point",
       "emit_particle_count_is_always_one": true,
       "emit_rate": {
@@ -45,7 +45,7 @@
       "particle": {
         "type": "billboard",
         "render_layer": 0,
-        "color": "ff5f6f8c",
+        "color": "ff93d2ff",
         "fade_in_time": [
           1,
           1
@@ -58,18 +58,20 @@
           "render_with_additive_blending": true,
           "shader_type": "uber_multiply_color",
           "width": [
-            467.25,
-            467.25
+            1287,
+            1287
           ],
           "height": [
-            467.25,
-            467.25
+            1287,
+            1287
           ],
           "texture_0": "t_softglow2",
           "uber_constants": {
             "basic_constants": {
-              "emissive_factor": 0.7,
-              "depth_fade_opacity": 0.9
+              "emissive_factor": 0.66,
+              "depth_fade_opacity": 0.9,
+              "alpha_ramp_steepness": 1,
+              "alpha_ramp_growth_delay": 1
             }
           }
         },
@@ -82,7 +84,7 @@
     },
     {
       "id": 1,
-      "name": "noyau",
+      "name": "lumiere",
       "type": "point",
       "emit_particle_count_is_always_one": true,
       "emit_rate": {
@@ -94,7 +96,7 @@
       "particle": {
         "type": "billboard",
         "render_layer": 0,
-        "color": "ffffffff",
+        "color": "ffeff9ff",
         "fade_in_time": [
           1,
           1
@@ -107,77 +109,30 @@
           "render_with_additive_blending": true,
           "shader_type": "uber_multiply_color",
           "width": [
-            204.7,
-            204.7
+            868,
+            868
           ],
           "height": [
-            204.7,
-            204.7
+            868,
+            868
           ],
           "texture_0": "t_softglow2",
           "uber_constants": {
             "basic_constants": {
-              "emissive_factor": 2.4,
-              "depth_fade_opacity": 0.9
+              "emissive_factor": 2.15,
+              "depth_fade_opacity": 0.9,
+              "alpha_ramp_steepness": 1,
+              "alpha_ramp_growth_delay": 1
             }
           }
         },
         "mesh": {},
         "light": {
           "type": "point_finite",
-          "color": "ffe4ebff",
-          "intensity": 1.1,
-          "surface_radius": 244.75
+          "color": "ffceeaff",
+          "intensity": 1.55,
+          "surface_radius": 395
         }
-      },
-      "forward_velocity": [
-        0,
-        0
-      ]
-    },
-    {
-      "id": 2,
-      "name": "reflet",
-      "type": "point",
-      "emit_particle_count_is_always_one": true,
-      "emit_rate": {
-        "primary_emit_rate": [
-          1,
-          1
-        ]
-      },
-      "particle": {
-        "type": "billboard",
-        "render_layer": 0,
-        "color": "ffa8a8b0",
-        "fade_in_time": [
-          1,
-          1
-        ],
-        "fade_out_time": [
-          1,
-          1
-        ],
-        "billboard": {
-          "render_with_additive_blending": true,
-          "shader_type": "uber_multiply_color",
-          "width": [
-            934.5,
-            934.5
-          ],
-          "height": [
-            356,
-            356
-          ],
-          "texture_0": "blue_flare",
-          "uber_constants": {
-            "basic_constants": {
-              "emissive_factor": 0.8,
-              "depth_fade_opacity": 0.9
-            }
-          }
-        },
-        "mesh": {}
       },
       "forward_velocity": [
         0,
@@ -192,10 +147,6 @@
     },
     {
       "attacher_id": 1,
-      "attachee_id": 0
-    },
-    {
-      "attacher_id": 2,
       "attachee_id": 0
     }
   ],

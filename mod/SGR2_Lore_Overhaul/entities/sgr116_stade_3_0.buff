@@ -1,0 +1,106 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "preserve_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "time_actions": [
+    {
+      "execution_interval_value": "un",
+      "action_group": {
+        "constraint": {
+          "constraint_type": "unit_passes_unit_constraint",
+          "unit": {
+            "unit_type": "current_spawner"
+          },
+          "unit_constraint": {
+            "constraint_type": "has_buff",
+            "buff": "sgr116_stade_3_1",
+            "include_pending_buffs": true
+          }
+        },
+        "actions": [
+          {
+            "action_type": "make_buff_dead",
+            "buff": "current_buff"
+          }
+        ]
+      }
+    }
+  ],
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_buff_started",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "ability.flamme_0_0",
+              "effect": "flamme_3_0"
+            }
+          },
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "ability.flamme_0_1",
+              "effect": "flamme_3_0"
+            }
+          },
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "ability.flamme_0_2",
+              "effect": "flamme_3_0"
+            }
+          },
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "ability.flamme_0_3",
+              "effect": "flamme_3_0"
+            }
+          },
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "ability.flamme_0_4",
+              "effect": "flamme_3_0"
+            }
+          },
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "ability.flamme_0_5",
+              "effect": "flamme_3_0"
+            }
+          },
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "ability.flamme_0_6",
+              "effect": "flamme_3_0"
+            }
+          },
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "ability.flamme_0_7",
+              "effect": "flamme_3_0"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

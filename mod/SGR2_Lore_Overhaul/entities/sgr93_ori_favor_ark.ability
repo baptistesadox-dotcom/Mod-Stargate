@@ -24,33 +24,23 @@
           },
           "operators": [
             {
-              "operator_type": "spawn_units",
-              "units": {
-                "required_units": [
-                  {
-                    "unit": "ori_ark",
-                    "count": [
-                      1,
-                      1
-                    ]
-                  }
-                ]
-              },
-              "in_hyperspace": true,
-              "arrival_delay_value": "favor_delay",
-              "owner_player": {
-                "player_type": "unit_owner",
-                "owned_unit": {
-                  "unit_type": "current_spawner"
-                }
-              },
-              "available_supply_value": "favor_supply",
-              "constrain_available_supply_to_owner_player": true,
-              "check_research_prerequisites": true
+              "operator_type": "apply_buff",
+              "buff": "sgr123_appel_ark"
             }
           ]
         }
-      ]
+      ],
+      "constraint": {
+        "constraint_type": "unit_passes_unit_constraint",
+        "unit": {
+          "unit_type": "current_spawner"
+        },
+        "unit_constraint": {
+          "constraint_type": "has_buff",
+          "buff": "sgr123_faveur_ark",
+          "include_pending_buffs": true
+        }
+      }
     },
     "auto_cast": {
       "enabled_by_default_behavior": "never"

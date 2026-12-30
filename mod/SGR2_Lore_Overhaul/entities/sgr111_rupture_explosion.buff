@@ -1,0 +1,139 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "preserve_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "active_duration": "long",
+  "time_actions": [
+    {
+      "first_action_delay_time_value": "eclair",
+      "execution_interval_count_value": "fixed_one",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "play_point_effect",
+                "effect_definition": {
+                  "binding": "action_data_source",
+                  "mesh_point": "center",
+                  "effect": "explosion"
+                }
+              }
+            ]
+          },
+          {
+            "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+            "radius_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "radius_value": "rayon",
+            "travel_time": {
+              "travel_time_source": "speed_and_distance",
+              "travel_speed_value": "vitesse"
+            },
+            "operators_constraint": {
+              "constraint_type": "unit_passes_target_filter",
+              "unit": {
+                "unit_type": "operand_destination"
+              },
+              "target_filter_id": "vaisseaux"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_damage",
+                "damage_source": "ability",
+                "damage_affect_type": "hull_and_armor_and_shields",
+                "damage_value": "choc",
+                "penetration_value": "pen"
+              }
+            ]
+          },
+          {
+            "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+            "radius_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "radius_value": "rayon",
+            "travel_time": {
+              "travel_time_source": "speed_and_distance",
+              "travel_speed_value": "vitesse"
+            },
+            "operators_constraint": {
+              "constraint_type": "unit_passes_target_filter",
+              "unit": {
+                "unit_type": "operand_destination"
+              },
+              "target_filter_id": "structures"
+            },
+            "operators": [
+              {
+                "operator_type": "make_dead"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_buff_started",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr111_rupture_monde_mort"
+              }
+            ]
+          },
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "give_exotics",
+                "exotics": {
+                  "exotics_source_type": "explicit_amount",
+                  "exotic_amounts": [
+                    {
+                      "exotic_type": "offense",
+                      "count_value": "fixed_one"
+                    },
+                    {
+                      "exotic_type": "defense",
+                      "count_value": "fixed_one"
+                    },
+                    {
+                      "exotic_type": "utility",
+                      "count_value": "fixed_one"
+                    },
+                    {
+                      "exotic_type": "economic",
+                      "count_value": "fixed_one"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

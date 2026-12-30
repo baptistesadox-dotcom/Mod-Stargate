@@ -1,0 +1,184 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "preserve_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "active_duration": "duree",
+  "make_dead_on_source_ability_released": true,
+  "make_dead_on_current_spawner_ownership_changed_from_buff_ownership": true,
+  "unit_mutations": [
+    "disable_can_hyperspace"
+  ],
+  "unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "fragile"
+    }
+  ],
+  "time_actions": [
+    {
+      "execution_interval_value": "un",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_units_in_gravity_well_of_unit",
+            "gravity_well_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr94_anubis_jam_gate",
+                "constraint": {
+                  "constraint_type": "unit_passes_target_filter",
+                  "unit": {
+                    "unit_type": "operand_destination"
+                  },
+                  "target_filter_id": "portes"
+                }
+              }
+            ]
+          },
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner",
+              "redirection": "current_gravity_well_primary_fixture"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr94_anubis_jam_blocked"
+              }
+            ],
+            "constraint": {
+              "constraint_type": "unit_passes_target_filter",
+              "unit": {
+                "unit_type": "current_spawner",
+                "redirection": "current_gravity_well_primary_fixture"
+              },
+              "target_filter_id": "monde_ennemi"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_buff_started",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "above",
+              "effect": "vortex"
+            }
+          },
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "play_point_effect",
+                "effect_definition": {
+                  "binding": "action_data_source",
+                  "mesh_point": "above",
+                  "effect": "ouverture"
+                }
+              }
+            ]
+          },
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "home_planet"
+            },
+            "operators": [
+              {
+                "operator_type": "create_phase_lane",
+                "owner_player": {
+                  "player_type": "unit_owner",
+                  "owned_unit": {
+                    "unit_type": "current_spawner"
+                  }
+                },
+                "source_gravity_well": {
+                  "unit_type": "current_spawner",
+                  "redirection": "current_gravity_well"
+                },
+                "destination_gravity_well": {
+                  "unit_type": "operand_destination",
+                  "redirection": "current_gravity_well"
+                },
+                "buff": "sgr114_porte_couloir"
+              }
+            ]
+          },
+          {
+            "action_type": "use_unit_operators_on_units_in_gravity_well_of_unit",
+            "gravity_well_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr94_anubis_jam_gate",
+                "constraint": {
+                  "constraint_type": "unit_passes_target_filter",
+                  "unit": {
+                    "unit_type": "operand_destination"
+                  },
+                  "target_filter_id": "portes"
+                }
+              }
+            ]
+          },
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner",
+              "redirection": "current_gravity_well_primary_fixture"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr94_anubis_jam_blocked"
+              }
+            ],
+            "constraint": {
+              "constraint_type": "unit_passes_target_filter",
+              "unit": {
+                "unit_type": "current_spawner",
+                "redirection": "current_gravity_well_primary_fixture"
+              },
+              "target_filter_id": "monde_ennemi"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "gui": {
+    "hud_icon": "ancients_item_planet_stargate_hud_icon",
+    "name": "sgr114_porte_name",
+    "visibility_scope": "positive",
+    "is_visible_within_unit_tooltip": true,
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "fragile"
+          }
+        ]
+      }
+    ]
+  }
+}

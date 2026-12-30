@@ -1,0 +1,103 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "restart_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "active_duration": "tenue",
+  "unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "plaques"
+    },
+    {
+      "buff_unit_modifier_id": "solidite"
+    }
+  ],
+  "time_actions": [
+    {
+      "first_action_delay_time_value": "delai",
+      "execution_interval_count_value": "fixed_one",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "repair_damage",
+                "affect_type": "armor_only",
+                "repair_value": "remise"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "first_action_delay_time_value": "guette",
+      "execution_interval_value": "demi",
+      "action_group": {
+        "constraint": {
+          "constraint_type": "unit_passes_unit_constraint",
+          "unit": {
+            "unit_type": "current_spawner"
+          },
+          "unit_constraint": {
+            "constraint_type": "has_missing_armor",
+            "percentage_missing_threshold": 0.985
+          }
+        },
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "play_point_effect",
+                "effect_definition": {
+                  "binding": "action_data_source",
+                  "mesh_point": "center",
+                  "effect_by_size": {
+                    "small_unit": "sgr126_greffe_arrache_small",
+                    "medium_unit": "sgr126_greffe_arrache_medium",
+                    "large_unit": "sgr126_greffe_arrache_large"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "action_type": "make_buff_dead",
+            "buff": "current_buff"
+          }
+        ]
+      }
+    }
+  ],
+  "gui": {
+    "hud_icon": "sgr126_greffe_hud_icon",
+    "name": "sgr126_greffe_name",
+    "visibility_scope": "positive",
+    "is_visible_within_unit_tooltip": true,
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "plaques"
+          },
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "solidite"
+          }
+        ]
+      }
+    ]
+  }
+}

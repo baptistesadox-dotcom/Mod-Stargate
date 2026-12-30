@@ -1,0 +1,31 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "restart_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "active_duration": "vide",
+  "unit_mutations": [
+    "disable_can_hyperspace",
+    "disable_can_use_active_abilities"
+  ],
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_buff_started",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "start_brake_to_stop"
+          }
+        ]
+      }
+    }
+  ],
+  "gui": {
+    "hud_icon": "sgr113_remorqueur_hud_icon",
+    "name": "sgr113_remorque_vide_name",
+    "visibility_scope": "negative"
+  }
+}

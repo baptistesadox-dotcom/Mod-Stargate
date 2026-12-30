@@ -1,0 +1,990 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "preserve_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "active_duration": "pousse",
+  "time_actions": [
+    {
+      "execution_interval_value": "eclair_t",
+      "action_group": {
+        "constraint": {
+          "constraint_type": "value_comparison",
+          "value_a": "v_trouve",
+          "comparison_type": "less_than",
+          "value_b": "n2"
+        },
+        "actions": [
+          {
+            "constraint": {
+              "constraint_type": "value_comparison",
+              "value_a": "v_etape",
+              "comparison_type": "greater_than",
+              "value_b": "n0"
+            },
+            "action_type": "use_unit_operators_on_units_in_arc_of_unit",
+            "arc_origin_unit": {
+              "unit_type": "previous_spawner"
+            },
+            "arc_direction": {
+              "direction_type": "unit_forward",
+              "unit": {
+                "unit_type": "current_spawner"
+              }
+            },
+            "arc_radius_value": "cone_long",
+            "arc_half_angle_value": "cone",
+            "operators": [
+              {
+                "operator_type": "change_buff_memory_float_value",
+                "constraint": {
+                  "constraint_type": "unit_comparison",
+                  "unit_a": {
+                    "unit_type": "operand_destination"
+                  },
+                  "unit_b": {
+                    "unit_type": "current_spawner"
+                  }
+                },
+                "float_variable": "trouve",
+                "math_operators": [
+                  {
+                    "operator_type": "assign",
+                    "operand_value": "n1"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "constraint": {
+              "constraint_type": "composite_and",
+              "constraints": [
+                {
+                  "constraint_type": "value_comparison",
+                  "value_a": "v_trouve",
+                  "comparison_type": "equal_to",
+                  "value_b": "n0"
+                },
+                {
+                  "constraint_type": "value_comparison",
+                  "value_a": "v_etape",
+                  "comparison_type": "equal_to",
+                  "value_b": "n12"
+                }
+              ]
+            },
+            "action_type": "change_buff_memory_float_value",
+            "float_variable": "trouve",
+            "math_operators": [
+              {
+                "operator_type": "assign",
+                "operand_value": "n3"
+              }
+            ]
+          },
+          {
+            "constraint": {
+              "constraint_type": "value_comparison",
+              "value_a": "v_trouve",
+              "comparison_type": "equal_to",
+              "value_b": "n3"
+            },
+            "action_type": "change_buff_memory_float_value",
+            "float_variable": "etape",
+            "math_operators": [
+              {
+                "operator_type": "assign",
+                "operand_value": "n1"
+              }
+            ]
+          },
+          {
+            "constraint": {
+              "constraint_type": "value_comparison",
+              "value_a": "v_trouve",
+              "comparison_type": "equal_to",
+              "value_b": "n3"
+            },
+            "action_type": "change_buff_memory_float_value",
+            "float_variable": "trouve",
+            "math_operators": [
+              {
+                "operator_type": "assign",
+                "operand_value": "n1"
+              }
+            ]
+          },
+          {
+            "constraint": {
+              "constraint_type": "value_comparison",
+              "value_a": "v_trouve",
+              "comparison_type": "equal_to",
+              "value_b": "n0"
+            },
+            "action_type": "change_buff_memory_float_value",
+            "float_variable": "etape",
+            "math_operators": [
+              {
+                "operator_type": "add",
+                "operand_value": "n1"
+              }
+            ]
+          },
+          {
+            "constraint": {
+              "constraint_type": "value_comparison",
+              "value_a": "v_trouve",
+              "comparison_type": "equal_to",
+              "value_b": "n0"
+            },
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "teleport",
+                "constraint": {
+                  "constraint_type": "value_comparison",
+                  "value_a": "v_etape",
+                  "comparison_type": "equal_to",
+                  "value_b": "n1"
+                },
+                "destination_position": {
+                  "position_type": "unit_space_offset_from_unit",
+                  "unit": {
+                    "unit_type": "previous_spawner"
+                  },
+                  "offset_position": [
+                    0,
+                    0,
+                    -60
+                  ],
+                  "offset_rotation": [
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              },
+              {
+                "operator_type": "teleport",
+                "constraint": {
+                  "constraint_type": "value_comparison",
+                  "value_a": "v_etape",
+                  "comparison_type": "equal_to",
+                  "value_b": "n2"
+                },
+                "destination_position": {
+                  "position_type": "unit_space_offset_from_unit",
+                  "unit": {
+                    "unit_type": "previous_spawner"
+                  },
+                  "offset_position": [
+                    0,
+                    0,
+                    60
+                  ],
+                  "offset_rotation": [
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              },
+              {
+                "operator_type": "teleport",
+                "constraint": {
+                  "constraint_type": "value_comparison",
+                  "value_a": "v_etape",
+                  "comparison_type": "equal_to",
+                  "value_b": "n3"
+                },
+                "destination_position": {
+                  "position_type": "unit_space_offset_from_unit",
+                  "unit": {
+                    "unit_type": "previous_spawner"
+                  },
+                  "offset_position": [
+                    30,
+                    0,
+                    -51.962
+                  ],
+                  "offset_rotation": [
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              },
+              {
+                "operator_type": "teleport",
+                "constraint": {
+                  "constraint_type": "value_comparison",
+                  "value_a": "v_etape",
+                  "comparison_type": "equal_to",
+                  "value_b": "n4"
+                },
+                "destination_position": {
+                  "position_type": "unit_space_offset_from_unit",
+                  "unit": {
+                    "unit_type": "previous_spawner"
+                  },
+                  "offset_position": [
+                    -30,
+                    0,
+                    -51.962
+                  ],
+                  "offset_rotation": [
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              },
+              {
+                "operator_type": "teleport",
+                "constraint": {
+                  "constraint_type": "value_comparison",
+                  "value_a": "v_etape",
+                  "comparison_type": "equal_to",
+                  "value_b": "n5"
+                },
+                "destination_position": {
+                  "position_type": "unit_space_offset_from_unit",
+                  "unit": {
+                    "unit_type": "previous_spawner"
+                  },
+                  "offset_position": [
+                    30,
+                    0,
+                    51.962
+                  ],
+                  "offset_rotation": [
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              },
+              {
+                "operator_type": "teleport",
+                "constraint": {
+                  "constraint_type": "value_comparison",
+                  "value_a": "v_etape",
+                  "comparison_type": "equal_to",
+                  "value_b": "n6"
+                },
+                "destination_position": {
+                  "position_type": "unit_space_offset_from_unit",
+                  "unit": {
+                    "unit_type": "previous_spawner"
+                  },
+                  "offset_position": [
+                    -30,
+                    0,
+                    51.962
+                  ],
+                  "offset_rotation": [
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              },
+              {
+                "operator_type": "teleport",
+                "constraint": {
+                  "constraint_type": "value_comparison",
+                  "value_a": "v_etape",
+                  "comparison_type": "equal_to",
+                  "value_b": "n7"
+                },
+                "destination_position": {
+                  "position_type": "unit_space_offset_from_unit",
+                  "unit": {
+                    "unit_type": "previous_spawner"
+                  },
+                  "offset_position": [
+                    51.962,
+                    0,
+                    -30
+                  ],
+                  "offset_rotation": [
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              },
+              {
+                "operator_type": "teleport",
+                "constraint": {
+                  "constraint_type": "value_comparison",
+                  "value_a": "v_etape",
+                  "comparison_type": "equal_to",
+                  "value_b": "n8"
+                },
+                "destination_position": {
+                  "position_type": "unit_space_offset_from_unit",
+                  "unit": {
+                    "unit_type": "previous_spawner"
+                  },
+                  "offset_position": [
+                    -51.962,
+                    0,
+                    -30
+                  ],
+                  "offset_rotation": [
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              },
+              {
+                "operator_type": "teleport",
+                "constraint": {
+                  "constraint_type": "value_comparison",
+                  "value_a": "v_etape",
+                  "comparison_type": "equal_to",
+                  "value_b": "n9"
+                },
+                "destination_position": {
+                  "position_type": "unit_space_offset_from_unit",
+                  "unit": {
+                    "unit_type": "previous_spawner"
+                  },
+                  "offset_position": [
+                    51.962,
+                    0,
+                    30
+                  ],
+                  "offset_rotation": [
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              },
+              {
+                "operator_type": "teleport",
+                "constraint": {
+                  "constraint_type": "value_comparison",
+                  "value_a": "v_etape",
+                  "comparison_type": "equal_to",
+                  "value_b": "n10"
+                },
+                "destination_position": {
+                  "position_type": "unit_space_offset_from_unit",
+                  "unit": {
+                    "unit_type": "previous_spawner"
+                  },
+                  "offset_position": [
+                    -51.962,
+                    0,
+                    30
+                  ],
+                  "offset_rotation": [
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              },
+              {
+                "operator_type": "teleport",
+                "constraint": {
+                  "constraint_type": "value_comparison",
+                  "value_a": "v_etape",
+                  "comparison_type": "equal_to",
+                  "value_b": "n11"
+                },
+                "destination_position": {
+                  "position_type": "unit_space_offset_from_unit",
+                  "unit": {
+                    "unit_type": "previous_spawner"
+                  },
+                  "offset_position": [
+                    60,
+                    0,
+                    0
+                  ],
+                  "offset_rotation": [
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              },
+              {
+                "operator_type": "teleport",
+                "constraint": {
+                  "constraint_type": "value_comparison",
+                  "value_a": "v_etape",
+                  "comparison_type": "equal_to",
+                  "value_b": "n12"
+                },
+                "destination_position": {
+                  "position_type": "unit_space_offset_from_unit",
+                  "unit": {
+                    "unit_type": "previous_spawner"
+                  },
+                  "offset_position": [
+                    -60,
+                    0,
+                    0
+                  ],
+                  "offset_rotation": [
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "constraint": {
+              "constraint_type": "value_comparison",
+              "value_a": "v_trouve",
+              "comparison_type": "equal_to",
+              "value_b": "n1"
+            },
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "teleport",
+                "constraint": {
+                  "constraint_type": "value_comparison",
+                  "value_a": "v_etape",
+                  "comparison_type": "equal_to",
+                  "value_b": "n1"
+                },
+                "destination_position": {
+                  "position_type": "unit_space_offset_from_unit",
+                  "unit": {
+                    "unit_type": "previous_spawner"
+                  },
+                  "offset_position": [
+                    0,
+                    0,
+                    -60
+                  ],
+                  "offset_rotation": [
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              },
+              {
+                "operator_type": "teleport",
+                "constraint": {
+                  "constraint_type": "value_comparison",
+                  "value_a": "v_etape",
+                  "comparison_type": "equal_to",
+                  "value_b": "n2"
+                },
+                "destination_position": {
+                  "position_type": "unit_space_offset_from_unit",
+                  "unit": {
+                    "unit_type": "previous_spawner"
+                  },
+                  "offset_position": [
+                    0,
+                    0,
+                    60
+                  ],
+                  "offset_rotation": [
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              },
+              {
+                "operator_type": "teleport",
+                "constraint": {
+                  "constraint_type": "value_comparison",
+                  "value_a": "v_etape",
+                  "comparison_type": "equal_to",
+                  "value_b": "n3"
+                },
+                "destination_position": {
+                  "position_type": "unit_space_offset_from_unit",
+                  "unit": {
+                    "unit_type": "previous_spawner"
+                  },
+                  "offset_position": [
+                    30,
+                    0,
+                    -51.962
+                  ],
+                  "offset_rotation": [
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              },
+              {
+                "operator_type": "teleport",
+                "constraint": {
+                  "constraint_type": "value_comparison",
+                  "value_a": "v_etape",
+                  "comparison_type": "equal_to",
+                  "value_b": "n4"
+                },
+                "destination_position": {
+                  "position_type": "unit_space_offset_from_unit",
+                  "unit": {
+                    "unit_type": "previous_spawner"
+                  },
+                  "offset_position": [
+                    -30,
+                    0,
+                    -51.962
+                  ],
+                  "offset_rotation": [
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              },
+              {
+                "operator_type": "teleport",
+                "constraint": {
+                  "constraint_type": "value_comparison",
+                  "value_a": "v_etape",
+                  "comparison_type": "equal_to",
+                  "value_b": "n5"
+                },
+                "destination_position": {
+                  "position_type": "unit_space_offset_from_unit",
+                  "unit": {
+                    "unit_type": "previous_spawner"
+                  },
+                  "offset_position": [
+                    30,
+                    0,
+                    51.962
+                  ],
+                  "offset_rotation": [
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              },
+              {
+                "operator_type": "teleport",
+                "constraint": {
+                  "constraint_type": "value_comparison",
+                  "value_a": "v_etape",
+                  "comparison_type": "equal_to",
+                  "value_b": "n6"
+                },
+                "destination_position": {
+                  "position_type": "unit_space_offset_from_unit",
+                  "unit": {
+                    "unit_type": "previous_spawner"
+                  },
+                  "offset_position": [
+                    -30,
+                    0,
+                    51.962
+                  ],
+                  "offset_rotation": [
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              },
+              {
+                "operator_type": "teleport",
+                "constraint": {
+                  "constraint_type": "value_comparison",
+                  "value_a": "v_etape",
+                  "comparison_type": "equal_to",
+                  "value_b": "n7"
+                },
+                "destination_position": {
+                  "position_type": "unit_space_offset_from_unit",
+                  "unit": {
+                    "unit_type": "previous_spawner"
+                  },
+                  "offset_position": [
+                    51.962,
+                    0,
+                    -30
+                  ],
+                  "offset_rotation": [
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              },
+              {
+                "operator_type": "teleport",
+                "constraint": {
+                  "constraint_type": "value_comparison",
+                  "value_a": "v_etape",
+                  "comparison_type": "equal_to",
+                  "value_b": "n8"
+                },
+                "destination_position": {
+                  "position_type": "unit_space_offset_from_unit",
+                  "unit": {
+                    "unit_type": "previous_spawner"
+                  },
+                  "offset_position": [
+                    -51.962,
+                    0,
+                    -30
+                  ],
+                  "offset_rotation": [
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              },
+              {
+                "operator_type": "teleport",
+                "constraint": {
+                  "constraint_type": "value_comparison",
+                  "value_a": "v_etape",
+                  "comparison_type": "equal_to",
+                  "value_b": "n9"
+                },
+                "destination_position": {
+                  "position_type": "unit_space_offset_from_unit",
+                  "unit": {
+                    "unit_type": "previous_spawner"
+                  },
+                  "offset_position": [
+                    51.962,
+                    0,
+                    30
+                  ],
+                  "offset_rotation": [
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              },
+              {
+                "operator_type": "teleport",
+                "constraint": {
+                  "constraint_type": "value_comparison",
+                  "value_a": "v_etape",
+                  "comparison_type": "equal_to",
+                  "value_b": "n10"
+                },
+                "destination_position": {
+                  "position_type": "unit_space_offset_from_unit",
+                  "unit": {
+                    "unit_type": "previous_spawner"
+                  },
+                  "offset_position": [
+                    -51.962,
+                    0,
+                    30
+                  ],
+                  "offset_rotation": [
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              },
+              {
+                "operator_type": "teleport",
+                "constraint": {
+                  "constraint_type": "value_comparison",
+                  "value_a": "v_etape",
+                  "comparison_type": "equal_to",
+                  "value_b": "n11"
+                },
+                "destination_position": {
+                  "position_type": "unit_space_offset_from_unit",
+                  "unit": {
+                    "unit_type": "previous_spawner"
+                  },
+                  "offset_position": [
+                    51.962,
+                    0,
+                    30
+                  ],
+                  "offset_rotation": [
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              },
+              {
+                "operator_type": "teleport",
+                "constraint": {
+                  "constraint_type": "value_comparison",
+                  "value_a": "v_etape",
+                  "comparison_type": "equal_to",
+                  "value_b": "n12"
+                },
+                "destination_position": {
+                  "position_type": "unit_space_offset_from_unit",
+                  "unit": {
+                    "unit_type": "previous_spawner"
+                  },
+                  "offset_position": [
+                    -51.962,
+                    0,
+                    30
+                  ],
+                  "offset_rotation": [
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "constraint": {
+              "constraint_type": "value_comparison",
+              "value_a": "v_trouve",
+              "comparison_type": "equal_to",
+              "value_b": "n1"
+            },
+            "action_type": "start_repel_from_unit",
+            "repulsion_origin_unit": {
+              "unit_type": "previous_spawner"
+            },
+            "starting_linear_speed_value": "elan",
+            "terminal_linear_speed_value": "croisiere",
+            "time_to_terminal_linear_speed_value": "freine"
+          },
+          {
+            "constraint": {
+              "constraint_type": "value_comparison",
+              "value_a": "v_trouve",
+              "comparison_type": "equal_to",
+              "value_b": "n1"
+            },
+            "action_type": "change_buff_memory_float_value",
+            "float_variable": "trouve",
+            "math_operators": [
+              {
+                "operator_type": "assign",
+                "operand_value": "n2"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_buff_started",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "stop_move"
+              }
+            ]
+          },
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "previous_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "play_point_effect",
+                "effect_definition": {
+                  "binding": "action_data_source",
+                  "mesh_point": "center",
+                  "effect": "sortie"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "trigger_event_type": "on_buff_made_dead",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "stop_repel_from_unit"
+          }
+        ]
+      }
+    }
+  ]
+}

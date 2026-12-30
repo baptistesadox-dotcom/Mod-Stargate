@@ -1,0 +1,148 @@
+{
+  "version": 0,
+  "spatial": {
+    "radius": 1348.945,
+    "box": {
+      "center": [
+        -0.039,
+        181.997,
+        -79.158
+      ],
+      "extents": [
+        1147.597,
+        767.181,
+        1178.655
+      ]
+    },
+    "can_be_displaced_on_collision": false
+  },
+  "physics": {},
+  "ai_attack_target": {
+    "attack_priority": 25,
+    "is_always_a_threat": false,
+    "attack_target_type": "defense"
+  },
+  "user_interface": {
+    "pip_type": "capital_ship",
+    "can_ever_be_selected": true,
+    "selection_priority": 100,
+    "has_sub_selection_grouping": true,
+    "selection_group_unit_type": "military_structure"
+  },
+  "structure": {
+    "slot_type": "military",
+    "slots_required": 10,
+    "roles": [
+      "super_weapon"
+    ],
+    "build_group_id": "military",
+    "abilities_for_range_in_build_rendering": [
+      "sgr123_envoi"
+    ]
+  },
+  "formation": {
+    "leader_priority": 3,
+    "offsets_per_formation_type": {
+      "ships_and_structures": {
+        "rank": 4,
+        "group": 5
+      }
+    }
+  },
+  "spawn_debris": {
+    "spawn_debris_time": 1,
+    "generic_group_name": "trader",
+    "generic_counts": {
+      "small_debris": [
+        14,
+        18
+      ],
+      "large_debris": [
+        3,
+        5
+      ]
+    }
+  },
+  "health": {
+    "release_time_after_death": 60,
+    "can_collide_duration_after_death": 3.8,
+    "durability": 900,
+    "levels": [
+      {
+        "max_hull_points": 6500,
+        "hull_point_restore_rate": 6,
+        "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+        "max_armor_points": 3000,
+        "armor_point_restore_rate": 6,
+        "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+        "armor_strength": 150,
+        "experience_given_on_death": 250,
+        "max_shield_points": 7000,
+        "shield_point_restore_rate": 14
+      }
+    ]
+  },
+  "corruption": {
+    "max_corruption": 2000,
+    "corruption_decay_rate": 20,
+    "corruption_decay_delay_duration_after_gain": 60,
+    "corruption_thresholds": [
+      0.1,
+      0.5,
+      0.9
+    ]
+  },
+  "build": {
+    "build_time": 150,
+    "price": {
+      "credits": 3000,
+      "metal": 1250,
+      "crystal": 2500
+    },
+    "exotic_price": [
+      {
+        "exotic_type": "utility",
+        "count": 3
+      },
+      {
+        "exotic_type": "ultimate",
+        "count": 1
+      }
+    ],
+    "prerequisites": [
+      [
+        "ori_research_unlock_supergate"
+      ]
+    ],
+    "build_kind": "structure",
+    "build_radius": 1707.693,
+    "build_group_id": "structure"
+  },
+  "target_filter_unit_type": "structure",
+  "tags": [
+    "structure",
+    "superweapon"
+  ],
+  "virtual_supply_cost": 100,
+  "skin_groups": [
+    {
+      "skins": [
+        "sgr123_berceau"
+      ]
+    }
+  ],
+  "action_effect_size": "large_unit",
+  "abilities": [
+    {
+      "abilities": [
+        "sgr123_envoi"
+      ]
+    }
+  ],
+  "player_ai": {
+    "max_count_at_planet": {
+      "type": "constant",
+      "value": 1
+    }
+  }
+}

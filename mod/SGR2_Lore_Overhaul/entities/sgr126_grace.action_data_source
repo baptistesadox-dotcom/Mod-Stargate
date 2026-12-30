@@ -1,0 +1,292 @@
+{
+  "version": 0,
+  "target_filters": [
+    {
+      "target_filter_id": "cible",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "super_capital_ship",
+          "titan",
+          "starbase"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "has_missing_hull",
+            "percentage_missing_threshold": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "suivie",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "super_capital_ship",
+          "titan",
+          "starbase"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "voisins",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan",
+          "starbase",
+          "structure"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          50,
+          46,
+          42,
+          38
+        ]
+      }
+    },
+    {
+      "action_value_id": "am",
+      "action_value": {
+        "values": [
+          100,
+          100,
+          100,
+          100
+        ]
+      }
+    },
+    {
+      "action_value_id": "charge",
+      "action_value": {
+        "values": [
+          0.9,
+          0.9,
+          0.9,
+          0.9
+        ]
+      }
+    },
+    {
+      "action_value_id": "salves",
+      "action_value": {
+        "values": [
+          6,
+          6,
+          6,
+          6
+        ]
+      }
+    },
+    {
+      "action_value_id": "ecart",
+      "action_value": {
+        "values": [
+          0.45,
+          0.45,
+          0.45,
+          0.45
+        ]
+      }
+    },
+    {
+      "action_value_id": "fin",
+      "action_value": {
+        "values": [
+          3.8,
+          3.8,
+          3.8,
+          3.8
+        ]
+      }
+    },
+    {
+      "action_value_id": "par_salve",
+      "action_value": {
+        "values": [
+          700,
+          1000,
+          1300,
+          1600
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            3.5,
+            5,
+            6.5,
+            8
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "percee",
+      "action_value": {
+        "values": [
+          1000,
+          1050,
+          1100,
+          1150
+        ]
+      }
+    },
+    {
+      "action_value_id": "portee",
+      "action_value": {
+        "values": [
+          11000,
+          11000,
+          11000,
+          11000
+        ]
+      }
+    },
+    {
+      "action_value_id": "suivi",
+      "action_value": {
+        "values": [
+          13500,
+          13500,
+          13500,
+          13500
+        ]
+      }
+    },
+    {
+      "action_value_id": "devant",
+      "action_value": {
+        "values": [
+          35,
+          35,
+          35,
+          35
+        ]
+      }
+    },
+    {
+      "action_value_id": "angle",
+      "action_value": {
+        "values": [
+          115,
+          115,
+          115,
+          115
+        ]
+      }
+    },
+    {
+      "action_value_id": "vitesse",
+      "action_value": {
+        "values": [
+          5200,
+          5200,
+          5200,
+          5200
+        ]
+      }
+    },
+    {
+      "action_value_id": "marque",
+      "action_value": {
+        "values": [
+          7,
+          7,
+          7,
+          7
+        ]
+      }
+    },
+    {
+      "action_value_id": "souffle",
+      "action_value": {
+        "values": [
+          900,
+          1300,
+          1700,
+          2100
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            4.5,
+            6.5,
+            8.5,
+            10.5
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "souffle_percee",
+      "action_value": {
+        "values": [
+          600,
+          600,
+          600,
+          600
+        ]
+      }
+    },
+    {
+      "action_value_id": "souffle_rayon",
+      "action_value": {
+        "values": [
+          4500,
+          4500,
+          4500,
+          4500
+        ]
+      }
+    }
+  ],
+  "level_count": 4,
+  "effect_alias_bindings": [
+    {
+      "alias_name": "sgr126_grace_charge",
+      "alias_binding": {
+        "particle_effect": "sgr126_grace_charge",
+        "sounds": [
+          "ability_muzzle_phase_energy_disintegrationbeam"
+        ]
+      }
+    },
+    {
+      "alias_name": "sgr126_grace_explosion",
+      "alias_binding": {
+        "particle_effect": "sgr126_grace_explosion",
+        "sounds": [
+          "EXPLOSION_CAPITALSHIPDEATH",
+          "EXPLOSION_CAPITALSHIPDEATH_ALT1"
+        ]
+      }
+    },
+    {
+      "alias_name": "sgr126_grace_souffle",
+      "alias_binding": {
+        "particle_effect": "sgr126_grace_souffle"
+      }
+    }
+  ]
+}

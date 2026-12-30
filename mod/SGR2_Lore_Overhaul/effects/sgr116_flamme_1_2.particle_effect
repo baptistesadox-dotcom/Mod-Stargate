@@ -1,0 +1,399 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": 1,
+      "name": "Centre",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Sortie",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        -7.132075,
+        -7.132075
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    }
+  ],
+  "emitters": [
+    {
+      "id": 3,
+      "name": "ExhaustOutter",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          1.1,
+          1.1
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          1,
+          1
+        ],
+        "color": "c8ff8a30",
+        "fade_in_time": [
+          0.1,
+          0.1
+        ],
+        "fade_out_time": [
+          0.1,
+          0.1
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "shader_type": "uber_add_color",
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "bottom",
+          "width": [
+            26.745283,
+            26.745283
+          ],
+          "height": [
+            39.226,
+            39.226
+          ],
+          "texture_0": "t_edgemask_vasari_fade_outter",
+          "gradient_texture": "t_gradient_76",
+          "erosion_texture": "smoke_noise2",
+          "initial_erosion_noise_offset_u": [
+            0,
+            10
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.2,
+              "depth_fade_distance": 50,
+              "alpha_ramp_steepness": 1,
+              "alpha_ramp_growth_delay": 1
+            },
+            "erosion_constants": {
+              "noise_constants_0": {
+                "v_pan_speed": 1,
+                "global_scale": 0.5
+              },
+              "noise_constants_1": {
+                "v_pan_speed": 1,
+                "global_scale": 0.5
+              },
+              "erosion_softness": 2.5
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 4,
+      "name": "ExhaustCore",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          1.1,
+          1.1
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          1,
+          1
+        ],
+        "color": "ffffc070",
+        "fade_in_time": [
+          0.1,
+          0.1
+        ],
+        "fade_out_time": [
+          0.1,
+          0.1
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "shader_type": "uber_add_color",
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "bottom",
+          "width": [
+            17.830189,
+            17.830189
+          ],
+          "height": [
+            36.775,
+            36.775
+          ],
+          "texture_0": "t_edgemask_vasari_fade",
+          "gradient_texture": "t_gradient_76",
+          "erosion_texture": "smoke_noise2",
+          "initial_erosion_noise_offset_u": [
+            0,
+            10
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.2,
+              "depth_fade_opacity": 2.5,
+              "depth_fade_distance": 25,
+              "alpha_ramp_steepness": 1,
+              "alpha_ramp_growth_delay": 1
+            },
+            "erosion_constants": {
+              "noise_constants_0": {
+                "v_pan_speed": 2
+              },
+              "noise_constants_1": {
+                "v_pan_speed": 3.5
+              }
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 5,
+      "name": "ExhaustCoreSecondary",
+      "type": "point",
+      "emit_rate": {
+        "primary_emit_rate": [
+          1.1,
+          1.1
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          1,
+          1
+        ],
+        "color": "ffffe8c0",
+        "fade_in_time": [
+          0.1,
+          0.1
+        ],
+        "fade_out_time": [
+          0.1,
+          0.1
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "shader_type": "uber_add_color",
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "bottom",
+          "width": [
+            10.698113,
+            10.698113
+          ],
+          "height": [
+            36.775,
+            36.775
+          ],
+          "texture_0": "t_edgemask_vasari_secondary_fade",
+          "gradient_texture": "t_gradient_76",
+          "erosion_texture": "smoke_noise2",
+          "initial_erosion_noise_offset_u": [
+            0,
+            10
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.2,
+              "depth_fade_opacity": 2.5,
+              "depth_fade_distance": 25,
+              "alpha_ramp_steepness": 1,
+              "alpha_ramp_growth_delay": 1
+            },
+            "erosion_constants": {
+              "noise_constants_0": {
+                "v_pan_speed": 2
+              },
+              "noise_constants_1": {
+                "v_pan_speed": 3.5
+              }
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Halo",
+      "type": "point",
+      "emit_particle_count_is_always_one": true,
+      "emit_rate": {
+        "primary_emit_rate": [
+          200,
+          200
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "camera_offset": [
+          -12.035,
+          -12.035
+        ],
+        "color": "78ffa850",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            74.88679245283019,
+            74.88679245283019
+          ],
+          "texture_0": "radial_glow",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.6,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Coeur",
+      "type": "point",
+      "emit_particle_count_is_always_one": true,
+      "emit_rate": {
+        "primary_emit_rate": [
+          200,
+          200
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "camera_offset": [
+          -12.035,
+          -12.035
+        ],
+        "color": "e0ffe2b0",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            33.43160377358491,
+            33.43160377358491
+          ],
+          "texture_0": "radial_glow",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2.4,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    }
+  ],
+  "modifiers": [],
+  "emitter_to_node_attachments": [
+    {
+      "attacher_id": 3,
+      "attachee_id": 2
+    },
+    {
+      "attacher_id": 4,
+      "attachee_id": 2
+    },
+    {
+      "attacher_id": 5,
+      "attachee_id": 2
+    },
+    {
+      "attacher_id": 6,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 7,
+      "attachee_id": 1
+    }
+  ],
+  "modifier_to_emitter_attachments": [],
+  "max_effect_radius_scalar": 2
+}

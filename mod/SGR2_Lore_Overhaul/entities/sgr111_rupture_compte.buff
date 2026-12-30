@@ -1,0 +1,89 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "preserve_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "active_duration": "garde",
+  "make_dead_on_current_spawner_ownership_changed_from_buff_ownership": true,
+  "provides_detection": true,
+  "time_actions": [
+    {
+      "first_action_delay_time_value": "sourd",
+      "execution_interval_count_value": "fixed_one",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "center",
+              "effect": "charge"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "first_action_delay_time_value": "compte",
+      "execution_interval_count_value": "fixed_one",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr111_rupture_explosion"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_buff_started",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "add_notification",
+            "notification_type": "destroy_planet_started",
+            "planet": {
+              "unit_type": "current_spawner"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "gui": {
+    "hud_icon": "goauld_item_planet_naquadah_mine_hud_icon",
+    "name": "sgr111_rupture_name",
+    "visibility_scope": "negative",
+    "is_visible_within_unit_tooltip": true,
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.charge_delay",
+            "value_id": "compte",
+            "value_suffix": "seconds"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr111_rupture_choc",
+            "value_id": "choc"
+          }
+        ]
+      }
+    ]
+  }
+}

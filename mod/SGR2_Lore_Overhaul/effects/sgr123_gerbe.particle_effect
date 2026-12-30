@@ -1,0 +1,3381 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": 1,
+      "name": "Centre",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    }
+  ],
+  "emitters": [
+    {
+      "id": 2,
+      "name": "Eclair",
+      "type": "point",
+      "emit_start_delay": [
+        0.5300000000000002,
+        0.5300000000000002
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 2,
+        "camera_offset": [
+          -1200,
+          -1200
+        ],
+        "max_duration": [
+          0.95,
+          0.95
+        ],
+        "color": "aaaaafff",
+        "fade_in_time": [
+          0.1,
+          0.1
+        ],
+        "fade_out_time": [
+          0.8,
+          0.8
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            5200,
+            5200
+          ],
+          "texture_0": "radial_glow",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 0.8,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {},
+        "light": {
+          "type": "point_finite",
+          "color": "ff787dff",
+          "intensity": 6000,
+          "surface_radius": 1200
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Trait",
+      "type": "point",
+      "emit_start_delay": [
+        0.5500000000000007,
+        0.5500000000000007
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 3,
+        "camera_offset": [
+          -2200,
+          -2200
+        ],
+        "max_duration": [
+          2.3,
+          2.3
+        ],
+        "color": "beffffff",
+        "fade_in_time": [
+          0.1,
+          0.1
+        ],
+        "fade_out_time": [
+          1.5,
+          1.5
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            12500,
+            12500
+          ],
+          "height": [
+            300,
+            300
+          ],
+          "texture_0": "sgr123_trait",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 7,
+      "name": "G00",
+      "type": "point",
+      "emit_start_delay": [
+        0.7,
+        0.7
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_00"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 8,
+      "name": "G01",
+      "type": "point",
+      "emit_start_delay": [
+        0.766,
+        0.766
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_01"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 9,
+      "name": "G02",
+      "type": "point",
+      "emit_start_delay": [
+        0.832,
+        0.832
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_02"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 10,
+      "name": "G03",
+      "type": "point",
+      "emit_start_delay": [
+        0.898,
+        0.898
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_03"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 11,
+      "name": "G04",
+      "type": "point",
+      "emit_start_delay": [
+        0.964,
+        0.964
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_04"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 12,
+      "name": "G05",
+      "type": "point",
+      "emit_start_delay": [
+        1.03,
+        1.03
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_05"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 13,
+      "name": "G06",
+      "type": "point",
+      "emit_start_delay": [
+        1.096,
+        1.096
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_06"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 14,
+      "name": "G07",
+      "type": "point",
+      "emit_start_delay": [
+        1.162,
+        1.162
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_07"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 15,
+      "name": "G08",
+      "type": "point",
+      "emit_start_delay": [
+        1.228,
+        1.228
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_08"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 16,
+      "name": "G09",
+      "type": "point",
+      "emit_start_delay": [
+        1.294,
+        1.294
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_09"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 17,
+      "name": "G10",
+      "type": "point",
+      "emit_start_delay": [
+        1.36,
+        1.36
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_10"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 18,
+      "name": "G11",
+      "type": "point",
+      "emit_start_delay": [
+        1.426,
+        1.426
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_11"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 19,
+      "name": "G12",
+      "type": "point",
+      "emit_start_delay": [
+        1.492,
+        1.492
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_12"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 20,
+      "name": "G13",
+      "type": "point",
+      "emit_start_delay": [
+        1.558,
+        1.558
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_13"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 21,
+      "name": "G14",
+      "type": "point",
+      "emit_start_delay": [
+        1.624,
+        1.624
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_14"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 22,
+      "name": "G15",
+      "type": "point",
+      "emit_start_delay": [
+        1.69,
+        1.69
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_15"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 23,
+      "name": "G16",
+      "type": "point",
+      "emit_start_delay": [
+        1.756,
+        1.756
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_16"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 24,
+      "name": "G17",
+      "type": "point",
+      "emit_start_delay": [
+        1.822,
+        1.822
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_17"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 25,
+      "name": "G18",
+      "type": "point",
+      "emit_start_delay": [
+        1.888,
+        1.888
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_18"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 26,
+      "name": "G19",
+      "type": "point",
+      "emit_start_delay": [
+        1.954,
+        1.954
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_19"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 27,
+      "name": "G20",
+      "type": "point",
+      "emit_start_delay": [
+        2.02,
+        2.02
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_20"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 28,
+      "name": "G21",
+      "type": "point",
+      "emit_start_delay": [
+        2.086,
+        2.086
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_21"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 29,
+      "name": "G22",
+      "type": "point",
+      "emit_start_delay": [
+        2.152,
+        2.152
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_22"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 30,
+      "name": "G23",
+      "type": "point",
+      "emit_start_delay": [
+        2.218,
+        2.218
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_23"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 31,
+      "name": "G24",
+      "type": "point",
+      "emit_start_delay": [
+        2.284,
+        2.284
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_24"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 32,
+      "name": "G25",
+      "type": "point",
+      "emit_start_delay": [
+        2.35,
+        2.35
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_25"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 33,
+      "name": "G26",
+      "type": "point",
+      "emit_start_delay": [
+        2.416,
+        2.416
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_26"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 34,
+      "name": "G27",
+      "type": "point",
+      "emit_start_delay": [
+        2.482,
+        2.482
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_27"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 35,
+      "name": "G28",
+      "type": "point",
+      "emit_start_delay": [
+        2.548,
+        2.548
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_28"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 36,
+      "name": "G29",
+      "type": "point",
+      "emit_start_delay": [
+        2.614,
+        2.614
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_29"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 37,
+      "name": "G30",
+      "type": "point",
+      "emit_start_delay": [
+        2.68,
+        2.68
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_30"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 38,
+      "name": "G31",
+      "type": "point",
+      "emit_start_delay": [
+        2.746,
+        2.746
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_31"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 39,
+      "name": "G32",
+      "type": "point",
+      "emit_start_delay": [
+        2.812,
+        2.812
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_32"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 40,
+      "name": "G33",
+      "type": "point",
+      "emit_start_delay": [
+        2.878,
+        2.878
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_33"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 41,
+      "name": "G34",
+      "type": "point",
+      "emit_start_delay": [
+        2.944,
+        2.944
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_34"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 42,
+      "name": "G35",
+      "type": "point",
+      "emit_start_delay": [
+        3.01,
+        3.01
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_35"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 43,
+      "name": "G36",
+      "type": "point",
+      "emit_start_delay": [
+        3.076,
+        3.076
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_36"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 44,
+      "name": "G37",
+      "type": "point",
+      "emit_start_delay": [
+        3.142,
+        3.142
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_37"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 45,
+      "name": "G38",
+      "type": "point",
+      "emit_start_delay": [
+        3.208,
+        3.208
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_38"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 46,
+      "name": "G39",
+      "type": "point",
+      "emit_start_delay": [
+        3.274,
+        3.274
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_39"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 47,
+      "name": "G40",
+      "type": "point",
+      "emit_start_delay": [
+        3.34,
+        3.34
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_40"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 48,
+      "name": "G41",
+      "type": "point",
+      "emit_start_delay": [
+        3.406,
+        3.406
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_41"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 49,
+      "name": "G42",
+      "type": "point",
+      "emit_start_delay": [
+        3.472,
+        3.472
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_42"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 50,
+      "name": "G43",
+      "type": "point",
+      "emit_start_delay": [
+        3.538,
+        3.538
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.066,
+          0.066
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr123_gerbe_43"
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 51,
+      "name": "Tete",
+      "type": "point",
+      "emit_start_delay": [
+        0.7000000000000002,
+        0.7000000000000002
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 2,
+        "camera_offset": [
+          -1500,
+          -1500
+        ],
+        "max_duration": [
+          2.1,
+          2.1
+        ],
+        "color": "5aa0a4ff",
+        "fade_in_time": [
+          0.12,
+          0.12
+        ],
+        "fade_out_time": [
+          1.2,
+          1.2
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            2500,
+            2500
+          ],
+          "texture_0": "radial_glow",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 0.35,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {},
+        "light": {
+          "type": "point_finite",
+          "color": "ff787dff",
+          "intensity": 3500,
+          "surface_radius": 900
+        }
+      },
+      "forward_velocity": [
+        1500,
+        1500
+      ]
+    },
+    {
+      "id": 54,
+      "name": "Embruns",
+      "type": "sphere",
+      "emit_start_delay": [
+        0.8500000000000005,
+        0.8500000000000005
+      ],
+      "emit_max_particle_count": [
+        46,
+        46
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          62,
+          62
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          1,
+          1.9
+        ],
+        "color": "5a9698eb",
+        "fade_in_time": [
+          0.15,
+          0.15
+        ],
+        "fade_out_time": [
+          0.9,
+          0.9
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            260,
+            620
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "sgr123_ecume",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 0.35,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "use_surface": true,
+      "radius_x": [
+        560,
+        560
+      ],
+      "radius_y": [
+        560,
+        560
+      ],
+      "radius_z": [
+        80,
+        80
+      ],
+      "radial_velocity": [
+        40,
+        190
+      ],
+      "azimuthal_tangential_velocity": [
+        0,
+        0
+      ],
+      "polar_tangential_velocity": [
+        0,
+        0
+      ],
+      "latitude_angle_range": [
+        0,
+        6.283185
+      ],
+      "longitude_angle_range": [
+        0,
+        6.283185
+      ]
+    },
+    {
+      "id": 58,
+      "name": "Perles",
+      "type": "sphere",
+      "emit_start_delay": [
+        0.7999999999999998,
+        0.7999999999999998
+      ],
+      "emit_max_particle_count": [
+        130,
+        130
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          110,
+          110
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.9,
+          2
+        ],
+        "color": "ffbec0ff",
+        "fade_in_time": [
+          0.1,
+          0.1
+        ],
+        "fade_out_time": [
+          0.7,
+          0.7
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            14,
+            50
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.4,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "use_surface": true,
+      "radius_x": [
+        520,
+        520
+      ],
+      "radius_y": [
+        520,
+        520
+      ],
+      "radius_z": [
+        60,
+        60
+      ],
+      "radial_velocity": [
+        60,
+        420
+      ],
+      "azimuthal_tangential_velocity": [
+        0,
+        0
+      ],
+      "polar_tangential_velocity": [
+        0,
+        0
+      ],
+      "latitude_angle_range": [
+        0,
+        6.283185
+      ],
+      "longitude_angle_range": [
+        0,
+        6.283185
+      ]
+    }
+  ],
+  "modifiers": [
+    {
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_quad",
+        "easing_values": [
+          0.35,
+          1
+        ]
+      },
+      "id": 3,
+      "name": "float_property3"
+    },
+    {
+      "type": "float_property",
+      "property_type": "width_scale",
+      "particle_time_duration": [
+        0.35,
+        0.35
+      ],
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_quad",
+        "easing_values": [
+          0.25,
+          1
+        ]
+      },
+      "id": 5,
+      "name": "float_property5"
+    },
+    {
+      "type": "float_property",
+      "property_type": "height_scale",
+      "particle_time_offset": [
+        0.1,
+        0.1
+      ],
+      "particle_time_duration": [
+        0.9,
+        0.9
+      ],
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_quad",
+        "easing_values": [
+          1.5,
+          0.8
+        ]
+      },
+      "id": 6,
+      "name": "float_property6"
+    },
+    {
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_quad",
+        "easing_values": [
+          0.45,
+          1
+        ]
+      },
+      "id": 52,
+      "name": "float_property52"
+    },
+    {
+      "type": "drag",
+      "coefficient_generator": {
+        "type": "random",
+        "range": [
+          0.022,
+          0.022
+        ]
+      },
+      "id": 53,
+      "name": "drag53"
+    },
+    {
+      "type": "push",
+      "op": "fixed_in_effect_space",
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "force": {
+        "type": "random",
+        "range": [
+          2600,
+          5200
+        ]
+      },
+      "particle_time_duration": [
+        0.35,
+        0.35
+      ],
+      "id": 55,
+      "name": "push55"
+    },
+    {
+      "type": "drag",
+      "coefficient_generator": {
+        "type": "random",
+        "range": [
+          0.012,
+          0.022
+        ]
+      },
+      "id": 56,
+      "name": "drag56"
+    },
+    {
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_quad",
+        "easing_values": [
+          0.6,
+          1.6
+        ]
+      },
+      "id": 57,
+      "name": "float_property57"
+    },
+    {
+      "type": "push",
+      "op": "fixed_in_effect_space",
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "force": {
+        "type": "random",
+        "range": [
+          2600,
+          7600
+        ]
+      },
+      "particle_time_duration": [
+        0.35,
+        0.35
+      ],
+      "id": 59,
+      "name": "push59"
+    },
+    {
+      "type": "drag",
+      "coefficient_generator": {
+        "type": "random",
+        "range": [
+          0.01,
+          0.02
+        ]
+      },
+      "id": 60,
+      "name": "drag60"
+    }
+  ],
+  "emitter_to_node_attachments": [
+    {
+      "attacher_id": 2,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 4,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 7,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 8,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 9,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 10,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 11,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 12,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 13,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 14,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 15,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 16,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 17,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 18,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 19,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 20,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 21,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 22,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 23,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 24,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 25,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 26,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 27,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 28,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 29,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 30,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 31,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 32,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 33,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 34,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 35,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 36,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 37,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 38,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 39,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 40,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 41,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 42,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 43,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 44,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 45,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 46,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 47,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 48,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 49,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 50,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 51,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 54,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 58,
+      "attachee_id": 1
+    }
+  ],
+  "modifier_to_emitter_attachments": [
+    {
+      "attacher_id": 3,
+      "attachee_id": 2
+    },
+    {
+      "attacher_id": 5,
+      "attachee_id": 4
+    },
+    {
+      "attacher_id": 6,
+      "attachee_id": 4
+    },
+    {
+      "attacher_id": 52,
+      "attachee_id": 51
+    },
+    {
+      "attacher_id": 53,
+      "attachee_id": 51
+    },
+    {
+      "attacher_id": 55,
+      "attachee_id": 54
+    },
+    {
+      "attacher_id": 56,
+      "attachee_id": 54
+    },
+    {
+      "attacher_id": 57,
+      "attachee_id": 54
+    },
+    {
+      "attacher_id": 59,
+      "attachee_id": 58
+    },
+    {
+      "attacher_id": 60,
+      "attachee_id": 58
+    }
+  ],
+  "max_effect_radius_scalar": 3.4
+}

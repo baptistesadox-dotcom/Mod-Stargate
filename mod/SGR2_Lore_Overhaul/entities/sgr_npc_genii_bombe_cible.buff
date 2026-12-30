@@ -1,0 +1,59 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "restart_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "active_duration": "duree",
+  "gui": {
+    "hud_icon": "sgr_npc_genii_bombe_hud_icon",
+    "name": "npc_reward.sgr_npc_genii_bombe.name",
+    "is_visible_within_unit_tooltip": true,
+    "visibility_scope": "negative",
+    "tooltip_line_groups": []
+  },
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_buff_started",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_units_in_gravity_well_of_unit",
+            "gravity_well_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "constraint": {
+                  "constraint_type": "unit_passes_target_filter",
+                  "unit": {
+                    "unit_type": "operand_destination"
+                  },
+                  "target_filter_id": "chez_lui"
+                },
+                "operator_type": "apply_buff",
+                "buff": "sgr_npc_genii_bombe_arret_cible"
+              },
+              {
+                "constraint": {
+                  "constraint_type": "unit_passes_target_filter",
+                  "unit": {
+                    "unit_type": "operand_destination"
+                  },
+                  "target_filter_id": "chez_lui"
+                },
+                "operator_type": "apply_damage",
+                "damage_source": "ability",
+                "damage_affect_type": "hull_and_armor_and_shields",
+                "damage_value": "degats",
+                "penetration_value": "pen"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "version": 0,
+  "target_filters": [
+    {
+      "target_filter_id": "mondes",
+      "target_filter": {
+        "unit_types": [
+          "planet",
+          "uncolonizable"
+        ],
+        "ownerships": [
+          "self",
+          "ally",
+          "friendly",
+          "enemy",
+          "none"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_buff",
+              "buff": "sgr115_tete_de_pont",
+              "include_pending_buffs": true
+            }
+          },
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_buff",
+              "buff": "sgr123_chantier",
+              "include_pending_buffs": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "monde_ennemi",
+      "target_filter": {
+        "unit_types": [
+          "planet"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_buff",
+              "buff": "sgr115_tete_de_pont",
+              "include_pending_buffs": true
+            }
+          },
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_buff",
+              "buff": "sgr123_chantier",
+              "include_pending_buffs": true
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "attente",
+      "action_value": {
+        "values": [
+          360
+        ]
+      }
+    },
+    {
+      "action_value_id": "prix_credits",
+      "action_value": {
+        "values": [
+          1500
+        ]
+      }
+    },
+    {
+      "action_value_id": "prix_cristal",
+      "action_value": {
+        "values": [
+          300
+        ]
+      }
+    },
+    {
+      "action_value_id": "portee",
+      "action_value": {
+        "values": [
+          80
+        ]
+      }
+    },
+    {
+      "action_value_id": "duree",
+      "action_value": {
+        "values": [
+          10
+        ]
+      }
+    },
+    {
+      "action_value_id": "lancement",
+      "action_value": {
+        "values": [
+          7
+        ]
+      }
+    },
+    {
+      "action_value_id": "ecart",
+      "action_value": {
+        "values": [
+          13500
+        ]
+      }
+    },
+    {
+      "action_value_id": "montage",
+      "action_value": {
+        "values": [
+          90
+        ]
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "charge",
+      "alias_binding": {
+        "particle_effect": "sgr123_charge",
+        "sounds": [
+          "sgr_eaw_sfx_effects_supergate_dial"
+        ]
+      }
+    },
+    {
+      "alias_name": "depart",
+      "alias_binding": {
+        "particle_effect": "sgr123_depart",
+        "sounds": [
+          "hyperspace_chargeup"
+        ]
+      }
+    }
+  ]
+}

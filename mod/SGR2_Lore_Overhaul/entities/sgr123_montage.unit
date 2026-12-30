@@ -1,0 +1,2196 @@
+{
+  "version": 0,
+  "spatial": {
+    "radius": 1108.06,
+    "box": {
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "extents": [
+        1093.58,
+        1093.63,
+        8.79
+      ]
+    },
+    "can_be_displaced_on_collision": false
+  },
+  "physics": {},
+  "ai": {
+    "attack_target_type_groups_to_ignore": [
+      "torpedo_strikecraft"
+    ]
+  },
+  "ai_attack_target": {
+    "attack_priority": 60,
+    "is_always_a_threat": true,
+    "attack_target_type": "civilian"
+  },
+  "user_interface": {
+    "pip_type": "frigate",
+    "can_ever_be_selected": true,
+    "selection_priority": 100,
+    "selection_group_unit_type": "military_structure"
+  },
+  "structure": {
+    "slot_type": "military",
+    "slots_required": 3,
+    "roles": [],
+    "build_group_id": "military"
+  },
+  "formation": {
+    "leader_priority": 3,
+    "offsets_per_formation_type": {
+      "ships_and_structures": {
+        "rank": 4,
+        "group": 5
+      }
+    }
+  },
+  "spawn_debris": {
+    "spawn_debris_time": 1,
+    "generic_group_name": "vasari",
+    "generic_counts": {
+      "small_debris": [
+        14,
+        18
+      ],
+      "large_debris": [
+        3,
+        5
+      ]
+    }
+  },
+  "health": {
+    "release_time_after_death": 60,
+    "can_collide_duration_after_death": 3.8,
+    "durability": 900,
+    "levels": [
+      {
+        "max_hull_points": 1200,
+        "hull_point_restore_rate": 0,
+        "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+        "max_armor_points": 667,
+        "armor_point_restore_rate": 0,
+        "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+        "armor_strength": 150,
+        "experience_given_on_death": 75
+      }
+    ]
+  },
+  "corruption": {
+    "max_corruption": 1000,
+    "corruption_decay_rate": 12.5,
+    "corruption_decay_delay_duration_after_gain": 60,
+    "corruption_thresholds": [
+      0.1,
+      0.5,
+      0.9
+    ]
+  },
+  "build": {
+    "build_time": 90,
+    "price": {
+      "credits": 3200,
+      "metal": 600,
+      "crystal": 950
+    },
+    "prerequisites": [],
+    "build_kind": "structure",
+    "build_radius": 1163,
+    "self_build_time_gravity_well_scalars": {
+      "enemy": [
+        {
+          "value": 2.5
+        }
+      ],
+      "neutral": [
+        {
+          "value": 1
+        }
+      ]
+    }
+  },
+  "target_filter_unit_type": "structure",
+  "tags": [
+    "structure"
+  ],
+  "virtual_supply_cost": 10,
+  "abilities": [
+    {
+      "abilities": [
+        "sgr123_montage"
+      ]
+    }
+  ],
+  "skin_groups": [
+    {
+      "skins": [
+        "sgr123_montage"
+      ]
+    }
+  ],
+  "action_effect_size": "medium_unit",
+  "is_always_detected": true,
+  "child_meshes": [
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.0",
+      "is_weapon_effects_destination": true,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 5.259,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            -620
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.1",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 8.271,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            -524.6154
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.2",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 11.282,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            -429.2308
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.3",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 14.294,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            -333.8462
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.4",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 17.306,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            -238.4615
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.5",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 20.318,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            -143.0769
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.6",
+      "is_weapon_effects_destination": true,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 23.329,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            -47.6923
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.7",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 26.341,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            47.6923
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.8",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 29.353,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            143.0769
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.9",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 32.365,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            238.4615
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.10",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 35.376,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            333.8462
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.11",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 38.388,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            429.2308
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.12",
+      "is_weapon_effects_destination": true,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 41.4,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            524.6154
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.13",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 44.412,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            620
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.14",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 47.424,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            -620
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.15",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 50.435,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            -524.6154
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.16",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 53.447,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            -429.2308
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.17",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 56.459,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            -333.8462
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.18",
+      "is_weapon_effects_destination": true,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 59.471,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            -238.4615
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.19",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 62.482,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            -143.0769
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.20",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 65.494,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            -47.6923
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.21",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 65.494,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            47.6923
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.22",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 62.482,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            143.0769
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.23",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 59.471,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            238.4615
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.24",
+      "is_weapon_effects_destination": true,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 56.459,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            333.8462
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.25",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 53.447,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            429.2308
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.26",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 50.435,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            524.6154
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.27",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 47.424,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            620
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.28",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 44.412,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            -620
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.29",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 41.4,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            -524.6154
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.30",
+      "is_weapon_effects_destination": true,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 38.388,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            -429.2308
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.31",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 35.376,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            -333.8462
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.32",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 32.365,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            -238.4615
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.33",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 29.353,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            -143.0769
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.34",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 26.341,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            -47.6923
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.35",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 23.329,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            47.6923
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.36",
+      "is_weapon_effects_destination": true,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 20.318,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            143.0769
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.37",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 17.306,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            238.4615
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.38",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 14.294,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            333.8462
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.39",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 11.282,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            429.2308
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.40",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 8.271,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            524.6154
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "mesh_alias_name": "sgr123_maillons",
+      "mesh_point": "child.sgr123_maillons.41",
+      "is_weapon_effects_destination": false,
+      "will_transition_positions": true,
+      "transition_time": 9,
+      "transition_delay": 5.259,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "state_name": "closed",
+          "position_offset": [
+            0,
+            -790,
+            620
+          ],
+          "rotation_offset": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ]
+    }
+  ]
+}

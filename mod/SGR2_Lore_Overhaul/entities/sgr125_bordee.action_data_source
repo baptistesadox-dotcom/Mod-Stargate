@@ -1,0 +1,246 @@
+{
+  "version": 0,
+  "target_filters": [
+    {
+      "target_filter_id": "cible",
+      "target_filter": {
+        "unit_types": [
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan",
+          "starbase",
+          "structure"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "gros",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "super_capital_ship",
+          "titan",
+          "starbase"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_always_a_threat"
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "moyen",
+      "target_filter": {
+        "unit_types": [
+          "cruiser"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_always_a_threat"
+          }
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          60,
+          54,
+          48
+        ]
+      }
+    },
+    {
+      "action_value_id": "am",
+      "action_value": {
+        "values": [
+          90,
+          90,
+          90
+        ]
+      }
+    },
+    {
+      "action_value_id": "salves",
+      "action_value": {
+        "values": [
+          8,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "action_value_id": "ecart",
+      "action_value": {
+        "values": [
+          0.75,
+          0.75,
+          0.75
+        ]
+      }
+    },
+    {
+      "action_value_id": "fin",
+      "action_value": {
+        "values": [
+          6.2,
+          6.2,
+          6.2
+        ]
+      }
+    },
+    {
+      "action_value_id": "par_salve",
+      "action_value": {
+        "values": [
+          400,
+          560,
+          720
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            2,
+            2.8,
+            3.6
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "reste",
+      "action_value": {
+        "values": [
+          200,
+          280,
+          360
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            1,
+            1.4,
+            1.8
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "percee",
+      "action_value": {
+        "values": [
+          700,
+          750,
+          800
+        ]
+      }
+    },
+    {
+      "action_value_id": "portee",
+      "action_value": {
+        "values": [
+          10000,
+          10000,
+          10000
+        ]
+      }
+    },
+    {
+      "action_value_id": "suivi",
+      "action_value": {
+        "values": [
+          12500,
+          12500,
+          12500
+        ]
+      }
+    },
+    {
+      "action_value_id": "angle",
+      "action_value": {
+        "values": [
+          115,
+          115,
+          115
+        ]
+      }
+    },
+    {
+      "action_value_id": "cote",
+      "action_value": {
+        "values": [
+          90,
+          90,
+          90
+        ]
+      }
+    },
+    {
+      "action_value_id": "vitesse",
+      "action_value": {
+        "values": [
+          5200,
+          5200,
+          5200
+        ]
+      }
+    },
+    {
+      "action_value_id": "breche",
+      "action_value": {
+        "values": [
+          0.02,
+          0.025,
+          0.03
+        ]
+      }
+    },
+    {
+      "action_value_id": "breche_totale",
+      "action_value": {
+        "values": [
+          0.16,
+          0.2,
+          0.24
+        ]
+      }
+    },
+    {
+      "action_value_id": "tenue",
+      "action_value": {
+        "values": [
+          8,
+          8,
+          8
+        ]
+      }
+    }
+  ],
+  "level_count": 3,
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "breche",
+      "buff_unit_modifier": {
+        "modifier_type": "damage_taken",
+        "value_behavior": "scalar",
+        "value_id": "breche"
+      }
+    }
+  ]
+}

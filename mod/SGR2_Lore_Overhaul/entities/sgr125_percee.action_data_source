@@ -1,0 +1,232 @@
+{
+  "version": 0,
+  "target_filters": [
+    {
+      "target_filter_id": "petits",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "can_ever_move"
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "proies",
+      "target_filter": {
+        "unit_types": [
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan",
+          "starbase"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_always_a_threat"
+          }
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          50,
+          40
+        ]
+      }
+    },
+    {
+      "action_value_id": "am",
+      "action_value": {
+        "values": [
+          70,
+          70
+        ]
+      }
+    },
+    {
+      "action_value_id": "duree",
+      "action_value": {
+        "values": [
+          7,
+          9
+        ]
+      }
+    },
+    {
+      "action_value_id": "vitesse",
+      "action_value": {
+        "values": [
+          1.4,
+          1.8
+        ]
+      }
+    },
+    {
+      "action_value_id": "elan",
+      "action_value": {
+        "values": [
+          3,
+          3.5
+        ]
+      }
+    },
+    {
+      "action_value_id": "virage",
+      "action_value": {
+        "values": [
+          0.4,
+          0.6
+        ]
+      }
+    },
+    {
+      "action_value_id": "rayon",
+      "action_value": {
+        "values": [
+          1900,
+          1900
+        ]
+      }
+    },
+    {
+      "action_value_id": "choc",
+      "action_value": {
+        "values": [
+          90,
+          150
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            0.45,
+            0.75
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "perce",
+      "action_value": {
+        "values": [
+          300,
+          300
+        ]
+      }
+    },
+    {
+      "action_value_id": "depart",
+      "action_value": {
+        "values": [
+          1700,
+          1700
+        ]
+      }
+    },
+    {
+      "action_value_id": "terme",
+      "action_value": {
+        "values": [
+          600,
+          600
+        ]
+      }
+    },
+    {
+      "action_value_id": "temps",
+      "action_value": {
+        "values": [
+          0.75,
+          0.75
+        ]
+      }
+    },
+    {
+      "action_value_id": "poussee",
+      "action_value": {
+        "values": [
+          1.6,
+          1.6
+        ]
+      }
+    },
+    {
+      "action_value_id": "quart",
+      "action_value": {
+        "values": [
+          0.25,
+          0.25
+        ]
+      }
+    },
+    {
+      "action_value_id": "loin",
+      "action_value": {
+        "values": [
+          14000,
+          14000
+        ]
+      }
+    },
+    {
+      "action_value_id": "pres",
+      "action_value": {
+        "values": [
+          6500,
+          6500
+        ]
+      }
+    },
+    {
+      "action_value_id": "assez",
+      "action_value": {
+        "values": [
+          4,
+          4
+        ]
+      }
+    }
+  ],
+  "level_count": 2,
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "vitesse",
+      "buff_unit_modifier": {
+        "modifier_type": "max_linear_speed",
+        "value_behavior": "scalar",
+        "value_id": "vitesse"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "elan",
+      "buff_unit_modifier": {
+        "modifier_type": "max_linear_acceleration",
+        "value_behavior": "scalar",
+        "value_id": "elan"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "virage",
+      "buff_unit_modifier": {
+        "modifier_type": "max_angular_speed",
+        "value_behavior": "scalar",
+        "value_id": "virage"
+      }
+    }
+  ]
+}

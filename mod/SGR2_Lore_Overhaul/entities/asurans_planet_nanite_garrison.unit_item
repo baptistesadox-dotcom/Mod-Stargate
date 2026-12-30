@@ -49,15 +49,35 @@
             "modifier_type": "max_garrison_supply",
             "value_behavior": "additive",
             "values": [
-                120
+                50,
+                90
             ]
         },
         {
             "modifier_type": "bombing_population_damage_taken",
             "value_behavior": "scalar",
             "values": [
+                -0.35,
                 -0.35
             ]
         }
+    ],
+    "item_level_count": 2,
+    "item_level_source": "research_prerequisites_per_level",
+    "item_level_prerequisites": [
+        [
+            [
+                "asurans_research_foundry_shelter"
+            ]
+        ]
+    ],
+    "is_planet_garrison": true,
+    "planet_garrison_hud_icons": {
+        "hold": "trader_garrison_recruitment_center_unit_item_hold_hud_icon",
+        "roam_defensive": "trader_garrison_recruitment_center_unit_item_roam_defensive_hud_icon",
+        "roam_offensive": "trader_garrison_recruitment_center_unit_item_roam_offensive_hud_icon"
+    },
+    "unit_mutations": [
+        "mem_has_garrison"
     ]
 }

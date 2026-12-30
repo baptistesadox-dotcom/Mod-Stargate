@@ -6,17 +6,13 @@
     "tooltip_picture": "ancients_item_zpm_tooltip_picture",
     "name": "ancients_item_zpm_name",
     "description": "ancients_item_zpm_description",
-    "build_time": 60,
+    "build_time": 40,
     "price": {
-        "credits": 3400,
-        "metal": 500,
-        "crystal": 950
+        "credits": 2000,
+        "metal": 300,
+        "crystal": 650
     },
     "exotic_price": [
-        {
-            "exotic_type": "ultimate",
-            "count": 1
-        },
         {
             "exotic_type": "utility",
             "count": 2
@@ -39,10 +35,17 @@
     "build_group_id": "utility",
     "unit_modifiers": [
         {
-            "modifier_type": "max_shield_points",
+            "modifier_type": "max_antimatter",
             "value_behavior": "scalar",
             "values": [
-                0.25
+                0.5
+            ]
+        },
+        {
+            "modifier_type": "antimatter_restore_rate",
+            "value_behavior": "scalar",
+            "values": [
+                1
             ]
         },
         {
@@ -50,36 +53,6 @@
             "value_behavior": "scalar",
             "values": [
                 1
-            ]
-        },
-        {
-            "modifier_type": "max_antimatter",
-            "value_behavior": "scalar",
-            "values": [
-                0.8
-            ]
-        },
-        {
-            "modifier_type": "antimatter_restore_rate",
-            "value_behavior": "scalar",
-            "values": [
-                0.8
-            ]
-        },
-        {
-            "modifier_type": "ability_cooldown_duration",
-            "value_behavior": "scalar",
-            "values": [
-                -0.15
-            ]
-        }
-    ],
-    "weapon_modifiers": [
-        {
-            "modifier_type": "damage",
-            "value_behavior": "scalar",
-            "values": [
-                0.15
             ]
         }
     ]

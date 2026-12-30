@@ -1,0 +1,38 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "restart_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "active_duration": "tenue",
+  "weapon_modifiers": [
+    {
+      "buff_weapon_modifier_id": "force"
+    }
+  ],
+  "gui": {
+    "hud_icon": "sgr126_chair_hud_icon",
+    "name": "sgr126_chair_active",
+    "visibility_scope": "positive",
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr126_chair_soin",
+            "value_id": "taux",
+            "value_float_format": "percentage_one_decimal_place",
+            "value_color": "positive",
+            "value_suffix": "per_second"
+          },
+          {
+            "rendering_type": "buff_weapon_modifier",
+            "weapon_modifier_id": "force"
+          }
+        ]
+      }
+    ]
+  }
+}

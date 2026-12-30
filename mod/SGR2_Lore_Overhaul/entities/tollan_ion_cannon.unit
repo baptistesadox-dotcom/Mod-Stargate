@@ -1,17 +1,17 @@
 {
     "version": 0,
     "spatial": {
-        "radius": 279.8,
+        "radius": 285,
         "box": {
             "center": [
                 0,
-                41.25,
-                38.22
+                0,
+                37
             ],
             "extents": [
-                158.29,
-                139.15,
-                239.52
+                137,
+                216,
+                256
             ]
         },
         "can_be_displaced_on_collision": false
@@ -37,7 +37,7 @@
         "attack_target_type_groups_to_ignore": [
             "torpedo_strikecraft_corvette"
         ],
-        "attack_target_type_groups_matching_weapon": "tollan_phase_ion_cannon",
+        "attack_target_type_groups_matching_weapon": "sgr118_tollan_ion",
         "auto_follow_target_priority": 1
     },
     "ai_attack_target": {
@@ -66,19 +66,12 @@
     "weapons": {
         "weapons": [
             {
-                "weapon": "tollan_phase_ion_cannon",
-                "mesh_point": "weapon.0.front",
+                "weapon": "sgr118_tollan_ion",
+                "mesh_point": "child.sgr118_tollan_ion_mount.0",
                 "weapon_position": [
                     0,
-                    0,
-                    280.5
-                ],
-                "non_turret_muzzle_positions": [
-                    [
-                        0,
-                        0,
-                        280.5
-                    ]
+                    114,
+                    -66
                 ],
                 "forward": [
                     0,
@@ -95,23 +88,50 @@
                     "max_angle": 180
                 },
                 "pitch_arc": {
-                    "min_angle": -85,
-                    "max_angle": 85
+                    "min_angle": -70,
+                    "max_angle": 12
                 }
             },
             {
-                "weapon": "tollan_phase_ion_cannon",
-                "mesh_point": "weapon.0.front",
+                "weapon": "sgr118_tollan_ion",
+                "mesh_point": "child.sgr118_tollan_ion_mount.1",
+                "weapon_position": [
+                    0,
+                    -114,
+                    -66
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -70,
+                    "max_angle": 12
+                }
+            },
+            {
+                "weapon": "asgard_capital_oneill_pulse_pd",
+                "mesh_point": "weapon.10.front",
                 "weapon_position": [
                     0,
                     0,
-                    280.5
+                    235.5
                 ],
                 "non_turret_muzzle_positions": [
                     [
                         0,
                         0,
-                        280.5
+                        235.5
                     ]
                 ],
                 "forward": [
@@ -135,51 +155,17 @@
             },
             {
                 "weapon": "asgard_capital_oneill_pulse_pd",
-                "mesh_point": "weapon.1.front",
+                "mesh_point": "weapon.11.front",
                 "weapon_position": [
-                    26.4,
                     0,
-                    277.2
+                    0,
+                    -219
                 ],
                 "non_turret_muzzle_positions": [
                     [
-                        26.4,
                         0,
-                        277.2
-                    ]
-                ],
-                "forward": [
-                    0,
-                    0,
-                    1
-                ],
-                "up": [
-                    0,
-                    1,
-                    0
-                ],
-                "yaw_arc": {
-                    "min_angle": -180,
-                    "max_angle": 180
-                },
-                "pitch_arc": {
-                    "min_angle": -85,
-                    "max_angle": 85
-                }
-            },
-            {
-                "weapon": "asgard_capital_oneill_pulse_pd",
-                "mesh_point": "weapon.1.front",
-                "weapon_position": [
-                    26.4,
-                    0,
-                    277.2
-                ],
-                "non_turret_muzzle_positions": [
-                    [
-                        26.4,
                         0,
-                        277.2
+                        -219
                     ]
                 ],
                 "forward": [
@@ -270,7 +256,7 @@
             "crystal": 420
         },
         "build_kind": "structure",
-        "build_radius": 320.68,
+        "build_radius": 326,
         "build_group_id": "structure",
         "prerequisites": [],
         "supply_cost": 10

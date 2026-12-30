@@ -1,0 +1,20 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "restart_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "active_duration": "duree_retour",
+  "gui": {
+    "hud_icon": "sgr_npc_genii_bombe_hud_icon",
+    "name": "sgr_npc_genii_trahison",
+    "is_visible_within_unit_tooltip": true,
+    "visibility_scope": "negative",
+    "tooltip_line_groups": []
+  },
+  "unit_mutations": [
+    "disable_can_update_unit_production"
+  ]
+}

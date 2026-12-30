@@ -1,0 +1,155 @@
+{
+  "version": 0,
+  "target_filters": [
+    {
+      "target_filter_id": "defenses",
+      "target_filter": {
+        "unit_types": [
+          "structure",
+          "starbase"
+        ],
+        "ownerships": [
+          "self"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "flotte",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "self"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "ennemis",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "chantiers",
+      "target_filter": {
+        "unit_types": [
+          "structure"
+        ],
+        "ownerships": [
+          "self"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_unit_factory_building_units"
+          }
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "attente",
+      "action_value": {
+        "values": [
+          180
+        ]
+      }
+    },
+    {
+      "action_value_id": "duree",
+      "action_value": {
+        "values": [
+          35
+        ]
+      }
+    },
+    {
+      "action_value_id": "rappel",
+      "action_value": {
+        "values": [
+          2
+        ]
+      }
+    },
+    {
+      "action_value_id": "chantier",
+      "action_value": {
+        "values": [
+          -4.32
+        ]
+      }
+    },
+    {
+      "action_value_id": "fois",
+      "action_value": {
+        "values": [
+          4
+        ]
+      }
+    },
+    {
+      "action_value_id": "un",
+      "action_value": {
+        "values": [
+          1
+        ]
+      }
+    },
+    {
+      "action_value_id": "large",
+      "action_value": {
+        "values": [
+          26000
+        ]
+      }
+    }
+  ],
+  "buff_planet_modifiers": [
+    {
+      "buff_planet_modifier_id": "vaisseaux",
+      "buff_planet_modifier": {
+        "modifier_type": "factory_unit_build_time",
+        "value_behavior": "scalar",
+        "value_id": "chantier"
+      }
+    },
+    {
+      "buff_planet_modifier_id": "exotiques",
+      "buff_planet_modifier": {
+        "modifier_type": "factory_exotic_build_time",
+        "value_behavior": "scalar",
+        "value_id": "chantier"
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "bulle",
+      "alias_binding": {
+        "particle_effect": "sgr104_jackson_bulle"
+      }
+    },
+    {
+      "alias_name": "onde",
+      "alias_binding": {
+        "particle_effect": "asgard_ability_chrono_blast"
+      }
+    }
+  ]
+}

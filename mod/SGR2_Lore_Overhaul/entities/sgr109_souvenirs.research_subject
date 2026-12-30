@@ -1,0 +1,78 @@
+{
+  "version": 0,
+  "domain": "military",
+  "tier": 0,
+  "field": "military_logistics",
+  "field_coord": [
+    0,
+    2
+  ],
+  "research_time": 30,
+  "price": {
+    "credits": 400,
+    "metal": 25,
+    "crystal": 50
+  },
+  "buff_providers": [
+    {
+      "scope": "all_owned_units",
+      "all_owned_units_target_filter": {
+        "unit_types": [
+          "capital_ship"
+        ],
+        "ownerships": [
+          "self"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "composite_or",
+            "constraints": [
+              {
+                "constraint_type": "has_definition",
+                "unit_definition": "goauld_capital_ra"
+              },
+              {
+                "constraint_type": "has_definition",
+                "unit_definition": "goauld_capital_carrier"
+              },
+              {
+                "constraint_type": "has_definition",
+                "unit_definition": "goauld_capital_sokar"
+              },
+              {
+                "constraint_type": "has_definition",
+                "unit_definition": "goauld_capital_apophis"
+              },
+              {
+                "constraint_type": "has_definition",
+                "unit_definition": "sgr99_heruur"
+              }
+            ]
+          }
+        ]
+      },
+      "action_data_source": "sgr109_souvenirs",
+      "buff": "sgr109_souvenirs_veteran"
+    },
+    {
+      "scope": "all_owned_units",
+      "all_owned_units_target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "self"
+        ]
+      },
+      "action_data_source": "sgr109_marque_baal",
+      "buff": "sgr109_marque_baal"
+    }
+  ],
+  "name": "sgr109_souvenirs_name",
+  "name_uppercase": "sgr109_souvenirs_name_uppercase",
+  "description": "sgr109_souvenirs_description",
+  "hud_icon": "goauld_titan_baal_hud_icon",
+  "tooltip_picture": "goauld_titan_baal_tooltip_picture"
+}

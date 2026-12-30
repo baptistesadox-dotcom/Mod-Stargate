@@ -1,0 +1,49 @@
+{
+  "version": 0,
+  "item_type": "ship_component",
+  "hud_icon": "goauld_item_control_crystal_yellow_hud_icon",
+  "tooltip_icon": "goauld_item_control_crystal_yellow_hud_icon",
+  "tooltip_picture": "goauld_item_control_crystal_yellow_tooltip_picture",
+  "name": "goauld_item_control_crystal_generator_name",
+  "description": "goauld_item_control_crystal_generator_description",
+  "build_time": 30,
+  "price": {
+    "credits": 750,
+    "metal": 100,
+    "crystal": 200
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "utility",
+      "count": 1
+    }
+  ],
+  "required_unit_tags": [
+    "capital_ship",
+    "super_capital_ship",
+    "titan"
+  ],
+  "max_count_on_unit": 1,
+  "build_prerequisites": [
+    [
+      "goauld_research_unlock_item_control_crystal_generator"
+    ]
+  ],
+  "build_group_id": "utility",
+  "unit_modifiers": [
+    {
+      "modifier_type": "max_antimatter",
+      "value_behavior": "scalar",
+      "values": [
+        0.2
+      ]
+    },
+    {
+      "modifier_type": "antimatter_restore_rate",
+      "value_behavior": "scalar",
+      "values": [
+        0.15
+      ]
+    }
+  ]
+}

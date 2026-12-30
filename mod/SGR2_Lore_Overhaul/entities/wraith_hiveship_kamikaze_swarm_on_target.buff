@@ -5,6 +5,41 @@
     "restart_other_stacked_buffs_when_started": true,
     "trigger_event_actions": [
         {
+            "trigger_event_type": "on_buff_started",
+            "action_group": {
+                "actions": [
+                    {
+                        "action_type": "change_buff_memory_float_value",
+                        "float_variable": "direct_damage",
+                        "math_operators": [
+                            {
+                                "operator_type": "assign",
+                                "operand_value": "dart_kamikaze_damage_value"
+                            },
+                            {
+                                "operator_type": "add",
+                                "operand_value": "direct_damage_per_level_increase"
+                            }
+                        ]
+                    },
+                    {
+                        "action_type": "change_buff_memory_float_value",
+                        "float_variable": "dart_number",
+                        "math_operators": [
+                            {
+                                "operator_type": "assign",
+                                "operand_value": "dart_kamikaze_execution_count_value"
+                            },
+                            {
+                                "operator_type": "add",
+                                "operand_value": "dart_number_per_level_increase"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
             "trigger_event_type": "on_current_spawner_current_gravity_well_changed",
             "action_group": {
                 "actions": [

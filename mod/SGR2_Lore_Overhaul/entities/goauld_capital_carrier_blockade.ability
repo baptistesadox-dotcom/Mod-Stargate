@@ -1,0 +1,94 @@
+{
+  "version": 0,
+  "action_data_source": "goauld_capital_carrier_blockade",
+  "level_source": "internal_level",
+  "min_required_unit_levels": [
+    0,
+    2,
+    4,
+    6,
+    8
+  ],
+  "active_actions": {
+    "cooldown_time": "cooldown_time_value",
+    "antimatter_cost": "antimatter_cost_value",
+    "actions": {
+      "actions": [
+        {
+          "constraint": {
+            "constraint_type": "unit_passes_target_filter",
+            "unit": {
+              "unit_type": "target"
+            },
+            "target_filter_id": "blockade_target_filter"
+          },
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "current_spawner"
+          },
+          "operators": [
+            {
+              "operator_type": "apply_buff",
+              "buff": "goauld_capital_carrier_blockade_on_self"
+            }
+          ]
+        }
+      ]
+    },
+    "targeting_type": "unit_targeted",
+    "target_filters": [
+      "blockade_target_filter"
+    ],
+    "range": "ability_range",
+    "auto_cast": {
+      "enabled_by_default_behavior": "always",
+      "target_definitions": [
+        {
+          "target_filter": "blockade_target_filter"
+        }
+      ]
+    }
+  },
+  "gui": {
+    "hud_icon": "enc_HF7Y5782_stargate_continuum_days_blu_ray_b822",
+    "tooltip_picture": "enc_HF7Y5782_stargate_continuum_days_blu_ray_1868",
+    "name": "goauld_capital_carrier_blockade_name",
+    "description": "goauld_capital_carrier_blockade_description",
+    "targeting": {
+      "targeting_type": "range",
+      "values": {
+        "range": "ability_range"
+      }
+    },
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "buff_planet_modifier",
+            "planet_modifier_id": "blockade_planet_credit_debuff"
+          },
+          {
+            "rendering_type": "buff_planet_modifier",
+            "planet_modifier_id": "blockade_planet_metal_debuff"
+          },
+          {
+            "rendering_type": "buff_planet_modifier",
+            "planet_modifier_id": "blockade_planet_crystal_debuff"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr.tooltip.ability.credits_stolen",
+            "value_id": "blockade_credit_income_rate",
+            "value_suffix": "per_second"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.duration",
+            "value_id": "ability_duration",
+            "value_suffix": "seconds"
+          }
+        ]
+      }
+    ]
+  }
+}

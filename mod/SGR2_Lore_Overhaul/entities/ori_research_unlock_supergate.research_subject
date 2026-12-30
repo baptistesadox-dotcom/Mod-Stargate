@@ -7,7 +7,7 @@
         8,
         2
     ],
-    "research_time": 634,
+    "research_time": 695,
     "price": {
         "credits": 2800,
         "metal": 550,
@@ -50,6 +50,23 @@
             },
             "action_data_source": "sgr_ability_gate_travel",
             "buff": "sgr_ability_gate_travel_trigger"
+        },
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "capital_ship",
+                    "corvette",
+                    "cruiser",
+                    "frigate",
+                    "titan"
+                ],
+                "ownerships": [
+                    "self"
+                ]
+            },
+            "action_data_source": "sgr115_saut",
+            "buff": "sgr115_saut"
         }
     ]
 }

@@ -521,6 +521,10 @@
                       {
                         "constraint_type": "has_definition",
                         "unit_definition": "wraith_titan_superhive"
+                      },
+                      {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "sgr126_ruche_michael"
                       }
                     ]
                   },
@@ -1000,6 +1004,124 @@
                         "unit_definition": "tauri_titan_hephestus"
                       }
                     ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "aura_target_filter_6",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "corvette",
+          "cruiser",
+          "frigate",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_fully_built"
+          },
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_buff",
+              "buff": "sgr86_recovered_hull",
+              "include_pending_buffs": true
+            }
+          },
+          {
+            "constraint_type": "composite_or",
+            "constraints": [
+              {
+                "constraint_type": "composite_or",
+                "constraints": [
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "asurans_aurora_oberoth"
+                  },
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "asurans_heavy_transport"
+                  },
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "goauld_hatak_artillery"
+                  },
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "ori_cruiser_purifier"
+                  }
+                ]
+              },
+              {
+                "constraint_type": "composite_or",
+                "constraints": [
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "ori_titan_sanctuary"
+                  },
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "sgr112_ravisseur"
+                  },
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "sgr113_remorqueur"
+                  },
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "sgr94_asuras_city"
+                  }
+                ]
+              },
+              {
+                "constraint_type": "composite_or",
+                "constraints": [
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "sgr94_sun_tzu"
+                  },
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "sgr94_weir"
+                  },
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "sgr94_wraith_tender"
+                  },
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "sgr99_heruur"
+                  }
+                ]
+              },
+              {
+                "constraint_type": "composite_or",
+                "constraints": [
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "tauri_bc304"
+                  },
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "tauri_titan_sol"
+                  },
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "wraith_cruiser_todd_hive"
+                  },
+                  {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "sgr125_croiseur_michael"
                   }
                 ]
               }

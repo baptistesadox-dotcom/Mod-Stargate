@@ -1,0 +1,32 @@
+{
+  "version": 0,
+  "action_data_source": "sgr126_chair",
+  "passive_actions": {
+    "persistant_buff": "sgr126_chair_soi"
+  },
+  "gui": {
+    "hud_icon": "sgr126_chair_hud_icon",
+    "tooltip_picture": "sgr126_chair_tooltip_picture",
+    "name": "sgr126_chair_name",
+    "description": "sgr126_chair_description",
+    "tooltip_line_groups": [
+      {
+        "header_text": "sgr126_chair_etat",
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr126_chair_soin",
+            "value_id": "taux",
+            "value_float_format": "percentage_one_decimal_place",
+            "value_color": "positive",
+            "value_suffix": "per_second"
+          },
+          {
+            "rendering_type": "buff_weapon_modifier",
+            "weapon_modifier_id": "force"
+          }
+        ]
+      }
+    ]
+  }
+}

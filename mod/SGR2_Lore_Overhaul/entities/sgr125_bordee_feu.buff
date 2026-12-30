@@ -1,0 +1,529 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "restart_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "active_duration": "fin",
+  "time_actions": [
+    {
+      "execution_interval_value": "ecart",
+      "execution_interval_count_value": "salves",
+      "action_group": {
+        "actions": [
+          {
+            "constraint": {
+              "constraint_type": "unit_passes_target_filter",
+              "unit": {
+                "unit_type": "target"
+              },
+              "target_filter_id": "cible"
+            },
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "target"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_damage",
+                "damage_source": "ability",
+                "damage_affect_type": "hull_and_armor_and_shields",
+                "damage_value": "par_salve",
+                "penetration_value": "percee"
+              },
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr125_breche"
+              }
+            ],
+            "range_value": "suivi",
+            "travel_time": {
+              "travel_time_source": "speed_and_distance",
+              "travel_speed_value": "vitesse"
+            }
+          },
+          {
+            "constraint": {
+              "constraint_type": "unit_passes_target_filter",
+              "unit": {
+                "unit_type": "target"
+              },
+              "target_filter_id": "cible"
+            },
+            "action_type": "use_unit_operators_on_units_in_arc_of_unit",
+            "arc_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "arc_direction": {
+              "direction_type": "from_position_to_position",
+              "source_position": {
+                "position_type": "unit_position",
+                "unit": {
+                  "unit_type": "current_spawner"
+                }
+              },
+              "destination_position": {
+                "position_type": "unit_space_offset_from_unit",
+                "unit": {
+                  "unit_type": "current_spawner"
+                },
+                "offset_position": [
+                  1000,
+                  0,
+                  0
+                ],
+                "offset_rotation": [
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              }
+            },
+            "arc_radius_value": "suivi",
+            "arc_half_angle_value": "angle",
+            "operators": [
+              {
+                "operator_type": "play_weapon_effects",
+                "effect_alias_binding": "unit_skin",
+                "mesh_point": "ability.bordee_d",
+                "effects": {
+                  "burst_pattern": [
+                    0,
+                    0.02,
+                    0.15,
+                    0.17,
+                    0.3,
+                    0.32,
+                    0.45,
+                    0.47,
+                    0.6,
+                    0.62
+                  ],
+                  "muzzle_picking_behavior": "sequential",
+                  "muzzle_effect": "sgr125_bordee_bouche",
+                  "projectile_travel_effect": "sgr125_bordee_trait",
+                  "hit_hull_effect": "sgr125_bordee_impact",
+                  "hit_shield_effect": "sgr125_bordee_impact",
+                  "hit_shield_impact_radius_t": 0.4
+                }
+              },
+              {
+                "operator_type": "play_weapon_effects",
+                "effect_alias_binding": "unit_skin",
+                "mesh_point": "ability.bordee_d",
+                "effects": {
+                  "burst_pattern": [
+                    0.08,
+                    0.455
+                  ],
+                  "muzzle_picking_behavior": "sequential",
+                  "muzzle_effect": "sgr125_bordee_bouche_son",
+                  "projectile_travel_effect": "sgr125_bordee_trait",
+                  "hit_hull_effect": "sgr125_bordee_eclat",
+                  "hit_shield_effect": "sgr125_bordee_eclat",
+                  "hit_shield_impact_radius_t": 0.4
+                }
+              }
+            ],
+            "operators_constraint": {
+              "constraint_type": "unit_comparison",
+              "unit_a": {
+                "unit_type": "operand_destination"
+              },
+              "unit_b": {
+                "unit_type": "target"
+              }
+            },
+            "travel_time": {
+              "travel_time_source": "speed_and_distance",
+              "travel_speed_value": "vitesse"
+            }
+          },
+          {
+            "constraint": {
+              "constraint_type": "composite_not",
+              "constraint": {
+                "constraint_type": "unit_passes_target_filter",
+                "unit": {
+                  "unit_type": "target"
+                },
+                "target_filter_id": "cible"
+              }
+            },
+            "action_type": "use_unit_operators_on_units_in_arc_of_unit",
+            "arc_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "arc_direction": {
+              "direction_type": "from_position_to_position",
+              "source_position": {
+                "position_type": "unit_position",
+                "unit": {
+                  "unit_type": "current_spawner"
+                }
+              },
+              "destination_position": {
+                "position_type": "unit_space_offset_from_unit",
+                "unit": {
+                  "unit_type": "current_spawner"
+                },
+                "offset_position": [
+                  1000,
+                  0,
+                  0
+                ],
+                "offset_rotation": [
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              }
+            },
+            "arc_radius_value": "portee",
+            "arc_half_angle_value": "cote",
+            "max_target_count_value": "fixed_one",
+            "target_sort": {
+              "sort_steps": [
+                {
+                  "sort_type": "build_or_virtual_supply",
+                  "sort_order": "descending"
+                },
+                {
+                  "sort_type": "distance_to_unit",
+                  "sort_order": "ascending",
+                  "distance_reference_unit": {
+                    "unit_type": "current_spawner"
+                  }
+                }
+              ]
+            },
+            "operators": [
+              {
+                "operator_type": "apply_damage",
+                "damage_source": "ability",
+                "damage_affect_type": "hull_and_armor_and_shields",
+                "damage_value": "reste",
+                "penetration_value": "percee"
+              },
+              {
+                "operator_type": "play_weapon_effects",
+                "effect_alias_binding": "unit_skin",
+                "mesh_point": "ability.bordee_d",
+                "effects": {
+                  "burst_pattern": [
+                    0,
+                    0.02,
+                    0.15,
+                    0.17,
+                    0.3,
+                    0.32,
+                    0.45,
+                    0.47,
+                    0.6,
+                    0.62
+                  ],
+                  "muzzle_picking_behavior": "sequential",
+                  "muzzle_effect": "sgr125_bordee_bouche",
+                  "projectile_travel_effect": "sgr125_bordee_trait",
+                  "hit_hull_effect": "sgr125_bordee_impact",
+                  "hit_shield_effect": "sgr125_bordee_impact",
+                  "hit_shield_impact_radius_t": 0.4
+                }
+              },
+              {
+                "operator_type": "play_weapon_effects",
+                "effect_alias_binding": "unit_skin",
+                "mesh_point": "ability.bordee_d",
+                "effects": {
+                  "burst_pattern": [
+                    0.08,
+                    0.455
+                  ],
+                  "muzzle_picking_behavior": "sequential",
+                  "muzzle_effect": "sgr125_bordee_bouche_son",
+                  "projectile_travel_effect": "sgr125_bordee_trait",
+                  "hit_hull_effect": "sgr125_bordee_eclat",
+                  "hit_shield_effect": "sgr125_bordee_eclat",
+                  "hit_shield_impact_radius_t": 0.4
+                }
+              }
+            ],
+            "operators_constraint": {
+              "constraint_type": "unit_passes_target_filter",
+              "unit": {
+                "unit_type": "operand_destination"
+              },
+              "target_filter_id": "cible"
+            },
+            "travel_time": {
+              "travel_time_source": "speed_and_distance",
+              "travel_speed_value": "vitesse"
+            }
+          },
+          {
+            "constraint": {
+              "constraint_type": "unit_passes_target_filter",
+              "unit": {
+                "unit_type": "target"
+              },
+              "target_filter_id": "cible"
+            },
+            "action_type": "use_unit_operators_on_units_in_arc_of_unit",
+            "arc_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "arc_direction": {
+              "direction_type": "from_position_to_position",
+              "source_position": {
+                "position_type": "unit_position",
+                "unit": {
+                  "unit_type": "current_spawner"
+                }
+              },
+              "destination_position": {
+                "position_type": "unit_space_offset_from_unit",
+                "unit": {
+                  "unit_type": "current_spawner"
+                },
+                "offset_position": [
+                  -1000,
+                  0,
+                  0
+                ],
+                "offset_rotation": [
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              }
+            },
+            "arc_radius_value": "suivi",
+            "arc_half_angle_value": "angle",
+            "operators": [
+              {
+                "operator_type": "play_weapon_effects",
+                "effect_alias_binding": "unit_skin",
+                "mesh_point": "ability.bordee_g",
+                "effects": {
+                  "burst_pattern": [
+                    0,
+                    0.02,
+                    0.15,
+                    0.17,
+                    0.3,
+                    0.32,
+                    0.45,
+                    0.47,
+                    0.6,
+                    0.62
+                  ],
+                  "muzzle_picking_behavior": "sequential",
+                  "muzzle_effect": "sgr125_bordee_bouche",
+                  "projectile_travel_effect": "sgr125_bordee_trait",
+                  "hit_hull_effect": "sgr125_bordee_impact",
+                  "hit_shield_effect": "sgr125_bordee_impact",
+                  "hit_shield_impact_radius_t": 0.4
+                }
+              },
+              {
+                "operator_type": "play_weapon_effects",
+                "effect_alias_binding": "unit_skin",
+                "mesh_point": "ability.bordee_g",
+                "effects": {
+                  "burst_pattern": [
+                    0.08,
+                    0.455
+                  ],
+                  "muzzle_picking_behavior": "sequential",
+                  "muzzle_effect": "sgr125_bordee_bouche_son",
+                  "projectile_travel_effect": "sgr125_bordee_trait",
+                  "hit_hull_effect": "sgr125_bordee_eclat",
+                  "hit_shield_effect": "sgr125_bordee_eclat",
+                  "hit_shield_impact_radius_t": 0.4
+                }
+              }
+            ],
+            "operators_constraint": {
+              "constraint_type": "unit_comparison",
+              "unit_a": {
+                "unit_type": "operand_destination"
+              },
+              "unit_b": {
+                "unit_type": "target"
+              }
+            },
+            "travel_time": {
+              "travel_time_source": "speed_and_distance",
+              "travel_speed_value": "vitesse"
+            }
+          },
+          {
+            "constraint": {
+              "constraint_type": "composite_not",
+              "constraint": {
+                "constraint_type": "unit_passes_target_filter",
+                "unit": {
+                  "unit_type": "target"
+                },
+                "target_filter_id": "cible"
+              }
+            },
+            "action_type": "use_unit_operators_on_units_in_arc_of_unit",
+            "arc_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "arc_direction": {
+              "direction_type": "from_position_to_position",
+              "source_position": {
+                "position_type": "unit_position",
+                "unit": {
+                  "unit_type": "current_spawner"
+                }
+              },
+              "destination_position": {
+                "position_type": "unit_space_offset_from_unit",
+                "unit": {
+                  "unit_type": "current_spawner"
+                },
+                "offset_position": [
+                  -1000,
+                  0,
+                  0
+                ],
+                "offset_rotation": [
+                  1,
+                  0,
+                  0,
+                  0,
+                  1,
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              }
+            },
+            "arc_radius_value": "portee",
+            "arc_half_angle_value": "cote",
+            "max_target_count_value": "fixed_one",
+            "target_sort": {
+              "sort_steps": [
+                {
+                  "sort_type": "build_or_virtual_supply",
+                  "sort_order": "descending"
+                },
+                {
+                  "sort_type": "distance_to_unit",
+                  "sort_order": "ascending",
+                  "distance_reference_unit": {
+                    "unit_type": "current_spawner"
+                  }
+                }
+              ]
+            },
+            "operators": [
+              {
+                "operator_type": "apply_damage",
+                "damage_source": "ability",
+                "damage_affect_type": "hull_and_armor_and_shields",
+                "damage_value": "reste",
+                "penetration_value": "percee"
+              },
+              {
+                "operator_type": "play_weapon_effects",
+                "effect_alias_binding": "unit_skin",
+                "mesh_point": "ability.bordee_g",
+                "effects": {
+                  "burst_pattern": [
+                    0,
+                    0.02,
+                    0.15,
+                    0.17,
+                    0.3,
+                    0.32,
+                    0.45,
+                    0.47,
+                    0.6,
+                    0.62
+                  ],
+                  "muzzle_picking_behavior": "sequential",
+                  "muzzle_effect": "sgr125_bordee_bouche",
+                  "projectile_travel_effect": "sgr125_bordee_trait",
+                  "hit_hull_effect": "sgr125_bordee_impact",
+                  "hit_shield_effect": "sgr125_bordee_impact",
+                  "hit_shield_impact_radius_t": 0.4
+                }
+              },
+              {
+                "operator_type": "play_weapon_effects",
+                "effect_alias_binding": "unit_skin",
+                "mesh_point": "ability.bordee_g",
+                "effects": {
+                  "burst_pattern": [
+                    0.08,
+                    0.455
+                  ],
+                  "muzzle_picking_behavior": "sequential",
+                  "muzzle_effect": "sgr125_bordee_bouche_son",
+                  "projectile_travel_effect": "sgr125_bordee_trait",
+                  "hit_hull_effect": "sgr125_bordee_eclat",
+                  "hit_shield_effect": "sgr125_bordee_eclat",
+                  "hit_shield_impact_radius_t": 0.4
+                }
+              }
+            ],
+            "operators_constraint": {
+              "constraint_type": "unit_passes_target_filter",
+              "unit": {
+                "unit_type": "operand_destination"
+              },
+              "target_filter_id": "cible"
+            },
+            "travel_time": {
+              "travel_time_source": "speed_and_distance",
+              "travel_speed_value": "vitesse"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_current_spawner_current_gravity_well_changed",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "make_buff_dead",
+            "buff": "current_buff"
+          }
+        ]
+      }
+    }
+  ],
+  "gui": {
+    "hud_icon": "sgr125_bordee_hud_icon",
+    "name": "sgr125_bordee_name",
+    "visibility_scope": "positive"
+  }
+}

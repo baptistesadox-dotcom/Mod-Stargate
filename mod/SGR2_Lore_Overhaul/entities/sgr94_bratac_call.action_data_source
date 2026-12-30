@@ -9,6 +9,30 @@
           200
         ]
       }
+    },
+    {
+      "action_value_id": "garnison",
+      "action_value": {
+        "values": [
+          150
+        ]
+      }
+    },
+    {
+      "action_value_id": "bouclier",
+      "action_value": {
+        "values": [
+          1500
+        ]
+      }
+    },
+    {
+      "action_value_id": "regeneration",
+      "action_value": {
+        "values": [
+          15
+        ]
+      }
     }
   ],
   "target_filters": [
@@ -36,6 +60,32 @@
             }
           }
         ]
+      }
+    }
+  ],
+  "buff_planet_modifiers": [
+    {
+      "buff_planet_modifier_id": "garnison",
+      "buff_planet_modifier": {
+        "modifier_type": "max_garrison_supply",
+        "value_behavior": "additive",
+        "value_id": "garnison"
+      }
+    },
+    {
+      "buff_planet_modifier_id": "bouclier",
+      "buff_planet_modifier": {
+        "modifier_type": "max_shield_points",
+        "value_behavior": "additive",
+        "value_id": "bouclier"
+      }
+    },
+    {
+      "buff_planet_modifier_id": "regeneration",
+      "buff_planet_modifier": {
+        "modifier_type": "shield_points_restore_rate",
+        "value_behavior": "additive",
+        "value_id": "regeneration"
       }
     }
   ]

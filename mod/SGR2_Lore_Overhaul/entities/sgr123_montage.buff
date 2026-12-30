@@ -1,0 +1,129 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "preserve_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "active_duration": "montage_max",
+  "time_actions": [
+    {
+      "execution_interval_value": "un",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner",
+              "redirection": "current_gravity_well_primary_fixture"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr123_chantier"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "first_action_delay_time_value": "amorce",
+      "execution_interval_count_value": "fixed_one",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "play_point_effect",
+                "effect_definition": {
+                  "binding": "action_data_source",
+                  "mesh_point": "center",
+                  "effect": "amorce"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "first_action_delay_time_value": "montage",
+      "execution_interval_count_value": "fixed_one",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_position_operators_on_single_position",
+            "position": {
+              "position_type": "unit_position",
+              "unit": {
+                "unit_type": "current_spawner"
+              }
+            },
+            "position_operators": [
+              {
+                "operator_type": "create_unit",
+                "unit_to_create": "ori_orbital_supergate",
+                "special_operation_unit_kind": "sgr123_superporte",
+                "unit_forward": {
+                  "direction_type": "unit_forward",
+                  "unit": {
+                    "unit_type": "current_spawner"
+                  }
+                },
+                "is_self_building": false
+              }
+            ],
+            "constraint": {
+              "constraint_type": "composite_not",
+              "constraint": {
+                "constraint_type": "has_valid_targets_in_radius",
+                "radius_origin_unit": {
+                  "unit_type": "current_spawner"
+                },
+                "target_filter_id": "porte_ici",
+                "radius_value": "puits_r",
+                "target_count_value": "fixed_one"
+              }
+            }
+          },
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "make_dead",
+                "skip_death_sequence": true
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "gui": {
+    "hud_icon": "ori_orbital_supergate_hud_icon",
+    "name": "sgr123_montage_name",
+    "visibility_scope": "positive",
+    "is_visible_within_unit_tooltip": true,
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr123_envoi_montage",
+            "value_id": "montage",
+            "value_suffix": "seconds"
+          }
+        ]
+      }
+    ]
+  }
+}

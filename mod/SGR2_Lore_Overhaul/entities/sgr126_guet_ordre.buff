@@ -1,0 +1,58 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "preserve_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "active_duration": "avant_saut",
+  "time_actions": [
+    {
+      "execution_interval_value": "une",
+      "action_group": {
+        "constraint": {
+          "constraint_type": "composite_not",
+          "constraint": {
+            "constraint_type": "unit_passes_target_filter",
+            "unit": {
+              "unit_type": "target"
+            },
+            "target_filter_id": "proie"
+          }
+        },
+        "actions": [
+          {
+            "action_type": "make_buff_dead",
+            "buff": "current_buff"
+          }
+        ]
+      }
+    }
+  ],
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_buff_started",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "start_force_attack",
+            "target_unit": {
+              "unit_type": "target"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "trigger_event_type": "on_buff_made_dead",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "stop_force_attack"
+          }
+        ]
+      }
+    }
+  ]
+}

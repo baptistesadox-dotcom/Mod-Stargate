@@ -1,0 +1,189 @@
+{
+  "version": 0,
+  "target_filters": [
+    {
+      "target_filter_id": "tous",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "corvette",
+          "cruiser",
+          "frigate",
+          "starbase",
+          "strikecraft",
+          "structure",
+          "super_capital_ship",
+          "titan",
+          "torpedo"
+        ],
+        "ownerships": [
+          "ally",
+          "enemy",
+          "friendly",
+          "none",
+          "self"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "ennemis",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "cruiser",
+          "frigate",
+          "starbase",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "charge",
+      "action_value": {
+        "values": [
+          40
+        ]
+      }
+    },
+    {
+      "action_value_id": "pen",
+      "action_value": {
+        "values": [
+          1000
+        ]
+      }
+    },
+    {
+      "action_value_id": "vitesse",
+      "action_value": {
+        "values": [
+          5000
+        ]
+      }
+    },
+    {
+      "action_value_id": "ralenti",
+      "action_value": {
+        "values": [
+          -0.5
+        ]
+      }
+    },
+    {
+      "action_value_id": "ia_nombre",
+      "action_value": {
+        "values": [
+          14
+        ]
+      }
+    },
+    {
+      "action_value_id": "total_coeur",
+      "action_value": {
+        "values": [
+          20000
+        ]
+      }
+    },
+    {
+      "action_value_id": "total_milieu",
+      "action_value": {
+        "values": [
+          11000
+        ]
+      }
+    },
+    {
+      "action_value_id": "total_bord",
+      "action_value": {
+        "values": [
+          5000
+        ]
+      }
+    },
+    {
+      "action_value_id": "rayon_coeur",
+      "action_value": {
+        "values": [
+          6000
+        ]
+      }
+    },
+    {
+      "action_value_id": "degats_coeur",
+      "action_value": {
+        "values": [
+          9000
+        ]
+      }
+    },
+    {
+      "action_value_id": "rayon_milieu",
+      "action_value": {
+        "values": [
+          14000
+        ]
+      }
+    },
+    {
+      "action_value_id": "degats_milieu",
+      "action_value": {
+        "values": [
+          6000
+        ]
+      }
+    },
+    {
+      "action_value_id": "rayon_bord",
+      "action_value": {
+        "values": [
+          26000
+        ]
+      }
+    },
+    {
+      "action_value_id": "degats_bord",
+      "action_value": {
+        "values": [
+          5000
+        ]
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "lent",
+      "buff_unit_modifier": {
+        "modifier_type": "max_linear_speed",
+        "value_behavior": "scalar",
+        "value_id": "ralenti"
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "sgr106_oneill_surcharge_charge",
+      "alias_binding": {
+        "particle_effect": "sgr101_oneill_charge",
+        "sounds": [
+          "effect_laststand"
+        ]
+      }
+    },
+    {
+      "alias_name": "sgr106_oneill_surcharge_explosion",
+      "alias_binding": {
+        "particle_effect": "sgr101_oneill",
+        "sounds": [
+          "sgr101_son_apocalypse"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "version": 0,
+  "target_filters": [
+    {
+      "target_filter_id": "porte_ici",
+      "target_filter": {
+        "unit_types": [
+          "structure"
+        ],
+        "ownerships": [
+          "self",
+          "ally",
+          "friendly",
+          "enemy",
+          "none"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "has_definition",
+            "unit_definition": "ori_orbital_supergate"
+          }
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "un",
+      "action_value": {
+        "values": [
+          1
+        ]
+      }
+    },
+    {
+      "action_value_id": "tenue",
+      "action_value": {
+        "values": [
+          3
+        ]
+      }
+    },
+    {
+      "action_value_id": "amorce",
+      "action_value": {
+        "values": [
+          79.6
+        ]
+      }
+    },
+    {
+      "action_value_id": "montage",
+      "action_value": {
+        "values": [
+          90
+        ]
+      }
+    },
+    {
+      "action_value_id": "montage_max",
+      "action_value": {
+        "values": [
+          93
+        ]
+      }
+    },
+    {
+      "action_value_id": "puits_r",
+      "action_value": {
+        "values": [
+          90000
+        ]
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "amorce",
+      "alias_binding": {
+        "particle_effect": "sgr123_amorce",
+        "sounds": [
+          "sgr_eaw_sfx_effects_supergate_dial"
+        ]
+      }
+    }
+  ]
+}

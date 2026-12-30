@@ -1,0 +1,31 @@
+{
+  "version": 0,
+  "active_duration": "signal",
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "replace_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "gui": {
+    "hud_icon": "goauld_titan_baal_hud_icon",
+    "name": "sgr109_souvenirs_recu_name",
+    "visibility_scope": "positive",
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.experience_given",
+            "value_id": "points"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.experience_given_level_cap",
+            "value_id": "plafond_affiche"
+          }
+        ]
+      }
+    ]
+  }
+}

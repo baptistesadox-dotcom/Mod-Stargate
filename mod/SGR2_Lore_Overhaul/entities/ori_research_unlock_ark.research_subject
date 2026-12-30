@@ -7,7 +7,7 @@
         6,
         1
     ],
-    "research_time": 240,
+    "research_time": 270,
     "price": {
         "credits": 2300,
         "metal": 460,
@@ -28,5 +28,26 @@
     "name_uppercase": "ori_research_unlock_ark_name_uppercase",
     "description": "ori_research_unlock_ark_description",
     "hud_icon": "ori_ark_hud_icon",
-    "tooltip_picture": "ori_ark_tooltip_picture"
+    "tooltip_picture": "ori_ark_tooltip_picture",
+    "buff_providers": [
+        {
+            "scope": "all_owned_units",
+            "all_owned_units_target_filter": {
+                "unit_types": [
+                    "structure"
+                ],
+                "ownerships": [
+                    "self"
+                ],
+                "constraints": [
+                    {
+                        "constraint_type": "has_definition",
+                        "unit_definition": "ori_orbital_supergate"
+                    }
+                ]
+            },
+            "action_data_source": "sgr115_saut",
+            "buff": "sgr123_faveur_ark"
+        }
+    ]
 }

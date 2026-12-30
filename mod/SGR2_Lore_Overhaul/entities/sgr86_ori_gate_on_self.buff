@@ -22,25 +22,81 @@
               {
                 "operator_type": "apply_buff",
                 "buff": "ancients_orbital_spacegate_spawn_phase_lane_on_planet"
+              },
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr115_tete_de_pont"
               }
             ]
           }
         ],
         "constraint": {
+          "constraint_type": "composite_and",
+          "constraints": [
+            {
+              "constraint_type": "composite_not",
+              "constraint": {
+                "constraint_type": "unit_passes_unit_constraint",
+                "unit": {
+                  "unit_type": "current_spawner",
+                  "redirection": "current_gravity_well_primary_fixture"
+                },
+                "unit_constraint": {
+                  "constraint_type": "has_buff",
+                  "buff": "sgr94_anubis_jam_blocked",
+                  "include_pending_buffs": true
+                }
+              }
+            },
+            {
+              "constraint_type": "composite_not",
+              "constraint": {
+                "constraint_type": "unit_passes_unit_constraint",
+                "unit": {
+                  "unit_type": "current_spawner"
+                },
+                "unit_constraint": {
+                  "constraint_type": "has_buff",
+                  "buff": "sgr94_anubis_jam_gate",
+                  "include_pending_buffs": true
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "execution_interval_value": "un",
+      "action_group": {
+        "constraint": {
           "constraint_type": "composite_not",
           "constraint": {
             "constraint_type": "unit_passes_unit_constraint",
             "unit": {
-              "unit_type": "current_spawner",
-              "redirection": "current_gravity_well_primary_fixture"
+              "unit_type": "current_spawner"
             },
             "unit_constraint": {
               "constraint_type": "has_buff",
-              "buff": "sgr94_anubis_jam_blocked",
+              "buff": "sgr123_ouverte",
               "include_pending_buffs": true
             }
           }
-        }
+        },
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr123_ouverte"
+              }
+            ]
+          }
+        ]
       }
     }
   ],
@@ -56,12 +112,8 @@
             },
             "operators": [
               {
-                "operator_type": "play_point_effect",
-                "effect_definition": {
-                  "binding": "action_data_source",
-                  "mesh_point": "center",
-                  "effect": "sgr86_open"
-                }
+                "operator_type": "apply_buff",
+                "buff": "sgr123_passage"
               }
             ]
           }

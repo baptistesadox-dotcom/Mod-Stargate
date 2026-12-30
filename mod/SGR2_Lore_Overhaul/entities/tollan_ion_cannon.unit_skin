@@ -3,7 +3,7 @@
   "skin_stages": [
     {
       "is_main_view_icon_visible_camera_distance": 50000,
-      "min_camera_distance": 406,
+      "min_camera_distance": 480,
       "gui": {
         "hud_icon": "tollan_ion_cannon_hud_icon",
         "hud_monochrome_icon": "tollan_ion_cannon_main_view_icon",
@@ -13,7 +13,7 @@
         "description": "tollan_ion_cannon_description"
       },
       "unit_mesh": {
-        "mesh": "tollan_ion_cannon",
+        "mesh": "sgr118_tollan",
         "shader": "ship",
         "is_shadow_blocker": true
       },
@@ -99,7 +99,7 @@
             }
           ]
         },
-        "shield_effect": "sgr_bouclier_tollan_ion_cannon",
+        "shield_effect": "sgr_bouclier_sgr118_tollan",
         "effect_alias_bindings": [
           {
             "alias_name": "asgard_ion_heavy_muzzle",
@@ -376,7 +376,27 @@
           }
         }
       },
-      "death_sequence_group": "planetmodulesmall"
+      "death_sequence_group": "planetmodulesmall",
+      "child_mesh_alias_bindings": {
+        "map": [
+          {
+            "mesh_alias_name": "sgr118_tollan_ion_mount",
+            "mesh_definition": {
+              "mesh": "sgr118_tollan_ion_mount",
+              "shader": "ship",
+              "is_shadow_blocker": true
+            }
+          },
+          {
+            "mesh_alias_name": "sgr118_tollan_ion_barrel",
+            "mesh_definition": {
+              "mesh": "sgr118_tollan_ion_barrel",
+              "shader": "ship",
+              "is_shadow_blocker": true
+            }
+          }
+        ]
+      }
     }
   ]
 }

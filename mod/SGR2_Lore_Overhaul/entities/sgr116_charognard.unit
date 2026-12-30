@@ -1,0 +1,452 @@
+{
+  "version": 0,
+  "spatial": {
+    "radius": 360.895,
+    "box": {
+      "center": [
+        0,
+        0.459,
+        62.77
+      ],
+      "extents": [
+        167.717,
+        84.406,
+        293.403
+      ]
+    },
+    "collision_rank": 2
+  },
+  "physics": {
+    "can_move_linear": true,
+    "max_linear_speed": 760,
+    "time_to_max_linear_speed": 8.5,
+    "arrival_tolerance_spatial_radius_scalar": 0.25,
+    "death_linear_speed_range": [
+      0.75,
+      1.25
+    ],
+    "can_move_angular": true,
+    "max_angular_speed": 28,
+    "time_to_max_angular_speed": 8,
+    "max_bank_angle": 15,
+    "death_angular_speed_range": [
+      2,
+      4
+    ],
+    "linear_acceleration_angle": 75,
+    "can_strafe_linear": true,
+    "strafe_max_linear_speed": 228,
+    "time_to_strafe_max_linear_speed": 20,
+    "strafe_max_linear_distance_spatial_radius_scalar": 5,
+    "strafe_start_angle": 0,
+    "strafe_stop_angle": 180,
+    "strafe_speed_start_angle": 10,
+    "strafe_max_start_turning_angle": 170
+  },
+  "hyperspace": {
+    "speed": 140000,
+    "speed_between_stars": 440000,
+    "charge_time": 12.5,
+    "charge_time_variance": 2,
+    "min_charge_angle": 10,
+    "max_charge_angle": 45
+  },
+  "move": {
+    "follow_distance": 176.042
+  },
+  "attack": {
+    "attack_pattern": {
+      "type": "stop_and_fire",
+      "rotate_only_on_plane": false
+    }
+  },
+  "ai": {
+    "attack_target_type_groups": [
+      "capital_supercapital_heavy",
+      "defense"
+    ],
+    "attack_target_type_groups_to_ignore": [
+      "torpedo_strikecraft_corvette"
+    ],
+    "attack_target_type_groups_matching_weapon": "sgr116_plasma_lourd_1",
+    "auto_follow_target_priority": 5,
+    "pursuit": {
+      "min_distance_to_target": 5000
+    }
+  },
+  "ai_attack_target": {
+    "attack_priority": 50,
+    "is_always_a_threat": true,
+    "attack_target_type": "capital"
+  },
+  "player_ai": {
+    "max_count_to_fleet_supply_ratio": 140
+  },
+  "user_interface": {
+    "pip_type": "capital_ship",
+    "can_ever_be_selected": true,
+    "selection_priority": 400,
+    "selection_group_unit_type": "combat_ship",
+    "can_move": true,
+    "can_rotate": true,
+    "can_attack": true,
+    "can_show_max_weapon_range_in_tactical_view": true,
+    "can_show_distance_to_plane_line": true,
+    "bar_size": "large"
+  },
+  "weapons": {
+    "weapons": [
+      {
+        "weapon": "sgr116_plasma_lourd_1",
+        "mesh_point": "weapon.gueule_d",
+        "weapon_position": [
+          79.65,
+          -16.2,
+          290.887
+        ],
+        "non_turret_muzzle_positions": [
+          [
+            79.65,
+            -16.2,
+            290.887
+          ]
+        ],
+        "forward": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "yaw_arc": {
+          "min_angle": -30,
+          "max_angle": 30
+        },
+        "pitch_arc": {
+          "min_angle": -20,
+          "max_angle": 20
+        }
+      },
+      {
+        "weapon": "sgr116_plasma_lourd_1",
+        "mesh_point": "weapon.gueule_g",
+        "weapon_position": [
+          -79.65,
+          -16.2,
+          290.887
+        ],
+        "non_turret_muzzle_positions": [
+          [
+            -79.65,
+            -16.2,
+            290.887
+          ]
+        ],
+        "forward": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "yaw_arc": {
+          "min_angle": -30,
+          "max_angle": 30
+        },
+        "pitch_arc": {
+          "min_angle": -20,
+          "max_angle": 20
+        }
+      },
+      {
+        "weapon": "sgr116_plasma_moyen_1",
+        "mesh_point": "weapon.nez_d",
+        "weapon_position": [
+          17.55,
+          17.55,
+          324.637
+        ],
+        "non_turret_muzzle_positions": [
+          [
+            17.55,
+            17.55,
+            324.637
+          ]
+        ],
+        "forward": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "yaw_arc": {
+          "min_angle": -60,
+          "max_angle": 60
+        },
+        "pitch_arc": {
+          "min_angle": -45,
+          "max_angle": 45
+        }
+      },
+      {
+        "weapon": "sgr116_plasma_moyen_1",
+        "mesh_point": "weapon.nez_g",
+        "weapon_position": [
+          -17.55,
+          17.55,
+          324.637
+        ],
+        "non_turret_muzzle_positions": [
+          [
+            -17.55,
+            17.55,
+            324.637
+          ]
+        ],
+        "forward": [
+          0,
+          0,
+          1
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "yaw_arc": {
+          "min_angle": -60,
+          "max_angle": 60
+        },
+        "pitch_arc": {
+          "min_angle": -45,
+          "max_angle": 45
+        }
+      },
+      {
+        "weapon": "sgr116_plasma_leger_1",
+        "mesh_point": "weapon.flanc_0_d",
+        "weapon_position": [
+          113.909,
+          12.838,
+          -90.679
+        ],
+        "non_turret_muzzle_positions": [
+          [
+            113.909,
+            12.838,
+            -90.679
+          ]
+        ],
+        "forward": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "yaw_arc": {
+          "min_angle": -85,
+          "max_angle": 85
+        },
+        "pitch_arc": {
+          "min_angle": -60,
+          "max_angle": 60
+        }
+      },
+      {
+        "weapon": "sgr116_plasma_leger_1",
+        "mesh_point": "weapon.flanc_0_g",
+        "weapon_position": [
+          -113.909,
+          12.838,
+          -90.679
+        ],
+        "non_turret_muzzle_positions": [
+          [
+            -113.909,
+            12.838,
+            -90.679
+          ]
+        ],
+        "forward": [
+          -1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "yaw_arc": {
+          "min_angle": -85,
+          "max_angle": 85
+        },
+        "pitch_arc": {
+          "min_angle": -60,
+          "max_angle": 60
+        }
+      }
+    ],
+    "max_range_weapon_index": 0
+  },
+  "formation": {
+    "leader_priority": 2,
+    "offsets_per_formation_type": {
+      "ships_and_structures": {
+        "rank": 1,
+        "group": 2
+      }
+    }
+  },
+  "spawn_debris": {
+    "spawn_debris_time": 4.1,
+    "generic_group_name": "advent",
+    "generic_counts": {
+      "small_debris": [
+        12,
+        16
+      ],
+      "large_debris": [
+        4,
+        5
+      ]
+    }
+  },
+  "health": {
+    "release_time_after_death": 60,
+    "can_collide_duration_after_death": 6,
+    "durability": 380,
+    "can_ever_be_resurrected": true,
+    "levels": [
+      {
+        "max_hull_points": 3538,
+        "hull_point_restore_rate": 3.2,
+        "hull_point_restore_cooldown_duration_after_damage_taken": 0,
+        "hull_crippled_percentage": 0.55,
+        "max_armor_points": 1768.8,
+        "armor_point_restore_rate": 2.4,
+        "armor_point_restore_cooldown_duration_after_damage_taken": 30,
+        "armor_strength": 90,
+        "experience_given_on_death": 80,
+        "hull_point_restore_scalar_after_damage_taken": 1,
+        "armor_point_restore_scalar_after_damage_taken": 0.5,
+        "shield_point_restore_scalar_after_damage_taken": 0
+      }
+    ]
+  },
+  "corruption": {
+    "max_corruption": 6000,
+    "corruption_decay_rate": 30,
+    "corruption_decay_delay_duration_after_gain": 60
+  },
+  "antimatter": {
+    "max_antimatter": 310,
+    "antimatter_restore_rate": 0.95
+  },
+  "build": {
+    "build_time": 110,
+    "price": {
+      "credits": 2800,
+      "metal": 650,
+      "crystal": 500
+    },
+    "build_kind": "capital_ship",
+    "supply_cost": 40,
+    "build_group_id": "capital_ship",
+    "exotic_price": [
+      {
+        "exotic_type": "offense",
+        "count": 1
+      },
+      {
+        "exotic_type": "utility",
+        "count": 1
+      }
+    ],
+    "prerequisites": [
+      [
+        "sgr116_charognard_recherche"
+      ]
+    ]
+  },
+  "items": {
+    "levels": [
+      {
+        "max_ship_component_count": 0
+      }
+    ]
+  },
+  "culture_provider": {},
+  "passive_income": {},
+  "target_filter_unit_type": "capital_ship",
+  "tags": [
+    "capital_ship",
+    "mem_supercapital",
+    "mem_hero5"
+  ],
+  "is_loot_collector": true,
+  "capture_points": 10,
+  "abilities": [
+    {
+      "abilities": [
+        "sgr116_festin_1",
+        "sgr116_croc_1",
+        "wraith_cruiser_destroyer_battle_frenzy"
+      ]
+    }
+  ],
+  "ship_roles": [
+    "attack_ship"
+  ],
+  "skin_groups": [
+    {
+      "skins": [
+        "sgr116_charognard"
+      ]
+    }
+  ],
+  "action_effect_size": "large_unit",
+  "can_join_fleet": true,
+  "child_meshes": [
+    {
+      "mesh_alias_name": "sgr116_corps_1_0",
+      "mesh_point": "child.corps",
+      "is_weapon_effects_destination": true,
+      "hidden_by_unit_item": "sgr116_stade1"
+    },
+    {
+      "mesh_alias_name": "sgr116_corps_1_1",
+      "mesh_point": "child.corps",
+      "is_weapon_effects_destination": true,
+      "required_unit_item": "sgr116_stade1",
+      "hidden_by_unit_item": "sgr116_stade2"
+    },
+    {
+      "mesh_alias_name": "sgr116_corps_1_2",
+      "mesh_point": "child.corps",
+      "is_weapon_effects_destination": true,
+      "required_unit_item": "sgr116_stade2",
+      "hidden_by_unit_item": "sgr116_stade3"
+    },
+    {
+      "mesh_alias_name": "sgr116_corps_1_3",
+      "mesh_point": "child.corps",
+      "is_weapon_effects_destination": true,
+      "required_unit_item": "sgr116_stade3"
+    }
+  ]
+}

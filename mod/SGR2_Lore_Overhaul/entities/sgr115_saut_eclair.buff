@@ -1,0 +1,27 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "restart_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "eclair"
+    }
+  ],
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_current_spawner_hyperspace_stopped",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "make_buff_dead",
+            "buff": "current_buff"
+          }
+        ]
+      }
+    }
+  ]
+}

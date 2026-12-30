@@ -1,0 +1,858 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": 1,
+      "name": "Centre",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Root",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Glow",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        6,
+        6
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    }
+  ],
+  "emitters": [
+    {
+      "id": 4,
+      "name": "Sparks",
+      "type": "point",
+      "emit_max_particle_count": [
+        3,
+        3
+      ],
+      "emit_rate": {
+        "behavior": "increase",
+        "primary_emit_rate": [
+          100,
+          200
+        ],
+        "primary_time": [
+          30,
+          30
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.3,
+          0.7
+        ],
+        "color": "ff9b80ff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "shader_type": "uber_add_color",
+          "width": [
+            48,
+            48
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "gradient_texture": "t_gradient_76",
+          "erosion_texture": "vasari_signal_image_erosion",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "texture_animation": "plasma_2x2",
+          "texture_animation_first_frame": "random",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 0.1,
+              "depth_fade_opacity": 20
+            },
+            "erosion_constants": {
+              "erosion_test": 0.1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        144
+      ],
+      "angle_variance": [
+        0,
+        0.087266
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Explosion",
+      "type": "point",
+      "emit_max_particle_count": [
+        20,
+        20
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          2000,
+          2000
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.5,
+          1.4
+        ],
+        "color": "ff0a5fa5",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "shader_type": "uber_add_color",
+          "width": [
+            36,
+            36
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "rotation_speed": [
+            -0.10472,
+            0.10472
+          ],
+          "gradient_texture": "t_gradient_76",
+          "distortion_texture": "smoke_uv",
+          "erosion_texture": "t_cloud_noise",
+          "initial_erosion_test_base": [
+            0,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            1
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "texture_animation": "plasma_2x2",
+          "texture_animation_first_frame": "random",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 0.4,
+              "depth_fade_opacity": 40
+            },
+            "erosion_constants": {
+              "noise_constants_0": {
+                "u_pan_speed": 0.005,
+                "v_pan_speed": -0.015,
+                "global_scale": 8
+              },
+              "noise_constants_1": {
+                "u_pan_speed": -0.025,
+                "v_pan_speed": 0.02,
+                "global_scale": 4
+              },
+              "erosion_test": 0.1,
+              "erosion_softness": 0.6
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        360
+      ],
+      "angle_variance": [
+        0,
+        0.575959
+      ]
+    },
+    {
+      "id": 12,
+      "name": "ExplosionSmalls",
+      "type": "point",
+      "emit_max_particle_count": [
+        4,
+        4
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          200,
+          200
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.3,
+          0.7
+        ],
+        "color": "ff9b80ff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "shader_type": "uber_add_color",
+          "width": [
+            24,
+            79.2
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "rotation_speed": [
+            -0.10472,
+            0.10472
+          ],
+          "texture_0": "cloud_01",
+          "gradient_texture": "t_gradient_76",
+          "distortion_texture": "t_uvdist_001",
+          "erosion_texture": "t_cloud_noise",
+          "initial_erosion_test_base": [
+            0,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            1
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "texture_animation_first_frame": "random",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 0.6,
+              "alpha_ramp_max_alpha_scalar": 2
+            },
+            "erosion_constants": {
+              "noise_constants_0": {
+                "u_pan_speed": 0.05,
+                "v_pan_speed": -0.05,
+                "global_scale": 2
+              },
+              "noise_constants_1": {
+                "u_pan_speed": -0.1,
+                "v_pan_speed": 0.1
+              },
+              "erosion_softness": 0.8
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        79.2
+      ],
+      "angle_variance": [
+        0,
+        0.523599
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Glow",
+      "type": "point",
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "behavior": "increase",
+        "primary_emit_rate": [
+          100,
+          200
+        ],
+        "primary_time": [
+          30,
+          30
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.15,
+          0.15
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          1,
+          1
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            40.8,
+            45.6
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "advent_plasma_heavy_muzzle_glow",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {},
+        "light": {
+          "type": "point_finite",
+          "color": "ffb0c4de",
+          "intensity": 500,
+          "surface_radius": 0
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ],
+      "angle_variance": [
+        0,
+        3.141593
+      ]
+    },
+    {
+      "id": 19,
+      "name": "SplatMuzzle",
+      "type": "point",
+      "emit_max_particle_count": [
+        3,
+        3
+      ],
+      "emit_rate": {
+        "behavior": "increase",
+        "primary_emit_rate": [
+          100,
+          200
+        ],
+        "primary_time": [
+          30,
+          30
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.4,
+          0.55
+        ],
+        "color": "ff9b80ff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0,
+          0
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "shader_type": "uber_add_color",
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "anchor": "bottom",
+          "width": [
+            48,
+            96
+          ],
+          "height": [
+            60,
+            120
+          ],
+          "gradient_texture": "t_gradient_76",
+          "distortion_texture": "ggn_distort",
+          "erosion_texture": "ggn8",
+          "initial_erosion_noise_offset_u": [
+            0,
+            1
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            1
+          ],
+          "random_flip_texture_horizontal_chance": 0.5,
+          "texture_animation": "advent_plasma_muzzle",
+          "texture_animation_first_frame": "random",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 0.5,
+              "depth_fade_opacity": 1.5
+            },
+            "erosion_constants": {
+              "noise_constants_0": {
+                "v_pan_speed": 0.1,
+                "global_scale": 2
+              },
+              "noise_constants_1": {
+                "v_pan_speed": 0.25
+              },
+              "erosion_test": 0.05,
+              "erosion_softness": 0.4
+            },
+            "distortion_constants": {
+              "noise_constants_0": {
+                "v_pan_speed": 0.1,
+                "global_scale": 0.2
+              },
+              "noise_constants_1": {
+                "v_pan_speed": 0.2,
+                "global_scale": 0.5
+              }
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    }
+  ],
+  "modifiers": [
+    {
+      "id": 5,
+      "name": "Drag",
+      "type": "drag",
+      "coefficient_generator": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_sine",
+        "easing_values": [
+          0,
+          0.1
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "name": "Erosion",
+      "type": "float_property",
+      "property_type": "erosion_test_base",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "in_quart",
+        "easing_values": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "name": "Grow",
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_quad",
+        "easing_values": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "name": "Grow",
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_quad",
+        "easing_values": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "name": "Erosion",
+      "type": "float_property",
+      "property_type": "erosion_test_base",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "in_quart",
+        "easing_values": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "name": "Distortion",
+      "type": "float_property",
+      "property_type": "distortion_scalar",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "linear",
+        "easing_values": [
+          0,
+          0.1
+        ]
+      }
+    },
+    {
+      "id": 13,
+      "name": "Distortion",
+      "type": "float_property",
+      "property_type": "distortion_scalar",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "linear",
+        "easing_values": [
+          0,
+          0.1
+        ]
+      }
+    },
+    {
+      "id": 14,
+      "name": "Erosion",
+      "type": "float_property",
+      "property_type": "erosion_test_base",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "in_quart",
+        "easing_values": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": 15,
+      "name": "Grow",
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_quad",
+        "easing_values": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": 16,
+      "name": "Drag",
+      "type": "drag",
+      "coefficient_generator": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_sine",
+        "easing_values": [
+          0,
+          0.1
+        ]
+      }
+    },
+    {
+      "id": 18,
+      "name": "Erosion",
+      "type": "float_property",
+      "property_type": "erosion_test_base",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "in_quart",
+        "easing_values": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": 20,
+      "name": "Erosion",
+      "type": "float_property",
+      "property_type": "erosion_test_base",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "in_quart",
+        "easing_values": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": 21,
+      "name": "Grow2",
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_quad",
+        "easing_values": [
+          0.4,
+          1
+        ]
+      }
+    },
+    {
+      "id": 22,
+      "name": "GoopDistortion",
+      "type": "float_property",
+      "property_type": "distortion_scalar",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "linear",
+        "easing_values": [
+          0.01,
+          0.02
+        ]
+      }
+    }
+  ],
+  "emitter_to_node_attachments": [
+    {
+      "attacher_id": 4,
+      "attachee_id": 2
+    },
+    {
+      "attacher_id": 8,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 12,
+      "attachee_id": 2
+    },
+    {
+      "attacher_id": 17,
+      "attachee_id": 3
+    },
+    {
+      "attacher_id": 19,
+      "attachee_id": 2
+    }
+  ],
+  "modifier_to_emitter_attachments": [
+    {
+      "attacher_id": 5,
+      "attachee_id": 4
+    },
+    {
+      "attacher_id": 6,
+      "attachee_id": 4
+    },
+    {
+      "attacher_id": 7,
+      "attachee_id": 4
+    },
+    {
+      "attacher_id": 9,
+      "attachee_id": 8
+    },
+    {
+      "attacher_id": 10,
+      "attachee_id": 8
+    },
+    {
+      "attacher_id": 11,
+      "attachee_id": 8
+    },
+    {
+      "attacher_id": 13,
+      "attachee_id": 12
+    },
+    {
+      "attacher_id": 14,
+      "attachee_id": 12
+    },
+    {
+      "attacher_id": 15,
+      "attachee_id": 12
+    },
+    {
+      "attacher_id": 16,
+      "attachee_id": 12
+    },
+    {
+      "attacher_id": 18,
+      "attachee_id": 17
+    },
+    {
+      "attacher_id": 20,
+      "attachee_id": 19
+    },
+    {
+      "attacher_id": 21,
+      "attachee_id": 19
+    },
+    {
+      "attacher_id": 22,
+      "attachee_id": 19
+    }
+  ],
+  "max_effect_radius_scalar": 1.75
+}

@@ -1,0 +1,76 @@
+{
+  "version": 0,
+  "action_data_source": "sgr123_envoi",
+  "active_actions": {
+    "cooldown_time": "attente",
+    "credits_cost": "prix_credits",
+    "crystal_cost": "prix_cristal",
+    "stop_use_type": "on_spawned_buff_removed",
+    "watched_buff": "sgr123_envoi_soi",
+    "actions": {
+      "actions": [
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "current_spawner"
+          },
+          "operators": [
+            {
+              "operator_type": "apply_buff",
+              "buff": "sgr123_envoi_soi"
+            }
+          ]
+        }
+      ]
+    },
+    "targeting_type": "unit_targeted",
+    "targeting_ui": "pick_gravity_well",
+    "target_filters": [
+      "mondes"
+    ],
+    "between_gravity_well_range": "portee",
+    "ai_only_auto_cast": {
+      "enabled_by_default_behavior": "always",
+      "type": "pick_planet_within_gravity_well_distance",
+      "target_definitions": [
+        {
+          "target_filter": "monde_ennemi"
+        }
+      ],
+      "gravity_well_distance_range": "portee"
+    }
+  },
+  "gui": {
+    "hud_icon": "ori_orbital_supergate_hud_icon",
+    "tooltip_picture": "ori_orbital_supergate_tooltip_picture",
+    "name": "sgr123_envoi_name",
+    "description": "sgr123_envoi_description",
+    "targeting": {
+      "targeting_type": "between_gravity_well_range",
+      "values": {
+        "range": "portee"
+      }
+    },
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr123_envoi_montage",
+            "value_id": "montage",
+            "value_suffix": "seconds"
+          }
+        ]
+      }
+    ]
+  },
+  "ability_positions": [
+    {
+      "position": [
+        0,
+        760,
+        0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "version": 0,
+  "action_data_source": "sgr126_ardent",
+  "level_source": "internal_level",
+  "min_required_unit_levels": [
+    0,
+    2,
+    4,
+    7
+  ],
+  "active_actions": {
+    "cooldown_time": "cd",
+    "antimatter_cost": "am",
+    "actions": {
+      "actions": [
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "current_spawner"
+          },
+          "operators": [
+            {
+              "operator_type": "apply_buff",
+              "buff": "sgr126_ardent_soi"
+            },
+            {
+              "operator_type": "play_point_effect",
+              "effect_definition": {
+                "binding": "action_data_source",
+                "mesh_point": "ability.coeur",
+                "effect": "sgr126_ardent_sursaut"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "auto_cast": {
+      "enabled_by_default_behavior": "always",
+      "caster_constraint": {
+        "constraint_type": "composite_and",
+        "constraints": [
+          {
+            "constraint_type": "has_valid_targets_in_radius",
+            "radius_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "target_filter_id": "proies",
+            "radius_value": "portee",
+            "target_count_value": "fixed_one"
+          },
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "unit_passes_unit_constraint",
+              "unit": {
+                "unit_type": "current_spawner"
+              },
+              "unit_constraint": {
+                "constraint_type": "has_missing_hull",
+                "percentage_missing_threshold": 0.55
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "gui": {
+    "hud_icon": "sgr126_ardent_hud_icon",
+    "tooltip_picture": "sgr126_ardent_tooltip_picture",
+    "name": "sgr126_ardent_name",
+    "description": "sgr126_ardent_description",
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "buff_weapon_modifier",
+            "weapon_modifier_id": "force"
+          },
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "subi"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.duration",
+            "value_id": "duree",
+            "value_suffix": "seconds"
+          }
+        ]
+      }
+    ]
+  }
+}

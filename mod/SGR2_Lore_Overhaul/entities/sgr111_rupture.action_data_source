@@ -1,0 +1,160 @@
+{
+  "version": 0,
+  "target_filters": [
+    {
+      "target_filter_id": "vaisseaux",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan",
+          "starbase",
+          "strikecraft"
+        ],
+        "ownerships": [
+          "self",
+          "ally",
+          "friendly",
+          "enemy",
+          "none"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "structures",
+      "target_filter": {
+        "unit_types": [
+          "structure"
+        ],
+        "ownerships": [
+          "self",
+          "ally",
+          "friendly",
+          "enemy",
+          "none"
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "attente",
+      "action_value": {
+        "values": [
+          600
+        ]
+      }
+    },
+    {
+      "action_value_id": "compte",
+      "action_value": {
+        "values": [
+          75
+        ]
+      }
+    },
+    {
+      "action_value_id": "garde",
+      "action_value": {
+        "values": [
+          76
+        ]
+      }
+    },
+    {
+      "action_value_id": "sourd",
+      "action_value": {
+        "values": [
+          35
+        ]
+      }
+    },
+    {
+      "action_value_id": "rayon",
+      "action_value": {
+        "values": [
+          27000
+        ]
+      }
+    },
+    {
+      "action_value_id": "vitesse",
+      "action_value": {
+        "values": [
+          5000
+        ]
+      }
+    },
+    {
+      "action_value_id": "choc",
+      "action_value": {
+        "values": [
+          4000
+        ]
+      }
+    },
+    {
+      "action_value_id": "pen",
+      "action_value": {
+        "values": [
+          1000
+        ]
+      }
+    },
+    {
+      "action_value_id": "eclair",
+      "action_value": {
+        "values": [
+          4.2
+        ]
+      }
+    },
+    {
+      "action_value_id": "long",
+      "action_value": {
+        "values": [
+          12
+        ]
+      }
+    },
+    {
+      "action_value_id": "agonie",
+      "action_value": {
+        "values": [
+          5
+        ]
+      }
+    },
+    {
+      "action_value_id": "nombre",
+      "action_value": {
+        "values": [
+          4
+        ]
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "charge",
+      "alias_binding": {
+        "particle_effect": "sgr111_charge",
+        "sounds": [
+          "effect_laststand"
+        ]
+      }
+    },
+    {
+      "alias_name": "explosion",
+      "alias_binding": {
+        "particle_effect": "sgr111_explosion",
+        "sounds": [
+          "sgr101_son_apocalypse"
+        ]
+      }
+    }
+  ]
+}

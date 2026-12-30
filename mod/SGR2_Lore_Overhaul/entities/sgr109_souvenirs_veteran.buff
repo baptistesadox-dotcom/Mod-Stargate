@@ -1,0 +1,90 @@
+{
+  "version": 0,
+  "make_dead_on_current_spawner_ownership_changed_from_buff_ownership": true,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "preserve_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_current_spawner_unit_level_changed",
+      "action_group": {
+        "constraint": {
+          "constraint_type": "unit_passes_unit_constraint",
+          "unit": {
+            "unit_type": "current_spawner"
+          },
+          "unit_constraint": {
+            "constraint_type": "has_unit_level",
+            "comparison_type": "greater_than_equal_to",
+            "value_source": "internal",
+            "internal_level": 3
+          }
+        },
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_units_owned_by_player",
+            "player": {
+              "player_type": "unit_owner",
+              "owned_unit": {
+                "unit_type": "current_spawner"
+              }
+            },
+            "operators_constraint": {
+              "constraint_type": "composite_and",
+              "constraints": [
+                {
+                  "constraint_type": "unit_passes_target_filter",
+                  "unit": {
+                    "unit_type": "operand_destination"
+                  },
+                  "target_filter_id": "recrues"
+                },
+                {
+                  "constraint_type": "composite_not",
+                  "constraint": {
+                    "constraint_type": "unit_comparison",
+                    "unit_a": {
+                      "unit_type": "operand_destination",
+                      "redirection": "current_gravity_well"
+                    },
+                    "unit_b": {
+                      "unit_type": "current_spawner",
+                      "redirection": "current_gravity_well"
+                    }
+                  }
+                },
+                {
+                  "constraint_type": "composite_not",
+                  "constraint": {
+                    "constraint_type": "unit_comparison",
+                    "unit_a": {
+                      "unit_type": "operand_destination",
+                      "redirection": "current_gravity_well"
+                    },
+                    "unit_b": {
+                      "unit_type": "none"
+                    }
+                  }
+                }
+              ]
+            },
+            "operators": [
+              {
+                "operator_type": "give_experience",
+                "experience_value": "points",
+                "level_cap_value": "plafond"
+              },
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr109_souvenirs_recu"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

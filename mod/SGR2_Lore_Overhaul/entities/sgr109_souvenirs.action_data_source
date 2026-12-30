@@ -1,0 +1,83 @@
+{
+  "version": 0,
+  "target_filters": [
+    {
+      "target_filter_id": "recrues",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship"
+        ],
+        "ownerships": [
+          "self"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "composite_or",
+            "constraints": [
+              {
+                "constraint_type": "has_definition",
+                "unit_definition": "goauld_capital_ra"
+              },
+              {
+                "constraint_type": "has_definition",
+                "unit_definition": "goauld_capital_carrier"
+              },
+              {
+                "constraint_type": "has_definition",
+                "unit_definition": "goauld_capital_sokar"
+              },
+              {
+                "constraint_type": "has_definition",
+                "unit_definition": "goauld_capital_apophis"
+              },
+              {
+                "constraint_type": "has_definition",
+                "unit_definition": "sgr99_heruur"
+              }
+            ]
+          },
+          {
+            "constraint_type": "has_unit_level",
+            "comparison_type": "less_than",
+            "value_source": "internal",
+            "internal_level": 2
+          }
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "points",
+      "action_value": {
+        "values": [
+          200
+        ]
+      }
+    },
+    {
+      "action_value_id": "plafond",
+      "action_value": {
+        "values": [
+          2
+        ]
+      }
+    },
+    {
+      "action_value_id": "plafond_affiche",
+      "action_value": {
+        "values": [
+          3
+        ]
+      }
+    },
+    {
+      "action_value_id": "signal",
+      "action_value": {
+        "values": [
+          5
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "replace_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_buff_started",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_units_in_arc_of_unit",
+            "arc_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "arc_direction": {
+              "direction_type": "unit_forward",
+              "unit": {
+                "unit_type": "current_spawner"
+              }
+            },
+            "arc_radius_value": "range_value",
+            "arc_angle_value": "decimate_arc_radius",
+            "max_target_count_value": "primary_target_count",
+            "travel_time": {
+              "travel_time_source": "speed_and_distance",
+              "travel_speed_value": "propagative_blast_travel_speed_value"
+            },
+            "target_sort": {
+              "sort_steps": [
+                {
+                  "sort_type": "build_or_virtual_supply",
+                  "sort_order": "descending"
+                },
+                {
+                  "sort_type": "distance_to_unit",
+                  "sort_order": "ascending",
+                  "distance_reference_unit": {
+                    "unit_type": "current_spawner"
+                  }
+                }
+              ]
+            },
+            "operators_constraint": {
+              "constraint_type": "unit_passes_target_filter",
+              "unit": {
+                "unit_type": "operand_destination"
+              },
+              "target_filter_id": "propagative_blast_target_filter"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_damage",
+                "damage_source": "ability",
+                "damage_affect_type": "hull_and_armor_and_shields",
+                "damage_value": "primary_target_damage_value",
+                "penetration_value": "primary_target_penetration_value"
+              },
+              {
+                "operator_type": "play_weapon_effects",
+                "effect_alias_binding": "unit_skin",
+                "mesh_point": "ability.0",
+                "effects": {
+                  "muzzle_effect": "asgard_ion_heavy_muzzle",
+                  "projectile_travel_effect": "asgard_ion_heavy_travel",
+                  "hit_hull_effect": "asgard_ion_heavy_hit_hull",
+                  "hit_shield_effect": "asgard_ion_heavy_hit_shield",
+                  "hit_shield_impact_radius_t": 0.9
+                }
+              },
+              {
+                "operator_type": "apply_buff",
+                "buff": "asgard_titan_thor_decimate_fleet_on_primary"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

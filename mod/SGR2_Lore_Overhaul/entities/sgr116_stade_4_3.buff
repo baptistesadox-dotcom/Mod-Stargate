@@ -1,0 +1,150 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "preserve_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "coque_3"
+    },
+    {
+      "buff_unit_modifier_id": "blindage_3"
+    },
+    {
+      "buff_unit_modifier_id": "lent_3"
+    }
+  ],
+  "weapon_modifiers": [
+    {
+      "buff_weapon_modifier_id": "degats_3"
+    }
+  ],
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_buff_started",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "add_unit_item",
+                "unit_item": "sgr116_stade3"
+              },
+              {
+                "operator_type": "repair_damage",
+                "affect_type": "hull_and_armor_only",
+                "repair_value": "soin_4"
+              },
+              {
+                "operator_type": "play_point_effect",
+                "effect_definition": {
+                  "binding": "action_data_source",
+                  "mesh_point": "center",
+                  "effect": "mue_4"
+                }
+              }
+            ]
+          },
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "ability.flamme_3_0",
+              "effect": "flamme_4_3"
+            }
+          },
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "ability.flamme_3_1",
+              "effect": "flamme_4_3"
+            }
+          },
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "ability.flamme_3_2",
+              "effect": "flamme_4_3"
+            }
+          },
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "ability.flamme_3_3",
+              "effect": "flamme_4_3"
+            }
+          },
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "ability.flamme_3_4",
+              "effect": "flamme_4_3"
+            }
+          },
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "ability.flamme_3_5",
+              "effect": "flamme_4_3"
+            }
+          },
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "ability.flamme_3_6",
+              "effect": "flamme_4_3"
+            }
+          },
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "ability.flamme_3_7",
+              "effect": "flamme_4_3"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "gui": {
+    "hud_icon": "sgr116_charognard_4_hud_icon",
+    "name": "sgr116_taille_3_name",
+    "visibility_scope": "positive",
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "coque_3"
+          },
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "blindage_3"
+          },
+          {
+            "rendering_type": "buff_weapon_modifier",
+            "weapon_modifier_id": "degats_3"
+          },
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "lent_3"
+          }
+        ]
+      }
+    ]
+  }
+}

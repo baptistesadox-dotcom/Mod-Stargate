@@ -1,0 +1,45 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "preserve_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "time_actions": [
+    {
+      "first_action_delay_time_value": "bref",
+      "execution_interval_value": "cinq",
+      "action_group": {
+        "constraint": {
+          "constraint_type": "composite_not",
+          "constraint": {
+            "constraint_type": "unit_passes_unit_constraint",
+            "unit": {
+              "unit_type": "current_spawner"
+            },
+            "unit_constraint": {
+              "constraint_type": "has_buff",
+              "buff": "sgr116_estomac_2",
+              "include_pending_buffs": true
+            }
+          }
+        },
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr116_estomac_2"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

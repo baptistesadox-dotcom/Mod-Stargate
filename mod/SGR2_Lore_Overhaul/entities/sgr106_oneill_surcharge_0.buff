@@ -1,0 +1,184 @@
+{
+  "version": 0,
+  "make_dead_on_source_ability_released": true,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "replace_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "gui": {
+    "hud_icon": "sgr106_oneill_surcharge_hud_icon",
+    "name": "sgr106_oneill_surcharge_name",
+    "visibility_scope": "negative",
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.charge_delay",
+            "value_id": "charge",
+            "value_suffix": "seconds"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr106_oneill_surcharge_coeur",
+            "value_id": "total_coeur"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr106_oneill_surcharge_milieu",
+            "value_id": "total_milieu"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr106_oneill_surcharge_bord",
+            "value_id": "total_bord"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.armor_penetration",
+            "value_id": "pen"
+          }
+        ]
+      }
+    ]
+  },
+  "unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "lent"
+    }
+  ],
+  "unit_mutations": [
+    "disable_can_use_weapons",
+    "disable_can_hyperspace",
+    "disable_can_use_active_abilities"
+  ],
+  "time_actions": [
+    {
+      "first_action_delay_time_value": "charge",
+      "execution_interval_count_value": "fixed_one",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+            "radius_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "radius_value": "rayon_coeur",
+            "travel_time": {
+              "travel_time_source": "speed_and_distance",
+              "travel_speed_value": "vitesse"
+            },
+            "operators": [
+              {
+                "constraint": {
+                  "constraint_type": "unit_passes_target_filter",
+                  "unit": {
+                    "unit_type": "operand_destination"
+                  },
+                  "target_filter_id": "tous"
+                },
+                "operator_type": "apply_damage",
+                "damage_source": "ability",
+                "damage_affect_type": "hull_and_armor_and_shields",
+                "damage_value": "degats_coeur",
+                "penetration_value": "pen"
+              }
+            ]
+          },
+          {
+            "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+            "radius_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "radius_value": "rayon_milieu",
+            "travel_time": {
+              "travel_time_source": "speed_and_distance",
+              "travel_speed_value": "vitesse"
+            },
+            "operators": [
+              {
+                "constraint": {
+                  "constraint_type": "unit_passes_target_filter",
+                  "unit": {
+                    "unit_type": "operand_destination"
+                  },
+                  "target_filter_id": "tous"
+                },
+                "operator_type": "apply_damage",
+                "damage_source": "ability",
+                "damage_affect_type": "hull_and_armor_and_shields",
+                "damage_value": "degats_milieu",
+                "penetration_value": "pen"
+              }
+            ]
+          },
+          {
+            "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+            "radius_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "radius_value": "rayon_bord",
+            "travel_time": {
+              "travel_time_source": "speed_and_distance",
+              "travel_speed_value": "vitesse"
+            },
+            "operators": [
+              {
+                "constraint": {
+                  "constraint_type": "unit_passes_target_filter",
+                  "unit": {
+                    "unit_type": "operand_destination"
+                  },
+                  "target_filter_id": "tous"
+                },
+                "operator_type": "apply_damage",
+                "damage_source": "ability",
+                "damage_affect_type": "hull_and_armor_and_shields",
+                "damage_value": "degats_bord",
+                "penetration_value": "pen"
+              }
+            ]
+          },
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "play_point_effect",
+                "effect_definition": {
+                  "binding": "action_data_source",
+                  "mesh_point": "center",
+                  "effect": "sgr106_oneill_surcharge_explosion"
+                }
+              },
+              {
+                "operator_type": "make_dead"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_buff_started",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "center",
+              "effect": "sgr106_oneill_surcharge_charge"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

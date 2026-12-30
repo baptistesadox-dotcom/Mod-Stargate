@@ -1,0 +1,37 @@
+{
+  "version": 0,
+  "make_dead_on_parent_buff_made_dead": true,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "preserve_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "planet_modifiers": [
+    {
+      "buff_planet_modifier_id": "bouclier"
+    },
+    {
+      "buff_planet_modifier_id": "regeneration"
+    }
+  ],
+  "gui": {
+    "hud_icon": "sgr_sgf_tauri_research_jaffa_alliance_hud_icon",
+    "name": "sgr_item_free_jaffa_dakara_veterans_name",
+    "visibility_scope": "positive",
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "buff_planet_modifier",
+            "planet_modifier_id": "bouclier"
+          },
+          {
+            "rendering_type": "buff_planet_modifier",
+            "planet_modifier_id": "regeneration"
+          }
+        ]
+      }
+    ]
+  }
+}

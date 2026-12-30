@@ -1,0 +1,117 @@
+{
+  "version": 0,
+  "action_data_source": "sgr126_grace",
+  "level_source": "internal_level",
+  "min_required_unit_levels": [
+    0,
+    3,
+    5,
+    8
+  ],
+  "active_actions": {
+    "cooldown_time": "cd",
+    "antimatter_cost": "am",
+    "actions": {
+      "actions": [
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "current_spawner"
+          },
+          "operators": [
+            {
+              "operator_type": "play_point_effect",
+              "effect_definition": {
+                "binding": "action_data_source",
+                "mesh_point": "center",
+                "effect": "sgr126_grace_charge"
+              }
+            },
+            {
+              "operator_type": "apply_buff",
+              "buff": "sgr126_grace_feu"
+            }
+          ]
+        },
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "target"
+          },
+          "operators": [
+            {
+              "operator_type": "apply_buff",
+              "buff": "sgr126_grace_marque"
+            }
+          ]
+        }
+      ]
+    },
+    "targeting_type": "unit_targeted",
+    "target_filters": [
+      "cible"
+    ],
+    "range": "portee",
+    "auto_cast": {
+      "enabled_by_default_behavior": "always",
+      "target_definitions": [
+        {
+          "target_filter": "cible"
+        }
+      ]
+    }
+  },
+  "gui": {
+    "hud_icon": "sgr126_grace_hud_icon",
+    "tooltip_picture": "sgr126_grace_tooltip_picture",
+    "name": "sgr126_grace_name",
+    "description": "sgr126_grace_description",
+    "targeting": {
+      "targeting_type": "range",
+      "values": {
+        "range": "portee"
+      }
+    },
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr126_par_salve",
+            "value_id": "par_salve"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr126_salves",
+            "value_id": "salves"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.armor_penetration",
+            "value_id": "percee"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.range",
+            "value_id": "portee"
+          }
+        ]
+      },
+      {
+        "header_text": "sgr126_grace_si",
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr126_souffle",
+            "value_id": "souffle"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr126_souffle_rayon",
+            "value_id": "souffle_rayon"
+          }
+        ]
+      }
+    ]
+  }
+}

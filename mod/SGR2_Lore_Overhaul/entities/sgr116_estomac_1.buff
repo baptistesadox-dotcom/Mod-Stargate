@@ -1,0 +1,406 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "preserve_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "time_actions": [
+    {
+      "execution_interval_value": "un",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+            "radius_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "radius_value": "rayon_1",
+            "operators_constraint": {
+              "constraint_type": "unit_passes_target_filter",
+              "unit": {
+                "unit_type": "operand_destination"
+              },
+              "target_filter_id": "proies"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr116_proie_1"
+              }
+            ],
+            "include_radius_origin_unit": false
+          },
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr116_stade_1_0"
+              }
+            ],
+            "constraint": {
+              "constraint_type": "composite_and",
+              "constraints": [
+                {
+                  "constraint_type": "composite_not",
+                  "constraint": {
+                    "constraint_type": "unit_passes_unit_constraint",
+                    "unit": {
+                      "unit_type": "current_spawner"
+                    },
+                    "unit_constraint": {
+                      "constraint_type": "has_buff",
+                      "buff": "sgr116_stade_1_0",
+                      "include_pending_buffs": true
+                    }
+                  }
+                },
+                {
+                  "constraint_type": "composite_not",
+                  "constraint": {
+                    "constraint_type": "unit_passes_unit_constraint",
+                    "unit": {
+                      "unit_type": "current_spawner"
+                    },
+                    "unit_constraint": {
+                      "constraint_type": "has_buff",
+                      "buff": "sgr116_stade_1_1",
+                      "include_pending_buffs": true
+                    }
+                  }
+                },
+                {
+                  "constraint_type": "composite_not",
+                  "constraint": {
+                    "constraint_type": "unit_passes_unit_constraint",
+                    "unit": {
+                      "unit_type": "current_spawner"
+                    },
+                    "unit_constraint": {
+                      "constraint_type": "has_buff",
+                      "buff": "sgr116_stade_1_2",
+                      "include_pending_buffs": true
+                    }
+                  }
+                },
+                {
+                  "constraint_type": "composite_not",
+                  "constraint": {
+                    "constraint_type": "unit_passes_unit_constraint",
+                    "unit": {
+                      "unit_type": "current_spawner"
+                    },
+                    "unit_constraint": {
+                      "constraint_type": "has_buff",
+                      "buff": "sgr116_stade_1_3",
+                      "include_pending_buffs": true
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr116_stade_1_1"
+              }
+            ],
+            "constraint": {
+              "constraint_type": "composite_and",
+              "constraints": [
+                {
+                  "constraint_type": "value_comparison",
+                  "value_a": "repas",
+                  "comparison_type": "greater_than_equal_to",
+                  "value_b": "seuil_1_1"
+                },
+                {
+                  "constraint_type": "unit_passes_unit_constraint",
+                  "unit": {
+                    "unit_type": "current_spawner"
+                  },
+                  "unit_constraint": {
+                    "constraint_type": "has_buff",
+                    "buff": "sgr116_stade_1_0",
+                    "include_pending_buffs": true
+                  }
+                },
+                {
+                  "constraint_type": "composite_not",
+                  "constraint": {
+                    "constraint_type": "unit_passes_unit_constraint",
+                    "unit": {
+                      "unit_type": "current_spawner"
+                    },
+                    "unit_constraint": {
+                      "constraint_type": "has_buff",
+                      "buff": "sgr116_stade_1_1",
+                      "include_pending_buffs": true
+                    }
+                  }
+                },
+                {
+                  "constraint_type": "composite_not",
+                  "constraint": {
+                    "constraint_type": "unit_passes_unit_constraint",
+                    "unit": {
+                      "unit_type": "current_spawner"
+                    },
+                    "unit_constraint": {
+                      "constraint_type": "has_buff",
+                      "buff": "sgr116_stade_1_2",
+                      "include_pending_buffs": true
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr116_stade_1_2"
+              }
+            ],
+            "constraint": {
+              "constraint_type": "composite_and",
+              "constraints": [
+                {
+                  "constraint_type": "value_comparison",
+                  "value_a": "repas",
+                  "comparison_type": "greater_than_equal_to",
+                  "value_b": "seuil_1_2"
+                },
+                {
+                  "constraint_type": "unit_passes_unit_constraint",
+                  "unit": {
+                    "unit_type": "current_spawner"
+                  },
+                  "unit_constraint": {
+                    "constraint_type": "has_buff",
+                    "buff": "sgr116_stade_1_1",
+                    "include_pending_buffs": true
+                  }
+                },
+                {
+                  "constraint_type": "composite_not",
+                  "constraint": {
+                    "constraint_type": "unit_passes_unit_constraint",
+                    "unit": {
+                      "unit_type": "current_spawner"
+                    },
+                    "unit_constraint": {
+                      "constraint_type": "has_buff",
+                      "buff": "sgr116_stade_1_2",
+                      "include_pending_buffs": true
+                    }
+                  }
+                },
+                {
+                  "constraint_type": "composite_not",
+                  "constraint": {
+                    "constraint_type": "unit_passes_unit_constraint",
+                    "unit": {
+                      "unit_type": "current_spawner"
+                    },
+                    "unit_constraint": {
+                      "constraint_type": "has_buff",
+                      "buff": "sgr116_stade_1_3",
+                      "include_pending_buffs": true
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr116_stade_1_3"
+              }
+            ],
+            "constraint": {
+              "constraint_type": "composite_and",
+              "constraints": [
+                {
+                  "constraint_type": "value_comparison",
+                  "value_a": "repas",
+                  "comparison_type": "greater_than_equal_to",
+                  "value_b": "seuil_1_3"
+                },
+                {
+                  "constraint_type": "unit_passes_unit_constraint",
+                  "unit": {
+                    "unit_type": "current_spawner"
+                  },
+                  "unit_constraint": {
+                    "constraint_type": "has_buff",
+                    "buff": "sgr116_stade_1_2",
+                    "include_pending_buffs": true
+                  }
+                },
+                {
+                  "constraint_type": "composite_not",
+                  "constraint": {
+                    "constraint_type": "unit_passes_unit_constraint",
+                    "unit": {
+                      "unit_type": "current_spawner"
+                    },
+                    "unit_constraint": {
+                      "constraint_type": "has_buff",
+                      "buff": "sgr116_stade_1_3",
+                      "include_pending_buffs": true
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "execution_interval_value": "deux",
+      "action_group": {
+        "constraint": {
+          "constraint_type": "composite_and",
+          "constraints": [
+            {
+              "constraint_type": "value_comparison",
+              "value_a": "repas",
+              "comparison_type": "greater_than_equal_to",
+              "value_b": "seuil_2_0"
+            },
+            {
+              "constraint_type": "composite_and",
+              "constraints": [
+                {
+                  "constraint_type": "composite_not",
+                  "constraint": {
+                    "constraint_type": "has_enemy_units_in_gravity_well",
+                    "gravity_well_reference_unit": {
+                      "unit_type": "current_spawner"
+                    },
+                    "target_filter_id": "ennemis"
+                  }
+                },
+                {
+                  "constraint_type": "composite_not",
+                  "constraint": {
+                    "constraint_type": "unit_comparison",
+                    "unit_a": {
+                      "unit_type": "current_spawner",
+                      "redirection": "current_gravity_well"
+                    },
+                    "unit_b": {
+                      "unit_type": "none"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "make_dead",
+                "skip_death_sequence": true,
+                "skip_awarding_experience": true,
+                "skip_player_statistics": true
+              }
+            ]
+          },
+          {
+            "action_type": "use_position_operators_on_single_position",
+            "position": {
+              "position_type": "unit_position",
+              "unit": {
+                "unit_type": "current_spawner"
+              }
+            },
+            "position_operators": [
+              {
+                "operator_type": "create_unit",
+                "unit_to_create": "sgr116_charognard_2",
+                "unit_forward": {
+                  "direction_type": "unit_forward",
+                  "unit": {
+                    "unit_type": "current_spawner"
+                  }
+                },
+                "buff_on_created_unit": "sgr116_heritage_2",
+                "copy_parent_buff_memory_values": true
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "gui": {
+    "hud_icon": "sgr116_charognard_hud_icon",
+    "name": "sgr116_festin_name",
+    "visibility_scope": "positive",
+    "is_visible_within_unit_tooltip": true,
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr116_avale",
+            "value_id": "repas",
+            "value_float_format": "no_decimal_place",
+            "is_resolved_value": true
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr116_croissance_1",
+            "value_id": "seuil_1_1"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr116_croissance_2",
+            "value_id": "seuil_1_2"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr116_croissance_3",
+            "value_id": "seuil_1_3"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr116_prochaine_mue",
+            "value_id": "seuil_2_0"
+          }
+        ]
+      }
+    ]
+  }
+}

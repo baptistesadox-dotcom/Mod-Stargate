@@ -1,0 +1,143 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "restart_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "active_duration": "duree",
+  "make_dead_on_current_spawner_ownership_changed_from_buff_ownership": true,
+  "planet_modifiers": [
+    {
+      "buff_planet_modifier_id": "vaisseaux"
+    },
+    {
+      "buff_planet_modifier_id": "exotiques"
+    }
+  ],
+  "time_actions": [
+    {
+      "execution_interval_value": "un",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_units_in_gravity_well_of_unit",
+            "gravity_well_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr110_inverseur_muet",
+                "constraint": {
+                  "constraint_type": "unit_passes_target_filter",
+                  "unit": {
+                    "unit_type": "operand_destination"
+                  },
+                  "target_filter_id": "defenses"
+                }
+              }
+            ]
+          },
+          {
+            "action_type": "use_unit_operators_on_units_in_gravity_well_of_unit",
+            "gravity_well_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr110_inverseur_ancre",
+                "constraint": {
+                  "constraint_type": "unit_passes_target_filter",
+                  "unit": {
+                    "unit_type": "operand_destination"
+                  },
+                  "target_filter_id": "flotte"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_buff_started",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "center",
+              "effect": "bulle"
+            }
+          },
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "play_point_effect",
+                "effect_definition": {
+                  "binding": "action_data_source",
+                  "mesh_point": "center",
+                  "effect": "onde"
+                }
+              }
+            ]
+          },
+          {
+            "action_type": "use_unit_operators_on_units_in_gravity_well_of_unit",
+            "gravity_well_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr110_inverseur_muet",
+                "constraint": {
+                  "constraint_type": "unit_passes_target_filter",
+                  "unit": {
+                    "unit_type": "operand_destination"
+                  },
+                  "target_filter_id": "defenses"
+                }
+              }
+            ]
+          },
+          {
+            "action_type": "use_unit_operators_on_units_in_gravity_well_of_unit",
+            "gravity_well_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr110_inverseur_ancre",
+                "constraint": {
+                  "constraint_type": "unit_passes_target_filter",
+                  "unit": {
+                    "unit_type": "operand_destination"
+                  },
+                  "target_filter_id": "flotte"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "gui": {
+    "hud_icon": "singularity_time_dilation_star_bonus_hud_icon",
+    "name": "sgr110_inverseur_name",
+    "visibility_scope": "positive",
+    "is_visible_within_unit_tooltip": true
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "version": 0,
+  "skin_stages": [
+    {
+      "is_main_view_icon_visible_camera_distance": 90000,
+      "min_camera_distance": 2600,
+      "gui": {
+        "hud_icon": "sgr123_berceau_hud_icon",
+        "hud_monochrome_icon": "sgr123_berceau_main_view_icon",
+        "hud_picture": "sgr123_berceau_hud_picture",
+        "tooltip_picture": "sgr123_berceau_tooltip_picture",
+        "name": "sgr123_berceau_name",
+        "description": "sgr123_berceau_description"
+      },
+      "unit_mesh": {
+        "mesh": "sgr123_berceau",
+        "shader": "ship",
+        "is_shadow_blocker": true
+      },
+      "main_view_icon": {
+        "group": "structure",
+        "icon": "sgr123_berceau_main_view_icon",
+        "selected_icon": "sgr123_berceau_main_view_icon_selected",
+        "sub_selected_icon": "sgr123_berceau_main_view_icon_sub_selected",
+        "has_rotation": false
+      },
+      "effects": {
+        "damage_effects": {
+          "max_damage_effect_count": 20,
+          "damage_effects": [
+            {
+              "max_count": 4,
+              "weight": 6,
+              "hull_percentage_threshold": 0.85,
+              "particle_effect": "sgr101_degats_ori_etincelles_g"
+            },
+            {
+              "max_count": 4,
+              "weight": 6,
+              "hull_percentage_threshold": 0.65,
+              "particle_effect": "sgr101_degats_ori_fuite_g",
+              "sound": "ambient_loop_airdecompression"
+            },
+            {
+              "max_count": 3,
+              "weight": 7,
+              "hull_percentage_threshold": 0.65,
+              "particle_effect": "sgr101_degats_ori_arcs_g",
+              "sound": "ambient_loop_electrical_damage_01"
+            },
+            {
+              "max_count": 4,
+              "weight": 5,
+              "hull_percentage_threshold": 0.45,
+              "particle_effect": "sgr101_degats_ori_fumee_g"
+            },
+            {
+              "max_count": 6,
+              "weight": 14,
+              "hull_percentage_threshold": 0.42,
+              "particle_effect": "sgr101_degats_ori_incendie_g",
+              "sound": "ambient_loop_firedamage"
+            },
+            {
+              "max_count": 4,
+              "weight": 16,
+              "hull_percentage_threshold": 0.25,
+              "particle_effect": "sgr101_degats_ori_brasier_g",
+              "sound": "ambient_loop_firepillar_damage"
+            },
+            {
+              "max_count": 2,
+              "weight": 16,
+              "hull_percentage_threshold": 0.22,
+              "particle_effect": "sgr101_degats_ori_agonie_g"
+            }
+          ]
+        },
+        "flair_effects": [
+          {
+            "mesh_point_name": "flair.coeur_0",
+            "particle_effect": "sgr96_ori_coeur_478"
+          }
+        ],
+        "shield_effect": "sgr_bouclier_sgr123_berceau"
+      },
+      "sounds": {
+        "dialogue": {
+          "spawned": {
+            "neutral": [
+              "sgr_eaw_vox_priest_priest_select_1",
+              "sgr_eaw_vox_priest_priest_select_2",
+              "sgr_eaw_vox_ori_prior_ori_p_select_1",
+              "sgr_eaw_vox_ori_prior_ori_p_select_2"
+            ]
+          },
+          "selected": {
+            "neutral": [
+              "sgr_eaw_vox_priest_priest_select_1",
+              "sgr_eaw_vox_priest_priest_select_2",
+              "sgr_eaw_vox_ori_prior_ori_p_select_1",
+              "sgr_eaw_vox_ori_prior_ori_p_select_2",
+              "sgr_eaw_vox_ori_prior_ori_p_select_3"
+            ],
+            "scared": [
+              "sgr_eaw_vox_priest_priest_select_1",
+              "sgr_eaw_vox_priest_priest_select_2",
+              "sgr_eaw_vox_ori_prior_ori_p_select_1"
+            ]
+          }
+        }
+      },
+      "death_sequence_group": "advent_planetmodulelarge"
+    }
+  ]
+}

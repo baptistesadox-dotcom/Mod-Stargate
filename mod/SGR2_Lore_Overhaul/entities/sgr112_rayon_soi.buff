@@ -1,0 +1,69 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "preserve_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "active_duration": "garde",
+  "make_dead_when_no_child_buffs_exist": true,
+  "make_dead_when_no_child_buffs_exist_delay_time": "un",
+  "unit_mutations": [
+    "disable_can_use_weapons",
+    "disable_can_shields_absorb_damage",
+    "disable_can_hyperspace"
+  ],
+  "time_actions": [
+    {
+      "execution_interval_value": "un",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "target"
+            },
+            "operators": [
+              {
+                "operator_type": "play_weapon_effects",
+                "effect_alias_binding": "unit_skin",
+                "mesh_point": "ability.1",
+                "effects": {
+                  "beam_effect": "sgr112_rayon"
+                },
+                "beam_duration": "un"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_buff_started",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "target"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr112_rayon_prise"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "gui": {
+    "hud_icon": "sgr112_ravisseur_hud_icon",
+    "name": "sgr112_rayon_name",
+    "visibility_scope": "positive"
+  }
+}

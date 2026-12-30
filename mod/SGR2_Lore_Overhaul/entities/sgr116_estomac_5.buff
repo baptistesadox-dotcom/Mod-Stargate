@@ -1,0 +1,170 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "preserve_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "time_actions": [
+    {
+      "execution_interval_value": "un",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+            "radius_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "radius_value": "rayon_5",
+            "operators_constraint": {
+              "constraint_type": "unit_passes_target_filter",
+              "unit": {
+                "unit_type": "operand_destination"
+              },
+              "target_filter_id": "proies"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr116_proie_5"
+              }
+            ],
+            "include_radius_origin_unit": false
+          }
+        ]
+      }
+    },
+    {
+      "first_action_delay_time_value": "delai",
+      "execution_interval_count_value": "fixed_one",
+      "action_group": {
+        "actions": [
+          {
+            "constraint": {
+              "constraint_type": "value_comparison",
+              "value_a": "repas",
+              "comparison_type": "less_than",
+              "value_b": "seuil_5_0"
+            },
+            "action_type": "change_buff_memory_float_value",
+            "float_variable": "repas",
+            "math_operators": [
+              {
+                "operator_type": "assign",
+                "operand_value": "seuil_5_0"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "execution_interval_value": "deux",
+      "action_group": {
+        "constraint": {
+          "constraint_type": "composite_and",
+          "constraints": [
+            {
+              "constraint_type": "value_comparison",
+              "value_a": "repas",
+              "comparison_type": "greater_than_equal_to",
+              "value_b": "seuil_6_0"
+            },
+            {
+              "constraint_type": "composite_and",
+              "constraints": [
+                {
+                  "constraint_type": "composite_not",
+                  "constraint": {
+                    "constraint_type": "has_enemy_units_in_gravity_well",
+                    "gravity_well_reference_unit": {
+                      "unit_type": "current_spawner"
+                    },
+                    "target_filter_id": "ennemis"
+                  }
+                },
+                {
+                  "constraint_type": "composite_not",
+                  "constraint": {
+                    "constraint_type": "unit_comparison",
+                    "unit_a": {
+                      "unit_type": "current_spawner",
+                      "redirection": "current_gravity_well"
+                    },
+                    "unit_b": {
+                      "unit_type": "none"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "make_dead",
+                "skip_death_sequence": true,
+                "skip_awarding_experience": true,
+                "skip_player_statistics": true
+              }
+            ]
+          },
+          {
+            "action_type": "use_position_operators_on_single_position",
+            "position": {
+              "position_type": "unit_position",
+              "unit": {
+                "unit_type": "current_spawner"
+              }
+            },
+            "position_operators": [
+              {
+                "operator_type": "create_unit",
+                "unit_to_create": "sgr116_charognard_6",
+                "unit_forward": {
+                  "direction_type": "unit_forward",
+                  "unit": {
+                    "unit_type": "current_spawner"
+                  }
+                },
+                "buff_on_created_unit": "sgr116_heritage_6",
+                "copy_parent_buff_memory_values": true
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "gui": {
+    "hud_icon": "sgr116_charognard_5_hud_icon",
+    "name": "sgr116_festin_name",
+    "visibility_scope": "positive",
+    "is_visible_within_unit_tooltip": true,
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr116_avale",
+            "value_id": "repas",
+            "value_float_format": "no_decimal_place",
+            "is_resolved_value": true
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr116_prochaine_mue",
+            "value_id": "seuil_6_0"
+          }
+        ]
+      }
+    ]
+  }
+}

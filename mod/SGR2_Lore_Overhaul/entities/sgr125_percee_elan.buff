@@ -1,0 +1,110 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "restart_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "active_duration": "duree",
+  "unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "vitesse"
+    },
+    {
+      "buff_unit_modifier_id": "elan"
+    },
+    {
+      "buff_unit_modifier_id": "virage"
+    }
+  ],
+  "time_actions": [
+    {
+      "execution_interval_value": "quart",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+            "radius_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "radius_value": "rayon",
+            "operators_constraint": {
+              "constraint_type": "unit_passes_target_filter",
+              "unit": {
+                "unit_type": "operand_destination"
+              },
+              "target_filter_id": "petits"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr125_ecarte"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_buff_started",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "unit_skin",
+              "mesh_point": "exhaust.0",
+              "effect": "sgr125_percee_flamme"
+            }
+          },
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "unit_skin",
+              "mesh_point": "exhaust.1",
+              "effect": "sgr125_percee_flamme"
+            }
+          },
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "unit_skin",
+              "mesh_point": "exhaust.2",
+              "effect": "sgr125_percee_flamme"
+            }
+          },
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "unit_skin",
+              "mesh_point": "exhaust.3",
+              "effect": "sgr125_percee_flamme"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "gui": {
+    "hud_icon": "sgr125_percee_hud_icon",
+    "name": "sgr125_percee_name",
+    "visibility_scope": "positive",
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "vitesse"
+          },
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "virage"
+          }
+        ]
+      }
+    ]
+  }
+}

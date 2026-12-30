@@ -1,0 +1,352 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": 1,
+      "name": "Centre",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    }
+  ],
+  "emitters": [
+    {
+      "id": 2,
+      "name": "Plaques",
+      "type": "sphere",
+      "emit_max_particle_count": [
+        8,
+        8
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          16,
+          16
+        ]
+      },
+      "particle": {
+        "type": "mesh",
+        "render_layer": 0,
+        "max_duration": [
+          0.8,
+          0.88
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0.12,
+          0.12
+        ],
+        "fade_out_time": [
+          0.05,
+          0.05
+        ],
+        "billboard": {
+          "width": [
+            1,
+            1
+          ],
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ]
+        },
+        "mesh": {
+          "shader": "ship",
+          "mesh": "sgr126_plaque",
+          "scale": [
+            0.224,
+            0.4
+          ]
+        },
+        "roll": [
+          0,
+          6.283185
+        ],
+        "pitch": [
+          0,
+          6.283185
+        ],
+        "yaw": [
+          0,
+          6.283185
+        ]
+      },
+      "use_surface": true,
+      "radius_x": [
+        247,
+        247
+      ],
+      "radius_y": [
+        190,
+        190
+      ],
+      "radius_z": [
+        304,
+        304
+      ],
+      "radial_velocity": [
+        -154.375,
+        -140.3409090909091
+      ],
+      "azimuthal_tangential_velocity": [
+        0,
+        0
+      ],
+      "polar_tangential_velocity": [
+        0,
+        0
+      ],
+      "latitude_angle_range": [
+        0,
+        6.283185
+      ],
+      "longitude_angle_range": [
+        0,
+        6.283185
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Soudure",
+      "type": "sphere",
+      "emit_start_delay": [
+        0.72,
+        0.72
+      ],
+      "emit_max_particle_count": [
+        24,
+        24
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          21.818181818181817,
+          21.818181818181817
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "camera_offset": [
+          -73.60000000000001,
+          -73.60000000000001
+        ],
+        "max_duration": [
+          0.12,
+          0.3
+        ],
+        "color": "fffff0dc",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0.15,
+          0.15
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            41.6,
+            92.8
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "flare_2",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.9,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "use_surface": false,
+      "radius_x": [
+        110.5,
+        110.5
+      ],
+      "radius_y": [
+        59.5,
+        59.5
+      ],
+      "radius_z": [
+        161.5,
+        161.5
+      ],
+      "radial_velocity": [
+        0,
+        0
+      ],
+      "azimuthal_tangential_velocity": [
+        0,
+        0
+      ],
+      "polar_tangential_velocity": [
+        0,
+        0
+      ],
+      "latitude_angle_range": [
+        0,
+        6.283185
+      ],
+      "longitude_angle_range": [
+        0,
+        6.283185
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Gouttes",
+      "type": "sphere",
+      "emit_start_delay": [
+        0.76,
+        0.76
+      ],
+      "emit_max_particle_count": [
+        72,
+        72
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "camera_offset": [
+          -73.60000000000001,
+          -73.60000000000001
+        ],
+        "max_duration": [
+          0.3,
+          0.8
+        ],
+        "color": "ffffc890",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          0.4,
+          0.4
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "width": [
+            1.6,
+            3.2
+          ],
+          "height": [
+            8.96,
+            24.32
+          ],
+          "texture_0": "radial_glow",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2.2,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "use_surface": false,
+      "radius_x": [
+        110.5,
+        110.5
+      ],
+      "radius_y": [
+        59.5,
+        59.5
+      ],
+      "radius_z": [
+        161.5,
+        161.5
+      ],
+      "radial_velocity": [
+        16,
+        60.800000000000004
+      ],
+      "azimuthal_tangential_velocity": [
+        0,
+        0
+      ],
+      "polar_tangential_velocity": [
+        0,
+        0
+      ],
+      "latitude_angle_range": [
+        0,
+        6.283185
+      ],
+      "longitude_angle_range": [
+        0,
+        6.283185
+      ]
+    }
+  ],
+  "modifiers": [
+    {
+      "id": 3,
+      "name": "Tourne",
+      "type": "rotate",
+      "op": "around_axis",
+      "angular_velocity": [
+        -2.6,
+        2.6
+      ]
+    }
+  ],
+  "emitter_to_node_attachments": [
+    {
+      "attacher_id": 2,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 4,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 5,
+      "attachee_id": 1
+    }
+  ],
+  "modifier_to_emitter_attachments": [
+    {
+      "attacher_id": 3,
+      "attachee_id": 2
+    }
+  ],
+  "max_effect_radius_scalar": 2.6
+}

@@ -1,0 +1,53 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "preserve_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "active_duration": "poussee",
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_buff_started",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "start_repel_from_unit",
+            "repulsion_origin_unit": {
+              "unit_type": "previous_spawner"
+            },
+            "starting_linear_speed_value": "depart",
+            "terminal_linear_speed_value": "terme",
+            "time_to_terminal_linear_speed_value": "temps"
+          },
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_damage",
+                "damage_source": "ability",
+                "damage_affect_type": "hull_and_armor_and_shields",
+                "damage_value": "choc",
+                "penetration_value": "perce"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "trigger_event_type": "on_buff_made_dead",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "stop_repel_from_unit"
+          }
+        ]
+      }
+    }
+  ]
+}

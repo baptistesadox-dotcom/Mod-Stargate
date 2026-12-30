@@ -1,0 +1,103 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": 1,
+      "name": "Centre",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    }
+  ],
+  "emitters": [
+    {
+      "id": 2,
+      "name": "Feu",
+      "type": "point",
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          200,
+          200
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "camera_offset": [
+          -160,
+          -160
+        ],
+        "max_duration": [
+          0.3,
+          0.3
+        ],
+        "color": "ffff3a20",
+        "fade_in_time": [
+          0.02,
+          0.02
+        ],
+        "fade_out_time": [
+          0.24,
+          0.24
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            430,
+            600
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "flare_2",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.8,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    }
+  ],
+  "modifiers": [],
+  "emitter_to_node_attachments": [
+    {
+      "attacher_id": 2,
+      "attachee_id": 1
+    }
+  ],
+  "modifier_to_emitter_attachments": [],
+  "max_effect_radius_scalar": 1.2
+}

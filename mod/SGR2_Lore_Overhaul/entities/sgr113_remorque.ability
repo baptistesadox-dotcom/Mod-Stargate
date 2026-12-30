@@ -1,0 +1,75 @@
+{
+  "version": 0,
+  "action_data_source": "sgr113_remorque",
+  "active_actions": {
+    "cooldown_time": "attente",
+    "actions": {
+      "constraint": {
+        "constraint_type": "has_valid_targets_in_radius",
+        "radius_origin_unit": {
+          "unit_type": "current_spawner"
+        },
+        "target_filter_id": "base",
+        "radius_value": "pres",
+        "target_count_value": "fixed_one"
+      },
+      "actions": [
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "current_spawner"
+          },
+          "operators": [
+            {
+              "operator_type": "apply_buff",
+              "buff": "sgr113_remorque_soi"
+            }
+          ]
+        }
+      ]
+    },
+    "targeting_type": "position_targeted",
+    "targeting_ui": "pick_gravity_well",
+    "position_target_gravity_well_must_be_fully_detected": true,
+    "position_target_relocates_owner_unit": true,
+    "between_gravity_well_range": "portee",
+    "stop_use_type": "on_spawned_buff_removed",
+    "watched_buff": "sgr113_remorque_soi"
+  },
+  "gui": {
+    "hud_icon": "sgr113_remorqueur_hud_icon",
+    "tooltip_picture": "sgr113_remorqueur_tooltip_picture",
+    "name": "sgr113_remorque_name",
+    "description": "sgr113_remorque_description",
+    "targeting": {
+      "targeting_type": "between_gravity_well_range",
+      "values": {
+        "range": "portee"
+      }
+    },
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.charge_delay",
+            "value_id": "charge",
+            "value_suffix": "seconds"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr113_remorque_arrivee_ligne",
+            "value_id": "arrivee",
+            "value_suffix": "seconds"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr113_remorque_vide_ligne",
+            "value_id": "vide",
+            "value_suffix": "seconds"
+          }
+        ]
+      }
+    ]
+  }
+}

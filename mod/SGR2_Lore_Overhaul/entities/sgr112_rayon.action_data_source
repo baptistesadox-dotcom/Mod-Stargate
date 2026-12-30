@@ -1,0 +1,158 @@
+{
+  "version": 0,
+  "target_filters": [
+    {
+      "target_filter_id": "volable",
+      "target_filter": {
+        "unit_types": [
+          "structure"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_fully_built"
+          },
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "composite_or",
+              "constraints": [
+                {
+                  "constraint_type": "has_definition",
+                  "unit_definition": "tauri_orbital_horizon_cannon"
+                },
+                {
+                  "constraint_type": "has_definition",
+                  "unit_definition": "ancients_dakara_superweapon"
+                },
+                {
+                  "constraint_type": "has_definition",
+                  "unit_definition": "wraith_orbital_cloning"
+                }
+              ]
+            }
+          },
+          {
+            "constraint_type": "composite_or",
+            "constraints": [
+              {
+                "constraint_type": "composite_not",
+                "constraint": {
+                  "constraint_type": "has_shields"
+                }
+              },
+              {
+                "constraint_type": "has_missing_shields",
+                "percentage_missing_threshold": 0.999
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "attente",
+      "action_value": {
+        "values": [
+          120
+        ]
+      }
+    },
+    {
+      "action_value_id": "duree",
+      "action_value": {
+        "values": [
+          5
+        ]
+      }
+    },
+    {
+      "action_value_id": "garde",
+      "action_value": {
+        "values": [
+          7
+        ]
+      }
+    },
+    {
+      "action_value_id": "portee",
+      "action_value": {
+        "values": [
+          5000
+        ]
+      }
+    },
+    {
+      "action_value_id": "marge",
+      "action_value": {
+        "values": [
+          7000
+        ]
+      }
+    },
+    {
+      "action_value_id": "un",
+      "action_value": {
+        "values": [
+          1
+        ]
+      }
+    },
+    {
+      "action_value_id": "part",
+      "action_value": {
+        "values": [
+          0.7
+        ]
+      }
+    },
+    {
+      "action_value_id": "credits",
+      "action_value": {
+        "transform_type": "per_credit_price",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          0.7
+        ]
+      }
+    },
+    {
+      "action_value_id": "metal",
+      "action_value": {
+        "transform_type": "per_metal_price",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          0.7
+        ]
+      }
+    },
+    {
+      "action_value_id": "cristal",
+      "action_value": {
+        "transform_type": "per_crystal_price",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          0.7
+        ]
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "disparition",
+      "alias_binding": {
+        "particle_effect": "sgr101_teleport"
+      }
+    }
+  ]
+}

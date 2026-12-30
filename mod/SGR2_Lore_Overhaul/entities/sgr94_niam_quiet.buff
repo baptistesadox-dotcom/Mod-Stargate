@@ -23,27 +23,6 @@
           }
         ]
       }
-    },
-    {
-      "trigger_event_type": "on_ability_executed",
-      "action_group": {
-        "constraint": {
-          "constraint_type": "unit_passes_unit_constraint",
-          "unit": {
-            "unit_type": "current_spawner"
-          },
-          "unit_constraint": {
-            "constraint_type": "is_using_ability",
-            "ability": "ancients_aurora_drone_swarm"
-          }
-        },
-        "actions": [
-          {
-            "action_type": "make_buff_dead",
-            "buff": "current_buff"
-          }
-        ]
-      }
     }
   ],
   "gui": {

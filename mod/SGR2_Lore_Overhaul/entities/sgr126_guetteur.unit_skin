@@ -1,0 +1,532 @@
+{
+  "version": 0,
+  "name": {
+    "group": "capital_ship"
+  },
+  "skin_stages": [
+    {
+      "is_main_view_icon_visible_camera_distance": 110000,
+      "min_camera_distance": 1950,
+      "gui": {
+        "hud_icon": "sgr125_croiseur_michael_hud_icon",
+        "hud_monochrome_icon": "sgr125_croiseur_michael_main_view_icon",
+        "hud_picture": "sgr125_croiseur_michael_hud_picture",
+        "tooltip_picture": "sgr125_croiseur_michael_tooltip_picture",
+        "name": "sgr126_guetteur_name",
+        "description": "sgr126_guetteur_description"
+      },
+      "unit_mesh": {
+        "mesh": "sgr125_croiseur_michael",
+        "shader": "ship",
+        "is_shadow_blocker": true
+      },
+      "main_view_icon": {
+        "group": "capital_ship",
+        "icon": "sgr125_croiseur_michael_main_view_icon",
+        "selected_icon": "sgr125_croiseur_michael_main_view_icon_selected",
+        "sub_selected_icon": "sgr125_croiseur_michael_main_view_icon_sub_selected"
+      },
+      "effects": {
+        "exhaust_effects": {
+          "particle_effects": [
+            {
+              "mesh_point": "exhaust.0",
+              "particle_effect": "sgr125_flamme"
+            },
+            {
+              "mesh_point": "exhaust.1",
+              "particle_effect": "sgr125_flamme"
+            },
+            {
+              "mesh_point": "exhaust.2",
+              "particle_effect": "sgr125_flamme"
+            },
+            {
+              "mesh_point": "exhaust.3",
+              "particle_effect": "sgr125_flamme"
+            }
+          ]
+        },
+        "hyperspace_effects": {
+          "charge_effect": "hyperspace_ancients_supercapital_chargeup",
+          "charge_effect_between_stars": "hyperspace_ancients_supercapital_chargeup_interstellar",
+          "charge_effect_destabilized": "hyperspace_ancients_supercapital_chargeup_unstable",
+          "travel_effect": "hyperspace_ancients_supercapital_travel",
+          "travel_effect_between_stars": "hyperspace_ancients_supercapital_travel_interstellar",
+          "travel_effect_destabilized": "hyperspace_ancients_supercapital_travel_unstable",
+          "exit_effect": "hyperspace_ancients_supercapital_exit",
+          "charge_sound": "hyperspace_chargeup",
+          "enter_sound": "sgr_eaw_sfx_engine_hyperspace_enter",
+          "exit_sound": "sgr_eaw_sfx_engine_hyperspace_off"
+        },
+        "damage_effects": {
+          "max_damage_effect_count": 14,
+          "damage_effects": [
+            {
+              "max_count": 4,
+              "weight": 6,
+              "hull_percentage_threshold": 0.85,
+              "particle_effect": "sgr101_degats_wraith_etincelles_t"
+            },
+            {
+              "max_count": 4,
+              "weight": 6,
+              "hull_percentage_threshold": 0.65,
+              "particle_effect": "sgr101_degats_wraith_fuite_t",
+              "sound": "ambient_loop_airdecompression"
+            },
+            {
+              "max_count": 3,
+              "weight": 7,
+              "hull_percentage_threshold": 0.65,
+              "particle_effect": "sgr101_degats_wraith_arcs_t",
+              "sound": "ambient_loop_electrical_damage_01"
+            },
+            {
+              "max_count": 4,
+              "weight": 5,
+              "hull_percentage_threshold": 0.45,
+              "particle_effect": "sgr101_degats_wraith_fumee_t"
+            },
+            {
+              "max_count": 6,
+              "weight": 14,
+              "hull_percentage_threshold": 0.42,
+              "particle_effect": "sgr101_degats_wraith_incendie_t",
+              "sound": "ambient_loop_firedamage"
+            },
+            {
+              "max_count": 4,
+              "weight": 16,
+              "hull_percentage_threshold": 0.25,
+              "particle_effect": "sgr101_degats_wraith_brasier_t",
+              "sound": "ambient_loop_firepillar_damage"
+            },
+            {
+              "max_count": 2,
+              "weight": 16,
+              "hull_percentage_threshold": 0.22,
+              "particle_effect": "sgr101_degats_wraith_agonie_t"
+            }
+          ]
+        },
+        "level_up_effect": "titan_levelup",
+        "level_up_sound": "capitalship_levelup",
+        "effect_alias_bindings": [
+          {
+            "alias_name": "wraith_plasma_heavy_muzzle",
+            "alias_binding": {
+              "particle_effect": "advent_plasma_bolt_heavy_muzzle",
+              "sounds": [
+                "sgr893_weapon_wraith_plasma_heavy_muzzle",
+                "sgr893_weapon_wraith_plasma_heavy_muzzle_alt1",
+                "sgr893_weapon_wraith_plasma_heavy_muzzle_alt2"
+              ]
+            }
+          },
+          {
+            "alias_name": "wraith_plasma_heavy_travel",
+            "alias_binding": {
+              "particle_effect": "wraith_plasma_bolt_heavy"
+            }
+          },
+          {
+            "alias_name": "wraith_plasma_heavy_hit_hull",
+            "alias_binding": {
+              "particle_effect": "advent_plasma_heavy_bolt_impact",
+              "sounds": [
+                "weapon_impact_energy_heavy_hithull",
+                "weapon_impact_energy_heavy_hithull_01",
+                "weapon_impact_energy_heavy_hithull_02"
+              ]
+            }
+          },
+          {
+            "alias_name": "wraith_plasma_heavy_hit_shield",
+            "alias_binding": {
+              "particle_effect": "advent_plasma_heavy_bolt_impact",
+              "sounds": [
+                "weapon_impact_generic_heavy_hitshields",
+                "weapon_impact_generic_heavy_hitshields_01",
+                "weapon_impact_generic_heavy_hitshields_02",
+                "weapon_impact_generic_heavy_hitshields_03"
+              ]
+            }
+          },
+          {
+            "alias_name": "wraith_plasma_medium_muzzle",
+            "alias_binding": {
+              "particle_effect": "advent_plasma_bolt_antiarmor_muzzle",
+              "sounds": [
+                "sgr893_weapon_wraith_plasma_heavy_muzzle",
+                "sgr893_weapon_wraith_plasma_heavy_muzzle_alt1",
+                "sgr893_weapon_wraith_plasma_heavy_muzzle_alt2"
+              ]
+            }
+          },
+          {
+            "alias_name": "wraith_plasma_medium_travel",
+            "alias_binding": {
+              "particle_effect": "wraith_plasma_bolt_medium"
+            }
+          },
+          {
+            "alias_name": "wraith_plasma_medium_hit_hull",
+            "alias_binding": {
+              "particle_effect": "advent_plasma_anti_armor_bolt_impact",
+              "sounds": [
+                "weapon_impact_energy_heavy_hithull",
+                "weapon_impact_energy_heavy_hithull_01",
+                "weapon_impact_energy_heavy_hithull_02"
+              ]
+            }
+          },
+          {
+            "alias_name": "wraith_plasma_medium_hit_shield",
+            "alias_binding": {
+              "particle_effect": "advent_plasma_anti_armor_bolt_impact",
+              "sounds": [
+                "weapon_impact_generic_heavy_hitshields",
+                "weapon_impact_generic_heavy_hitshields_01",
+                "weapon_impact_generic_heavy_hitshields_02",
+                "weapon_impact_generic_heavy_hitshields_03"
+              ]
+            }
+          },
+          {
+            "alias_name": "wraith_plasma_light_muzzle",
+            "alias_binding": {
+              "particle_effect": "advent_plasma_bolt_muzzle",
+              "sounds": [
+                "sgr893_weapon_wraith_plasma_light_muzzle",
+                "sgr893_weapon_wraith_plasma_light_muzzle_alt1"
+              ]
+            }
+          },
+          {
+            "alias_name": "wraith_plasma_light_travel",
+            "alias_binding": {
+              "particle_effect": "wraith_plasma_bolt_light"
+            }
+          },
+          {
+            "alias_name": "wraith_plasma_light_hit_hull",
+            "alias_binding": {
+              "particle_effect": "advent_plasma_bolt_impact",
+              "sounds": [
+                "weapon_impact_energy_medium_hithull",
+                "weapon_impact_energy_medium_hithull_01",
+                "weapon_impact_energy_medium_hithull_02"
+              ]
+            }
+          },
+          {
+            "alias_name": "wraith_plasma_light_hit_shield",
+            "alias_binding": {
+              "particle_effect": "advent_plasma_bolt_impact",
+              "sounds": [
+                "weapon_impact_generic_medium_hitshields",
+                "weapon_impact_generic_medium_hitshields_01",
+                "weapon_impact_generic_medium_hitshields_02",
+                "weapon_impact_generic_medium_hitshields_03"
+              ]
+            }
+          },
+          {
+            "alias_name": "wraith_plasma_pd_muzzle",
+            "alias_binding": {
+              "particle_effect": "advent_laser_bolt_pd_muzzle",
+              "sounds": [
+                "sgr893_weapon_wraith_plasma_light_muzzle",
+                "sgr893_weapon_wraith_plasma_light_muzzle_alt1"
+              ]
+            }
+          },
+          {
+            "alias_name": "wraith_plasma_pd_travel",
+            "alias_binding": {
+              "particle_effect": "wraith_plasma_bolt_pd"
+            }
+          },
+          {
+            "alias_name": "wraith_plasma_pd_hit_hull",
+            "alias_binding": {
+              "particle_effect": "advent_laser_bolt_impact_pd",
+              "sounds": [
+                "weapon_impact_energy_pointdefense_hithull",
+                "weapon_impact_energy_pointdefense_hithull_01",
+                "weapon_impact_energy_pointdefense_hithull_02"
+              ]
+            }
+          },
+          {
+            "alias_name": "wraith_plasma_pd_hit_shield",
+            "alias_binding": {
+              "particle_effect": "advent_laser_bolt_impact_pd",
+              "sounds": [
+                "weapon_impact_generic_pointdefense_hitshields",
+                "weapon_impact_generic_pointdefense_hitshields_01",
+                "weapon_impact_generic_pointdefense_hitshields_02",
+                "weapon_impact_generic_pointdefense_hitshields_03"
+              ]
+            }
+          },
+          {
+            "alias_name": "advent_battle_capital_ship_planet_bombing_weapon_muzzle",
+            "alias_binding": {
+              "particle_effect": "weapon_psicapitalplanetbombing_muzzle",
+              "sounds": [
+                "weapon_muzzle_psi_planetbomb",
+                "weapon_muzzle_psi_planetbomb_01"
+              ]
+            }
+          },
+          {
+            "alias_name": "advent_battle_capital_ship_planet_bombing_weapon_projectile_travel",
+            "alias_binding": {
+              "particle_effect": "advent_plasma_nuke_bolt_capital_ship"
+            }
+          },
+          {
+            "alias_name": "advent_battle_capital_ship_planet_bombing_weapon_hit_hull",
+            "alias_binding": {
+              "particle_effect": "advent_nuke",
+              "sounds": [
+                "weapon_impact_psi_planetbomb"
+              ]
+            }
+          },
+          {
+            "alias_name": "advent_battle_capital_ship_planet_bombing_weapon_hit_shield",
+            "alias_binding": {
+              "particle_effect": "advent_nuke",
+              "sounds": [
+                "weapon_impact_psi_planetbomb"
+              ]
+            }
+          },
+          {
+            "alias_name": "sgr125_lance",
+            "alias_binding": {
+              "beam": "sgr125_lance"
+            }
+          },
+          {
+            "alias_name": "sgr125_lance_son",
+            "alias_binding": {
+              "beam": "sgr125_lance",
+              "sounds": [
+                "ability_loop_phase_energy_disintegrationbeam"
+              ]
+            }
+          },
+          {
+            "alias_name": "sgr125_lance_suite",
+            "alias_binding": {
+              "beam": "sgr125_lance_suite"
+            }
+          },
+          {
+            "alias_name": "sgr125_lance_charge",
+            "alias_binding": {
+              "particle_effect": "sgr125_lance_charge",
+              "sounds": [
+                "ability_muzzle_phase_energy_disintegrationbeam"
+              ]
+            }
+          },
+          {
+            "alias_name": "sgr125_lance_impact",
+            "alias_binding": {
+              "particle_effect": "sgr125_lance_impact",
+              "sounds": [
+                "weapon_impact_energy_heavy_hithull",
+                "weapon_impact_energy_heavy_hithull_01",
+                "weapon_impact_energy_heavy_hithull_02"
+              ]
+            }
+          },
+          {
+            "alias_name": "sgr125_bordee_bouche",
+            "alias_binding": {
+              "particle_effect": "sgr125_bordee_bouche"
+            }
+          },
+          {
+            "alias_name": "sgr125_bordee_bouche_son",
+            "alias_binding": {
+              "particle_effect": "sgr125_bordee_bouche",
+              "sounds": [
+                "sgr893_weapon_wraith_plasma_heavy_muzzle",
+                "sgr893_weapon_wraith_plasma_heavy_muzzle_alt1",
+                "sgr893_weapon_wraith_plasma_heavy_muzzle_alt2"
+              ]
+            }
+          },
+          {
+            "alias_name": "sgr125_bordee_trait",
+            "alias_binding": {
+              "particle_effect": "sgr125_bordee_trait"
+            }
+          },
+          {
+            "alias_name": "sgr125_bordee_impact",
+            "alias_binding": {
+              "particle_effect": "sgr125_bordee_impact"
+            }
+          },
+          {
+            "alias_name": "sgr125_bordee_eclat",
+            "alias_binding": {
+              "particle_effect": "sgr125_bordee_eclat",
+              "sounds": [
+                "weapon_impact_energy_heavy_hithull",
+                "weapon_impact_energy_heavy_hithull_01",
+                "weapon_impact_energy_heavy_hithull_02"
+              ]
+            }
+          },
+          {
+            "alias_name": "sgr125_percee_flamme",
+            "alias_binding": {
+              "particle_effect": "sgr125_percee_flamme"
+            }
+          },
+          {
+            "alias_name": "sgr125_tir_proue",
+            "alias_binding": {
+              "particle_effect": "sgr125_tir_proue"
+            }
+          },
+          {
+            "alias_name": "sgr125_tir_flanc",
+            "alias_binding": {
+              "particle_effect": "sgr125_tir_flanc"
+            }
+          },
+          {
+            "alias_name": "sgr125_percee_onde",
+            "alias_binding": {
+              "particle_effect": "sgr125_percee_onde",
+              "sounds": [
+                "ability_activate_phase_powersurge"
+              ]
+            }
+          }
+        ]
+      },
+      "sounds": {
+        "move_sounds": {
+          "engine": "sgr_eaw_sfx_engine_wraith_hive_engine",
+          "hyperspace_travel": "hyperspace_travel"
+        },
+        "dialogue": {
+          "spawned": {
+            "neutral": [
+              "sgr_eaw_vox_michael_michael_select_1",
+              "sgr_eaw_vox_michael_michael_select_2"
+            ]
+          },
+          "selected": {
+            "neutral": [
+              "sgr_eaw_vox_michael_michael_select_1",
+              "sgr_eaw_vox_michael_michael_select_2"
+            ],
+            "scared": [
+              "sgr_eaw_vox_michael_michael_select_2",
+              "sgr_eaw_vox_michael_michael_select_1"
+            ]
+          },
+          "order_issued": {
+            "neutral": [
+              "sgr_eaw_vox_michael_michael_move_1",
+              "sgr_eaw_vox_michael_michael_move_2",
+              "sgr_eaw_vox_michael_michael_move_3"
+            ],
+            "scared": [
+              "sgr_eaw_vox_michael_michael_move_1",
+              "sgr_eaw_vox_michael_michael_move_2",
+              "sgr_eaw_vox_michael_michael_move_3"
+            ]
+          },
+          "attack_order_issued": {
+            "neutral": [
+              "sgr_eaw_vox_michael_michael_attack_1",
+              "sgr_eaw_vox_michael_michael_attack_2",
+              "sgr_eaw_vox_michael_michael_attack_3",
+              "sgr_eaw_vox_michael_michael_attack_4"
+            ],
+            "scared": [
+              "sgr_eaw_vox_michael_michael_attack_1",
+              "sgr_eaw_vox_michael_michael_attack_2",
+              "sgr_eaw_vox_michael_michael_attack_3",
+              "sgr_eaw_vox_michael_michael_attack_4"
+            ]
+          },
+          "hyperspace_charge_started": {
+            "neutral": [
+              "sgr_eaw_vox_michael_michael_move_1",
+              "sgr_eaw_vox_michael_michael_move_2",
+              "sgr_eaw_vox_michael_michael_move_3"
+            ]
+          },
+          "retreat": {
+            "neutral": [
+              "sgr_eaw_vox_michael_michael_move_1",
+              "sgr_eaw_vox_michael_michael_move_2",
+              "sgr_eaw_vox_michael_michael_move_3"
+            ],
+            "scared": [
+              "sgr_eaw_vox_michael_michael_lost_hp",
+              "sgr_eaw_vox_michael_michael_move_1"
+            ]
+          },
+          "shields_down": {
+            "neutral": [
+              "sgr_eaw_vox_michael_michael_lost_hp"
+            ],
+            "scared": [
+              "sgr_eaw_vox_michael_michael_lost_hp"
+            ]
+          },
+          "armor_down": {
+            "neutral": [
+              "sgr_eaw_vox_michael_michael_lost_hp",
+              "sgr_eaw_vox_michael_michael_low_hp"
+            ],
+            "scared": [
+              "sgr_eaw_vox_michael_michael_low_hp"
+            ]
+          },
+          "became_crippled": {
+            "neutral": [
+              "sgr_eaw_vox_michael_michael_critical_hp",
+              "sgr_eaw_vox_michael_michael_low_hp"
+            ],
+            "scared": [
+              "sgr_eaw_vox_michael_michael_critical_hp"
+            ]
+          },
+          "destroyed": {
+            "neutral": [
+              "sgr_eaw_vox_michael_michael_defeat"
+            ],
+            "scared": [
+              "sgr_eaw_vox_michael_michael_defeat"
+            ]
+          },
+          "cannot_hyperspace": {
+            "neutral": [
+              "sgr_eaw_vox_michael_michael_lost_hp",
+              "sgr_eaw_vox_michael_michael_attack_1"
+            ],
+            "scared": [
+              "sgr_eaw_vox_michael_michael_low_hp"
+            ]
+          }
+        }
+      },
+      "death_sequence_group": "starbase0"
+    }
+  ]
+}

@@ -10,7 +10,13 @@
         "hud_picture": "ori_cruiser_templar_hud_picture",
         "tooltip_picture": "ori_cruiser_templar_tooltip_picture",
         "name": "ori_cruiser_templar_name",
-        "description": "ori_cruiser_templar_description"
+        "description": "ori_cruiser_templar_description",
+        "special_operation_names": [
+          {
+            "kind": "garrison",
+            "name": "ori_cruiser_templar_name.garrison"
+          }
+        ]
       },
       "unit_mesh": {
         "mesh": "ori_cruiser_templar",
@@ -95,7 +101,7 @@
           },
           {
             "mesh_point_name": "flair.coeur_0",
-            "particle_effect": "sgr96_ori_coeur_88"
+            "particle_effect": "sgr_ori_halo_templier"
           }
         ],
         "shield_effect": "sgr_bouclier_ori_cruiser_templar",

@@ -1230,21 +1230,21 @@
     "health": {
         "release_time_after_death": 60,
         "can_collide_duration_after_death": 3.95,
-        "durability": 806,
+        "durability": 700,
         "can_ever_be_resurrected": true,
         "levels": [
             {
-                "max_hull_points": 8449,
+                "max_hull_points": 6100,
                 "hull_point_restore_rate": 4.4,
                 "hull_point_restore_cooldown_duration_after_damage_taken": 60,
                 "hull_point_restore_scalar_after_damage_taken": 0.45,
                 "hull_crippled_percentage": 0.75,
-                "max_armor_points": 4084,
+                "max_armor_points": 2950,
                 "armor_point_restore_rate": 5.4,
                 "armor_point_restore_cooldown_duration_after_damage_taken": 60,
                 "armor_point_restore_scalar_after_damage_taken": 0.4,
                 "armor_strength": 172.5,
-                "max_shield_points": 10006,
+                "max_shield_points": 7225,
                 "shield_point_restore_rate": 9.3,
                 "shield_point_restore_cooldown_duration_after_damage_taken": 0,
                 "shield_point_restore_scalar_after_damage_taken": 1,
@@ -1278,9 +1278,9 @@
     "build": {
         "build_time": 90,
         "price": {
-            "credits": 5805,
-            "metal": 851,
-            "crystal": 592
+            "credits": 7925,
+            "metal": 1160,
+            "crystal": 810
         },
         "prerequisites": [
             [
@@ -1288,13 +1288,14 @@
             ]
         ],
         "build_kind": "cruiser",
-        "supply_cost": 120,
+        "supply_cost": 135,
         "build_group_id": "mem_superheavy_cruiser"
     },
     "carrier": {
         "base_max_squadron_capacity": 3,
         "strikecraft_kinds": [
-            "interceptor"
+            "interceptor",
+            "bomber"
         ],
         "launch_destination_formation": "carrier_frigate_strikecraft",
         "launch_destination_formation_offset": {

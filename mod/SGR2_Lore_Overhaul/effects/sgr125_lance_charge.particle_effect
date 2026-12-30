@@ -1,0 +1,777 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": 1,
+      "name": "Centre",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Bouche",
+      "x": [
+        10.32,
+        10.32
+      ],
+      "y": [
+        2.064,
+        2.064
+      ],
+      "z": [
+        10.32,
+        10.32
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Bouche",
+      "x": [
+        23.736,
+        23.736
+      ],
+      "y": [
+        -3.096,
+        -3.096
+      ],
+      "z": [
+        -10.32,
+        -10.32
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Bouche",
+      "x": [
+        -10.32,
+        -10.32
+      ],
+      "y": [
+        2.064,
+        2.064
+      ],
+      "z": [
+        10.32,
+        10.32
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Bouche",
+      "x": [
+        -23.736,
+        -23.736
+      ],
+      "y": [
+        -3.096,
+        -3.096
+      ],
+      "z": [
+        -10.32,
+        -10.32
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    }
+  ],
+  "emitters": [
+    {
+      "id": 2,
+      "name": "Aspiration",
+      "type": "sphere",
+      "emit_duration": [
+        1.7,
+        1.7
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          55,
+          55
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.7,
+          1
+        ],
+        "color": "ffff3a20",
+        "fade_in_time": [
+          0.25,
+          0.25
+        ],
+        "fade_out_time": [
+          0.15,
+          0.15
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            7,
+            14
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "use_surface": true,
+      "radius_x": [
+        70,
+        150
+      ],
+      "radius_y": [
+        70,
+        150
+      ],
+      "radius_z": [
+        70,
+        150
+      ],
+      "radial_velocity": [
+        -120,
+        -80
+      ],
+      "azimuthal_tangential_velocity": [
+        0,
+        0
+      ],
+      "polar_tangential_velocity": [
+        0,
+        0
+      ],
+      "latitude_angle_range": [
+        0,
+        6.283185
+      ],
+      "longitude_angle_range": [
+        0,
+        6.283185
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Halo",
+      "type": "point",
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          200,
+          200
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          5,
+          5
+        ],
+        "color": "78ff3a20",
+        "fade_in_time": [
+          2,
+          2
+        ],
+        "fade_out_time": [
+          0.5,
+          0.5
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            330,
+            330
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.4,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {},
+        "light": {
+          "type": "point_finite",
+          "color": "ffff3a20",
+          "intensity": 900,
+          "surface_radius": 70
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Lueur",
+      "type": "point",
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          200,
+          200
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          5,
+          5
+        ],
+        "color": "ffff3a20",
+        "fade_in_time": [
+          2,
+          2
+        ],
+        "fade_out_time": [
+          0.4,
+          0.4
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            62,
+            62
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.8,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Coeur",
+      "type": "point",
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          200,
+          200
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          5,
+          5
+        ],
+        "color": "ffffb8a4",
+        "fade_in_time": [
+          2,
+          2
+        ],
+        "fade_out_time": [
+          0.4,
+          0.4
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            26,
+            26
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Lueur",
+      "type": "point",
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          200,
+          200
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          5,
+          5
+        ],
+        "color": "ffff3a20",
+        "fade_in_time": [
+          2,
+          2
+        ],
+        "fade_out_time": [
+          0.4,
+          0.4
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            62,
+            62
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.8,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Coeur",
+      "type": "point",
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          200,
+          200
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          5,
+          5
+        ],
+        "color": "ffffb8a4",
+        "fade_in_time": [
+          2,
+          2
+        ],
+        "fade_out_time": [
+          0.4,
+          0.4
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            26,
+            26
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Lueur",
+      "type": "point",
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          200,
+          200
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          5,
+          5
+        ],
+        "color": "ffff3a20",
+        "fade_in_time": [
+          2,
+          2
+        ],
+        "fade_out_time": [
+          0.4,
+          0.4
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            62,
+            62
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.8,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Coeur",
+      "type": "point",
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          200,
+          200
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          5,
+          5
+        ],
+        "color": "ffffb8a4",
+        "fade_in_time": [
+          2,
+          2
+        ],
+        "fade_out_time": [
+          0.4,
+          0.4
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            26,
+            26
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Lueur",
+      "type": "point",
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          200,
+          200
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          5,
+          5
+        ],
+        "color": "ffff3a20",
+        "fade_in_time": [
+          2,
+          2
+        ],
+        "fade_out_time": [
+          0.4,
+          0.4
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            62,
+            62
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.8,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Coeur",
+      "type": "point",
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          200,
+          200
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          5,
+          5
+        ],
+        "color": "ffffb8a4",
+        "fade_in_time": [
+          2,
+          2
+        ],
+        "fade_out_time": [
+          0.4,
+          0.4
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            26,
+            26
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    }
+  ],
+  "modifiers": [],
+  "emitter_to_node_attachments": [
+    {
+      "attacher_id": 2,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 3,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 5,
+      "attachee_id": 4
+    },
+    {
+      "attacher_id": 6,
+      "attachee_id": 4
+    },
+    {
+      "attacher_id": 8,
+      "attachee_id": 7
+    },
+    {
+      "attacher_id": 9,
+      "attachee_id": 7
+    },
+    {
+      "attacher_id": 11,
+      "attachee_id": 10
+    },
+    {
+      "attacher_id": 12,
+      "attachee_id": 10
+    },
+    {
+      "attacher_id": 14,
+      "attachee_id": 13
+    },
+    {
+      "attacher_id": 15,
+      "attachee_id": 13
+    }
+  ],
+  "modifier_to_emitter_attachments": [],
+  "max_effect_radius_scalar": 2
+}

@@ -1,0 +1,94 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "preserve_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "make_dead_on_parent_buff_made_dead": true,
+  "make_dead_on_distance_to_parent_buff_exceeded": {
+    "distance": "marge"
+  },
+  "unit_mutations": [
+    "disable_can_have_shields_restored"
+  ],
+  "time_actions": [
+    {
+      "first_action_delay_time_value": "duree",
+      "execution_interval_count_value": "fixed_one",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "give_assets",
+                "asset_type": "credits",
+                "asset_value": "credits",
+                "destination_unit": {
+                  "unit_type": "first_spawner"
+                }
+              },
+              {
+                "operator_type": "give_assets",
+                "asset_type": "metal",
+                "asset_value": "metal",
+                "destination_unit": {
+                  "unit_type": "first_spawner"
+                }
+              },
+              {
+                "operator_type": "give_assets",
+                "asset_type": "crystal",
+                "asset_value": "cristal",
+                "destination_unit": {
+                  "unit_type": "first_spawner"
+                }
+              },
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr112_rayon_charge",
+                "destination_unit": {
+                  "unit_type": "first_spawner"
+                }
+              },
+              {
+                "operator_type": "play_point_effect",
+                "effect_definition": {
+                  "binding": "action_data_source",
+                  "mesh_point": "center",
+                  "effect": "disparition"
+                }
+              },
+              {
+                "operator_type": "make_dead",
+                "skip_death_sequence": true
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "gui": {
+    "hud_icon": "sgr112_ravisseur_hud_icon",
+    "name": "sgr112_rayon_prise_name",
+    "visibility_scope": "negative",
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.duration",
+            "value_id": "duree",
+            "value_suffix": "seconds"
+          }
+        ]
+      }
+    ]
+  }
+}

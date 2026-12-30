@@ -1,0 +1,62 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "preserve_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "active_duration": "tenue",
+  "make_dead_when_no_child_buffs_exist": true,
+  "make_dead_when_no_child_buffs_exist_delay_time": "un",
+  "unit_mutations": [
+    "disable_can_hyperspace"
+  ],
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_buff_started",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "start_brake_to_stop"
+          },
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "center",
+              "effect": "bulle"
+            }
+          },
+          {
+            "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+            "radius_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "radius_value": "pres",
+            "operators_constraint": {
+              "constraint_type": "unit_passes_target_filter",
+              "unit": {
+                "unit_type": "operand_destination"
+              },
+              "target_filter_id": "base"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr113_remorque_base"
+              }
+            ],
+            "max_target_count_value": "fixed_one"
+          }
+        ]
+      }
+    }
+  ],
+  "gui": {
+    "hud_icon": "sgr113_remorqueur_hud_icon",
+    "name": "sgr113_remorque_name",
+    "visibility_scope": "positive",
+    "is_visible_within_unit_tooltip": true
+  }
+}

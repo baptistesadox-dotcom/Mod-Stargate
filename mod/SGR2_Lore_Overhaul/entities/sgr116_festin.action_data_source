@@ -1,0 +1,956 @@
+{
+  "version": 0,
+  "target_filters": [
+    {
+      "target_filter_id": "proies",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "self",
+          "ally",
+          "friendly",
+          "enemy"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "ennemis",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan",
+          "starbase"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "croc_1",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "croc_2",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "croc_3",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "croc_4",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "croc_5",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "croc_6",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "un",
+      "action_value": {
+        "values": [
+          1
+        ]
+      }
+    },
+    {
+      "action_value_id": "deux",
+      "action_value": {
+        "values": [
+          2
+        ]
+      }
+    },
+    {
+      "action_value_id": "cinq",
+      "action_value": {
+        "values": [
+          5
+        ]
+      }
+    },
+    {
+      "action_value_id": "delai",
+      "action_value": {
+        "values": [
+          0.6
+        ]
+      }
+    },
+    {
+      "action_value_id": "bref",
+      "action_value": {
+        "values": [
+          0.1
+        ]
+      }
+    },
+    {
+      "action_value_id": "repas",
+      "action_value": {
+        "transform_type": "current_buff_memory_value",
+        "memory_float_variable_id": "repas",
+        "values": [
+          1
+        ]
+      }
+    },
+    {
+      "action_value_id": "proie",
+      "action_value": {
+        "transform_type": "per_build_or_virtual_supply",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          1
+        ]
+      }
+    },
+    {
+      "action_value_id": "croc_pen",
+      "action_value": {
+        "values": [
+          900
+        ]
+      }
+    },
+    {
+      "action_value_id": "croc_recharge",
+      "action_value": {
+        "values": [
+          45
+        ]
+      }
+    },
+    {
+      "action_value_id": "croc_antimatiere",
+      "action_value": {
+        "values": [
+          40
+        ]
+      }
+    },
+    {
+      "action_value_id": "rayon_1",
+      "action_value": {
+        "values": [
+          18000
+        ]
+      }
+    },
+    {
+      "action_value_id": "marge_1",
+      "action_value": {
+        "values": [
+          19440
+        ]
+      }
+    },
+    {
+      "action_value_id": "soin_1",
+      "action_value": {
+        "values": [
+          1238
+        ]
+      }
+    },
+    {
+      "action_value_id": "croc_1",
+      "action_value": {
+        "values": [
+          600
+        ]
+      }
+    },
+    {
+      "action_value_id": "croc_soin_1",
+      "action_value": {
+        "values": [
+          240
+        ]
+      }
+    },
+    {
+      "action_value_id": "gueule_1",
+      "action_value": {
+        "values": [
+          2000
+        ]
+      }
+    },
+    {
+      "action_value_id": "seuil_1_0",
+      "action_value": {
+        "values": [
+          0
+        ]
+      }
+    },
+    {
+      "action_value_id": "seuil_1_1",
+      "action_value": {
+        "values": [
+          20
+        ]
+      }
+    },
+    {
+      "action_value_id": "seuil_1_2",
+      "action_value": {
+        "values": [
+          50
+        ]
+      }
+    },
+    {
+      "action_value_id": "seuil_1_3",
+      "action_value": {
+        "values": [
+          80
+        ]
+      }
+    },
+    {
+      "action_value_id": "rayon_2",
+      "action_value": {
+        "values": [
+          21000
+        ]
+      }
+    },
+    {
+      "action_value_id": "marge_2",
+      "action_value": {
+        "values": [
+          22680
+        ]
+      }
+    },
+    {
+      "action_value_id": "soin_2",
+      "action_value": {
+        "values": [
+          1981
+        ]
+      }
+    },
+    {
+      "action_value_id": "croc_2",
+      "action_value": {
+        "values": [
+          1200
+        ]
+      }
+    },
+    {
+      "action_value_id": "croc_soin_2",
+      "action_value": {
+        "values": [
+          480
+        ]
+      }
+    },
+    {
+      "action_value_id": "gueule_2",
+      "action_value": {
+        "values": [
+          2600
+        ]
+      }
+    },
+    {
+      "action_value_id": "seuil_2_0",
+      "action_value": {
+        "values": [
+          100
+        ]
+      }
+    },
+    {
+      "action_value_id": "seuil_2_1",
+      "action_value": {
+        "values": [
+          140
+        ]
+      }
+    },
+    {
+      "action_value_id": "seuil_2_2",
+      "action_value": {
+        "values": [
+          190
+        ]
+      }
+    },
+    {
+      "action_value_id": "seuil_2_3",
+      "action_value": {
+        "values": [
+          240
+        ]
+      }
+    },
+    {
+      "action_value_id": "rayon_3",
+      "action_value": {
+        "values": [
+          27000
+        ]
+      }
+    },
+    {
+      "action_value_id": "marge_3",
+      "action_value": {
+        "values": [
+          29160
+        ]
+      }
+    },
+    {
+      "action_value_id": "soin_3",
+      "action_value": {
+        "values": [
+          3343
+        ]
+      }
+    },
+    {
+      "action_value_id": "croc_3",
+      "action_value": {
+        "values": [
+          2400
+        ]
+      }
+    },
+    {
+      "action_value_id": "croc_soin_3",
+      "action_value": {
+        "values": [
+          960
+        ]
+      }
+    },
+    {
+      "action_value_id": "gueule_3",
+      "action_value": {
+        "values": [
+          3800
+        ]
+      }
+    },
+    {
+      "action_value_id": "seuil_3_0",
+      "action_value": {
+        "values": [
+          300
+        ]
+      }
+    },
+    {
+      "action_value_id": "seuil_3_1",
+      "action_value": {
+        "values": [
+          370
+        ]
+      }
+    },
+    {
+      "action_value_id": "seuil_3_2",
+      "action_value": {
+        "values": [
+          440
+        ]
+      }
+    },
+    {
+      "action_value_id": "seuil_3_3",
+      "action_value": {
+        "values": [
+          520
+        ]
+      }
+    },
+    {
+      "action_value_id": "rayon_4",
+      "action_value": {
+        "values": [
+          36000
+        ]
+      }
+    },
+    {
+      "action_value_id": "marge_4",
+      "action_value": {
+        "values": [
+          38880
+        ]
+      }
+    },
+    {
+      "action_value_id": "soin_4",
+      "action_value": {
+        "values": [
+          5789
+        ]
+      }
+    },
+    {
+      "action_value_id": "croc_4",
+      "action_value": {
+        "values": [
+          4500
+        ]
+      }
+    },
+    {
+      "action_value_id": "croc_soin_4",
+      "action_value": {
+        "values": [
+          1800
+        ]
+      }
+    },
+    {
+      "action_value_id": "gueule_4",
+      "action_value": {
+        "values": [
+          6200
+        ]
+      }
+    },
+    {
+      "action_value_id": "seuil_4_0",
+      "action_value": {
+        "values": [
+          600
+        ]
+      }
+    },
+    {
+      "action_value_id": "seuil_4_1",
+      "action_value": {
+        "values": [
+          750
+        ]
+      }
+    },
+    {
+      "action_value_id": "seuil_4_2",
+      "action_value": {
+        "values": [
+          950
+        ]
+      }
+    },
+    {
+      "action_value_id": "seuil_4_3",
+      "action_value": {
+        "values": [
+          1200
+        ]
+      }
+    },
+    {
+      "action_value_id": "rayon_5",
+      "action_value": {
+        "values": [
+          48000
+        ]
+      }
+    },
+    {
+      "action_value_id": "marge_5",
+      "action_value": {
+        "values": [
+          51840
+        ]
+      }
+    },
+    {
+      "action_value_id": "soin_5",
+      "action_value": {
+        "values": [
+          11207
+        ]
+      }
+    },
+    {
+      "action_value_id": "croc_5",
+      "action_value": {
+        "values": [
+          8000
+        ]
+      }
+    },
+    {
+      "action_value_id": "croc_soin_5",
+      "action_value": {
+        "values": [
+          3200
+        ]
+      }
+    },
+    {
+      "action_value_id": "gueule_5",
+      "action_value": {
+        "values": [
+          8800
+        ]
+      }
+    },
+    {
+      "action_value_id": "seuil_5_0",
+      "action_value": {
+        "values": [
+          2000
+        ]
+      }
+    },
+    {
+      "action_value_id": "rayon_6",
+      "action_value": {
+        "values": [
+          60000
+        ]
+      }
+    },
+    {
+      "action_value_id": "marge_6",
+      "action_value": {
+        "values": [
+          64800
+        ]
+      }
+    },
+    {
+      "action_value_id": "soin_6",
+      "action_value": {
+        "values": [
+          15386
+        ]
+      }
+    },
+    {
+      "action_value_id": "croc_6",
+      "action_value": {
+        "values": [
+          12000
+        ]
+      }
+    },
+    {
+      "action_value_id": "croc_soin_6",
+      "action_value": {
+        "values": [
+          4800
+        ]
+      }
+    },
+    {
+      "action_value_id": "gueule_6",
+      "action_value": {
+        "values": [
+          12000
+        ]
+      }
+    },
+    {
+      "action_value_id": "seuil_6_0",
+      "action_value": {
+        "values": [
+          3500
+        ]
+      }
+    },
+    {
+      "action_value_id": "plus_1",
+      "action_value": {
+        "values": [
+          0.12
+        ]
+      }
+    },
+    {
+      "action_value_id": "moins_1",
+      "action_value": {
+        "values": [
+          -0.03
+        ]
+      }
+    },
+    {
+      "action_value_id": "plus_2",
+      "action_value": {
+        "values": [
+          0.25
+        ]
+      }
+    },
+    {
+      "action_value_id": "moins_2",
+      "action_value": {
+        "values": [
+          -0.06
+        ]
+      }
+    },
+    {
+      "action_value_id": "plus_3",
+      "action_value": {
+        "values": [
+          0.4
+        ]
+      }
+    },
+    {
+      "action_value_id": "moins_3",
+      "action_value": {
+        "values": [
+          -0.09
+        ]
+      }
+    }
+  ],
+  "per_buff_memory_declaration": {
+    "float_variable_ids": [
+      "repas"
+    ]
+  },
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "coque_1",
+      "buff_unit_modifier": {
+        "modifier_type": "max_hull_points",
+        "value_behavior": "scalar",
+        "value_id": "plus_1"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "blindage_1",
+      "buff_unit_modifier": {
+        "modifier_type": "max_armor_points",
+        "value_behavior": "scalar",
+        "value_id": "plus_1"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "lent_1",
+      "buff_unit_modifier": {
+        "modifier_type": "max_linear_speed",
+        "value_behavior": "scalar",
+        "value_id": "moins_1"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "coque_2",
+      "buff_unit_modifier": {
+        "modifier_type": "max_hull_points",
+        "value_behavior": "scalar",
+        "value_id": "plus_2"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "blindage_2",
+      "buff_unit_modifier": {
+        "modifier_type": "max_armor_points",
+        "value_behavior": "scalar",
+        "value_id": "plus_2"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "lent_2",
+      "buff_unit_modifier": {
+        "modifier_type": "max_linear_speed",
+        "value_behavior": "scalar",
+        "value_id": "moins_2"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "coque_3",
+      "buff_unit_modifier": {
+        "modifier_type": "max_hull_points",
+        "value_behavior": "scalar",
+        "value_id": "plus_3"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "blindage_3",
+      "buff_unit_modifier": {
+        "modifier_type": "max_armor_points",
+        "value_behavior": "scalar",
+        "value_id": "plus_3"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "lent_3",
+      "buff_unit_modifier": {
+        "modifier_type": "max_linear_speed",
+        "value_behavior": "scalar",
+        "value_id": "moins_3"
+      }
+    }
+  ],
+  "buff_weapon_modifiers": [
+    {
+      "buff_weapon_modifier_id": "degats_1",
+      "buff_weapon_modifier": {
+        "modifier_type": "damage",
+        "value_behavior": "scalar",
+        "value_id": "plus_1"
+      }
+    },
+    {
+      "buff_weapon_modifier_id": "degats_2",
+      "buff_weapon_modifier": {
+        "modifier_type": "damage",
+        "value_behavior": "scalar",
+        "value_id": "plus_2"
+      }
+    },
+    {
+      "buff_weapon_modifier_id": "degats_3",
+      "buff_weapon_modifier": {
+        "modifier_type": "damage",
+        "value_behavior": "scalar",
+        "value_id": "plus_3"
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "morsure",
+      "alias_binding": {
+        "particle_effect": "sgr116_morsure"
+      }
+    },
+    {
+      "alias_name": "mue_1",
+      "alias_binding": {
+        "particle_effect": "sgr116_mue_1"
+      }
+    },
+    {
+      "alias_name": "flamme_1_0",
+      "alias_binding": {
+        "particle_effect": "sgr116_flamme_1_0"
+      }
+    },
+    {
+      "alias_name": "flamme_1_1",
+      "alias_binding": {
+        "particle_effect": "sgr116_flamme_1_1"
+      }
+    },
+    {
+      "alias_name": "flamme_1_2",
+      "alias_binding": {
+        "particle_effect": "sgr116_flamme_1_2"
+      }
+    },
+    {
+      "alias_name": "flamme_1_3",
+      "alias_binding": {
+        "particle_effect": "sgr116_flamme_1_3"
+      }
+    },
+    {
+      "alias_name": "mue_2",
+      "alias_binding": {
+        "particle_effect": "sgr116_mue_2"
+      }
+    },
+    {
+      "alias_name": "flamme_2_0",
+      "alias_binding": {
+        "particle_effect": "sgr116_flamme_2_0"
+      }
+    },
+    {
+      "alias_name": "flamme_2_1",
+      "alias_binding": {
+        "particle_effect": "sgr116_flamme_2_1"
+      }
+    },
+    {
+      "alias_name": "flamme_2_2",
+      "alias_binding": {
+        "particle_effect": "sgr116_flamme_2_2"
+      }
+    },
+    {
+      "alias_name": "flamme_2_3",
+      "alias_binding": {
+        "particle_effect": "sgr116_flamme_2_3"
+      }
+    },
+    {
+      "alias_name": "mue_3",
+      "alias_binding": {
+        "particle_effect": "sgr116_mue_3"
+      }
+    },
+    {
+      "alias_name": "flamme_3_0",
+      "alias_binding": {
+        "particle_effect": "sgr116_flamme_3_0"
+      }
+    },
+    {
+      "alias_name": "flamme_3_1",
+      "alias_binding": {
+        "particle_effect": "sgr116_flamme_3_1"
+      }
+    },
+    {
+      "alias_name": "flamme_3_2",
+      "alias_binding": {
+        "particle_effect": "sgr116_flamme_3_2"
+      }
+    },
+    {
+      "alias_name": "flamme_3_3",
+      "alias_binding": {
+        "particle_effect": "sgr116_flamme_3_3"
+      }
+    },
+    {
+      "alias_name": "mue_4",
+      "alias_binding": {
+        "particle_effect": "sgr116_mue_4"
+      }
+    },
+    {
+      "alias_name": "flamme_4_0",
+      "alias_binding": {
+        "particle_effect": "sgr116_flamme_4_0"
+      }
+    },
+    {
+      "alias_name": "flamme_4_1",
+      "alias_binding": {
+        "particle_effect": "sgr116_flamme_4_1"
+      }
+    },
+    {
+      "alias_name": "flamme_4_2",
+      "alias_binding": {
+        "particle_effect": "sgr116_flamme_4_2"
+      }
+    },
+    {
+      "alias_name": "flamme_4_3",
+      "alias_binding": {
+        "particle_effect": "sgr116_flamme_4_3"
+      }
+    },
+    {
+      "alias_name": "mue_5",
+      "alias_binding": {
+        "particle_effect": "sgr116_mue_5"
+      }
+    },
+    {
+      "alias_name": "flamme_5_0",
+      "alias_binding": {
+        "particle_effect": "sgr116_flamme_5_0"
+      }
+    },
+    {
+      "alias_name": "mue_6",
+      "alias_binding": {
+        "particle_effect": "sgr116_mue_6"
+      }
+    },
+    {
+      "alias_name": "flamme_6_0",
+      "alias_binding": {
+        "particle_effect": "sgr116_flamme_6_0"
+      }
+    }
+  ]
+}

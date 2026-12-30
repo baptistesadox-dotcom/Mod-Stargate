@@ -1,0 +1,94 @@
+{
+  "version": 0,
+  "action_data_source": "sgr116_festin",
+  "active_actions": {
+    "cooldown_time": "croc_recharge",
+    "antimatter_cost": "croc_antimatiere",
+    "actions": {
+      "actions": [
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "target"
+          },
+          "operators": [
+            {
+              "operator_type": "apply_damage",
+              "damage_source": "ability",
+              "damage_affect_type": "hull_and_armor_and_shields",
+              "damage_value": "croc_2",
+              "penetration_value": "croc_pen"
+            },
+            {
+              "operator_type": "play_point_effect",
+              "effect_definition": {
+                "binding": "action_data_source",
+                "mesh_point": "center",
+                "effect": "morsure"
+              }
+            }
+          ]
+        },
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "current_spawner"
+          },
+          "operators": [
+            {
+              "operator_type": "repair_damage",
+              "affect_type": "hull_and_armor_only",
+              "repair_value": "croc_soin_2"
+            }
+          ]
+        }
+      ]
+    },
+    "targeting_type": "unit_targeted",
+    "target_filters": [
+      "croc_2"
+    ],
+    "range": "gueule_2",
+    "auto_cast": {
+      "enabled_by_default_behavior": "always",
+      "target_definitions": [
+        {
+          "target_filter": "croc_2"
+        }
+      ]
+    }
+  },
+  "gui": {
+    "hud_icon": "advent_rebel_titan_chastic_burst_ability_hud_icon",
+    "tooltip_picture": "sgr116_charognard_2_tooltip_picture",
+    "name": "sgr116_croc_name",
+    "description": "sgr116_croc_description",
+    "targeting": {
+      "targeting_type": "range",
+      "values": {
+        "range": "gueule_2"
+      }
+    },
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.damage",
+            "value_id": "croc_2"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.armor_penetration",
+            "value_id": "croc_pen"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr116_croc_soin",
+            "value_id": "croc_soin_2"
+          }
+        ]
+      }
+    ]
+  }
+}

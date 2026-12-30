@@ -1,0 +1,109 @@
+{
+  "version": 0,
+  "target_filters": [
+    {
+      "target_filter_id": "base",
+      "target_filter": {
+        "unit_types": [
+          "starbase"
+        ],
+        "ownerships": [
+          "self"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_fully_built"
+          }
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "attente",
+      "action_value": {
+        "values": [
+          180
+        ]
+      }
+    },
+    {
+      "action_value_id": "charge",
+      "action_value": {
+        "values": [
+          45
+        ]
+      }
+    },
+    {
+      "action_value_id": "tenue",
+      "action_value": {
+        "values": [
+          46
+        ]
+      }
+    },
+    {
+      "action_value_id": "un",
+      "action_value": {
+        "values": [
+          1
+        ]
+      }
+    },
+    {
+      "action_value_id": "arrivee",
+      "action_value": {
+        "values": [
+          40
+        ]
+      }
+    },
+    {
+      "action_value_id": "vide",
+      "action_value": {
+        "values": [
+          180
+        ]
+      }
+    },
+    {
+      "action_value_id": "pres",
+      "action_value": {
+        "values": [
+          1500
+        ]
+      }
+    },
+    {
+      "action_value_id": "marge",
+      "action_value": {
+        "values": [
+          3500
+        ]
+      }
+    },
+    {
+      "action_value_id": "portee",
+      "action_value": {
+        "values": [
+          15
+        ]
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "bulle",
+      "alias_binding": {
+        "particle_effect": "hyperspace_tech_capital_chargeup"
+      }
+    },
+    {
+      "alias_name": "depart",
+      "alias_binding": {
+        "particle_effect": "sgr101_teleport"
+      }
+    }
+  ]
+}

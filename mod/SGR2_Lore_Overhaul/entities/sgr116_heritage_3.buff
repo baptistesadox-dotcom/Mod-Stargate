@@ -1,0 +1,69 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "preserve_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_buff_started",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "play_point_effect",
+                "effect_definition": {
+                  "binding": "action_data_source",
+                  "mesh_point": "center",
+                  "effect": "mue_3"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "time_actions": [
+    {
+      "execution_interval_value": "bref",
+      "action_group": {
+        "constraint": {
+          "constraint_type": "unit_passes_unit_constraint",
+          "unit": {
+            "unit_type": "current_spawner"
+          },
+          "unit_constraint": {
+            "constraint_type": "has_buff",
+            "buff": "sgr116_estomac_3",
+            "include_pending_buffs": false
+          }
+        },
+        "actions": [
+          {
+            "action_type": "change_buff_memory_float_value",
+            "buff": "all_buffs_on_current_spawner",
+            "float_variable": "repas",
+            "math_operators": [
+              {
+                "operator_type": "max",
+                "operand_value": "repas"
+              }
+            ]
+          },
+          {
+            "action_type": "make_buff_dead",
+            "buff": "current_buff"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "version": 0,
+  "action_data_source": "sgr_npc_genii_reseau",
+  "active_actions": {
+    "actions": {
+      "actions": [
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "target"
+          },
+          "operators": [
+            {
+              "operator_type": "apply_buff",
+              "buff": "sgr_npc_genii_reseau_cible"
+            }
+          ]
+        },
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "home_planet"
+          },
+          "operators": [
+            {
+              "constraint": {
+                "constraint_type": "random_chance",
+                "chance_value": "trahison"
+              },
+              "operator_type": "apply_buff",
+              "buff": "sgr_npc_genii_reseau_retour"
+            }
+          ]
+        }
+      ]
+    },
+    "targeting_type": "unit_targeted",
+    "targeting_ui": "pick_gravity_well",
+    "target_filters": [
+      "uniforms_npc_raid_targets"
+    ],
+    "between_gravity_well_range": "portee"
+  },
+  "gui": {
+    "hud_icon": "sgr_npc_genii_reseau_hud_icon",
+    "name": "npc_reward.sgr_npc_genii_reseau.name",
+    "description": "sgr_npc_genii_reseau_texte",
+    "targeting": {
+      "targeting_type": "between_gravity_well_range",
+      "values": {
+        "range": "portee"
+      }
+    },
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.duration",
+            "value_id": "duree",
+            "value_suffix": "seconds"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.damage",
+            "value_id": "degats"
+          }
+        ]
+      }
+    ]
+  }
+}

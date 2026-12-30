@@ -1,0 +1,864 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": 1,
+      "name": "Centre",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    }
+  ],
+  "emitters": [
+    {
+      "id": 2,
+      "name": "Bright_Glow",
+      "type": "point",
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "behavior": "increase",
+        "primary_emit_rate": [
+          100,
+          200
+        ],
+        "primary_time": [
+          30,
+          30
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.8,
+          0.8
+        ],
+        "color": "ffffb63c",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          1,
+          1
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            380,
+            380
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "super_soft_glow",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 0,
+              "depth_fade_opacity": 2,
+              "depth_fade_distance": 100
+            }
+          }
+        },
+        "mesh": {},
+        "light": {
+          "type": "point_finite",
+          "color": "ffffa52a",
+          "intensity": 5500,
+          "surface_radius": 0
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ],
+      "angle_variance": [
+        0,
+        3.141593
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Shockwave",
+      "type": "point",
+      "emit_duration": [
+        15,
+        15
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "behavior": "increase",
+        "primary_emit_rate": [
+          200,
+          400
+        ],
+        "primary_time": [
+          15,
+          15
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          7.5,
+          7.5
+        ],
+        "color": "ffffd98c",
+        "fade_in_time": [
+          0.5,
+          0.5
+        ],
+        "fade_out_time": [
+          0.5,
+          0.5
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "shader_type": "uber_multiply_color",
+          "facing_type": "face_particle_direction",
+          "width": [
+            30,
+            30
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_smoke_donut",
+          "gradient_texture": "t_gradient_56",
+          "distortion_texture": "smoke_uv",
+          "erosion_texture": "smoke_noise2",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.3,
+              "depth_fade_opacity": 10,
+              "depth_fade_distance": 10,
+              "alpha_ramp_steepness": 9
+            },
+            "erosion_constants": {
+              "noise_constants_0": {
+                "u_pan_speed": -0.03,
+                "v_pan_speed": 0.03
+              },
+              "noise_constants_1": {
+                "u_pan_speed": 0.03,
+                "v_pan_speed": -0.03
+              },
+              "erosion_test": 0.1,
+              "erosion_softness": 0.2,
+              "erosion_depth_fade_distance": 0.1
+            },
+            "distortion_constants": {
+              "noise_constants_0": {
+                "u_pan_speed": 0.04,
+                "v_pan_speed": 0.04
+              },
+              "noise_constants_1": {
+                "u_pan_speed": -0.04,
+                "v_pan_speed": -0.04
+              }
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        4.6,
+        4.6
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Groundshockwave",
+      "type": "point",
+      "emit_duration": [
+        18,
+        18
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "behavior": "increase",
+        "primary_emit_rate": [
+          166.666667,
+          333.333333
+        ],
+        "primary_time": [
+          18,
+          18
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          6,
+          6
+        ],
+        "color": "ffd88a1c",
+        "fade_in_time": [
+          0.6,
+          0.6
+        ],
+        "fade_out_time": [
+          0.6,
+          0.6
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "shader_type": "uber_add_color",
+          "facing_type": "face_particle_direction",
+          "width": [
+            30,
+            30
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "binary_blast_1",
+          "gradient_texture": "t_gradient_55",
+          "distortion_texture": "smoke_uv",
+          "erosion_texture": "smoke_noise2",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.3,
+              "depth_fade_distance": 100,
+              "alpha_ramp_steepness": 0
+            },
+            "erosion_constants": {
+              "noise_constants_0": {
+                "u_pan_speed": 0.1,
+                "v_pan_speed": 0.1,
+                "global_scale": 3
+              },
+              "noise_constants_1": {
+                "u_pan_speed": 0.1,
+                "v_pan_speed": 0.2,
+                "global_scale": 2
+              },
+              "erosion_test": 0.1,
+              "erosion_softness": 0.2,
+              "erosion_depth_fade_distance": 0.1
+            },
+            "distortion_constants": {
+              "noise_constants_0": {
+                "u_pan_speed": 0.1,
+                "v_pan_speed": 0.1
+              },
+              "noise_constants_1": {
+                "u_pan_speed": -0.01,
+                "v_pan_speed": -0.01
+              }
+            }
+          }
+        },
+        "mesh": {},
+        "light": {
+          "type": "point_finite",
+          "color": "ffffffff",
+          "intensity": 1,
+          "surface_radius": 5
+        }
+      },
+      "forward_velocity": [
+        3.333333,
+        3.333333
+      ]
+    },
+    {
+      "id": 11,
+      "name": "SmoulderingGround",
+      "type": "point",
+      "emit_start_delay": [
+        0.84,
+        0.84
+      ],
+      "emit_duration": [
+        8.4,
+        8.4
+      ],
+      "emit_max_particle_count": [
+        3,
+        3
+      ],
+      "emit_rate": {
+        "behavior": "increase",
+        "primary_emit_rate": [
+          178.571429,
+          357.142857
+        ],
+        "primary_time": [
+          8.4,
+          8.4
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          12.6,
+          14
+        ],
+        "color": "ffa8641a",
+        "fade_in_time": [
+          2.8,
+          2.8
+        ],
+        "fade_out_time": [
+          1.12,
+          1.12
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "shader_type": "uber_add_color",
+          "facing_type": "face_particle_direction",
+          "width": [
+            180,
+            420
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "round_burst",
+          "gradient_texture": "t_gradient_55",
+          "distortion_texture": "t_uvdist_002",
+          "erosion_texture": "detailed_nebula",
+          "initial_erosion_noise_offset_u": [
+            0,
+            1
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            1
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 1.3,
+              "depth_fade_opacity": 3,
+              "depth_fade_distance": 3,
+              "alpha_ramp_steepness": 0
+            },
+            "erosion_constants": {
+              "noise_constants_0": {
+                "u_pan_speed": -0.03,
+                "v_pan_speed": 0.03,
+                "global_scale": 3
+              },
+              "noise_constants_1": {
+                "u_pan_speed": 0.03,
+                "v_pan_speed": -0.03,
+                "global_scale": 2
+              },
+              "erosion_test": 0.1,
+              "erosion_depth_fade_distance": 0.1
+            },
+            "distortion_constants": {
+              "noise_constants_0": {
+                "u_pan_speed": 0.1,
+                "v_pan_speed": 0.1
+              },
+              "noise_constants_1": {
+                "u_pan_speed": -0.01,
+                "v_pan_speed": -0.01
+              },
+              "u_strength": 2,
+              "v_strength": 2
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        4.285714,
+        4.285714
+      ]
+    },
+    {
+      "id": 15,
+      "name": "ImpactCorona",
+      "type": "point",
+      "emit_max_particle_count": [
+        2,
+        3
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          62.5,
+          75
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          1.04,
+          1.44
+        ],
+        "color": "ffffb030",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          1.472,
+          1.6
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            324,
+            468
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "sgr_eaw_ori_corona",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2.4,
+              "depth_fade_opacity": 0.25
+            }
+          }
+        },
+        "mesh": {},
+        "light": {
+          "type": "point_finite",
+          "color": "ffffbe3a",
+          "intensity": 520,
+          "surface_radius": 4.8
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ],
+      "angle_variance": [
+        0,
+        3.141593
+      ]
+    },
+    {
+      "id": 17,
+      "name": "ImpactSolarCore",
+      "type": "point",
+      "emit_max_particle_count": [
+        2,
+        2
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          66.666667,
+          66.666667
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 2,
+        "max_duration": [
+          0.57,
+          0.825
+        ],
+        "color": "ffffffff",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          1.5,
+          1.5
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "width": [
+            192,
+            288
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "sgr_eaw_ori_flash",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 3.2,
+              "depth_fade_opacity": 0.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ],
+      "angle_variance": [
+        0,
+        3.141593
+      ]
+    },
+    {
+      "id": 18,
+      "name": "ImpactSparks",
+      "type": "point",
+      "emit_max_particle_count": [
+        22,
+        28
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          150,
+          187.5
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 0,
+        "max_duration": [
+          0.72,
+          1.52
+        ],
+        "color": "ffffb030",
+        "fade_in_time": [
+          0,
+          0
+        ],
+        "fade_out_time": [
+          1.6,
+          1.6
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_camera_by_rotating_on_particle_direction",
+          "width": [
+            8.8,
+            17.6
+          ],
+          "height": [
+            30.8,
+            66
+          ],
+          "texture_0": "heavy_autocannon_bolt",
+          "initial_erosion_noise_offset_u": [
+            0,
+            0
+          ],
+          "initial_erosion_noise_offset_v": [
+            0,
+            0
+          ],
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 2.3,
+              "depth_fade_opacity": 1.4
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        137.5,
+        440
+      ],
+      "angle_variance": [
+        0,
+        3.141593
+      ]
+    }
+  ],
+  "modifiers": [
+    {
+      "id": 4,
+      "name": "Shockwave_Dist",
+      "type": "float_property",
+      "property_type": "distortion_scalar",
+      "property_value": {
+        "type": "constant",
+        "range": [
+          0.03,
+          0.03
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "name": "Shockwave_Erosion",
+      "type": "float_property",
+      "particle_time_offset": [
+        0.15,
+        0.15
+      ],
+      "property_type": "erosion_test_base",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "linear",
+        "easing_values": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "name": "Grow",
+      "type": "size",
+      "width_change_rate": [
+        100,
+        100
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Shockwave_Erosion",
+      "type": "float_property",
+      "particle_time_offset": [
+        0.18,
+        0.18
+      ],
+      "property_type": "erosion_test_base",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "linear",
+        "easing_values": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "name": "Shockwave_Dist",
+      "type": "float_property",
+      "property_type": "distortion_scalar",
+      "property_value": {
+        "type": "constant",
+        "range": [
+          0.03,
+          0.03
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "name": "Grow",
+      "type": "size",
+      "width_change_rate": [
+        83.333333,
+        83.333333
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Shockwave_Dist",
+      "type": "float_property",
+      "property_type": "distortion_scalar",
+      "property_value": {
+        "type": "constant",
+        "range": [
+          0.03,
+          0.03
+        ]
+      }
+    },
+    {
+      "id": 13,
+      "name": "Shockwave_grad",
+      "type": "float_property",
+      "property_type": "gradient_pan_offset",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "in_out_sine",
+        "easing_values": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": 14,
+      "name": "Smouler_Erosion",
+      "type": "float_property",
+      "start_delay": [
+        0.28,
+        0.28
+      ],
+      "particle_time_offset": [
+        0.084,
+        0.084
+      ],
+      "property_type": "erosion_test_base",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "in_sine",
+        "easing_values": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "id": 16,
+      "name": "ExpandBlast",
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_quad",
+        "easing_values": [
+          0.35,
+          1.55
+        ]
+      }
+    }
+  ],
+  "emitter_to_node_attachments": [
+    {
+      "attacher_id": 2,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 3,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 7,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 11,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 15,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 17,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 18,
+      "attachee_id": 1
+    }
+  ],
+  "modifier_to_emitter_attachments": [
+    {
+      "attacher_id": 4,
+      "attachee_id": 3
+    },
+    {
+      "attacher_id": 5,
+      "attachee_id": 3
+    },
+    {
+      "attacher_id": 6,
+      "attachee_id": 3
+    },
+    {
+      "attacher_id": 8,
+      "attachee_id": 7
+    },
+    {
+      "attacher_id": 9,
+      "attachee_id": 7
+    },
+    {
+      "attacher_id": 10,
+      "attachee_id": 7
+    },
+    {
+      "attacher_id": 12,
+      "attachee_id": 11
+    },
+    {
+      "attacher_id": 13,
+      "attachee_id": 11
+    },
+    {
+      "attacher_id": 14,
+      "attachee_id": 11
+    },
+    {
+      "attacher_id": 16,
+      "attachee_id": 15
+    }
+  ],
+  "max_effect_radius_scalar": 1.5
+}

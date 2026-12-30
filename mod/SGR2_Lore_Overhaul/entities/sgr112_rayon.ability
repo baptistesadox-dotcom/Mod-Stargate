@@ -1,0 +1,104 @@
+{
+  "version": 0,
+  "action_data_source": "sgr112_rayon",
+  "active_actions": {
+    "cooldown_time": "attente",
+    "actions": {
+      "constraint": {
+        "constraint_type": "composite_not",
+        "constraint": {
+          "constraint_type": "unit_passes_unit_constraint",
+          "unit": {
+            "unit_type": "current_spawner"
+          },
+          "unit_constraint": {
+            "constraint_type": "has_buff",
+            "buff": "sgr112_rayon_charge",
+            "include_pending_buffs": true
+          }
+        }
+      },
+      "actions": [
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "current_spawner"
+          },
+          "operators": [
+            {
+              "operator_type": "apply_buff",
+              "buff": "sgr112_rayon_soi"
+            }
+          ]
+        }
+      ]
+    },
+    "targeting_type": "unit_targeted",
+    "target_filters": [
+      "volable"
+    ],
+    "range": "portee",
+    "target_alert": "targeted_by_ability",
+    "stop_use_type": "on_spawned_buff_removed",
+    "watched_buff": "sgr112_rayon_soi",
+    "auto_cast": {
+      "enabled_by_default_behavior": "always",
+      "caster_constraint": {
+        "constraint_type": "composite_not",
+        "constraint": {
+          "constraint_type": "unit_passes_unit_constraint",
+          "unit": {
+            "unit_type": "current_spawner"
+          },
+          "unit_constraint": {
+            "constraint_type": "has_buff",
+            "buff": "sgr112_rayon_charge",
+            "include_pending_buffs": true
+          }
+        }
+      },
+      "target_definitions": [
+        {
+          "target_filter": "volable"
+        }
+      ]
+    }
+  },
+  "gui": {
+    "hud_icon": "sgr112_ravisseur_hud_icon",
+    "tooltip_picture": "sgr112_ravisseur_tooltip_picture",
+    "name": "sgr112_rayon_name",
+    "description": "sgr112_rayon_description",
+    "targeting": {
+      "targeting_type": "range",
+      "values": {
+        "range": "portee"
+      }
+    },
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.duration",
+            "value_id": "duree",
+            "value_suffix": "seconds"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr112_rayon_part",
+            "value_id": "part",
+            "value_float_format": "percentage",
+            "value_color": "positive"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr112_rayon_attente",
+            "value_id": "attente",
+            "value_suffix": "seconds"
+          }
+        ]
+      }
+    ]
+  }
+}

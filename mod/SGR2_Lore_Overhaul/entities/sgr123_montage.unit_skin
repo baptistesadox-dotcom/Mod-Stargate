@@ -1,0 +1,104 @@
+{
+  "version": 0,
+  "skin_stages": [
+    {
+      "is_main_view_icon_visible_camera_distance": 50000,
+      "min_camera_distance": 1607,
+      "gui": {
+        "hud_icon": "ori_orbital_supergate_hud_icon",
+        "hud_monochrome_icon": "ori_orbital_supergate_main_view_icon",
+        "hud_picture": "ori_orbital_supergate_hud_picture",
+        "tooltip_picture": "ori_orbital_supergate_tooltip_picture",
+        "name": "sgr123_montage_name",
+        "description": "sgr123_montage_description"
+      },
+      "unit_mesh": {
+        "mesh": "sgr123_montage",
+        "shader": "ship",
+        "is_shadow_blocker": true
+      },
+      "main_view_icon": {
+        "group": "structure",
+        "icon": "ori_orbital_supergate_main_view_icon",
+        "has_rotation": false,
+        "selected_icon": "ori_orbital_supergate_main_view_icon_selected",
+        "sub_selected_icon": "ori_orbital_supergate_main_view_icon_sub_selected"
+      },
+      "effects": {
+        "damage_effects": {
+          "max_damage_effect_count": 8,
+          "damage_effects": [
+            {
+              "max_count": 2,
+              "weight": 5,
+              "hull_percentage_threshold": 0.85,
+              "particle_effect": "sgr101_degats_ori_etincelles_t"
+            },
+            {
+              "max_count": 2,
+              "weight": 4,
+              "hull_percentage_threshold": 0.65,
+              "particle_effect": "sgr101_degats_ori_fuite_t",
+              "sound": "ambient_loop_airdecompression"
+            },
+            {
+              "max_count": 2,
+              "weight": 5,
+              "hull_percentage_threshold": 0.65,
+              "particle_effect": "sgr101_degats_ori_arcs_t",
+              "sound": "ambient_loop_electrical_damage_01"
+            },
+            {
+              "max_count": 2,
+              "weight": 4,
+              "hull_percentage_threshold": 0.45,
+              "particle_effect": "sgr101_degats_ori_fumee_t"
+            },
+            {
+              "max_count": 2,
+              "weight": 9,
+              "hull_percentage_threshold": 0.42,
+              "particle_effect": "sgr101_degats_ori_incendie_t",
+              "sound": "ambient_loop_firedamage"
+            },
+            {
+              "max_count": 2,
+              "weight": 12,
+              "hull_percentage_threshold": 0.25,
+              "particle_effect": "sgr101_degats_ori_brasier_t",
+              "sound": "ambient_loop_firepillar_damage"
+            },
+            {
+              "max_count": 1,
+              "weight": 12,
+              "hull_percentage_threshold": 0.2,
+              "particle_effect": "sgr101_degats_ori_agonie_t"
+            }
+          ]
+        }
+      },
+      "sounds": {
+        "dialogue": {
+          "destroyed": {
+            "neutral": [
+              "sgr_eaw_sfx_effects_supergate_close"
+            ]
+          }
+        }
+      },
+      "death_sequence_group": "advent_planetmodulesmall",
+      "child_mesh_alias_bindings": {
+        "map": [
+          {
+            "mesh_alias_name": "sgr123_maillons",
+            "mesh_definition": {
+              "mesh": "sgr123_maillons",
+              "shader": "ship",
+              "is_shadow_blocker": true
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

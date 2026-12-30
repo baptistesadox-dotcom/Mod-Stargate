@@ -1,71 +1,71 @@
 {
-  "version": 0,
-  "action_values": [
-    {
-      "action_value_id": "amount",
-      "action_value": {
-        "values": [
-          0.6
-        ]
-      }
-    },
-    {
-      "action_value_id": "armor_point_restore_rate",
-      "action_value": {
-        "values": [
-          0.6
-        ]
-      }
-    },
-    {
-      "action_value_id": "hull_point_restore_scalar_after_damage_taken",
-      "action_value": {
-        "values": [
-          0.5
-        ]
-      }
-    },
-    {
-      "action_value_id": "armor_point_restore_scalar_after_damage_taken",
-      "action_value": {
-        "values": [
-          0.5
-        ]
-      }
-    }
-  ],
-  "buff_unit_modifiers": [
-    {
-      "buff_unit_modifier_id": "legacy",
-      "buff_unit_modifier": {
-        "modifier_type": "hull_point_restore_rate",
-        "value_behavior": "scalar",
-        "value_id": "amount"
-      }
-    },
-    {
-      "buff_unit_modifier_id": "armor_point_restore_rate",
-      "buff_unit_modifier": {
-        "modifier_type": "armor_point_restore_rate",
-        "value_behavior": "scalar",
-        "value_id": "armor_point_restore_rate"
-      }
-    },
-    {
-      "buff_unit_modifier_id": "hull_point_restore_scalar_after_damage_taken",
-      "buff_unit_modifier": {
-        "modifier_type": "hull_point_restore_scalar_after_damage_taken",
-        "value_behavior": "additive",
-        "value_id": "hull_point_restore_scalar_after_damage_taken"
-      }
-    },
-    {
-      "buff_unit_modifier_id": "armor_point_restore_scalar_after_damage_taken",
-      "buff_unit_modifier": {
-        "modifier_type": "armor_point_restore_scalar_after_damage_taken",
-        "value_behavior": "additive",
-        "value_id": "armor_point_restore_scalar_after_damage_taken"
-      }
-    }
-  ]
+    "version": 0,
+    "action_values": [
+        {
+            "action_value_id": "amount",
+            "action_value": {
+                "values": [
+                    0.25
+                ]
+            }
+        },
+        {
+            "action_value_id": "armor_point_restore_rate",
+            "action_value": {
+                "values": [
+                    0.25
+                ]
+            }
+        },
+        {
+            "action_value_id": "hull_point_restore_scalar_after_damage_taken",
+            "action_value": {
+                "values": [
+                    0.2
+                ]
+            }
+        },
+        {
+            "action_value_id": "armor_point_restore_scalar_after_damage_taken",
+            "action_value": {
+                "values": [
+                    0.2
+                ]
+            }
+        }
+    ],
+    "buff_unit_modifiers": [
+        {
+            "buff_unit_modifier_id": "legacy",
+            "buff_unit_modifier": {
+                "modifier_type": "hull_point_restore_rate",
+                "value_behavior": "scalar",
+                "value_id": "amount"
+            }
+        },
+        {
+            "buff_unit_modifier_id": "armor_point_restore_rate",
+            "buff_unit_modifier": {
+                "modifier_type": "armor_point_restore_rate",
+                "value_behavior": "scalar",
+                "value_id": "armor_point_restore_rate"
+            }
+        },
+        {
+            "buff_unit_modifier_id": "hull_point_restore_scalar_after_damage_taken",
+            "buff_unit_modifier": {
+                "modifier_type": "hull_point_restore_scalar_after_damage_taken",
+                "value_behavior": "additive",
+                "value_id": "hull_point_restore_scalar_after_damage_taken"
+            }
+        },
+        {
+            "buff_unit_modifier_id": "armor_point_restore_scalar_after_damage_taken",
+            "buff_unit_modifier": {
+                "modifier_type": "armor_point_restore_scalar_after_damage_taken",
+                "value_behavior": "additive",
+                "value_id": "armor_point_restore_scalar_after_damage_taken"
+            }
+        }
+    ]
 }

@@ -1,0 +1,99 @@
+{
+  "version": 0,
+  "target_filters": [
+    {
+      "target_filter_id": "tete",
+      "target_filter": {
+        "unit_types": [
+          "planet",
+          "uncolonizable",
+          "star"
+        ],
+        "ownerships": [
+          "self",
+          "ally",
+          "friendly",
+          "enemy",
+          "none"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "has_buff",
+            "buff": "sgr115_tete_de_pont",
+            "include_pending_buffs": true
+          },
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "has_buff",
+              "buff": "sgr94_anubis_jam_blocked",
+              "include_pending_buffs": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "portes",
+      "target_filter": {
+        "unit_types": [
+          "structure"
+        ],
+        "ownerships": [
+          "self",
+          "ally"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "has_definition",
+            "unit_definition": "ori_orbital_supergate"
+          }
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "vitesse",
+      "action_value": {
+        "values": [
+          160
+        ]
+      }
+    },
+    {
+      "action_value_id": "passage",
+      "action_value": {
+        "values": [
+          20
+        ]
+      }
+    },
+    {
+      "action_value_id": "attend",
+      "action_value": {
+        "values": [
+          25
+        ]
+      }
+    },
+    {
+      "action_value_id": "demi",
+      "action_value": {
+        "values": [
+          0.5
+        ]
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "eclair",
+      "buff_unit_modifier": {
+        "modifier_type": "hyperspace_speed",
+        "value_behavior": "scalar",
+        "value_id": "vitesse"
+      }
+    }
+  ]
+}

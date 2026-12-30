@@ -1,0 +1,137 @@
+{
+    "version": 0,
+    "level_count": 5,
+    "per_buff_memory_declaration": {
+        "float_variable_ids": [
+            "shield_amount",
+            "stack_count"
+        ]
+    },
+    "action_values": [
+        {
+            "action_value_id": "antimatter_cost_value",
+            "action_value": {
+                "values": [
+                    100,
+                    100,
+                    100,
+                    100,
+                    100
+                ]
+            }
+        },
+        {
+            "action_value_id": "cooldown_time_value",
+            "action_value": {
+                "values": [
+                    60,
+                    45,
+                    30,
+                    30,
+                    30
+                ]
+            }
+        },
+        {
+            "action_value_id": "beam_polarization_duration",
+            "action_value": {
+                "values": [
+                    30,
+                    30,
+                    30,
+                    30,
+                    30
+                ]
+            }
+        },
+        {
+            "action_value_id": "beam_polarization_proc_value",
+            "action_value": {
+                "values": [
+                    30,
+                    40,
+                    50,
+                    70,
+                    100
+                ]
+            }
+        },
+        {
+            "action_value_id": "beam_polarization_shield_amount",
+            "action_value": {
+                "transform_type": "current_buff_memory_value",
+                "memory_float_variable_id": "shield_amount",
+                "values": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            }
+        },
+        {
+            "action_value_id": "beam_polarization_stacks",
+            "action_value": {
+                "transform_type": "current_buff_memory_value",
+                "memory_float_variable_id": "stack_count",
+                "values": [
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                ]
+            }
+        },
+        {
+            "action_value_id": "beam_polarization_ticks_per_beam",
+            "action_value": {
+                "values": [
+                    21,
+                    21,
+                    21,
+                    21,
+                    21
+                ]
+            }
+        },
+        {
+            "action_value_id": "beam_polarization_pierce_value",
+            "action_value": {
+                "values": [
+                    1000,
+                    1000,
+                    1000,
+                    1000,
+                    1000
+                ]
+            }
+        },
+        {
+            "action_value_id": "beam_weapon_damage_scalar_value",
+            "action_value": {
+                "values": [
+                    0.2,
+                    0.25,
+                    0.3,
+                    0.4,
+                    0.5
+                ]
+            }
+        }
+    ],
+    "buff_weapon_modifiers": [
+        {
+            "buff_weapon_modifier_id": "beam_weapon_damage_scalar_modifier",
+            "buff_weapon_modifier": {
+                "modifier_type": "damage",
+                "value_behavior": "scalar",
+                "value_id": "beam_weapon_damage_scalar_value",
+                "tags": [
+                    "beam"
+                ]
+            }
+        }
+    ]
+}

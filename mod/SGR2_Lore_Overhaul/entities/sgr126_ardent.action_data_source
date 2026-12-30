@@ -1,0 +1,134 @@
+{
+  "version": 0,
+  "target_filters": [
+    {
+      "target_filter_id": "proies",
+      "target_filter": {
+        "unit_types": [
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan",
+          "starbase"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_always_a_threat"
+          }
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          60,
+          56,
+          52,
+          48
+        ]
+      }
+    },
+    {
+      "action_value_id": "am",
+      "action_value": {
+        "values": [
+          90,
+          90,
+          90,
+          90
+        ]
+      }
+    },
+    {
+      "action_value_id": "duree",
+      "action_value": {
+        "values": [
+          14,
+          14,
+          14,
+          14
+        ]
+      }
+    },
+    {
+      "action_value_id": "force",
+      "action_value": {
+        "values": [
+          0.5,
+          0.65,
+          0.8,
+          1
+        ]
+      }
+    },
+    {
+      "action_value_id": "subi",
+      "action_value": {
+        "values": [
+          0.35,
+          0.32,
+          0.28,
+          0.25
+        ]
+      }
+    },
+    {
+      "action_value_id": "portee",
+      "action_value": {
+        "values": [
+          11000,
+          11000,
+          11000,
+          11000
+        ]
+      }
+    }
+  ],
+  "level_count": 4,
+  "buff_weapon_modifiers": [
+    {
+      "buff_weapon_modifier_id": "force",
+      "buff_weapon_modifier": {
+        "modifier_type": "damage",
+        "value_behavior": "scalar",
+        "value_id": "force"
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "subi",
+      "buff_unit_modifier": {
+        "modifier_type": "damage_taken",
+        "value_behavior": "scalar",
+        "value_id": "subi"
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "sgr126_ardent_feu",
+      "alias_binding": {
+        "particle_effect": "sgr126_ardent_feu",
+        "sounds": [
+          "ability_loop_phase_dissever"
+        ]
+      }
+    },
+    {
+      "alias_name": "sgr126_ardent_sursaut",
+      "alias_binding": {
+        "particle_effect": "sgr126_ardent_sursaut",
+        "sounds": [
+          "ability_activate_phase_powersurge"
+        ]
+      }
+    }
+  ]
+}

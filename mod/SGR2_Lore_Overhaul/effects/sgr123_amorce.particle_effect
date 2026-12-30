@@ -1,0 +1,246 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": 1,
+      "name": "Centre",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    }
+  ],
+  "emitters": [
+    {
+      "id": 2,
+      "name": "Lisere",
+      "type": "point",
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          10.4,
+          10.4
+        ],
+        "color": "825a60dc",
+        "fade_in_time": [
+          8,
+          8
+        ],
+        "fade_out_time": [
+          0.4,
+          0.4
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_particle_direction",
+          "width": [
+            2120.5499999999997,
+            2120.5499999999997
+          ],
+          "texture_0": "sgr123_bord",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 0.35,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Battements",
+      "type": "point",
+      "emit_start_delay": [
+        1.5,
+        1.5
+      ],
+      "emit_duration": [
+        8,
+        8
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          1.1,
+          1.1
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          1.1,
+          1.1
+        ],
+        "color": "828286eb",
+        "fade_in_time": [
+          0.25,
+          0.25
+        ],
+        "fade_out_time": [
+          0.8,
+          0.8
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_particle_direction",
+          "width": [
+            2120.5499999999997,
+            2120.5499999999997
+          ],
+          "texture_0": "sgr123_bord",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 0.35,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Lueur",
+      "type": "point",
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          10.4,
+          10.4
+        ],
+        "color": "5a646aff",
+        "fade_in_time": [
+          9,
+          9
+        ],
+        "fade_out_time": [
+          0.4,
+          0.4
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_particle_direction",
+          "width": [
+            1500,
+            1500
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 0.3,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {},
+        "light": {
+          "type": "point_finite",
+          "color": "ff468cff",
+          "intensity": 1500,
+          "surface_radius": 500
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    }
+  ],
+  "modifiers": [
+    {
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "in_quad",
+        "easing_values": [
+          1,
+          0.82
+        ]
+      },
+      "id": 4,
+      "name": "float_property4"
+    }
+  ],
+  "emitter_to_node_attachments": [
+    {
+      "attacher_id": 2,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 3,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 5,
+      "attachee_id": 1
+    }
+  ],
+  "modifier_to_emitter_attachments": [
+    {
+      "attacher_id": 4,
+      "attachee_id": 3
+    }
+  ],
+  "max_effect_radius_scalar": 1.6
+}

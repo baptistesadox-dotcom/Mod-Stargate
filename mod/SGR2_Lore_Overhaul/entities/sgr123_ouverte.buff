@@ -1,0 +1,226 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "preserve_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "make_dead_on_current_spawner_ownership_changed_from_buff_ownership": true,
+  "time_actions": [
+    {
+      "first_action_delay_time_value": "jaillit",
+      "execution_interval_count_value": "fixed_one",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "play_point_effect",
+                "effect_definition": {
+                  "binding": "action_data_source",
+                  "mesh_point": "center",
+                  "effect": "gerbe"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "first_action_delay_time_value": "vortex_t",
+      "execution_interval_count_value": "fixed_one",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "center",
+              "effect": "vortex"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "first_action_delay_time_value": "sort_debut",
+      "execution_interval_value": "sort_rythme",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr123_prete"
+              }
+            ],
+            "constraint": {
+              "constraint_type": "composite_not",
+              "constraint": {
+                "constraint_type": "unit_passes_unit_constraint",
+                "unit": {
+                  "unit_type": "current_spawner"
+                },
+                "unit_constraint": {
+                  "constraint_type": "has_buff",
+                  "buff": "sgr123_prete",
+                  "include_pending_buffs": true
+                }
+              }
+            }
+          },
+          {
+            "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+            "radius_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "radius_value": "sort_rayon",
+            "max_target_count_value": "sort_gros",
+            "operators_constraint": {
+              "constraint_type": "unit_passes_target_filter",
+              "unit": {
+                "unit_type": "operand_destination"
+              },
+              "target_filter_id": "sort_gros"
+            },
+            "operators": [
+              {
+                "operator_type": "teleport",
+                "destination_position": {
+                  "position_type": "unit_space_offset_from_unit",
+                  "unit": {
+                    "unit_type": "current_spawner"
+                  },
+                  "offset_position": [
+                    0,
+                    0,
+                    60
+                  ],
+                  "offset_rotation": [
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              },
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr123_sorti"
+              }
+            ]
+          },
+          {
+            "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+            "radius_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "radius_value": "sort_rayon",
+            "max_target_count_value": "sort_petits",
+            "operators_constraint": {
+              "constraint_type": "unit_passes_target_filter",
+              "unit": {
+                "unit_type": "operand_destination"
+              },
+              "target_filter_id": "sort_petits"
+            },
+            "operators": [
+              {
+                "operator_type": "teleport",
+                "destination_position": {
+                  "position_type": "unit_space_offset_from_unit",
+                  "unit": {
+                    "unit_type": "current_spawner"
+                  },
+                  "offset_position": [
+                    0,
+                    0,
+                    60
+                  ],
+                  "offset_rotation": [
+                    1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              },
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr123_sorti"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_buff_started",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "play_point_effect",
+                "effect_definition": {
+                  "binding": "action_data_source",
+                  "mesh_point": "center",
+                  "effect": "ouverture"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "trigger_event_type": "on_buff_made_dead",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "play_point_effect",
+                "effect_definition": {
+                  "binding": "action_data_source",
+                  "mesh_point": "center",
+                  "effect": "fermeture"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

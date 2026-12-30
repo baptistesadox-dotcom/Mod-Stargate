@@ -1,0 +1,114 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "preserve_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "active_duration": "fav_duree",
+  "disable_collision_displacement_with_first_spawner": true,
+  "time_actions": [
+    {
+      "first_action_delay_time_value": "fav_ancre",
+      "execution_interval_count_value": "fixed_one",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "start_force_attack",
+            "target_unit": {
+              "unit_type": "current_spawner"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_buff_started",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "previous_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr123_servi_mothership",
+                "constraint": {
+                  "constraint_type": "unit_passes_unit_constraint",
+                  "unit": {
+                    "unit_type": "current_spawner"
+                  },
+                  "unit_constraint": {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "ori_mothership"
+                  }
+                }
+              },
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr123_servi_ark",
+                "constraint": {
+                  "constraint_type": "unit_passes_unit_constraint",
+                  "unit": {
+                    "unit_type": "current_spawner"
+                  },
+                  "unit_constraint": {
+                    "constraint_type": "has_definition",
+                    "unit_definition": "ori_ark"
+                  }
+                }
+              },
+              {
+                "operator_type": "play_point_effect",
+                "effect_definition": {
+                  "binding": "action_data_source",
+                  "mesh_point": "center",
+                  "effect": "sortie"
+                }
+              }
+            ]
+          },
+          {
+            "constraint": {
+              "constraint_type": "unit_passes_unit_constraint",
+              "unit": {
+                "unit_type": "previous_spawner"
+              },
+              "unit_constraint": {
+                "constraint_type": "composite_not",
+                "constraint": {
+                  "constraint_type": "is_dead_soon"
+                }
+              }
+            },
+            "action_type": "start_repel_from_unit",
+            "repulsion_origin_unit": {
+              "unit_type": "previous_spawner"
+            },
+            "starting_linear_speed_value": "fav_v0",
+            "terminal_linear_speed_value": "fav_v1",
+            "time_to_terminal_linear_speed_value": "fav_frein"
+          }
+        ]
+      }
+    },
+    {
+      "trigger_event_type": "on_buff_made_dead",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "stop_repel_from_unit"
+          },
+          {
+            "action_type": "stop_force_attack"
+          }
+        ]
+      }
+    }
+  ]
+}

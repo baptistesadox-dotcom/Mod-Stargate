@@ -1,0 +1,132 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "preserve_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "active_duration": "charge_max",
+  "unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "vitesse"
+    },
+    {
+      "buff_unit_modifier_id": "elan"
+    },
+    {
+      "buff_unit_modifier_id": "virage"
+    }
+  ],
+  "time_actions": [
+    {
+      "execution_interval_value": "quart",
+      "action_group": {
+        "constraint": {
+          "constraint_type": "composite_or",
+          "constraints": [
+            {
+              "constraint_type": "composite_not",
+              "constraint": {
+                "constraint_type": "unit_passes_target_filter",
+                "unit": {
+                  "unit_type": "target"
+                },
+                "target_filter_id": "proie"
+              }
+            },
+            {
+              "constraint_type": "distance_between_units_comparison",
+              "unit_a": {
+                "unit_type": "current_spawner"
+              },
+              "unit_b": {
+                "unit_type": "target"
+              },
+              "comparison_type": "less_than_equal_to",
+              "compare_value": "freinage"
+            }
+          ]
+        },
+        "actions": [
+          {
+            "action_type": "make_buff_dead",
+            "buff": "current_buff"
+          }
+        ]
+      }
+    }
+  ],
+  "trigger_event_actions": [
+    {
+      "trigger_event_type": "on_buff_started",
+      "action_group": {
+        "actions": [
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "exhaust.0",
+              "effect": "sgr125_percee_flamme"
+            }
+          },
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "exhaust.1",
+              "effect": "sgr125_percee_flamme"
+            }
+          },
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "exhaust.2",
+              "effect": "sgr125_percee_flamme"
+            }
+          },
+          {
+            "action_type": "start_buff_effect",
+            "effect_definition": {
+              "binding": "action_data_source",
+              "mesh_point": "exhaust.3",
+              "effect": "sgr125_percee_flamme"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "trigger_event_type": "on_buff_made_dead",
+      "action_group": {
+        "constraint": {
+          "constraint_type": "unit_passes_unit_constraint",
+          "unit": {
+            "unit_type": "current_spawner"
+          },
+          "unit_constraint": {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "is_dead_soon"
+            }
+          }
+        },
+        "actions": [
+          {
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "apply_buff",
+                "buff": "sgr126_guet_frein"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

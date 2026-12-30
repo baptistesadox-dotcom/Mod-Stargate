@@ -1,0 +1,90 @@
+{
+  "version": 0,
+  "action_data_source": "sgr114_porte",
+  "level_source": "unit_item",
+  "active_actions": {
+    "cooldown_time": "attente",
+    "actions": {
+      "constraint": {
+        "constraint_type": "composite_and",
+        "constraints": [
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "unit_comparison",
+              "unit_a": {
+                "unit_type": "home_planet"
+              },
+              "unit_b": {
+                "unit_type": "none"
+              }
+            }
+          },
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "unit_comparison",
+              "unit_a": {
+                "unit_type": "current_spawner",
+                "redirection": "current_gravity_well"
+              },
+              "unit_b": {
+                "unit_type": "none"
+              }
+            }
+          },
+          {
+            "constraint_type": "composite_not",
+            "constraint": {
+              "constraint_type": "unit_comparison",
+              "unit_a": {
+                "unit_type": "home_planet",
+                "redirection": "current_gravity_well"
+              },
+              "unit_b": {
+                "unit_type": "current_spawner",
+                "redirection": "current_gravity_well"
+              }
+            }
+          }
+        ]
+      },
+      "actions": [
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "current_spawner"
+          },
+          "operators": [
+            {
+              "operator_type": "apply_buff",
+              "buff": "sgr114_porte_ouverte"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "gui": {
+    "hud_icon": "ancients_item_planet_stargate_hud_icon",
+    "tooltip_picture": "ancients_item_planet_stargate_tooltip_picture",
+    "name": "sgr114_porte_name",
+    "description": "sgr114_porte_description",
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.duration",
+            "value_id": "duree",
+            "value_suffix": "seconds"
+          },
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "fragile"
+          }
+        ]
+      }
+    ]
+  }
+}

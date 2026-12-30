@@ -1,0 +1,53 @@
+{
+  "version": 0,
+  "name": "sgr125_acier_hybride_name",
+  "name_uppercase": "sgr125_acier_hybride_name_uppercase",
+  "description": "sgr125_acier_hybride_description",
+  "domain": "military",
+  "tier": 3,
+  "field": "military_bioengineering",
+  "field_coord": [
+    7,
+    7
+  ],
+  "research_time": 600,
+  "price": {
+    "credits": 2000,
+    "metal": 360,
+    "crystal": 600
+  },
+  "exotic_price": [
+    {
+      "exotic_type": "offense",
+      "count": 1
+    }
+  ],
+  "prerequisites": [
+    [
+      "wraith_research_unlock_ship_cruiser_destroyer"
+    ]
+  ],
+  "buff_providers": [
+    {
+      "scope": "all_owned_units",
+      "all_owned_units_target_filter": {
+        "unit_types": [
+          "capital_ship"
+        ],
+        "ownerships": [
+          "self"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "has_definition",
+            "unit_definition": "sgr125_croiseur_michael"
+          }
+        ]
+      },
+      "action_data_source": "sgr_mutation_is_supercapital",
+      "buff": "sgr_mutation_is_supercapital"
+    }
+  ],
+  "hud_icon": "sgr125_croiseur_michael_hud_icon",
+  "tooltip_picture": "sgr125_croiseur_michael_tooltip_picture"
+}

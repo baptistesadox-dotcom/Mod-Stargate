@@ -1,0 +1,118 @@
+{
+  "version": 0,
+  "spatial": {
+    "radius": 628.247,
+    "box": {
+      "center": [
+        0.005,
+        0.107,
+        -0.541
+      ],
+      "extents": [
+        307.155,
+        307.521,
+        628.247
+      ]
+    },
+    "can_collide": false
+  },
+  "physics": {
+    "can_move_linear": true,
+    "max_linear_speed": 1500,
+    "time_to_max_linear_speed": 0.75,
+    "arrival_tolerance_spatial_radius_scalar": 2,
+    "death_linear_speed_range": [
+      1,
+      2
+    ],
+    "can_move_angular": true,
+    "max_angular_speed": 60,
+    "time_to_max_angular_speed": 2.19089,
+    "max_bank_angle": 20,
+    "death_angular_speed_range": [
+      5,
+      10
+    ],
+    "linear_acceleration_angle": 180,
+    "linear_speed_floor_to_brake_for_turn": 500,
+    "can_strafe_linear": true,
+    "strafe_max_linear_speed": 250,
+    "time_to_strafe_max_linear_speed": 1.5,
+    "strafe_max_linear_distance_spatial_radius_scalar": 3,
+    "strafe_start_angle": 0,
+    "strafe_stop_angle": 180,
+    "strafe_speed_start_angle": 10,
+    "strafe_max_start_turning_angle": 170,
+    "disable_goal_tracking_on_death": false,
+    "do_ray_checking_for_reach_or_pass_goal_position": true
+  },
+  "hyperspace": {
+    "speed": 300000,
+    "speed_between_stars": 1000000,
+    "charge_time": 0,
+    "charge_time_variance": 0,
+    "min_charge_angle": 10,
+    "max_charge_angle": 45
+  },
+  "move": {
+    "follow_distance": 628.247
+  },
+  "ai_attack_target": {
+    "attack_priority": 50,
+    "is_always_a_threat": false
+  },
+  "user_interface": {
+    "can_be_controlled": false,
+    "can_ever_be_selected": true,
+    "selection_priority": 1000,
+    "has_sub_selection_grouping": true,
+    "selection_group_unit_type": "torpedo",
+    "can_move": true,
+    "can_attack": true,
+    "can_show_distance_to_plane_line": true,
+    "can_rotate": true
+  },
+  "formation": {
+    "leader_priority": 0,
+    "offsets_per_formation_type": {
+      "ships_and_structures": {
+        "rank": 1,
+        "group": 1
+      }
+    }
+  },
+  "health": {
+    "release_time_after_death": 60,
+    "durability": 50,
+    "levels": [
+      {
+        "max_hull_points": 11250,
+        "hull_point_restore_rate": 25,
+        "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+        "hull_crippled_percentage": 0.2,
+        "max_armor_points": 11250,
+        "armor_point_restore_rate": 25,
+        "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+        "armor_strength": 50,
+        "shield_point_restore_rate": 1.9,
+        "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+        "shield_burst_restore": {
+          "cooldown_duration": 60,
+          "restore_percentage": 0.5
+        }
+      }
+    ]
+  },
+  "target_filter_unit_type": "cannon_shell",
+  "is_orbital_cannon_shell": true,
+  "is_always_detected": true,
+  "skin_groups": [
+    {
+      "skins": [
+        "sgr123_convoi"
+      ]
+    }
+  ],
+  "can_add_to_kill_statistics": false,
+  "action_effect_size": "medium_unit"
+}

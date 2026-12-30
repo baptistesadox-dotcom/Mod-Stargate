@@ -1,0 +1,28 @@
+{
+  "version": 0,
+  "name": "weapon_name.planet_bombing_beam",
+  "pitch_speed": 0,
+  "yaw_speed": 0,
+  "range": 3000,
+  "cooldown_duration": 7,
+  "uniforms_target_filter_id": "common_planet_bombing",
+  "weapon_type": "planet_bombing",
+  "bombing_damage": 28.2,
+  "population_damage": 0.25,
+  "tags": [
+    "energy"
+  ],
+  "acquire_target_logic": "order_target_only",
+  "firing": {
+    "firing_type": "projectile",
+    "travel_speed": 4800
+  },
+  "effects": {
+    "muzzle_effect": "ori_super_beam_muzzle",
+    "projectile_travel_effect": "ori_adria_bolt_travel",
+    "hit_hull_effect": "sgr122_ori_bombardement_sol",
+    "hit_shield_effect": "ori_super_beam_hit_shield",
+    "hit_shield_impact_radius_t": 0.0825,
+    "muzzle_picking_behavior": "sequential"
+  }
+}

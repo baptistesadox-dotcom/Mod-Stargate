@@ -1,0 +1,224 @@
+{
+  "version": 0,
+  "target_filters": [
+    {
+      "target_filter_id": "cible",
+      "target_filter": {
+        "unit_types": [
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan",
+          "starbase",
+          "structure"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "ligne",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan",
+          "starbase",
+          "structure"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "forte",
+      "target_filter": {
+        "unit_types": [
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan",
+          "starbase"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_always_a_threat"
+          }
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          75,
+          70,
+          65,
+          60
+        ]
+      }
+    },
+    {
+      "action_value_id": "am",
+      "action_value": {
+        "values": [
+          120,
+          120,
+          120,
+          120
+        ]
+      }
+    },
+    {
+      "action_value_id": "charge",
+      "action_value": {
+        "values": [
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "action_value_id": "duree",
+      "action_value": {
+        "values": [
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "action_value_id": "degats",
+      "action_value": {
+        "values": [
+          500,
+          700,
+          900,
+          1100
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            2.5,
+            3.5,
+            4.5,
+            5.5
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "ligne",
+      "action_value": {
+        "values": [
+          300,
+          420,
+          540,
+          660
+        ],
+        "ratio": {
+          "ratio_type": "per_spell_power",
+          "ratio_values": [
+            1.5,
+            2.1,
+            2.7,
+            3.3
+          ]
+        }
+      }
+    },
+    {
+      "action_value_id": "percee",
+      "action_value": {
+        "values": [
+          800,
+          850,
+          900,
+          950
+        ]
+      }
+    },
+    {
+      "action_value_id": "portee",
+      "action_value": {
+        "values": [
+          10000,
+          10000,
+          10000,
+          10000
+        ]
+      }
+    },
+    {
+      "action_value_id": "longueur",
+      "action_value": {
+        "values": [
+          15000,
+          15000,
+          15000,
+          15000
+        ]
+      }
+    },
+    {
+      "action_value_id": "angle",
+      "action_value": {
+        "values": [
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "action_value_id": "maximum",
+      "action_value": {
+        "values": [
+          8,
+          8,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "action_value_id": "suite",
+      "action_value": {
+        "values": [
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "action_value_id": "fin",
+      "action_value": {
+        "values": [
+          5.1,
+          5.1,
+          5.1,
+          5.1
+        ]
+      }
+    }
+  ],
+  "level_count": 4
+}

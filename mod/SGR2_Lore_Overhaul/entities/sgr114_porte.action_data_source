@@ -1,0 +1,113 @@
+{
+  "version": 0,
+  "target_filters": [
+    {
+      "target_filter_id": "portes",
+      "target_filter": {
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "composite_or",
+            "constraints": [
+              {
+                "constraint_type": "has_definition",
+                "unit_definition": "ancients_orbital_spacegate"
+              },
+              {
+                "constraint_type": "has_definition",
+                "unit_definition": "tauri_midway_station"
+              },
+              {
+                "constraint_type": "has_definition",
+                "unit_definition": "tauri_orbital_stargate"
+              },
+              {
+                "constraint_type": "has_definition",
+                "unit_definition": "ori_orbital_supergate"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "monde_ennemi",
+      "target_filter": {
+        "unit_types": [
+          "planet"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "attente",
+      "action_value": {
+        "values": [
+          300
+        ]
+      }
+    },
+    {
+      "action_value_id": "duree",
+      "action_value": {
+        "values": [
+          90
+        ]
+      }
+    },
+    {
+      "action_value_id": "blindage",
+      "action_value": {
+        "values": [
+          -1
+        ]
+      }
+    },
+    {
+      "action_value_id": "linger",
+      "action_value": {
+        "values": [
+          3
+        ]
+      }
+    },
+    {
+      "action_value_id": "un",
+      "action_value": {
+        "values": [
+          1
+        ]
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "fragile",
+      "buff_unit_modifier": {
+        "modifier_type": "armor_strength",
+        "value_behavior": "scalar",
+        "value_id": "blindage"
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "vortex",
+      "alias_binding": {
+        "particle_effect": "sgr114_porte_vortex"
+      }
+    },
+    {
+      "alias_name": "ouverture",
+      "alias_binding": {
+        "particle_effect": "sgr86_open"
+      }
+    }
+  ]
+}

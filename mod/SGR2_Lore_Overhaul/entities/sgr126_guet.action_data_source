@@ -1,0 +1,656 @@
+{
+  "version": 0,
+  "target_filters": [
+    {
+      "target_filter_id": "cible",
+      "target_filter": {
+        "unit_types": [
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan",
+          "starbase",
+          "structure"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "proie",
+      "target_filter": {
+        "unit_types": [
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan",
+          "starbase",
+          "structure"
+        ],
+        "ownerships": [
+          "enemy"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "forte",
+      "target_filter": {
+        "unit_types": [
+          "capital_ship",
+          "super_capital_ship",
+          "titan",
+          "starbase"
+        ],
+        "ownerships": [
+          "enemy"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "is_always_a_threat"
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "petits",
+      "target_filter": {
+        "unit_types": [
+          "planet"
+        ],
+        "ownerships": [
+          "enemy",
+          "friendly",
+          "none"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "has_planet_type",
+            "planet_types": [
+              "asteroid",
+              "ice_asteroid",
+              "hive_asteroid",
+              "moon",
+              "ice_moon",
+              "volcanic_moon"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "moyens",
+      "target_filter": {
+        "unit_types": [
+          "planet"
+        ],
+        "ownerships": [
+          "enemy",
+          "friendly",
+          "none"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "has_planet_type",
+            "planet_types": [
+              "pirate_base",
+              "ship_graveyard"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "geantes",
+      "target_filter": {
+        "unit_types": [
+          "planet"
+        ],
+        "ownerships": [
+          "enemy",
+          "friendly",
+          "none"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "has_planet_type",
+            "planet_types": [
+              "gas_giant"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "etoiles",
+      "target_filter": {
+        "unit_types": [
+          "star"
+        ],
+        "ownerships": [
+          "enemy",
+          "friendly",
+          "none"
+        ]
+      }
+    },
+    {
+      "target_filter_id": "vides",
+      "target_filter": {
+        "unit_types": [
+          "uncolonizable"
+        ],
+        "ownerships": [
+          "enemy",
+          "friendly",
+          "none"
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          280,
+          220
+        ]
+      }
+    },
+    {
+      "action_value_id": "am",
+      "action_value": {
+        "values": [
+          200,
+          200
+        ]
+      }
+    },
+    {
+      "action_value_id": "portee",
+      "action_value": {
+        "values": [
+          12000,
+          12000
+        ]
+      }
+    },
+    {
+      "action_value_id": "nombre",
+      "action_value": {
+        "values": [
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "action_value_id": "combat",
+      "action_value": {
+        "values": [
+          90,
+          90
+        ]
+      }
+    },
+    {
+      "action_value_id": "duree",
+      "action_value": {
+        "values": [
+          115,
+          115
+        ]
+      }
+    },
+    {
+      "action_value_id": "force",
+      "action_value": {
+        "values": [
+          -0.5,
+          -0.3
+        ]
+      }
+    },
+    {
+      "action_value_id": "solide",
+      "action_value": {
+        "values": [
+          0,
+          0.25
+        ]
+      }
+    },
+    {
+      "action_value_id": "ecart",
+      "action_value": {
+        "values": [
+          3800,
+          3800
+        ]
+      }
+    },
+    {
+      "action_value_id": "base",
+      "action_value": {
+        "values": [
+          30000,
+          30000
+        ]
+      }
+    },
+    {
+      "action_value_id": "soupcon",
+      "action_value": {
+        "values": [
+          600,
+          600
+        ]
+      }
+    },
+    {
+      "action_value_id": "flanc",
+      "action_value": {
+        "values": [
+          866,
+          866
+        ]
+      }
+    },
+    {
+      "action_value_id": "t1",
+      "action_value": {
+        "values": [
+          1.3,
+          1.3
+        ]
+      }
+    },
+    {
+      "action_value_id": "t2",
+      "action_value": {
+        "values": [
+          1.75,
+          1.75
+        ]
+      }
+    },
+    {
+      "action_value_id": "t3",
+      "action_value": {
+        "values": [
+          2.2,
+          2.2
+        ]
+      }
+    },
+    {
+      "action_value_id": "appel",
+      "action_value": {
+        "values": [
+          2.5,
+          2.5
+        ]
+      }
+    },
+    {
+      "action_value_id": "avant_saut",
+      "action_value": {
+        "values": [
+          111.8,
+          111.8
+        ]
+      }
+    },
+    {
+      "action_value_id": "saut_eclair",
+      "action_value": {
+        "values": [
+          114.55,
+          114.55
+        ]
+      }
+    },
+    {
+      "action_value_id": "saut_fin",
+      "action_value": {
+        "values": [
+          114.9,
+          114.9
+        ]
+      }
+    },
+    {
+      "action_value_id": "une",
+      "action_value": {
+        "values": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "action_value_id": "quart",
+      "action_value": {
+        "values": [
+          0.25,
+          0.25
+        ]
+      }
+    },
+    {
+      "action_value_id": "charge_max",
+      "action_value": {
+        "values": [
+          32,
+          32
+        ]
+      }
+    },
+    {
+      "action_value_id": "freinage",
+      "action_value": {
+        "values": [
+          17000,
+          17000
+        ]
+      }
+    },
+    {
+      "action_value_id": "frein",
+      "action_value": {
+        "values": [
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "action_value_id": "vitesse",
+      "action_value": {
+        "values": [
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "action_value_id": "elan",
+      "action_value": {
+        "values": [
+          7,
+          7
+        ]
+      }
+    },
+    {
+      "action_value_id": "virage",
+      "action_value": {
+        "values": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "action_value_id": "bord_planete",
+      "action_value": {
+        "values": [
+          33900,
+          33900
+        ]
+      }
+    },
+    {
+      "action_value_id": "recul_planete",
+      "action_value": {
+        "values": [
+          500,
+          500
+        ]
+      }
+    },
+    {
+      "action_value_id": "bord_petit",
+      "action_value": {
+        "values": [
+          14500,
+          14500
+        ]
+      }
+    },
+    {
+      "action_value_id": "recul_petit",
+      "action_value": {
+        "values": [
+          500,
+          500
+        ]
+      }
+    },
+    {
+      "action_value_id": "bord_moyen",
+      "action_value": {
+        "values": [
+          20000,
+          20000
+        ]
+      }
+    },
+    {
+      "action_value_id": "recul_moyen",
+      "action_value": {
+        "values": [
+          500,
+          500
+        ]
+      }
+    },
+    {
+      "action_value_id": "bord_etoile",
+      "action_value": {
+        "values": [
+          52800,
+          52800
+        ]
+      }
+    },
+    {
+      "action_value_id": "recul_etoile",
+      "action_value": {
+        "values": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "action_value_id": "bord_vide",
+      "action_value": {
+        "values": [
+          22500,
+          22500
+        ]
+      }
+    },
+    {
+      "action_value_id": "recul_vide",
+      "action_value": {
+        "values": [
+          700,
+          700
+        ]
+      }
+    },
+    {
+      "action_value_id": "bord_geante",
+      "action_value": {
+        "values": [
+          41800,
+          41800
+        ]
+      }
+    },
+    {
+      "action_value_id": "recul_geante",
+      "action_value": {
+        "values": [
+          300,
+          300
+        ]
+      }
+    },
+    {
+      "action_value_id": "bord_plein",
+      "action_value": {
+        "values": [
+          33900,
+          33900
+        ]
+      }
+    },
+    {
+      "action_value_id": "recul_plein",
+      "action_value": {
+        "values": [
+          500,
+          500
+        ]
+      }
+    },
+    {
+      "action_value_id": "bord_debris",
+      "action_value": {
+        "values": [
+          8000,
+          8000
+        ]
+      }
+    },
+    {
+      "action_value_id": "recul_debris",
+      "action_value": {
+        "values": [
+          700,
+          700
+        ]
+      }
+    },
+    {
+      "action_value_id": "v_bord",
+      "action_value": {
+        "transform_type": "current_buff_memory_value",
+        "memory_float_variable_id": "bord",
+        "values": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "action_value_id": "v_recul",
+      "action_value": {
+        "transform_type": "current_buff_memory_value",
+        "memory_float_variable_id": "recul",
+        "values": [
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "level_count": 2,
+  "per_buff_memory_declaration": {
+    "float_variable_ids": [
+      "bord",
+      "recul"
+    ]
+  },
+  "buff_weapon_modifiers": [
+    {
+      "buff_weapon_modifier_id": "force",
+      "buff_weapon_modifier": {
+        "modifier_type": "damage",
+        "value_behavior": "scalar",
+        "value_id": "force"
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "coque",
+      "buff_unit_modifier": {
+        "modifier_type": "max_hull_points",
+        "value_behavior": "scalar",
+        "value_id": "solide"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "blindage",
+      "buff_unit_modifier": {
+        "modifier_type": "max_armor_points",
+        "value_behavior": "scalar",
+        "value_id": "solide"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "vitesse",
+      "buff_unit_modifier": {
+        "modifier_type": "max_linear_speed",
+        "value_behavior": "scalar",
+        "value_id": "vitesse"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "elan",
+      "buff_unit_modifier": {
+        "modifier_type": "max_linear_acceleration",
+        "value_behavior": "scalar",
+        "value_id": "elan"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "virage",
+      "buff_unit_modifier": {
+        "modifier_type": "max_angular_speed",
+        "value_behavior": "scalar",
+        "value_id": "virage"
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "sgr126_guet_piege",
+      "alias_binding": {
+        "particle_effect": "sgr126_guet_piege",
+        "sounds": [
+          "hyperspace_chargeup"
+        ]
+      }
+    },
+    {
+      "alias_name": "hyperspace_ancients_supercapital_exit",
+      "alias_binding": {
+        "particle_effect": "hyperspace_ancients_supercapital_exit",
+        "sounds": [
+          "sgr_eaw_sfx_engine_hyperspace_off"
+        ]
+      }
+    },
+    {
+      "alias_name": "hyperspace_ancients_supercapital_chargeup",
+      "alias_binding": {
+        "particle_effect": "hyperspace_ancients_supercapital_chargeup",
+        "sounds": [
+          "hyperspace_chargeup"
+        ]
+      }
+    },
+    {
+      "alias_name": "sgr125_percee_flamme",
+      "alias_binding": {
+        "particle_effect": "sgr125_percee_flamme"
+      }
+    }
+  ]
+}

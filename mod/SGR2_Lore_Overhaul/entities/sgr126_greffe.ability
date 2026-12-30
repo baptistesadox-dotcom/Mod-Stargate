@@ -1,0 +1,120 @@
+{
+  "version": 0,
+  "action_data_source": "sgr126_greffe",
+  "level_source": "internal_level",
+  "min_required_unit_levels": [
+    1,
+    4,
+    7
+  ],
+  "active_actions": {
+    "cooldown_time": "cd",
+    "antimatter_cost": "am",
+    "actions": {
+      "actions": [
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "current_spawner"
+          },
+          "operators": [
+            {
+              "operator_type": "play_point_effect",
+              "effect_definition": {
+                "binding": "action_data_source",
+                "mesh_point": "center",
+                "effect": "sgr126_greffe_onde"
+              }
+            }
+          ]
+        },
+        {
+          "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+          "radius_origin_unit": {
+            "unit_type": "current_spawner"
+          },
+          "radius_value": "rayon",
+          "operators_constraint": {
+            "constraint_type": "unit_passes_target_filter",
+            "unit": {
+              "unit_type": "operand_destination"
+            },
+            "target_filter_id": "proches"
+          },
+          "operators": [
+            {
+              "operator_type": "apply_buff",
+              "buff": "sgr126_greffe_plaques"
+            },
+            {
+              "operator_type": "play_point_effect",
+              "effect_definition": {
+                "binding": "action_data_source",
+                "mesh_point": "center",
+                "effect_by_size": {
+                  "small_unit": "sgr126_greffe_pose_small",
+                  "medium_unit": "sgr126_greffe_pose_medium",
+                  "large_unit": "sgr126_greffe_pose_large"
+                }
+              }
+            }
+          ],
+          "include_radius_origin_unit": false,
+          "travel_time": {
+            "travel_time_source": "speed_and_distance",
+            "travel_speed_value": "vitesse"
+          }
+        }
+      ]
+    },
+    "auto_cast": {
+      "enabled_by_default_behavior": "always",
+      "caster_constraint": {
+        "constraint_type": "has_valid_targets_in_radius",
+        "radius_origin_unit": {
+          "unit_type": "current_spawner"
+        },
+        "target_filter_id": "bless",
+        "radius_value": "rayon",
+        "target_count_value": "nombre"
+      }
+    }
+  },
+  "gui": {
+    "hud_icon": "sgr126_greffe_hud_icon",
+    "tooltip_picture": "sgr126_greffe_tooltip_picture",
+    "name": "sgr126_greffe_name",
+    "description": "sgr126_greffe_description",
+    "targeting": {
+      "targeting_type": "radius",
+      "values": {
+        "radius": "rayon"
+      }
+    },
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "plaques"
+          },
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "solidite"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.radius",
+            "value_id": "rayon"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.duration",
+            "value_id": "tenue",
+            "value_suffix": "seconds"
+          }
+        ]
+      }
+    ]
+  }
+}

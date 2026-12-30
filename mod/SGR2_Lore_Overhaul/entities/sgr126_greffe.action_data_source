@@ -1,0 +1,244 @@
+{
+  "version": 0,
+  "target_filters": [
+    {
+      "target_filter_id": "proches",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan",
+          "starbase"
+        ],
+        "ownerships": [
+          "self"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "not_self"
+          },
+          {
+            "constraint_type": "is_fully_built"
+          }
+        ]
+      }
+    },
+    {
+      "target_filter_id": "bless",
+      "target_filter": {
+        "unit_types": [
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship"
+        ],
+        "ownerships": [
+          "self"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "not_self"
+          },
+          {
+            "constraint_type": "has_recently_been_damaged"
+          }
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "cd",
+      "action_value": {
+        "values": [
+          90,
+          80,
+          70
+        ]
+      }
+    },
+    {
+      "action_value_id": "am",
+      "action_value": {
+        "values": [
+          140,
+          140,
+          140
+        ]
+      }
+    },
+    {
+      "action_value_id": "rayon",
+      "action_value": {
+        "values": [
+          6500,
+          6500,
+          6500
+        ]
+      }
+    },
+    {
+      "action_value_id": "tenue",
+      "action_value": {
+        "values": [
+          120,
+          120,
+          120
+        ]
+      }
+    },
+    {
+      "action_value_id": "plaques",
+      "action_value": {
+        "values": [
+          0.3,
+          0.45,
+          0.6
+        ]
+      }
+    },
+    {
+      "action_value_id": "remise",
+      "action_value": {
+        "transform_type": "per_max_armor_points",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          0.231,
+          0.31,
+          0.375
+        ]
+      }
+    },
+    {
+      "action_value_id": "solidite",
+      "action_value": {
+        "values": [
+          10,
+          15,
+          20
+        ]
+      }
+    },
+    {
+      "action_value_id": "delai",
+      "action_value": {
+        "values": [
+          0.9,
+          0.9,
+          0.9
+        ]
+      }
+    },
+    {
+      "action_value_id": "guette",
+      "action_value": {
+        "values": [
+          1.6,
+          1.6,
+          1.6
+        ]
+      }
+    },
+    {
+      "action_value_id": "demi",
+      "action_value": {
+        "values": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "action_value_id": "nombre",
+      "action_value": {
+        "values": [
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "action_value_id": "vitesse",
+      "action_value": {
+        "values": [
+          5500,
+          5500,
+          5500
+        ]
+      }
+    }
+  ],
+  "level_count": 3,
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "plaques",
+      "buff_unit_modifier": {
+        "modifier_type": "max_armor_points",
+        "value_behavior": "scalar",
+        "value_id": "plaques"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "solidite",
+      "buff_unit_modifier": {
+        "modifier_type": "armor_strength",
+        "value_behavior": "additive",
+        "value_id": "solidite"
+      }
+    }
+  ],
+  "effect_alias_bindings": [
+    {
+      "alias_name": "sgr126_greffe_onde",
+      "alias_binding": {
+        "particle_effect": "sgr126_greffe_onde",
+        "sounds": [
+          "ability_activate_phase_selfrepairingarmor"
+        ]
+      }
+    },
+    {
+      "alias_name": "sgr126_greffe_pose_small",
+      "alias_binding": {
+        "particle_effect": "sgr126_greffe_pose_small"
+      }
+    },
+    {
+      "alias_name": "sgr126_greffe_arrache_small",
+      "alias_binding": {
+        "particle_effect": "sgr126_greffe_arrache_small"
+      }
+    },
+    {
+      "alias_name": "sgr126_greffe_pose_medium",
+      "alias_binding": {
+        "particle_effect": "sgr126_greffe_pose_medium"
+      }
+    },
+    {
+      "alias_name": "sgr126_greffe_arrache_medium",
+      "alias_binding": {
+        "particle_effect": "sgr126_greffe_arrache_medium"
+      }
+    },
+    {
+      "alias_name": "sgr126_greffe_pose_large",
+      "alias_binding": {
+        "particle_effect": "sgr126_greffe_pose_large"
+      }
+    },
+    {
+      "alias_name": "sgr126_greffe_arrache_large",
+      "alias_binding": {
+        "particle_effect": "sgr126_greffe_arrache_large"
+      }
+    }
+  ]
+}

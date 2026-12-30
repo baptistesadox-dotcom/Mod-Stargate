@@ -1,0 +1,245 @@
+{
+  "version": 0,
+  "stacking_limit": {
+    "stacking_limit": "fixed_one",
+    "stacking_limit_met_behavior": "preserve_existing_buff"
+  },
+  "stacking_ownership_type": "for_all_players",
+  "restart_other_stacked_buffs_when_started": true,
+  "active_duration": "appel_max",
+  "time_actions": [
+    {
+      "first_action_delay_time_value": "favor_delay",
+      "execution_interval_value": "fav_poll",
+      "action_group": {
+        "actions": [
+          {
+            "constraint": {
+              "constraint_type": "composite_and",
+              "constraints": [
+                {
+                  "constraint_type": "value_comparison",
+                  "value_a": "v_fait",
+                  "comparison_type": "greater_than",
+                  "value_b": "n0"
+                },
+                {
+                  "constraint_type": "unit_passes_unit_constraint",
+                  "unit": {
+                    "unit_type": "current_spawner"
+                  },
+                  "unit_constraint": {
+                    "constraint_type": "has_buff",
+                    "buff": "sgr123_servi_mothership",
+                    "include_pending_buffs": true
+                  }
+                }
+              ]
+            },
+            "action_type": "make_buff_dead",
+            "buff": "current_buff"
+          },
+          {
+            "constraint": {
+              "constraint_type": "composite_and",
+              "constraints": [
+                {
+                  "constraint_type": "value_comparison",
+                  "value_a": "v_fait",
+                  "comparison_type": "equal_to",
+                  "value_b": "n2"
+                },
+                {
+                  "constraint_type": "composite_not",
+                  "constraint": {
+                    "constraint_type": "unit_passes_unit_constraint",
+                    "unit": {
+                      "unit_type": "current_spawner"
+                    },
+                    "unit_constraint": {
+                      "constraint_type": "has_buff",
+                      "buff": "sgr123_servi_mothership",
+                      "include_pending_buffs": true
+                    }
+                  }
+                }
+              ]
+            },
+            "action_type": "use_unit_operators_on_single_unit",
+            "destination_unit": {
+              "unit_type": "current_spawner"
+            },
+            "operators": [
+              {
+                "operator_type": "give_assets",
+                "asset_type": "credits",
+                "asset_value": "favor_credits"
+              },
+              {
+                "operator_type": "give_assets",
+                "asset_type": "metal",
+                "asset_value": "favor_metal"
+              },
+              {
+                "operator_type": "give_assets",
+                "asset_type": "crystal",
+                "asset_value": "favor_crystal"
+              }
+            ]
+          },
+          {
+            "constraint": {
+              "constraint_type": "composite_and",
+              "constraints": [
+                {
+                  "constraint_type": "value_comparison",
+                  "value_a": "v_fait",
+                  "comparison_type": "equal_to",
+                  "value_b": "n2"
+                },
+                {
+                  "constraint_type": "composite_not",
+                  "constraint": {
+                    "constraint_type": "unit_passes_unit_constraint",
+                    "unit": {
+                      "unit_type": "current_spawner"
+                    },
+                    "unit_constraint": {
+                      "constraint_type": "has_buff",
+                      "buff": "sgr123_servi_mothership",
+                      "include_pending_buffs": true
+                    }
+                  }
+                }
+              ]
+            },
+            "action_type": "make_buff_dead",
+            "buff": "current_buff"
+          },
+          {
+            "constraint": {
+              "constraint_type": "composite_and",
+              "constraints": [
+                {
+                  "constraint_type": "value_comparison",
+                  "value_a": "v_fait",
+                  "comparison_type": "equal_to",
+                  "value_b": "n1"
+                },
+                {
+                  "constraint_type": "composite_not",
+                  "constraint": {
+                    "constraint_type": "unit_passes_unit_constraint",
+                    "unit": {
+                      "unit_type": "current_spawner"
+                    },
+                    "unit_constraint": {
+                      "constraint_type": "has_buff",
+                      "buff": "sgr123_servi_mothership",
+                      "include_pending_buffs": true
+                    }
+                  }
+                }
+              ]
+            },
+            "action_type": "change_buff_memory_float_value",
+            "float_variable": "fait",
+            "math_operators": [
+              {
+                "operator_type": "assign",
+                "operand_value": "n2"
+              }
+            ]
+          },
+          {
+            "constraint": {
+              "constraint_type": "composite_and",
+              "constraints": [
+                {
+                  "constraint_type": "value_comparison",
+                  "value_a": "v_fait",
+                  "comparison_type": "equal_to",
+                  "value_b": "n0"
+                },
+                {
+                  "constraint_type": "unit_passes_unit_constraint",
+                  "unit": {
+                    "unit_type": "current_spawner"
+                  },
+                  "unit_constraint": {
+                    "constraint_type": "has_buff",
+                    "buff": "sgr123_prete",
+                    "include_pending_buffs": true
+                  }
+                }
+              ]
+            },
+            "action_type": "use_position_operators_on_single_position",
+            "position": {
+              "position_type": "distance_in_direction_from_position",
+              "distance_value": "seuil",
+              "source_position": {
+                "position_type": "unit_position",
+                "unit": {
+                  "unit_type": "current_spawner"
+                }
+              },
+              "direction": {
+                "direction_type": "unit_forward",
+                "unit": {
+                  "unit_type": "current_spawner"
+                }
+              }
+            },
+            "position_operators": [
+              {
+                "operator_type": "create_unit",
+                "unit_to_create": "ori_mothership",
+                "unit_forward": {
+                  "direction_type": "unit_forward",
+                  "unit": {
+                    "unit_type": "current_spawner"
+                  }
+                },
+                "is_self_building": false,
+                "buff_on_created_unit": "sgr123_faveur_sortie"
+              }
+            ]
+          },
+          {
+            "constraint": {
+              "constraint_type": "composite_and",
+              "constraints": [
+                {
+                  "constraint_type": "value_comparison",
+                  "value_a": "v_fait",
+                  "comparison_type": "equal_to",
+                  "value_b": "n0"
+                },
+                {
+                  "constraint_type": "unit_passes_unit_constraint",
+                  "unit": {
+                    "unit_type": "current_spawner"
+                  },
+                  "unit_constraint": {
+                    "constraint_type": "has_buff",
+                    "buff": "sgr123_prete",
+                    "include_pending_buffs": true
+                  }
+                }
+              ]
+            },
+            "action_type": "change_buff_memory_float_value",
+            "float_variable": "fait",
+            "math_operators": [
+              {
+                "operator_type": "assign",
+                "operand_value": "n1"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

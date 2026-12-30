@@ -1,0 +1,43 @@
+{
+  "version": 0,
+  "skin_stages": [
+    {
+      "is_main_view_icon_visible_camera_distance": 40000,
+      "min_camera_distance": 1500,
+      "gui": {
+        "hud_icon": "sgr123_convoi_hud_icon",
+        "hud_monochrome_icon": "sgr123_convoi_main_view_icon",
+        "hud_picture": "sgr123_convoi_hud_picture",
+        "tooltip_picture": "sgr123_convoi_tooltip_picture",
+        "name": "sgr123_convoi_name",
+        "description": "sgr123_convoi_description"
+      },
+      "unit_mesh": {
+        "mesh": "sgr123_convoi",
+        "shader": "ship",
+        "is_shadow_blocker": true
+      },
+      "main_view_icon": {
+        "group": "ship",
+        "icon": "sgr123_convoi_main_view_icon",
+        "selected_icon": "sgr123_convoi_main_view_icon_selected",
+        "sub_selected_icon": "sgr123_convoi_main_view_icon_sub_selected"
+      },
+      "effects": {
+        "hyperspace_effects": {
+          "charge_effect": "hyperspace_tech_frigate_chargeup",
+          "charge_effect_between_stars": "hyperspace_tech_frigate_chargeup_interstellar",
+          "charge_effect_destabilized": "hyperspace_tech_frigate_chargeup_unstable",
+          "travel_effect": "hyperspace_tech_frigate_travel",
+          "travel_effect_between_stars": "hyperspace_tech_frigate_travel_interstellar",
+          "travel_effect_destabilized": "hyperspace_tech_frigate_travel_unstable",
+          "exit_effect": "hyperspace_tech_frigate_exit",
+          "charge_sound": "hyperspace_chargeup",
+          "enter_sound": "sgr_eaw_sfx_engine_hyperspace_enter",
+          "exit_sound": "sgr_eaw_sfx_engine_hyperspace_off"
+        }
+      },
+      "death_sequence_group": "advent_planetmodulesmall"
+    }
+  ]
+}

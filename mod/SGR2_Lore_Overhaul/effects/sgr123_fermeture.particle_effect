@@ -1,0 +1,215 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": 1,
+      "name": "Centre",
+      "x": [
+        0,
+        0
+      ],
+      "y": [
+        0,
+        0
+      ],
+      "z": [
+        0,
+        0
+      ],
+      "yaw": [
+        0,
+        0
+      ],
+      "pitch": [
+        0,
+        0
+      ],
+      "roll": [
+        0,
+        0
+      ]
+    }
+  ],
+  "emitters": [
+    {
+      "id": 2,
+      "name": "Rideau",
+      "type": "point",
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 1,
+        "max_duration": [
+          0.85,
+          0.85
+        ],
+        "color": "ffeeeef8",
+        "fade_in_time": [
+          0.02,
+          0.02
+        ],
+        "fade_out_time": [
+          0.35,
+          0.35
+        ],
+        "billboard": {
+          "facing_type": "face_particle_direction",
+          "width": [
+            2160,
+            2160
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "sgr123_nappe",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 0.1,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {}
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Point",
+      "type": "point",
+      "emit_start_delay": [
+        0.7,
+        0.7
+      ],
+      "emit_max_particle_count": [
+        1,
+        1
+      ],
+      "emit_rate": {
+        "primary_emit_rate": [
+          60,
+          60
+        ]
+      },
+      "particle": {
+        "type": "billboard",
+        "render_layer": 2,
+        "max_duration": [
+          0.7,
+          0.7
+        ],
+        "color": "ffb4b9ff",
+        "fade_in_time": [
+          0.1,
+          0.1
+        ],
+        "fade_out_time": [
+          0.5,
+          0.5
+        ],
+        "billboard": {
+          "render_with_additive_blending": true,
+          "facing_type": "face_particle_direction",
+          "width": [
+            1300,
+            1300
+          ],
+          "rotation": [
+            0,
+            6.283185
+          ],
+          "texture_0": "radial_glow",
+          "uber_constants": {
+            "basic_constants": {
+              "emissive_factor": 0.7,
+              "depth_fade_opacity": 1
+            }
+          }
+        },
+        "mesh": {},
+        "light": {
+          "type": "point_finite",
+          "color": "ff787dff",
+          "intensity": 1500,
+          "surface_radius": 500
+        }
+      },
+      "forward_velocity": [
+        0,
+        0
+      ]
+    }
+  ],
+  "modifiers": [
+    {
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "in_quad",
+        "easing_values": [
+          1,
+          0.02
+        ]
+      },
+      "id": 3,
+      "name": "float_property3"
+    },
+    {
+      "type": "float_property",
+      "property_type": "width_and_height_scale",
+      "property_value": {
+        "type": "ease",
+        "range": [
+          0,
+          0
+        ],
+        "easing_function": "out_quad",
+        "easing_values": [
+          0.3,
+          1
+        ]
+      },
+      "id": 5,
+      "name": "float_property5"
+    }
+  ],
+  "emitter_to_node_attachments": [
+    {
+      "attacher_id": 2,
+      "attachee_id": 1
+    },
+    {
+      "attacher_id": 4,
+      "attachee_id": 1
+    }
+  ],
+  "modifier_to_emitter_attachments": [
+    {
+      "attacher_id": 3,
+      "attachee_id": 2
+    },
+    {
+      "attacher_id": 5,
+      "attachee_id": 4
+    }
+  ],
+  "max_effect_radius_scalar": 1.6
+}

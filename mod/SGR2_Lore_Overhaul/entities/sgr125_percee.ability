@@ -1,0 +1,122 @@
+{
+  "version": 0,
+  "action_data_source": "sgr125_percee",
+  "level_source": "internal_level",
+  "min_required_unit_levels": [
+    1,
+    5
+  ],
+  "active_actions": {
+    "cooldown_time": "cd",
+    "antimatter_cost": "am",
+    "actions": {
+      "actions": [
+        {
+          "action_type": "use_unit_operators_on_single_unit",
+          "destination_unit": {
+            "unit_type": "current_spawner"
+          },
+          "operators": [
+            {
+              "operator_type": "apply_buff",
+              "buff": "sgr125_percee_elan"
+            },
+            {
+              "operator_type": "play_point_effect",
+              "effect_definition": {
+                "binding": "unit_skin",
+                "mesh_point": "center",
+                "effect": "sgr125_percee_onde"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "auto_cast": {
+      "enabled_by_default_behavior": "always",
+      "caster_constraint": {
+        "constraint_type": "composite_or",
+        "constraints": [
+          {
+            "constraint_type": "composite_and",
+            "constraints": [
+              {
+                "constraint_type": "has_valid_targets_in_radius",
+                "radius_origin_unit": {
+                  "unit_type": "current_spawner"
+                },
+                "target_filter_id": "proies",
+                "radius_value": "loin",
+                "target_count_value": "fixed_one"
+              },
+              {
+                "constraint_type": "composite_not",
+                "constraint": {
+                  "constraint_type": "has_valid_targets_in_radius",
+                  "radius_origin_unit": {
+                    "unit_type": "current_spawner"
+                  },
+                  "target_filter_id": "proies",
+                  "radius_value": "pres",
+                  "target_count_value": "fixed_one"
+                }
+              }
+            ]
+          },
+          {
+            "constraint_type": "has_valid_targets_in_radius",
+            "radius_origin_unit": {
+              "unit_type": "current_spawner"
+            },
+            "target_filter_id": "petits",
+            "radius_value": "rayon",
+            "target_count_value": "assez"
+          }
+        ]
+      }
+    }
+  },
+  "gui": {
+    "hud_icon": "sgr125_percee_hud_icon",
+    "tooltip_picture": "sgr125_percee_tooltip_picture",
+    "name": "sgr125_percee_name",
+    "description": "sgr125_percee_description",
+    "targeting": {
+      "targeting_type": "radius",
+      "values": {
+        "radius": "rayon"
+      }
+    },
+    "tooltip_line_groups": [
+      {
+        "lines": [
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "vitesse"
+          },
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "virage"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr125_choc",
+            "value_id": "choc"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "sgr125_largeur_percee",
+            "value_id": "rayon"
+          },
+          {
+            "rendering_type": "single_value",
+            "label_text": "tooltip.ability.duration",
+            "value_id": "duree",
+            "value_suffix": "seconds"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "version": 0,
+  "action_values": [
+    {
+      "action_value_id": "demi",
+      "action_value": {
+        "values": [
+          0.5
+        ]
+      }
+    },
+    {
+      "action_value_id": "tenue",
+      "action_value": {
+        "values": [
+          1.4
+        ]
+      }
+    },
+    {
+      "action_value_id": "soin",
+      "action_value": {
+        "transform_type": "per_max_hull_points",
+        "transform_unit": {
+          "unit_type": "current_spawner"
+        },
+        "values": [
+          0.0075
+        ]
+      }
+    },
+    {
+      "action_value_id": "taux",
+      "action_value": {
+        "values": [
+          0.0075
+        ]
+      }
+    },
+    {
+      "action_value_id": "force",
+      "action_value": {
+        "values": [
+          0.25
+        ]
+      }
+    }
+  ],
+  "buff_weapon_modifiers": [
+    {
+      "buff_weapon_modifier_id": "force",
+      "buff_weapon_modifier": {
+        "modifier_type": "damage",
+        "value_behavior": "scalar",
+        "value_id": "force"
+      }
+    }
+  ]
+}

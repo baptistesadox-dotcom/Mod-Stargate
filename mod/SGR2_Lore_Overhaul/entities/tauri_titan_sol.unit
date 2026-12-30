@@ -1,3368 +1,3368 @@
 {
-  "version": 0,
-  "spatial": {
-    "radius": 1133.02,
-    "box": {
-      "center": [
-        0,
-        -15.27,
-        0
-      ],
-      "extents": [
-        356.85,
-        229.99,
-        1124.74
-      ]
-    },
-    "collision_rank": 3
-  },
-  "physics": {
-    "can_move_linear": true,
-    "max_linear_speed": 440,
-    "time_to_max_linear_speed": 9,
-    "arrival_tolerance_spatial_radius_scalar": 0.225,
-    "death_linear_speed_range": [
-      0.875,
-      1.625
-    ],
-    "can_move_angular": true,
-    "max_angular_speed": 14,
-    "time_to_max_angular_speed": 11,
-    "max_bank_angle": 60,
-    "death_angular_speed_range": [
-      3.5,
-      7
-    ],
-    "linear_acceleration_angle": 127.5,
-    "can_strafe_linear": true,
-    "strafe_max_linear_speed": 260,
-    "time_to_strafe_max_linear_speed": 18.299999,
-    "strafe_max_linear_distance_spatial_radius_scalar": 7.5,
-    "strafe_start_angle": 0,
-    "strafe_stop_angle": 180,
-    "strafe_speed_start_angle": 10,
-    "strafe_max_start_turning_angle": 170
-  },
-  "hyperspace": {
-    "speed": 265000,
-    "speed_between_stars": 1180000,
-    "charge_time": 7.6,
-    "charge_time_variance": 1,
-    "min_charge_angle": 10,
-    "max_charge_angle": 45
-  },
-  "move": {
-    "follow_distance": 10753.986328
-  },
-  "attack": {
-    "attack_pattern": {
-      "type": "stop_and_fire"
-    }
-  },
-  "ai": {
-    "attack_target_type_groups": [
-      "heavy_capital",
-      "defense"
-    ],
-    "attack_target_type_groups_to_ignore": [
-      "torpedo_strikecraft_corvette"
-    ],
-    "attack_target_type_groups_matching_weapon": "sgr102_sol_heavybomber",
-    "auto_follow_target_priority": 5,
-    "pursuit": {
-      "min_target_speed": 100,
-      "min_distance_to_target": 5000
-    },
-    "attack_target_type_range_scalar": 1.5
-  },
-  "ai_attack_target": {
-    "attack_priority": 50,
-    "is_always_a_threat": true,
-    "attack_target_type": "titan"
-  },
-  "user_interface": {
-    "pip_type": "titan",
-    "can_ever_be_selected": true,
-    "selection_priority": 500,
-    "selection_group_unit_type": "combat_ship",
-    "can_move": true,
-    "can_rotate": true,
-    "can_attack": true,
-    "can_show_max_weapon_range_in_tactical_view": true,
-    "can_show_distance_to_plane_line": true,
-    "bar_size": "large"
-  },
-  "weapons": {
-    "weapons": [
-      {
-        "weapon": "sgr102_sol_heavybomber",
-        "mesh_point": "weapon.sgr102_sol_hb_av",
-        "weapon_position": [
-          0,
-          109.83848,
-          -200.88749
-        ],
-        "forward": [
-          0,
-          1,
-          0
-        ],
-        "up": [
-          0,
-          0,
-          -1
-        ],
-        "yaw_arc": {
-          "min_angle": -180,
-          "max_angle": 180
-        },
-        "pitch_arc": {
-          "min_angle": -180,
-          "max_angle": 180
-        },
-        "non_turret_muzzle_positions": [
-          [
-            -13.5,
-            110.98109,
-            -191.20468
-          ],
-          [
-            13.5,
-            110.98109,
-            -191.20468
-          ],
-          [
-            -13.5,
-            108.69587,
-            -210.57031
-          ],
-          [
-            13.5,
-            108.69587,
-            -210.57031
-          ]
-        ]
-      },
-      {
-        "weapon": "sgr102_sol_heavybomber",
-        "mesh_point": "weapon.sgr102_sol_hb_g",
-        "weapon_position": [
-          -13.5,
-          102.4292,
-          -263.90365
-        ],
-        "forward": [
-          0,
-          1,
-          0
-        ],
-        "up": [
-          0,
-          0,
-          -1
-        ],
-        "yaw_arc": {
-          "min_angle": -180,
-          "max_angle": 180
-        },
-        "pitch_arc": {
-          "min_angle": -180,
-          "max_angle": 180
-        },
-        "non_turret_muzzle_positions": [
-          [
-            -13.5,
-            106.41065,
-            -229.93595
-          ],
-          [
-            -13.5,
-            101.58109,
-            -271.20468
-          ],
-          [
-            -13.5,
-            99.29587,
-            -290.57031
-          ]
-        ]
-      },
-      {
-        "weapon": "sgr102_sol_heavybomber",
-        "mesh_point": "weapon.sgr102_sol_hb_d",
-        "weapon_position": [
-          13.5,
-          102.4292,
-          -263.90365
-        ],
-        "forward": [
-          0,
-          1,
-          0
-        ],
-        "up": [
-          0,
-          0,
-          -1
-        ],
-        "yaw_arc": {
-          "min_angle": -180,
-          "max_angle": 180
-        },
-        "pitch_arc": {
-          "min_angle": -180,
-          "max_angle": 180
-        },
-        "non_turret_muzzle_positions": [
-          [
-            13.5,
-            106.41065,
-            -229.93595
-          ],
-          [
-            13.5,
-            101.58109,
-            -271.20468
-          ],
-          [
-            13.5,
-            99.29587,
-            -290.57031
-          ]
-        ]
-      },
-      {
-        "weapon": "sgr102_sol_heavybomber",
-        "mesh_point": "weapon.sgr102_sol_hb_ar",
-        "weapon_position": [
-          0,
-          97.01065,
-          -309.93595
-        ],
-        "forward": [
-          0,
-          1,
-          0
-        ],
-        "up": [
-          0,
-          0,
-          -1
-        ],
-        "yaw_arc": {
-          "min_angle": -180,
-          "max_angle": 180
-        },
-        "pitch_arc": {
-          "min_angle": -180,
-          "max_angle": 180
-        },
-        "non_turret_muzzle_positions": [
-          [
-            -13.5,
-            97.01065,
-            -309.93595
-          ],
-          [
-            13.5,
-            97.01065,
-            -309.93595
-          ]
-        ]
-      },
-      {
-        "weapon": "sgr102_sol_siege_nuke",
-        "mesh_point": "weapon.sgr102_sol_nuke_av",
-        "weapon_position": [
-          0,
-          78.65,
-          179.959
-        ],
-        "forward": [
-          0,
-          1,
-          0
-        ],
-        "up": [
-          0,
-          0,
-          -1
-        ],
-        "yaw_arc": {
-          "min_angle": -180,
-          "max_angle": 180
-        },
-        "pitch_arc": {
-          "min_angle": -180,
-          "max_angle": 180
-        },
-        "non_turret_muzzle_positions": [
-          [
-            -13.292,
-            78.65,
-            190.184
-          ],
-          [
-            13.292,
-            78.65,
-            190.184
-          ],
-          [
-            -13.292,
-            78.65,
-            169.734
-          ],
-          [
-            13.292,
-            78.65,
-            169.734
-          ]
-        ]
-      },
-      {
-        "weapon": "sgr102_sol_siege_nuke",
-        "mesh_point": "weapon.sgr102_sol_nuke_mi",
-        "weapon_position": [
-          0,
-          82.74,
-          119.632
-        ],
-        "forward": [
-          0,
-          1,
-          0
-        ],
-        "up": [
-          0,
-          0,
-          -1
-        ],
-        "yaw_arc": {
-          "min_angle": -180,
-          "max_angle": 180
-        },
-        "pitch_arc": {
-          "min_angle": -180,
-          "max_angle": 180
-        },
-        "non_turret_muzzle_positions": [
-          [
-            -13.292,
-            82.74,
-            129.857
-          ],
-          [
-            13.292,
-            82.74,
-            129.857
-          ],
-          [
-            -13.292,
-            82.74,
-            109.407
-          ],
-          [
-            13.292,
-            82.74,
-            109.407
-          ]
-        ]
-      },
-      {
-        "weapon": "sgr102_sol_siege_nuke",
-        "mesh_point": "weapon.sgr102_sol_nuke_g",
-        "weapon_position": [
-          -13.292,
-          86.83,
-          59.305
-        ],
-        "forward": [
-          0,
-          1,
-          0
-        ],
-        "up": [
-          0,
-          0,
-          -1
-        ],
-        "yaw_arc": {
-          "min_angle": -180,
-          "max_angle": 180
-        },
-        "pitch_arc": {
-          "min_angle": -180,
-          "max_angle": 180
-        },
-        "non_turret_muzzle_positions": [
-          [
-            -13.292,
-            86.83,
-            69.53
-          ],
-          [
-            -13.292,
-            86.83,
-            49.08
-          ]
-        ]
-      },
-      {
-        "weapon": "sgr102_sol_siege_nuke",
-        "mesh_point": "weapon.sgr102_sol_nuke_d",
-        "weapon_position": [
-          13.292,
-          86.83,
-          59.305
-        ],
-        "forward": [
-          0,
-          1,
-          0
-        ],
-        "up": [
-          0,
-          0,
-          -1
-        ],
-        "yaw_arc": {
-          "min_angle": -180,
-          "max_angle": 180
-        },
-        "pitch_arc": {
-          "min_angle": -180,
-          "max_angle": 180
-        },
-        "non_turret_muzzle_positions": [
-          [
-            13.292,
-            86.83,
-            69.53
-          ],
-          [
-            13.292,
-            86.83,
-            49.08
-          ]
-        ]
-      },
-      {
-        "weapon": "tauri_sol_asgard_superbeam",
-        "mesh_point": "weapon.5.front",
-        "weapon_position": [
-          -1.41,
-          -214.92,
-          -103.97
-        ],
-        "forward": [
-          0,
-          0,
-          1
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -85,
-          "max_angle": 85
-        },
-        "pitch_arc": {
-          "min_angle": -65,
-          "max_angle": 75
-        },
-        "non_turret_muzzle_positions": [
-          [
-            -1.43,
-            -239.26,
-            -103.99
-          ]
-        ],
-        "required_research_prerequisites": [
-          [
-            "tauri_research_asgard_beaming"
-          ]
-        ]
-      },
-      {
-        "weapon": "tauri_sol_asgard_superbeam",
-        "mesh_point": "weapon.6.front",
-        "weapon_position": [
-          0.26,
-          62.05,
-          262.06
-        ],
-        "forward": [
-          0,
-          0,
-          1
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -90,
-          "max_angle": 90
-        },
-        "pitch_arc": {
-          "min_angle": -65,
-          "max_angle": 75
-        },
-        "non_turret_muzzle_positions": [
-          [
-            0,
-            83.84,
-            261.76
-          ]
-        ],
-        "required_research_prerequisites": [
-          [
-            "tauri_research_asgard_beaming"
-          ]
-        ]
-      },
-      {
-        "weapon": "sgr100_tauri_sol_heavy_a",
-        "mesh_point": "child.sgr100_tauri_sol_heavy_a_mount.0",
-        "weapon_position": [
-          -171.7791,
-          51.1247,
-          -172.8016
-        ],
-        "forward": [
-          -1,
-          0,
-          0
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -95,
-          "max_angle": 95
-        },
-        "pitch_arc": {
-          "min_angle": -65,
-          "max_angle": 10
-        }
-      },
-      {
-        "weapon": "sgr100_tauri_sol_heavy_a",
-        "mesh_point": "child.sgr100_tauri_sol_heavy_a_mount.1",
-        "weapon_position": [
-          171.7791,
-          51.1247,
-          -172.8016
-        ],
-        "forward": [
-          1,
-          0,
-          0
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -95,
-          "max_angle": 95
-        },
-        "pitch_arc": {
-          "min_angle": -65,
-          "max_angle": 10
-        }
-      },
-      {
-        "weapon": "sgr100_tauri_sol_heavy_b",
-        "mesh_point": "child.sgr100_tauri_sol_heavy_b_mount.0",
-        "weapon_position": [
-          -253.5787,
-          9.2025,
-          165.6442
-        ],
-        "forward": [
-          -1,
-          0,
-          0
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -95,
-          "max_angle": 95,
-          "initial_angle": 90
-        },
-        "pitch_arc": {
-          "min_angle": -65,
-          "max_angle": 20
-        }
-      },
-      {
-        "weapon": "sgr100_tauri_sol_heavy_b",
-        "mesh_point": "child.sgr100_tauri_sol_heavy_b_mount.1",
-        "weapon_position": [
-          253.5787,
-          9.2025,
-          165.6442
-        ],
-        "forward": [
-          1,
-          0,
-          0
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -95,
-          "max_angle": 95,
-          "initial_angle": -90
-        },
-        "pitch_arc": {
-          "min_angle": -65,
-          "max_angle": 20
-        }
-      },
-      {
-        "weapon": "sgr100_tauri_sol_pd",
-        "mesh_point": "child.sgr100_tauri_sol_pd_mount.0",
-        "weapon_position": [
-          -112.4744,
-          30.6748,
-          676.8916
-        ],
-        "forward": [
-          -1,
-          0,
-          0
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -140,
-          "max_angle": 140
-        },
-        "pitch_arc": {
-          "min_angle": -85,
-          "max_angle": 10
-        }
-      },
-      {
-        "weapon": "sgr100_tauri_sol_pd",
-        "mesh_point": "child.sgr100_tauri_sol_pd_mount.1",
-        "weapon_position": [
-          112.4744,
-          30.6748,
-          676.8916
-        ],
-        "forward": [
-          1,
-          0,
-          0
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -140,
-          "max_angle": 140
-        },
-        "pitch_arc": {
-          "min_angle": -85,
-          "max_angle": 10
-        }
-      },
-      {
-        "weapon": "sgr100_tauri_sol_pd",
-        "mesh_point": "child.sgr100_tauri_sol_pd_mount.2",
-        "weapon_position": [
-          -276.0736,
-          10.2249,
-          206.544
-        ],
-        "forward": [
-          -1,
-          0,
-          0
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -140,
-          "max_angle": 140
-        },
-        "pitch_arc": {
-          "min_angle": -85,
-          "max_angle": 20
-        }
-      },
-      {
-        "weapon": "sgr100_tauri_sol_pd",
-        "mesh_point": "child.sgr100_tauri_sol_pd_mount.3",
-        "weapon_position": [
-          276.0736,
-          10.2249,
-          206.544
-        ],
-        "forward": [
-          1,
-          0,
-          0
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -140,
-          "max_angle": 140
-        },
-        "pitch_arc": {
-          "min_angle": -85,
-          "max_angle": 20
-        }
-      },
-      {
-        "weapon": "sgr100_tauri_sol_pd",
-        "mesh_point": "child.sgr100_tauri_sol_pd_mount.4",
-        "weapon_position": [
-          -276.0736,
-          10.2249,
-          -449.8978
-        ],
-        "forward": [
-          -1,
-          0,
-          0
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -140,
-          "max_angle": 140
-        },
-        "pitch_arc": {
-          "min_angle": -85,
-          "max_angle": 20
-        }
-      },
-      {
-        "weapon": "sgr100_tauri_sol_pd",
-        "mesh_point": "child.sgr100_tauri_sol_pd_mount.5",
-        "weapon_position": [
-          276.0736,
-          10.2249,
-          -449.8978
-        ],
-        "forward": [
-          1,
-          0,
-          0
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -140,
-          "max_angle": 140
-        },
-        "pitch_arc": {
-          "min_angle": -85,
-          "max_angle": 20
-        }
-      },
-      {
-        "weapon": "tauri_planet_bombing_mark9",
-        "mesh_point": "bomb",
-        "weapon_position": [
-          -31.7,
-          -190.18,
-          547.03
-        ],
-        "forward": [
-          0,
-          0,
-          1
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -180,
-          "max_angle": 180
-        },
-        "pitch_arc": {
-          "min_angle": -85,
-          "max_angle": 85
-        },
-        "non_turret_muzzle_positions": [
-          [
-            -31.7,
-            -190.18,
-            547.03
-          ]
-        ]
-      },
-      {
-        "weapon": "tauri_planet_bombing_mark9",
-        "mesh_point": "bomb",
-        "weapon_position": [
-          31.7,
-          -190.18,
-          547.03
-        ],
-        "forward": [
-          0,
-          0,
-          1
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -180,
-          "max_angle": 180
-        },
-        "pitch_arc": {
-          "min_angle": -85,
-          "max_angle": 85
-        },
-        "non_turret_muzzle_positions": [
-          [
-            31.7,
-            -190.18,
-            547.03
-          ]
-        ]
-      },
-      {
-        "weapon": "sgr105_sol_a",
-        "mesh_point": "child.sgr105_sol_a_mount.0",
-        "weapon_position": [
-          0,
-          -182.0041,
-          574.6421
-        ],
-        "forward": [
-          0,
-          0,
-          1
-        ],
-        "up": [
-          0,
-          -1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -180,
-          "max_angle": 180
-        },
-        "pitch_arc": {
-          "min_angle": -80,
-          "max_angle": 5
-        }
-      },
-      {
-        "weapon": "sgr105_sol_a",
-        "mesh_point": "child.sgr105_sol_a_mount.1",
-        "weapon_position": [
-          0,
-          -182.0041,
-          -574.6421
-        ],
-        "forward": [
-          0,
-          0,
-          1
-        ],
-        "up": [
-          0,
-          -1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -180,
-          "max_angle": 180,
-          "initial_angle": 180
-        },
-        "pitch_arc": {
-          "min_angle": -80,
-          "max_angle": 5
-        }
-      },
-      {
-        "weapon": "sgr105_sol_a",
-        "mesh_point": "child.sgr105_sol_a_mount.2",
-        "weapon_position": [
-          0,
-          -204.499,
-          226.9939
-        ],
-        "forward": [
-          0,
-          0,
-          1
-        ],
-        "up": [
-          0,
-          -1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -180,
-          "max_angle": 180
-        },
-        "pitch_arc": {
-          "min_angle": -80,
-          "max_angle": 5
-        }
-      },
-      {
-        "weapon": "sgr105_sol_b",
-        "mesh_point": "child.sgr105_sol_b_mount.0",
-        "weapon_position": [
-          149.2843,
-          -34.7648,
-          981.5951
-        ],
-        "forward": [
-          0,
-          0,
-          1
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -93,
-          "max_angle": 153
-        },
-        "pitch_arc": {
-          "min_angle": -80,
-          "max_angle": 10
-        }
-      },
-      {
-        "weapon": "sgr105_sol_b",
-        "mesh_point": "child.sgr105_sol_b_mount.1",
-        "weapon_position": [
-          -149.2843,
-          -34.7648,
-          981.5951
-        ],
-        "forward": [
-          0,
-          0,
-          1
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -153,
-          "max_angle": 93
-        },
-        "pitch_arc": {
-          "min_angle": -80,
-          "max_angle": 10
-        }
-      },
-      {
-        "weapon": "sgr105_sol_b",
-        "mesh_point": "child.sgr105_sol_b_mount.2",
-        "weapon_position": [
-          149.2843,
-          -34.7648,
-          -981.5951
-        ],
-        "forward": [
-          0,
-          0,
-          1
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": 27,
-          "max_angle": 273,
-          "initial_angle": 180
-        },
-        "pitch_arc": {
-          "min_angle": -80,
-          "max_angle": 10
-        }
-      },
-      {
-        "weapon": "sgr105_sol_b",
-        "mesh_point": "child.sgr105_sol_b_mount.3",
-        "weapon_position": [
-          -149.2843,
-          -34.7648,
-          -981.5951
-        ],
-        "forward": [
-          0,
-          0,
-          1
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -273,
-          "max_angle": -27,
-          "initial_angle": -180
-        },
-        "pitch_arc": {
-          "min_angle": -80,
-          "max_angle": 10
-        }
-      },
-      {
-        "weapon": "sgr105_sol_c",
-        "mesh_point": "child.sgr105_sol_c_mount.0",
-        "weapon_position": [
-          75.6646,
-          28.6299,
-          774.0286
-        ],
-        "forward": [
-          0,
-          0,
-          1
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -180,
-          "max_angle": 180
-        },
-        "pitch_arc": {
-          "min_angle": -80,
-          "max_angle": 5
-        }
-      },
-      {
-        "weapon": "sgr105_sol_c",
-        "mesh_point": "child.sgr105_sol_c_mount.1",
-        "weapon_position": [
-          -75.6646,
-          28.6299,
-          774.0286
-        ],
-        "forward": [
-          0,
-          0,
-          1
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -180,
-          "max_angle": 180
-        },
-        "pitch_arc": {
-          "min_angle": -80,
-          "max_angle": 5
-        }
-      },
-      {
-        "weapon": "sgr105_sol_c",
-        "mesh_point": "child.sgr105_sol_c_mount.2",
-        "weapon_position": [
-          75.6646,
-          28.6299,
-          -774.0286
-        ],
-        "forward": [
-          0,
-          0,
-          1
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -3,
-          "max_angle": 343,
-          "initial_angle": 180
-        },
-        "pitch_arc": {
-          "min_angle": -80,
-          "max_angle": 0
-        }
-      },
-      {
-        "weapon": "sgr105_sol_c",
-        "mesh_point": "child.sgr105_sol_c_mount.3",
-        "weapon_position": [
-          -75.6646,
-          28.6299,
-          -774.0286
-        ],
-        "forward": [
-          0,
-          0,
-          1
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -343,
-          "max_angle": 3,
-          "initial_angle": -180
-        },
-        "pitch_arc": {
-          "min_angle": -80,
-          "max_angle": 0
-        }
-      },
-      {
-        "weapon": "sgr105_sol_d",
-        "mesh_point": "child.sgr105_sol_d_mount.0",
-        "weapon_position": [
-          112.4744,
-          30.6748,
-          566.4622
-        ],
-        "forward": [
-          0,
-          0,
-          1
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -103,
-          "max_angle": 183,
-          "initial_angle": 90
-        },
-        "pitch_arc": {
-          "min_angle": -80,
-          "max_angle": -5
-        }
-      },
-      {
-        "weapon": "sgr105_sol_d",
-        "mesh_point": "child.sgr105_sol_d_mount.1",
-        "weapon_position": [
-          -112.4744,
-          30.6748,
-          566.4622
-        ],
-        "forward": [
-          0,
-          0,
-          1
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -213,
-          "max_angle": 103,
-          "initial_angle": -90
-        },
-        "pitch_arc": {
-          "min_angle": -80,
-          "max_angle": -5
-        }
-      },
-      {
-        "weapon": "sgr105_sol_d",
-        "mesh_point": "child.sgr105_sol_d_mount.2",
-        "weapon_position": [
-          112.4744,
-          30.6748,
-          -676.8916
-        ],
-        "forward": [
-          0,
-          0,
-          1
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -3,
-          "max_angle": 343,
-          "initial_angle": 90
-        },
-        "pitch_arc": {
-          "min_angle": -80,
-          "max_angle": -5
-        }
-      },
-      {
-        "weapon": "sgr105_sol_d",
-        "mesh_point": "child.sgr105_sol_d_mount.3",
-        "weapon_position": [
-          -112.4744,
-          30.6748,
-          -676.8916
-        ],
-        "forward": [
-          0,
-          0,
-          1
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -343,
-          "max_angle": 3,
-          "initial_angle": -90
-        },
-        "pitch_arc": {
-          "min_angle": -80,
-          "max_angle": -5
-        }
-      },
-      {
-        "weapon": "sgr105_sol_d",
-        "mesh_point": "child.sgr105_sol_d_mount.4",
-        "weapon_position": [
-          112.4744,
-          30.6748,
-          -566.4622
-        ],
-        "forward": [
-          0,
-          0,
-          1
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -3,
-          "max_angle": 243,
-          "initial_angle": 90
-        },
-        "pitch_arc": {
-          "min_angle": -80,
-          "max_angle": -5
-        }
-      },
-      {
-        "weapon": "sgr105_sol_d",
-        "mesh_point": "child.sgr105_sol_d_mount.5",
-        "weapon_position": [
-          -112.4744,
-          30.6748,
-          -566.4622
-        ],
-        "forward": [
-          0,
-          0,
-          1
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -243,
-          "max_angle": 3,
-          "initial_angle": -90
-        },
-        "pitch_arc": {
-          "min_angle": -80,
-          "max_angle": -5
-        }
-      },
-      {
-        "weapon": "sgr105_sol_e",
-        "mesh_point": "child.sgr105_sol_e_mount.0",
-        "weapon_position": [
-          76.6871,
-          51.1247,
-          293.456
-        ],
-        "forward": [
-          0,
-          0,
-          1
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -83,
-          "max_angle": 183,
-          "initial_angle": 90
-        },
-        "pitch_arc": {
-          "min_angle": -80,
-          "max_angle": -5
-        }
-      },
-      {
-        "weapon": "sgr105_sol_e",
-        "mesh_point": "child.sgr105_sol_e_mount.1",
-        "weapon_position": [
-          -76.6871,
-          51.1247,
-          293.456
-        ],
-        "forward": [
-          0,
-          0,
-          1
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -183,
-          "max_angle": 83,
-          "initial_angle": -90
-        },
-        "pitch_arc": {
-          "min_angle": -80,
-          "max_angle": -5
-        }
-      },
-      {
-        "weapon": "sgr105_sol_f",
-        "mesh_point": "child.sgr105_sol_f_mount.0",
-        "weapon_position": [
-          235.1738,
-          38.8548,
-          67.4847
-        ],
-        "forward": [
-          0,
-          0,
-          1
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -103,
-          "max_angle": 213
-        },
-        "pitch_arc": {
-          "min_angle": -80,
-          "max_angle": -5
-        }
-      },
-      {
-        "weapon": "sgr105_sol_f",
-        "mesh_point": "child.sgr105_sol_f_mount.1",
-        "weapon_position": [
-          -235.1738,
-          38.8548,
-          67.4847
-        ],
-        "forward": [
-          0,
-          0,
-          1
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -213,
-          "max_angle": 103
-        },
-        "pitch_arc": {
-          "min_angle": -80,
-          "max_angle": -5
-        }
-      },
-      {
-        "weapon": "sgr105_sol_f",
-        "mesh_point": "child.sgr105_sol_f_mount.2",
-        "weapon_position": [
-          235.1738,
-          38.8548,
-          -309.816
-        ],
-        "forward": [
-          0,
-          0,
-          1
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -13,
-          "max_angle": 263,
-          "initial_angle": 180
-        },
-        "pitch_arc": {
-          "min_angle": -80,
-          "max_angle": 0
-        }
-      },
-      {
-        "weapon": "sgr105_sol_f",
-        "mesh_point": "child.sgr105_sol_f_mount.3",
-        "weapon_position": [
-          -235.1738,
-          38.8548,
-          -309.816
-        ],
-        "forward": [
-          0,
-          0,
-          1
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -263,
-          "max_angle": 13,
-          "initial_angle": -180
-        },
-        "pitch_arc": {
-          "min_angle": -80,
-          "max_angle": 0
-        }
-      },
-      {
-        "weapon": "sgr105_sol_g",
-        "mesh_point": "child.sgr105_sol_g_mount.0",
-        "weapon_position": [
-          253.5787,
-          9.2025,
-          -411.0429
-        ],
-        "forward": [
-          0,
-          0,
-          1
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": 7,
-          "max_angle": 253,
-          "initial_angle": 180
-        },
-        "pitch_arc": {
-          "min_angle": -80,
-          "max_angle": -5
-        }
-      },
-      {
-        "weapon": "sgr105_sol_g",
-        "mesh_point": "child.sgr105_sol_g_mount.1",
-        "weapon_position": [
-          -253.5787,
-          9.2025,
-          -411.0429
-        ],
-        "forward": [
-          0,
-          0,
-          1
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -253,
-          "max_angle": -7,
-          "initial_angle": -180
-        },
-        "pitch_arc": {
-          "min_angle": -80,
-          "max_angle": -5
-        }
-      },
-      {
-        "weapon": "sgr105_sol_h",
-        "mesh_point": "child.sgr105_sol_h_mount.0",
-        "weapon_position": [
-          214.7239,
-          10.2249,
-          -449.8978
-        ],
-        "forward": [
-          0,
-          0,
-          1
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": -203,
-          "max_angle": -127,
-          "initial_angle": -127
-        },
-        "pitch_arc": {
-          "min_angle": -80,
-          "max_angle": -5
-        }
-      },
-      {
-        "weapon": "sgr105_sol_h",
-        "mesh_point": "child.sgr105_sol_h_mount.1",
-        "weapon_position": [
-          -214.7239,
-          10.2249,
-          -449.8978
-        ],
-        "forward": [
-          0,
-          0,
-          1
-        ],
-        "up": [
-          0,
-          1,
-          0
-        ],
-        "yaw_arc": {
-          "min_angle": 127,
-          "max_angle": 203,
-          "initial_angle": 127
-        },
-        "pitch_arc": {
-          "min_angle": -80,
-          "max_angle": -5
-        }
-      }
-    ],
-    "max_range_weapon_index": 4
-  },
-  "formation": {
-    "leader_priority": 4,
-    "offsets_per_formation_type": {
-      "ships_and_structures": {
-        "rank": 0,
-        "group": 3
-      }
-    }
-  },
-  "spawn_debris": {
-    "spawn_debris_time": 5,
-    "generic_group_name": "trader",
-    "generic_counts": {
-      "small_debris": [
-        50,
-        60
-      ],
-      "large_debris": [
-        50,
-        60
-      ]
-    },
-    "spawn_loot": {
-      "loot_unit": "ship_loot_advent",
-      "loot_name": "asgard_titan_thor_loot_name",
-      "loot_level": 1,
-      "experience_given": 1750,
-      "exotics": [
-        {
-          "bundles": [
-            {
-              "types": [
-                "defense"
-              ],
-              "counts": [
+    "version": 0,
+    "spatial": {
+        "radius": 1133.02,
+        "box": {
+            "center": [
                 0,
-                2
-              ]
+                -15.27,
+                0
+            ],
+            "extents": [
+                356.85,
+                229.99,
+                1124.74
+            ]
+        },
+        "collision_rank": 3
+    },
+    "physics": {
+        "can_move_linear": true,
+        "max_linear_speed": 440,
+        "time_to_max_linear_speed": 9,
+        "arrival_tolerance_spatial_radius_scalar": 0.225,
+        "death_linear_speed_range": [
+            0.875,
+            1.625
+        ],
+        "can_move_angular": true,
+        "max_angular_speed": 14,
+        "time_to_max_angular_speed": 11,
+        "max_bank_angle": 60,
+        "death_angular_speed_range": [
+            3.5,
+            7
+        ],
+        "linear_acceleration_angle": 127.5,
+        "can_strafe_linear": true,
+        "strafe_max_linear_speed": 260,
+        "time_to_strafe_max_linear_speed": 18.299999,
+        "strafe_max_linear_distance_spatial_radius_scalar": 7.5,
+        "strafe_start_angle": 0,
+        "strafe_stop_angle": 180,
+        "strafe_speed_start_angle": 10,
+        "strafe_max_start_turning_angle": 170
+    },
+    "hyperspace": {
+        "speed": 265000,
+        "speed_between_stars": 1180000,
+        "charge_time": 7.6,
+        "charge_time_variance": 1,
+        "min_charge_angle": 10,
+        "max_charge_angle": 45
+    },
+    "move": {
+        "follow_distance": 10753.986328
+    },
+    "attack": {
+        "attack_pattern": {
+            "type": "stop_and_fire"
+        }
+    },
+    "ai": {
+        "attack_target_type_groups": [
+            "heavy_capital",
+            "defense"
+        ],
+        "attack_target_type_groups_to_ignore": [
+            "torpedo_strikecraft_corvette"
+        ],
+        "attack_target_type_groups_matching_weapon": "sgr102_sol_heavybomber",
+        "auto_follow_target_priority": 5,
+        "pursuit": {
+            "min_target_speed": 100,
+            "min_distance_to_target": 5000
+        },
+        "attack_target_type_range_scalar": 1.5
+    },
+    "ai_attack_target": {
+        "attack_priority": 50,
+        "is_always_a_threat": true,
+        "attack_target_type": "titan"
+    },
+    "user_interface": {
+        "pip_type": "titan",
+        "can_ever_be_selected": true,
+        "selection_priority": 500,
+        "selection_group_unit_type": "combat_ship",
+        "can_move": true,
+        "can_rotate": true,
+        "can_attack": true,
+        "can_show_max_weapon_range_in_tactical_view": true,
+        "can_show_distance_to_plane_line": true,
+        "bar_size": "large"
+    },
+    "weapons": {
+        "weapons": [
+            {
+                "weapon": "sgr102_sol_heavybomber",
+                "mesh_point": "weapon.sgr102_sol_hb_av",
+                "weapon_position": [
+                    0,
+                    109.83848,
+                    -200.88749
+                ],
+                "forward": [
+                    0,
+                    1,
+                    0
+                ],
+                "up": [
+                    0,
+                    0,
+                    -1
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "non_turret_muzzle_positions": [
+                    [
+                        -13.5,
+                        110.98109,
+                        -191.20468
+                    ],
+                    [
+                        13.5,
+                        110.98109,
+                        -191.20468
+                    ],
+                    [
+                        -13.5,
+                        108.69587,
+                        -210.57031
+                    ],
+                    [
+                        13.5,
+                        108.69587,
+                        -210.57031
+                    ]
+                ]
             },
             {
-              "types": [
-                "utility"
-              ],
-              "counts": [
-                1,
-                2
-              ]
+                "weapon": "sgr102_sol_heavybomber",
+                "mesh_point": "weapon.sgr102_sol_hb_g",
+                "weapon_position": [
+                    -13.5,
+                    102.4292,
+                    -263.90365
+                ],
+                "forward": [
+                    0,
+                    1,
+                    0
+                ],
+                "up": [
+                    0,
+                    0,
+                    -1
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "non_turret_muzzle_positions": [
+                    [
+                        -13.5,
+                        106.41065,
+                        -229.93595
+                    ],
+                    [
+                        -13.5,
+                        101.58109,
+                        -271.20468
+                    ],
+                    [
+                        -13.5,
+                        99.29587,
+                        -290.57031
+                    ]
+                ]
             },
             {
-              "types": [
-                "offense"
-              ],
-              "counts": [
-                1,
-                3
-              ]
+                "weapon": "sgr102_sol_heavybomber",
+                "mesh_point": "weapon.sgr102_sol_hb_d",
+                "weapon_position": [
+                    13.5,
+                    102.4292,
+                    -263.90365
+                ],
+                "forward": [
+                    0,
+                    1,
+                    0
+                ],
+                "up": [
+                    0,
+                    0,
+                    -1
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "non_turret_muzzle_positions": [
+                    [
+                        13.5,
+                        106.41065,
+                        -229.93595
+                    ],
+                    [
+                        13.5,
+                        101.58109,
+                        -271.20468
+                    ],
+                    [
+                        13.5,
+                        99.29587,
+                        -290.57031
+                    ]
+                ]
             },
             {
-              "types": [
-                "ultimate"
-              ],
-              "counts": [
-                1,
-                3
-              ]
+                "weapon": "sgr102_sol_heavybomber",
+                "mesh_point": "weapon.sgr102_sol_hb_ar",
+                "weapon_position": [
+                    0,
+                    97.01065,
+                    -309.93595
+                ],
+                "forward": [
+                    0,
+                    1,
+                    0
+                ],
+                "up": [
+                    0,
+                    0,
+                    -1
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "non_turret_muzzle_positions": [
+                    [
+                        -13.5,
+                        97.01065,
+                        -309.93595
+                    ],
+                    [
+                        13.5,
+                        97.01065,
+                        -309.93595
+                    ]
+                ]
+            },
+            {
+                "weapon": "sgr102_sol_siege_nuke",
+                "mesh_point": "weapon.sgr102_sol_nuke_av",
+                "weapon_position": [
+                    0,
+                    78.65,
+                    179.959
+                ],
+                "forward": [
+                    0,
+                    1,
+                    0
+                ],
+                "up": [
+                    0,
+                    0,
+                    -1
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "non_turret_muzzle_positions": [
+                    [
+                        -13.292,
+                        78.65,
+                        190.184
+                    ],
+                    [
+                        13.292,
+                        78.65,
+                        190.184
+                    ],
+                    [
+                        -13.292,
+                        78.65,
+                        169.734
+                    ],
+                    [
+                        13.292,
+                        78.65,
+                        169.734
+                    ]
+                ]
+            },
+            {
+                "weapon": "sgr102_sol_siege_nuke",
+                "mesh_point": "weapon.sgr102_sol_nuke_mi",
+                "weapon_position": [
+                    0,
+                    82.74,
+                    119.632
+                ],
+                "forward": [
+                    0,
+                    1,
+                    0
+                ],
+                "up": [
+                    0,
+                    0,
+                    -1
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "non_turret_muzzle_positions": [
+                    [
+                        -13.292,
+                        82.74,
+                        129.857
+                    ],
+                    [
+                        13.292,
+                        82.74,
+                        129.857
+                    ],
+                    [
+                        -13.292,
+                        82.74,
+                        109.407
+                    ],
+                    [
+                        13.292,
+                        82.74,
+                        109.407
+                    ]
+                ]
+            },
+            {
+                "weapon": "sgr102_sol_siege_nuke",
+                "mesh_point": "weapon.sgr102_sol_nuke_g",
+                "weapon_position": [
+                    -13.292,
+                    86.83,
+                    59.305
+                ],
+                "forward": [
+                    0,
+                    1,
+                    0
+                ],
+                "up": [
+                    0,
+                    0,
+                    -1
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "non_turret_muzzle_positions": [
+                    [
+                        -13.292,
+                        86.83,
+                        69.53
+                    ],
+                    [
+                        -13.292,
+                        86.83,
+                        49.08
+                    ]
+                ]
+            },
+            {
+                "weapon": "sgr102_sol_siege_nuke",
+                "mesh_point": "weapon.sgr102_sol_nuke_d",
+                "weapon_position": [
+                    13.292,
+                    86.83,
+                    59.305
+                ],
+                "forward": [
+                    0,
+                    1,
+                    0
+                ],
+                "up": [
+                    0,
+                    0,
+                    -1
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "non_turret_muzzle_positions": [
+                    [
+                        13.292,
+                        86.83,
+                        69.53
+                    ],
+                    [
+                        13.292,
+                        86.83,
+                        49.08
+                    ]
+                ]
+            },
+            {
+                "weapon": "tauri_sol_asgard_superbeam",
+                "mesh_point": "weapon.5.front",
+                "weapon_position": [
+                    -1.41,
+                    -214.92,
+                    -103.97
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -85,
+                    "max_angle": 85
+                },
+                "pitch_arc": {
+                    "min_angle": -65,
+                    "max_angle": 75
+                },
+                "non_turret_muzzle_positions": [
+                    [
+                        -1.43,
+                        -239.26,
+                        -103.99
+                    ]
+                ],
+                "required_research_prerequisites": [
+                    [
+                        "tauri_research_asgard_beaming"
+                    ]
+                ]
+            },
+            {
+                "weapon": "tauri_sol_asgard_superbeam",
+                "mesh_point": "weapon.6.front",
+                "weapon_position": [
+                    0.26,
+                    62.05,
+                    262.06
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -90,
+                    "max_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -65,
+                    "max_angle": 75
+                },
+                "non_turret_muzzle_positions": [
+                    [
+                        0,
+                        83.84,
+                        261.76
+                    ]
+                ],
+                "required_research_prerequisites": [
+                    [
+                        "tauri_research_asgard_beaming"
+                    ]
+                ]
+            },
+            {
+                "weapon": "sgr100_tauri_sol_heavy_a",
+                "mesh_point": "child.sgr100_tauri_sol_heavy_a_mount.0",
+                "weapon_position": [
+                    -171.7791,
+                    51.1247,
+                    -172.8016
+                ],
+                "forward": [
+                    -1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -95,
+                    "max_angle": 95
+                },
+                "pitch_arc": {
+                    "min_angle": -65,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "sgr100_tauri_sol_heavy_a",
+                "mesh_point": "child.sgr100_tauri_sol_heavy_a_mount.1",
+                "weapon_position": [
+                    171.7791,
+                    51.1247,
+                    -172.8016
+                ],
+                "forward": [
+                    1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -95,
+                    "max_angle": 95
+                },
+                "pitch_arc": {
+                    "min_angle": -65,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "sgr100_tauri_sol_heavy_b",
+                "mesh_point": "child.sgr100_tauri_sol_heavy_b_mount.0",
+                "weapon_position": [
+                    -253.5787,
+                    9.2025,
+                    165.6442
+                ],
+                "forward": [
+                    -1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -95,
+                    "max_angle": 95,
+                    "initial_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -65,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "sgr100_tauri_sol_heavy_b",
+                "mesh_point": "child.sgr100_tauri_sol_heavy_b_mount.1",
+                "weapon_position": [
+                    253.5787,
+                    9.2025,
+                    165.6442
+                ],
+                "forward": [
+                    1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -95,
+                    "max_angle": 95,
+                    "initial_angle": -90
+                },
+                "pitch_arc": {
+                    "min_angle": -65,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "sgr100_tauri_sol_pd",
+                "mesh_point": "child.sgr100_tauri_sol_pd_mount.0",
+                "weapon_position": [
+                    -112.4744,
+                    30.6748,
+                    676.8916
+                ],
+                "forward": [
+                    -1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -140,
+                    "max_angle": 140
+                },
+                "pitch_arc": {
+                    "min_angle": -85,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "sgr100_tauri_sol_pd",
+                "mesh_point": "child.sgr100_tauri_sol_pd_mount.1",
+                "weapon_position": [
+                    112.4744,
+                    30.6748,
+                    676.8916
+                ],
+                "forward": [
+                    1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -140,
+                    "max_angle": 140
+                },
+                "pitch_arc": {
+                    "min_angle": -85,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "sgr100_tauri_sol_pd",
+                "mesh_point": "child.sgr100_tauri_sol_pd_mount.2",
+                "weapon_position": [
+                    -276.0736,
+                    10.2249,
+                    206.544
+                ],
+                "forward": [
+                    -1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -140,
+                    "max_angle": 140
+                },
+                "pitch_arc": {
+                    "min_angle": -85,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "sgr100_tauri_sol_pd",
+                "mesh_point": "child.sgr100_tauri_sol_pd_mount.3",
+                "weapon_position": [
+                    276.0736,
+                    10.2249,
+                    206.544
+                ],
+                "forward": [
+                    1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -140,
+                    "max_angle": 140
+                },
+                "pitch_arc": {
+                    "min_angle": -85,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "sgr100_tauri_sol_pd",
+                "mesh_point": "child.sgr100_tauri_sol_pd_mount.4",
+                "weapon_position": [
+                    -276.0736,
+                    10.2249,
+                    -449.8978
+                ],
+                "forward": [
+                    -1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -140,
+                    "max_angle": 140
+                },
+                "pitch_arc": {
+                    "min_angle": -85,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "sgr100_tauri_sol_pd",
+                "mesh_point": "child.sgr100_tauri_sol_pd_mount.5",
+                "weapon_position": [
+                    276.0736,
+                    10.2249,
+                    -449.8978
+                ],
+                "forward": [
+                    1,
+                    0,
+                    0
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -140,
+                    "max_angle": 140
+                },
+                "pitch_arc": {
+                    "min_angle": -85,
+                    "max_angle": 20
+                }
+            },
+            {
+                "weapon": "tauri_planet_bombing_mark9",
+                "mesh_point": "bomb",
+                "weapon_position": [
+                    -31.7,
+                    -190.18,
+                    547.03
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -85,
+                    "max_angle": 85
+                },
+                "non_turret_muzzle_positions": [
+                    [
+                        -31.7,
+                        -190.18,
+                        547.03
+                    ]
+                ]
+            },
+            {
+                "weapon": "tauri_planet_bombing_mark9",
+                "mesh_point": "bomb",
+                "weapon_position": [
+                    31.7,
+                    -190.18,
+                    547.03
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -85,
+                    "max_angle": 85
+                },
+                "non_turret_muzzle_positions": [
+                    [
+                        31.7,
+                        -190.18,
+                        547.03
+                    ]
+                ]
+            },
+            {
+                "weapon": "sgr105_sol_a",
+                "mesh_point": "child.sgr105_sol_a_mount.0",
+                "weapon_position": [
+                    0,
+                    -182.0041,
+                    574.6421
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": 5
+                }
+            },
+            {
+                "weapon": "sgr105_sol_a",
+                "mesh_point": "child.sgr105_sol_a_mount.1",
+                "weapon_position": [
+                    0,
+                    -182.0041,
+                    -574.6421
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180,
+                    "initial_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": 5
+                }
+            },
+            {
+                "weapon": "sgr105_sol_a",
+                "mesh_point": "child.sgr105_sol_a_mount.2",
+                "weapon_position": [
+                    0,
+                    -204.499,
+                    226.9939
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    -1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": 5
+                }
+            },
+            {
+                "weapon": "sgr105_sol_b",
+                "mesh_point": "child.sgr105_sol_b_mount.0",
+                "weapon_position": [
+                    149.2843,
+                    -34.7648,
+                    981.5951
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -93,
+                    "max_angle": 153
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "sgr105_sol_b",
+                "mesh_point": "child.sgr105_sol_b_mount.1",
+                "weapon_position": [
+                    -149.2843,
+                    -34.7648,
+                    981.5951
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -153,
+                    "max_angle": 93
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "sgr105_sol_b",
+                "mesh_point": "child.sgr105_sol_b_mount.2",
+                "weapon_position": [
+                    149.2843,
+                    -34.7648,
+                    -981.5951
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": 27,
+                    "max_angle": 273,
+                    "initial_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "sgr105_sol_b",
+                "mesh_point": "child.sgr105_sol_b_mount.3",
+                "weapon_position": [
+                    -149.2843,
+                    -34.7648,
+                    -981.5951
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -273,
+                    "max_angle": -27,
+                    "initial_angle": -180
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": 10
+                }
+            },
+            {
+                "weapon": "sgr105_sol_c",
+                "mesh_point": "child.sgr105_sol_c_mount.0",
+                "weapon_position": [
+                    75.6646,
+                    28.6299,
+                    774.0286
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": 5
+                }
+            },
+            {
+                "weapon": "sgr105_sol_c",
+                "mesh_point": "child.sgr105_sol_c_mount.1",
+                "weapon_position": [
+                    -75.6646,
+                    28.6299,
+                    774.0286
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -180,
+                    "max_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": 5
+                }
+            },
+            {
+                "weapon": "sgr105_sol_c",
+                "mesh_point": "child.sgr105_sol_c_mount.2",
+                "weapon_position": [
+                    75.6646,
+                    28.6299,
+                    -774.0286
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -3,
+                    "max_angle": 343,
+                    "initial_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": 0
+                }
+            },
+            {
+                "weapon": "sgr105_sol_c",
+                "mesh_point": "child.sgr105_sol_c_mount.3",
+                "weapon_position": [
+                    -75.6646,
+                    28.6299,
+                    -774.0286
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -343,
+                    "max_angle": 3,
+                    "initial_angle": -180
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": 0
+                }
+            },
+            {
+                "weapon": "sgr105_sol_d",
+                "mesh_point": "child.sgr105_sol_d_mount.0",
+                "weapon_position": [
+                    112.4744,
+                    30.6748,
+                    566.4622
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -103,
+                    "max_angle": 183,
+                    "initial_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": -5
+                }
+            },
+            {
+                "weapon": "sgr105_sol_d",
+                "mesh_point": "child.sgr105_sol_d_mount.1",
+                "weapon_position": [
+                    -112.4744,
+                    30.6748,
+                    566.4622
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -213,
+                    "max_angle": 103,
+                    "initial_angle": -90
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": -5
+                }
+            },
+            {
+                "weapon": "sgr105_sol_d",
+                "mesh_point": "child.sgr105_sol_d_mount.2",
+                "weapon_position": [
+                    112.4744,
+                    30.6748,
+                    -676.8916
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -3,
+                    "max_angle": 343,
+                    "initial_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": -5
+                }
+            },
+            {
+                "weapon": "sgr105_sol_d",
+                "mesh_point": "child.sgr105_sol_d_mount.3",
+                "weapon_position": [
+                    -112.4744,
+                    30.6748,
+                    -676.8916
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -343,
+                    "max_angle": 3,
+                    "initial_angle": -90
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": -5
+                }
+            },
+            {
+                "weapon": "sgr105_sol_d",
+                "mesh_point": "child.sgr105_sol_d_mount.4",
+                "weapon_position": [
+                    112.4744,
+                    30.6748,
+                    -566.4622
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -3,
+                    "max_angle": 243,
+                    "initial_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": -5
+                }
+            },
+            {
+                "weapon": "sgr105_sol_d",
+                "mesh_point": "child.sgr105_sol_d_mount.5",
+                "weapon_position": [
+                    -112.4744,
+                    30.6748,
+                    -566.4622
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -243,
+                    "max_angle": 3,
+                    "initial_angle": -90
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": -5
+                }
+            },
+            {
+                "weapon": "sgr105_sol_e",
+                "mesh_point": "child.sgr105_sol_e_mount.0",
+                "weapon_position": [
+                    76.6871,
+                    51.1247,
+                    293.456
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -83,
+                    "max_angle": 183,
+                    "initial_angle": 90
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": -5
+                }
+            },
+            {
+                "weapon": "sgr105_sol_e",
+                "mesh_point": "child.sgr105_sol_e_mount.1",
+                "weapon_position": [
+                    -76.6871,
+                    51.1247,
+                    293.456
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -183,
+                    "max_angle": 83,
+                    "initial_angle": -90
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": -5
+                }
+            },
+            {
+                "weapon": "sgr105_sol_f",
+                "mesh_point": "child.sgr105_sol_f_mount.0",
+                "weapon_position": [
+                    235.1738,
+                    38.8548,
+                    67.4847
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -103,
+                    "max_angle": 213
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": -5
+                }
+            },
+            {
+                "weapon": "sgr105_sol_f",
+                "mesh_point": "child.sgr105_sol_f_mount.1",
+                "weapon_position": [
+                    -235.1738,
+                    38.8548,
+                    67.4847
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -213,
+                    "max_angle": 103
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": -5
+                }
+            },
+            {
+                "weapon": "sgr105_sol_f",
+                "mesh_point": "child.sgr105_sol_f_mount.2",
+                "weapon_position": [
+                    235.1738,
+                    38.8548,
+                    -309.816
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -13,
+                    "max_angle": 263,
+                    "initial_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": 0
+                }
+            },
+            {
+                "weapon": "sgr105_sol_f",
+                "mesh_point": "child.sgr105_sol_f_mount.3",
+                "weapon_position": [
+                    -235.1738,
+                    38.8548,
+                    -309.816
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -263,
+                    "max_angle": 13,
+                    "initial_angle": -180
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": 0
+                }
+            },
+            {
+                "weapon": "sgr105_sol_g",
+                "mesh_point": "child.sgr105_sol_g_mount.0",
+                "weapon_position": [
+                    253.5787,
+                    9.2025,
+                    -411.0429
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": 7,
+                    "max_angle": 253,
+                    "initial_angle": 180
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": -5
+                }
+            },
+            {
+                "weapon": "sgr105_sol_g",
+                "mesh_point": "child.sgr105_sol_g_mount.1",
+                "weapon_position": [
+                    -253.5787,
+                    9.2025,
+                    -411.0429
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -253,
+                    "max_angle": -7,
+                    "initial_angle": -180
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": -5
+                }
+            },
+            {
+                "weapon": "sgr105_sol_h",
+                "mesh_point": "child.sgr105_sol_h_mount.0",
+                "weapon_position": [
+                    214.7239,
+                    10.2249,
+                    -449.8978
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": -203,
+                    "max_angle": -127,
+                    "initial_angle": -127
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": -5
+                }
+            },
+            {
+                "weapon": "sgr105_sol_h",
+                "mesh_point": "child.sgr105_sol_h_mount.1",
+                "weapon_position": [
+                    -214.7239,
+                    10.2249,
+                    -449.8978
+                ],
+                "forward": [
+                    0,
+                    0,
+                    1
+                ],
+                "up": [
+                    0,
+                    1,
+                    0
+                ],
+                "yaw_arc": {
+                    "min_angle": 127,
+                    "max_angle": 203,
+                    "initial_angle": 127
+                },
+                "pitch_arc": {
+                    "min_angle": -80,
+                    "max_angle": -5
+                }
             }
-          ],
-          "weight": 1
+        ],
+        "max_range_weapon_index": 4
+    },
+    "formation": {
+        "leader_priority": 4,
+        "offsets_per_formation_type": {
+            "ships_and_structures": {
+                "rank": 0,
+                "group": 3
+            }
         }
-      ],
-      "assets": {
-        "credits": [
-          1500,
-          4000
-        ],
-        "metal": [
-          400,
-          12000
-        ],
-        "crystal": [
-          600,
-          1600
+    },
+    "spawn_debris": {
+        "spawn_debris_time": 5,
+        "generic_group_name": "trader",
+        "generic_counts": {
+            "small_debris": [
+                50,
+                60
+            ],
+            "large_debris": [
+                50,
+                60
+            ]
+        },
+        "spawn_loot": {
+            "loot_unit": "ship_loot_advent",
+            "loot_name": "sgr119_epave_tauri_titan_sol",
+            "loot_level": 1,
+            "experience_given": 1750,
+            "exotics": [
+                {
+                    "bundles": [
+                        {
+                            "types": [
+                                "defense"
+                            ],
+                            "counts": [
+                                0,
+                                2
+                            ]
+                        },
+                        {
+                            "types": [
+                                "utility"
+                            ],
+                            "counts": [
+                                1,
+                                2
+                            ]
+                        },
+                        {
+                            "types": [
+                                "offense"
+                            ],
+                            "counts": [
+                                1,
+                                3
+                            ]
+                        },
+                        {
+                            "types": [
+                                "ultimate"
+                            ],
+                            "counts": [
+                                1,
+                                3
+                            ]
+                        }
+                    ],
+                    "weight": 1
+                }
+            ],
+            "assets": {
+                "credits": [
+                    1500,
+                    4000
+                ],
+                "metal": [
+                    400,
+                    12000
+                ],
+                "crystal": [
+                    600,
+                    1600
+                ]
+            }
+        }
+    },
+    "health": {
+        "release_time_after_death": 60,
+        "can_collide_duration_after_death": 6.5,
+        "durability": 1080,
+        "levels": [
+            {
+                "max_hull_points": 11840,
+                "hull_point_restore_rate": 4.7,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 55,
+                "hull_crippled_percentage": 0.55,
+                "max_armor_points": 8140,
+                "armor_point_restore_rate": 5.5,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 55,
+                "armor_strength": 220,
+                "max_shield_points": 16280,
+                "shield_point_restore_rate": 30.3,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 18,
+                "shield_point_restore_scalar_after_damage_taken": 0.3,
+                "shield_burst_restore": {
+                    "cooldown_duration": 48,
+                    "restore_percentage": 0.35
+                },
+                "experience_given_on_death": 1400
+            },
+            {
+                "max_hull_points": 13075,
+                "hull_point_restore_rate": 5.3,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 55,
+                "hull_crippled_percentage": 0.6,
+                "max_armor_points": 8960,
+                "armor_point_restore_rate": 6.4,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 55,
+                "armor_strength": 220,
+                "max_shield_points": 18005,
+                "shield_point_restore_rate": 34.5,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 18,
+                "shield_point_restore_scalar_after_damage_taken": 0.3,
+                "shield_burst_restore": {
+                    "cooldown_duration": 46,
+                    "restore_percentage": 0.37
+                },
+                "experience_given_on_death": 2050
+            },
+            {
+                "max_hull_points": 14305,
+                "hull_point_restore_rate": 5.8,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 55,
+                "hull_crippled_percentage": 0.65,
+                "max_armor_points": 9785,
+                "armor_point_restore_rate": 7.2,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 55,
+                "armor_strength": 220,
+                "max_shield_points": 19735,
+                "shield_point_restore_rate": 38.8,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 18,
+                "shield_point_restore_scalar_after_damage_taken": 0.3,
+                "shield_burst_restore": {
+                    "cooldown_duration": 44,
+                    "restore_percentage": 0.39
+                },
+                "experience_given_on_death": 2700
+            },
+            {
+                "max_hull_points": 15540,
+                "hull_point_restore_rate": 6.4,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 55,
+                "hull_crippled_percentage": 0.7,
+                "max_armor_points": 10605,
+                "armor_point_restore_rate": 8.1,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 55,
+                "armor_strength": 220,
+                "max_shield_points": 21460,
+                "shield_point_restore_rate": 43.1,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 18,
+                "shield_point_restore_scalar_after_damage_taken": 0.3,
+                "shield_burst_restore": {
+                    "cooldown_duration": 42,
+                    "restore_percentage": 0.41
+                },
+                "experience_given_on_death": 3350
+            },
+            {
+                "max_hull_points": 16775,
+                "hull_point_restore_rate": 7,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 55,
+                "hull_crippled_percentage": 0.75,
+                "max_armor_points": 11430,
+                "armor_point_restore_rate": 8.9,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 55,
+                "armor_strength": 220,
+                "max_shield_points": 23185,
+                "shield_point_restore_rate": 47.4,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 18,
+                "shield_point_restore_scalar_after_damage_taken": 0.3,
+                "shield_burst_restore": {
+                    "cooldown_duration": 40,
+                    "restore_percentage": 0.43
+                },
+                "experience_given_on_death": 4000
+            },
+            {
+                "max_hull_points": 18005,
+                "hull_point_restore_rate": 7.6,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 55,
+                "hull_crippled_percentage": 0.8,
+                "max_armor_points": 12250,
+                "armor_point_restore_rate": 9.8,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 55,
+                "armor_strength": 220,
+                "max_shield_points": 24915,
+                "shield_point_restore_rate": 51.6,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 18,
+                "shield_point_restore_scalar_after_damage_taken": 0.3,
+                "shield_burst_restore": {
+                    "cooldown_duration": 38,
+                    "restore_percentage": 0.44
+                },
+                "experience_given_on_death": 4650
+            },
+            {
+                "max_hull_points": 19240,
+                "hull_point_restore_rate": 8.2,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 55,
+                "hull_crippled_percentage": 0.85,
+                "max_armor_points": 13075,
+                "armor_point_restore_rate": 10.6,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 55,
+                "armor_strength": 220,
+                "max_shield_points": 26640,
+                "shield_point_restore_rate": 55.9,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 18,
+                "shield_point_restore_scalar_after_damage_taken": 0.3,
+                "shield_burst_restore": {
+                    "cooldown_duration": 36,
+                    "restore_percentage": 0.46
+                },
+                "experience_given_on_death": 5300
+            },
+            {
+                "max_hull_points": 20475,
+                "hull_point_restore_rate": 8.7,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 55,
+                "hull_crippled_percentage": 0.9,
+                "max_armor_points": 13895,
+                "armor_point_restore_rate": 11.5,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 55,
+                "armor_strength": 220,
+                "max_shield_points": 28365,
+                "shield_point_restore_rate": 60.2,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 18,
+                "shield_point_restore_scalar_after_damage_taken": 0.3,
+                "shield_burst_restore": {
+                    "cooldown_duration": 34,
+                    "restore_percentage": 0.48
+                },
+                "experience_given_on_death": 5950
+            },
+            {
+                "max_hull_points": 21705,
+                "hull_point_restore_rate": 9.3,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 55,
+                "hull_crippled_percentage": 0.95,
+                "max_armor_points": 14720,
+                "armor_point_restore_rate": 12.3,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 55,
+                "armor_strength": 220,
+                "max_shield_points": 30095,
+                "shield_point_restore_rate": 64.5,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 18,
+                "shield_point_restore_scalar_after_damage_taken": 0.3,
+                "shield_burst_restore": {
+                    "cooldown_duration": 32,
+                    "restore_percentage": 0.5
+                },
+                "experience_given_on_death": 6600
+            },
+            {
+                "max_hull_points": 22940,
+                "hull_point_restore_rate": 9.9,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 55,
+                "hull_crippled_percentage": 1,
+                "max_armor_points": 15540,
+                "armor_point_restore_rate": 13.2,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 55,
+                "armor_strength": 220,
+                "max_shield_points": 31820,
+                "shield_point_restore_rate": 68.8,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 18,
+                "shield_point_restore_scalar_after_damage_taken": 0.3,
+                "shield_burst_restore": {
+                    "cooldown_duration": 30,
+                    "restore_percentage": 0.52
+                },
+                "experience_given_on_death": 7250
+            }
         ]
-      }
-    }
-  },
-  "health": {
-    "release_time_after_death": 60,
-    "can_collide_duration_after_death": 6.5,
-    "durability": 1650,
-    "levels": [
-      {
-        "max_hull_points": 32000,
-        "hull_point_restore_rate": 8.5,
-        "hull_point_restore_cooldown_duration_after_damage_taken": 55,
-        "hull_crippled_percentage": 0.55,
-        "max_armor_points": 22000,
-        "armor_point_restore_rate": 10,
-        "armor_point_restore_cooldown_duration_after_damage_taken": 55,
-        "armor_strength": 380,
-        "max_shield_points": 44000,
-        "shield_point_restore_rate": 55,
-        "shield_point_restore_cooldown_duration_after_damage_taken": 18,
-        "shield_point_restore_scalar_after_damage_taken": 0.3,
-        "shield_burst_restore": {
-          "cooldown_duration": 48,
-          "restore_percentage": 0.35
-        },
-        "experience_given_on_death": 1400
-      },
-      {
-        "max_hull_points": 35333,
-        "hull_point_restore_rate": 9.56,
-        "hull_point_restore_cooldown_duration_after_damage_taken": 55,
-        "hull_crippled_percentage": 0.6,
-        "max_armor_points": 24222,
-        "armor_point_restore_rate": 11.56,
-        "armor_point_restore_cooldown_duration_after_damage_taken": 55,
-        "armor_strength": 392.22,
-        "max_shield_points": 48667,
-        "shield_point_restore_rate": 62.78,
-        "shield_point_restore_cooldown_duration_after_damage_taken": 18,
-        "shield_point_restore_scalar_after_damage_taken": 0.3,
-        "shield_burst_restore": {
-          "cooldown_duration": 46,
-          "restore_percentage": 0.37
-        },
-        "experience_given_on_death": 2050
-      },
-      {
-        "max_hull_points": 38667,
-        "hull_point_restore_rate": 10.61,
-        "hull_point_restore_cooldown_duration_after_damage_taken": 55,
-        "hull_crippled_percentage": 0.65,
-        "max_armor_points": 26444,
-        "armor_point_restore_rate": 13.11,
-        "armor_point_restore_cooldown_duration_after_damage_taken": 55,
-        "armor_strength": 404.44,
-        "max_shield_points": 53333,
-        "shield_point_restore_rate": 70.56,
-        "shield_point_restore_cooldown_duration_after_damage_taken": 18,
-        "shield_point_restore_scalar_after_damage_taken": 0.3,
-        "shield_burst_restore": {
-          "cooldown_duration": 44,
-          "restore_percentage": 0.39
-        },
-        "experience_given_on_death": 2700
-      },
-      {
-        "max_hull_points": 42000,
-        "hull_point_restore_rate": 11.67,
-        "hull_point_restore_cooldown_duration_after_damage_taken": 55,
-        "hull_crippled_percentage": 0.7,
-        "max_armor_points": 28667,
-        "armor_point_restore_rate": 14.67,
-        "armor_point_restore_cooldown_duration_after_damage_taken": 55,
-        "armor_strength": 416.67,
-        "max_shield_points": 58000,
-        "shield_point_restore_rate": 78.33,
-        "shield_point_restore_cooldown_duration_after_damage_taken": 18,
-        "shield_point_restore_scalar_after_damage_taken": 0.3,
-        "shield_burst_restore": {
-          "cooldown_duration": 42,
-          "restore_percentage": 0.41
-        },
-        "experience_given_on_death": 3350
-      },
-      {
-        "max_hull_points": 45333,
-        "hull_point_restore_rate": 12.72,
-        "hull_point_restore_cooldown_duration_after_damage_taken": 55,
-        "hull_crippled_percentage": 0.75,
-        "max_armor_points": 30889,
-        "armor_point_restore_rate": 16.22,
-        "armor_point_restore_cooldown_duration_after_damage_taken": 55,
-        "armor_strength": 428.89,
-        "max_shield_points": 62667,
-        "shield_point_restore_rate": 86.11,
-        "shield_point_restore_cooldown_duration_after_damage_taken": 18,
-        "shield_point_restore_scalar_after_damage_taken": 0.3,
-        "shield_burst_restore": {
-          "cooldown_duration": 40,
-          "restore_percentage": 0.43
-        },
-        "experience_given_on_death": 4000
-      },
-      {
-        "max_hull_points": 48667,
-        "hull_point_restore_rate": 13.78,
-        "hull_point_restore_cooldown_duration_after_damage_taken": 55,
-        "hull_crippled_percentage": 0.8,
-        "max_armor_points": 33111,
-        "armor_point_restore_rate": 17.78,
-        "armor_point_restore_cooldown_duration_after_damage_taken": 55,
-        "armor_strength": 441.11,
-        "max_shield_points": 67333,
-        "shield_point_restore_rate": 93.89,
-        "shield_point_restore_cooldown_duration_after_damage_taken": 18,
-        "shield_point_restore_scalar_after_damage_taken": 0.3,
-        "shield_burst_restore": {
-          "cooldown_duration": 38,
-          "restore_percentage": 0.44
-        },
-        "experience_given_on_death": 4650
-      },
-      {
-        "max_hull_points": 52000,
-        "hull_point_restore_rate": 14.83,
-        "hull_point_restore_cooldown_duration_after_damage_taken": 55,
-        "hull_crippled_percentage": 0.85,
-        "max_armor_points": 35333,
-        "armor_point_restore_rate": 19.33,
-        "armor_point_restore_cooldown_duration_after_damage_taken": 55,
-        "armor_strength": 453.33,
-        "max_shield_points": 72000,
-        "shield_point_restore_rate": 101.67,
-        "shield_point_restore_cooldown_duration_after_damage_taken": 18,
-        "shield_point_restore_scalar_after_damage_taken": 0.3,
-        "shield_burst_restore": {
-          "cooldown_duration": 36,
-          "restore_percentage": 0.46
-        },
-        "experience_given_on_death": 5300
-      },
-      {
-        "max_hull_points": 55333,
-        "hull_point_restore_rate": 15.89,
-        "hull_point_restore_cooldown_duration_after_damage_taken": 55,
-        "hull_crippled_percentage": 0.9,
-        "max_armor_points": 37556,
-        "armor_point_restore_rate": 20.89,
-        "armor_point_restore_cooldown_duration_after_damage_taken": 55,
-        "armor_strength": 465.56,
-        "max_shield_points": 76667,
-        "shield_point_restore_rate": 109.44,
-        "shield_point_restore_cooldown_duration_after_damage_taken": 18,
-        "shield_point_restore_scalar_after_damage_taken": 0.3,
-        "shield_burst_restore": {
-          "cooldown_duration": 34,
-          "restore_percentage": 0.48
-        },
-        "experience_given_on_death": 5950
-      },
-      {
-        "max_hull_points": 58667,
-        "hull_point_restore_rate": 16.94,
-        "hull_point_restore_cooldown_duration_after_damage_taken": 55,
-        "hull_crippled_percentage": 0.95,
-        "max_armor_points": 39778,
-        "armor_point_restore_rate": 22.44,
-        "armor_point_restore_cooldown_duration_after_damage_taken": 55,
-        "armor_strength": 477.78,
-        "max_shield_points": 81333,
-        "shield_point_restore_rate": 117.22,
-        "shield_point_restore_cooldown_duration_after_damage_taken": 18,
-        "shield_point_restore_scalar_after_damage_taken": 0.3,
-        "shield_burst_restore": {
-          "cooldown_duration": 32,
-          "restore_percentage": 0.5
-        },
-        "experience_given_on_death": 6600
-      },
-      {
-        "max_hull_points": 62000,
-        "hull_point_restore_rate": 18,
-        "hull_point_restore_cooldown_duration_after_damage_taken": 55,
-        "hull_crippled_percentage": 1,
-        "max_armor_points": 42000,
-        "armor_point_restore_rate": 24,
-        "armor_point_restore_cooldown_duration_after_damage_taken": 55,
-        "armor_strength": 490,
-        "max_shield_points": 86000,
-        "shield_point_restore_rate": 125,
-        "shield_point_restore_cooldown_duration_after_damage_taken": 18,
-        "shield_point_restore_scalar_after_damage_taken": 0.3,
-        "shield_burst_restore": {
-          "cooldown_duration": 30,
-          "restore_percentage": 0.52
-        },
-        "experience_given_on_death": 7250
-      }
-    ]
-  },
-  "corruption": {
-    "max_corruption": 15000,
-    "corruption_decay_rate": 50,
-    "corruption_decay_delay_duration_after_gain": 60
-  },
-  "antimatter": {
-    "max_antimatter": 0,
-    "antimatter_restore_rate": 0
-  },
-  "levels": {
-    "type": "experience",
-    "levels": [
-      {
-        "unit_modifiers": {
-          "additive_values": {
-            "max_antimatter": 850,
-            "antimatter_restore_rate": 2.6
-          },
-          "scalar_values": {}
-        },
-        "weapon_modifiers": {
-          "additive_values": {},
-          "scalar_values": {}
-        },
-        "experience_to_next_level": 1200
-      },
-      {
-        "unit_modifiers": {
-          "additive_values": {
-            "max_antimatter": 900,
-            "antimatter_restore_rate": 2.9
-          },
-          "scalar_values": {}
-        },
-        "weapon_modifiers": {
-          "additive_values": {},
-          "scalar_values": {
-            "damage": 0.03,
-            "cooldown_duration": -0.02
-          }
-        },
-        "experience_to_next_level": 2900
-      },
-      {
-        "unit_modifiers": {
-          "additive_values": {
-            "max_antimatter": 950,
-            "antimatter_restore_rate": 3.2,
-            "max_squadron_capacity": 1
-          },
-          "scalar_values": {}
-        },
-        "weapon_modifiers": {
-          "additive_values": {},
-          "scalar_values": {
-            "damage": 0.06,
-            "cooldown_duration": -0.04
-          }
-        },
-        "experience_to_next_level": 5200
-      },
-      {
-        "unit_modifiers": {
-          "additive_values": {
-            "max_antimatter": 1000,
-            "antimatter_restore_rate": 3.5,
-            "max_squadron_capacity": 2
-          },
-          "scalar_values": {}
-        },
-        "weapon_modifiers": {
-          "additive_values": {},
-          "scalar_values": {
-            "damage": 0.09,
-            "cooldown_duration": -0.06
-          }
-        },
-        "experience_to_next_level": 8400
-      },
-      {
-        "unit_modifiers": {
-          "additive_values": {
-            "max_antimatter": 1050,
-            "antimatter_restore_rate": 3.8,
-            "max_squadron_capacity": 3
-          },
-          "scalar_values": {}
-        },
-        "weapon_modifiers": {
-          "additive_values": {},
-          "scalar_values": {
-            "damage": 0.12,
-            "cooldown_duration": -0.08
-          }
-        },
-        "experience_to_next_level": 12600
-      },
-      {
-        "unit_modifiers": {
-          "additive_values": {
-            "max_antimatter": 1100,
-            "antimatter_restore_rate": 4.1,
-            "max_squadron_capacity": 4
-          },
-          "scalar_values": {}
-        },
-        "weapon_modifiers": {
-          "additive_values": {},
-          "scalar_values": {
-            "damage": 0.15,
-            "cooldown_duration": -0.1
-          }
-        },
-        "experience_to_next_level": 18000
-      },
-      {
-        "unit_modifiers": {
-          "additive_values": {
-            "max_antimatter": 1150,
-            "antimatter_restore_rate": 4.4,
-            "max_squadron_capacity": 5
-          },
-          "scalar_values": {}
-        },
-        "weapon_modifiers": {
-          "additive_values": {},
-          "scalar_values": {
-            "damage": 0.18,
-            "cooldown_duration": -0.12
-          }
-        },
-        "experience_to_next_level": 24800
-      },
-      {
-        "unit_modifiers": {
-          "additive_values": {
-            "max_antimatter": 1200,
-            "antimatter_restore_rate": 4.7,
-            "max_squadron_capacity": 6
-          },
-          "scalar_values": {}
-        },
-        "weapon_modifiers": {
-          "additive_values": {},
-          "scalar_values": {
-            "damage": 0.21,
-            "cooldown_duration": -0.14
-          }
-        },
-        "experience_to_next_level": 33200
-      },
-      {
-        "unit_modifiers": {
-          "additive_values": {
-            "max_antimatter": 1250,
-            "antimatter_restore_rate": 5,
-            "max_squadron_capacity": 7
-          },
-          "scalar_values": {}
-        },
-        "weapon_modifiers": {
-          "additive_values": {},
-          "scalar_values": {
-            "damage": 0.24,
-            "cooldown_duration": -0.16
-          }
-        },
-        "experience_to_next_level": 43500
-      },
-      {
-        "unit_modifiers": {
-          "additive_values": {
-            "max_antimatter": 1300,
-            "antimatter_restore_rate": 5.3,
-            "max_squadron_capacity": 8
-          },
-          "scalar_values": {}
-        },
-        "weapon_modifiers": {
-          "additive_values": {},
-          "scalar_values": {
-            "damage": 0.27,
-            "cooldown_duration": -0.18
-          }
-        }
-      }
-    ]
-  },
-  "build": {
-    "build_time": 720,
-    "price": {
-      "credits": 32000,
-      "metal": 9500,
-      "crystal": 8200
     },
-    "exotic_price": [
-      {
-        "exotic_type": "ultimate",
-        "count": 6
-      },
-      {
-        "exotic_type": "offense",
-        "count": 5
-      },
-      {
-        "exotic_type": "defense",
-        "count": 4
-      },
-      {
-        "exotic_type": "utility",
-        "count": 3
-      }
+    "corruption": {
+        "max_corruption": 15000,
+        "corruption_decay_rate": 50,
+        "corruption_decay_delay_duration_after_gain": 60
+    },
+    "antimatter": {
+        "max_antimatter": 0,
+        "antimatter_restore_rate": 0
+    },
+    "levels": {
+        "type": "experience",
+        "levels": [
+            {
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 850,
+                        "antimatter_restore_rate": 2.6
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {}
+                },
+                "experience_to_next_level": 1200
+            },
+            {
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 900,
+                        "antimatter_restore_rate": 2.9
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.03,
+                        "cooldown_duration": -0.02
+                    }
+                },
+                "experience_to_next_level": 2900
+            },
+            {
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 950,
+                        "antimatter_restore_rate": 3.2,
+                        "max_squadron_capacity": 1
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.06,
+                        "cooldown_duration": -0.04
+                    }
+                },
+                "experience_to_next_level": 5200
+            },
+            {
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 1000,
+                        "antimatter_restore_rate": 3.5,
+                        "max_squadron_capacity": 2
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.09,
+                        "cooldown_duration": -0.06
+                    }
+                },
+                "experience_to_next_level": 8400
+            },
+            {
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 1050,
+                        "antimatter_restore_rate": 3.8,
+                        "max_squadron_capacity": 3
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.12,
+                        "cooldown_duration": -0.08
+                    }
+                },
+                "experience_to_next_level": 12600
+            },
+            {
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 1100,
+                        "antimatter_restore_rate": 4.1,
+                        "max_squadron_capacity": 4
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.15,
+                        "cooldown_duration": -0.1
+                    }
+                },
+                "experience_to_next_level": 18000
+            },
+            {
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 1150,
+                        "antimatter_restore_rate": 4.4,
+                        "max_squadron_capacity": 5
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.18,
+                        "cooldown_duration": -0.12
+                    }
+                },
+                "experience_to_next_level": 24800
+            },
+            {
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 1200,
+                        "antimatter_restore_rate": 4.7,
+                        "max_squadron_capacity": 6
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.21,
+                        "cooldown_duration": -0.14
+                    }
+                },
+                "experience_to_next_level": 33200
+            },
+            {
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 1250,
+                        "antimatter_restore_rate": 5,
+                        "max_squadron_capacity": 7
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.24,
+                        "cooldown_duration": -0.16
+                    }
+                },
+                "experience_to_next_level": 43500
+            },
+            {
+                "unit_modifiers": {
+                    "additive_values": {
+                        "max_antimatter": 1300,
+                        "antimatter_restore_rate": 5.3,
+                        "max_squadron_capacity": 8
+                    },
+                    "scalar_values": {}
+                },
+                "weapon_modifiers": {
+                    "additive_values": {},
+                    "scalar_values": {
+                        "damage": 0.27,
+                        "cooldown_duration": -0.18
+                    }
+                }
+            }
+        ]
+    },
+    "build": {
+        "build_time": 720,
+        "price": {
+            "credits": 16955,
+            "metal": 5035,
+            "crystal": 4345
+        },
+        "exotic_price": [
+            {
+                "exotic_type": "ultimate",
+                "count": 6
+            },
+            {
+                "exotic_type": "offense",
+                "count": 5
+            },
+            {
+                "exotic_type": "defense",
+                "count": 4
+            },
+            {
+                "exotic_type": "utility",
+                "count": 3
+            }
+        ],
+        "prerequisites": [
+            [
+                "tauri_research_titan_sol"
+            ]
+        ],
+        "build_kind": "titan",
+        "supply_cost": 280,
+        "build_group_id": "titan"
+    },
+    "carrier": {
+        "base_max_squadron_capacity": 6,
+        "strikecraft_kinds": [
+            "interceptor",
+            "bomber"
+        ],
+        "launch_destination_formation": "capital_ship_strikecraft",
+        "launch_destination_formation_offset": {
+            "rank": 3,
+            "group": 2
+        }
+    },
+    "items": {
+        "levels": [
+            {
+                "max_ship_component_count": 8
+            }
+        ]
+    },
+    "item_builds": [
+        {
+            "weight": 10,
+            "build_group": [
+                "tauri_item_odyssey_zpm_core",
+                "tauri_item_asgard_beam_capacitors",
+                "tauri_item_trinium_armor",
+                "tauri_item_asgard_aux_shield",
+                "tauri_item_mark9_racks",
+                "tauri_item_arg_disruptor"
+            ]
+        }
     ],
-    "prerequisites": [
-      [
-        "tauri_research_titan_sol"
-      ]
+    "target_filter_unit_type": "titan",
+    "tags": [
+        "titan"
     ],
-    "build_kind": "titan",
-    "supply_cost": 420,
-    "build_group_id": "titan"
-  },
-  "carrier": {
-    "base_max_squadron_capacity": 16,
-    "strikecraft_kinds": [
-      "interceptor",
-      "bomber"
+    "is_loot_collector": true,
+    "capture_points": 25,
+    "abilities": [
+        {
+            "abilities": [
+                "tauri_ability_sol_scramble_armada",
+                "sgr90_mirv",
+                "sgr90_containment",
+                "tauri_ability_sol_apocalypse_nuke"
+            ]
+        }
     ],
-    "launch_destination_formation": "capital_ship_strikecraft",
-    "launch_destination_formation_offset": {
-      "rank": 3,
-      "group": 2
-    }
-  },
-  "items": {
-    "levels": [
-      {
-        "max_ship_component_count": 8
-      }
+    "ship_roles": [
+        "attack_ship",
+        "bomb_planet"
+    ],
+    "skin_groups": [
+        {
+            "skins": [
+                "tauri_titan_sol"
+            ]
+        }
+    ],
+    "action_effect_size": "large_unit",
+    "can_join_fleet": true,
+    "child_meshes": [
+        {
+            "mesh_alias_name": "sgr102_sol_ar1_silo_cadre",
+            "mesh_point": "child.sgr102_sol_ar1_silo_cadre",
+            "is_weapon_effects_destination": false
+        },
+        {
+            "mesh_alias_name": "sgr102_sol_ar2_silo_cadre",
+            "mesh_point": "child.sgr102_sol_ar2_silo_cadre",
+            "is_weapon_effects_destination": false
+        },
+        {
+            "mesh_alias_name": "sgr102_sol_nuke_trappe_g0",
+            "mesh_point": "child.sgr102_sol_nuke_trappe_g0",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.15,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        0.93969,
+                        0,
+                        -0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_sol_nuke_trappe_d0",
+            "mesh_point": "child.sgr102_sol_nuke_trappe_d0",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.15,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        -0.93969,
+                        0,
+                        0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_sol_nuke_trappe_g1",
+            "mesh_point": "child.sgr102_sol_nuke_trappe_g1",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.15,
+            "transition_delay": 0.08,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        0.93969,
+                        0,
+                        -0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_sol_nuke_trappe_d1",
+            "mesh_point": "child.sgr102_sol_nuke_trappe_d1",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.15,
+            "transition_delay": 0.08,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        -0.93969,
+                        0,
+                        0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_sol_nuke_trappe_g2",
+            "mesh_point": "child.sgr102_sol_nuke_trappe_g2",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.15,
+            "transition_delay": 0.16,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        0.93969,
+                        0,
+                        -0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_sol_nuke_trappe_d2",
+            "mesh_point": "child.sgr102_sol_nuke_trappe_d2",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.15,
+            "transition_delay": 0.16,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        -0.93969,
+                        0,
+                        0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_sol_nuke_trappe_g3",
+            "mesh_point": "child.sgr102_sol_nuke_trappe_g3",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.15,
+            "transition_delay": 0.24,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        0.93969,
+                        0,
+                        -0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_sol_nuke_trappe_d3",
+            "mesh_point": "child.sgr102_sol_nuke_trappe_d3",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.15,
+            "transition_delay": 0.24,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        -0.93969,
+                        0,
+                        0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_sol_nuke_trappe_g4",
+            "mesh_point": "child.sgr102_sol_nuke_trappe_g4",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.15,
+            "transition_delay": 0.32,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        0.93969,
+                        0,
+                        -0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_sol_nuke_trappe_d4",
+            "mesh_point": "child.sgr102_sol_nuke_trappe_d4",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.15,
+            "transition_delay": 0.32,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        -0.93969,
+                        0,
+                        0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_sol_nuke_trappe_g5",
+            "mesh_point": "child.sgr102_sol_nuke_trappe_g5",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.15,
+            "transition_delay": 0.4,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        0.93969,
+                        0,
+                        -0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_sol_nuke_trappe_d5",
+            "mesh_point": "child.sgr102_sol_nuke_trappe_d5",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.15,
+            "transition_delay": 0.4,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        -0.93969,
+                        0,
+                        0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_sol_ar1_trappe_g0",
+            "mesh_point": "child.sgr102_sol_ar1_trappe_g0",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.15,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        0.93969,
+                        0,
+                        -0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_sol_ar1_trappe_d0",
+            "mesh_point": "child.sgr102_sol_ar1_trappe_d0",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.15,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        -0.93969,
+                        0,
+                        0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_sol_ar1_trappe_g1",
+            "mesh_point": "child.sgr102_sol_ar1_trappe_g1",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.15,
+            "transition_delay": 0.08,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        0.93969,
+                        0,
+                        -0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_sol_ar1_trappe_d1",
+            "mesh_point": "child.sgr102_sol_ar1_trappe_d1",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.15,
+            "transition_delay": 0.08,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        -0.93969,
+                        0,
+                        0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_sol_ar1_trappe_g2",
+            "mesh_point": "child.sgr102_sol_ar1_trappe_g2",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.15,
+            "transition_delay": 0.16,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        0.93969,
+                        0,
+                        -0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_sol_ar1_trappe_d2",
+            "mesh_point": "child.sgr102_sol_ar1_trappe_d2",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.15,
+            "transition_delay": 0.16,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        -0.93969,
+                        0,
+                        0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_sol_ar2_trappe_g0",
+            "mesh_point": "child.sgr102_sol_ar2_trappe_g0",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.15,
+            "transition_delay": 0.24,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        0.93969,
+                        0,
+                        -0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_sol_ar2_trappe_d0",
+            "mesh_point": "child.sgr102_sol_ar2_trappe_d0",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.15,
+            "transition_delay": 0.24,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        -0.93969,
+                        0,
+                        0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_sol_ar2_trappe_g1",
+            "mesh_point": "child.sgr102_sol_ar2_trappe_g1",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.15,
+            "transition_delay": 0.32,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        0.93969,
+                        0,
+                        -0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_sol_ar2_trappe_d1",
+            "mesh_point": "child.sgr102_sol_ar2_trappe_d1",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.15,
+            "transition_delay": 0.32,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        -0.93969,
+                        0,
+                        0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_sol_ar2_trappe_g2",
+            "mesh_point": "child.sgr102_sol_ar2_trappe_g2",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.15,
+            "transition_delay": 0.4,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        0.93969,
+                        0,
+                        -0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        },
+        {
+            "mesh_alias_name": "sgr102_sol_ar2_trappe_d2",
+            "mesh_point": "child.sgr102_sol_ar2_trappe_d2",
+            "is_weapon_effects_destination": false,
+            "will_transition_positions": true,
+            "transition_time": 1.15,
+            "transition_delay": 0.4,
+            "default_state_index": 1,
+            "position_states": [
+                {
+                    "state_name": "in_combat",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        0.34202,
+                        -0.93969,
+                        0,
+                        0.93969,
+                        0.34202,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                },
+                {
+                    "state_name": "idle",
+                    "position_offset": [
+                        0,
+                        0,
+                        0
+                    ],
+                    "rotation_offset": [
+                        1,
+                        0,
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        1
+                    ]
+                }
+            ]
+        }
     ]
-  },
-  "item_builds": [
-    {
-      "weight": 10,
-      "build_group": [
-        "tauri_item_odyssey_zpm_core",
-        "tauri_item_asgard_beam_capacitors",
-        "tauri_item_trinium_armor",
-        "tauri_item_asgard_aux_shield",
-        "tauri_item_mark9_racks",
-        "tauri_item_arg_disruptor"
-      ]
-    }
-  ],
-  "target_filter_unit_type": "titan",
-  "tags": [
-    "titan"
-  ],
-  "is_loot_collector": true,
-  "capture_points": 25,
-  "abilities": [
-    {
-      "abilities": [
-        "tauri_ability_sol_scramble_armada",
-        "sgr90_mirv",
-        "sgr90_containment",
-        "tauri_ability_sol_apocalypse_nuke"
-      ]
-    }
-  ],
-  "ship_roles": [
-    "attack_ship",
-    "bomb_planet"
-  ],
-  "skin_groups": [
-    {
-      "skins": [
-        "tauri_titan_sol"
-      ]
-    }
-  ],
-  "action_effect_size": "large_unit",
-  "can_join_fleet": true,
-  "child_meshes": [
-    {
-      "mesh_alias_name": "sgr102_sol_ar1_silo_cadre",
-      "mesh_point": "child.sgr102_sol_ar1_silo_cadre",
-      "is_weapon_effects_destination": false
-    },
-    {
-      "mesh_alias_name": "sgr102_sol_ar2_silo_cadre",
-      "mesh_point": "child.sgr102_sol_ar2_silo_cadre",
-      "is_weapon_effects_destination": false
-    },
-    {
-      "mesh_alias_name": "sgr102_sol_nuke_trappe_g0",
-      "mesh_point": "child.sgr102_sol_nuke_trappe_g0",
-      "is_weapon_effects_destination": false,
-      "will_transition_positions": true,
-      "transition_time": 1.15,
-      "default_state_index": 1,
-      "position_states": [
-        {
-          "state_name": "in_combat",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            0.34202,
-            0.93969,
-            0,
-            -0.93969,
-            0.34202,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "state_name": "idle",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            1,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "mesh_alias_name": "sgr102_sol_nuke_trappe_d0",
-      "mesh_point": "child.sgr102_sol_nuke_trappe_d0",
-      "is_weapon_effects_destination": false,
-      "will_transition_positions": true,
-      "transition_time": 1.15,
-      "default_state_index": 1,
-      "position_states": [
-        {
-          "state_name": "in_combat",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            0.34202,
-            -0.93969,
-            0,
-            0.93969,
-            0.34202,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "state_name": "idle",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            1,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "mesh_alias_name": "sgr102_sol_nuke_trappe_g1",
-      "mesh_point": "child.sgr102_sol_nuke_trappe_g1",
-      "is_weapon_effects_destination": false,
-      "will_transition_positions": true,
-      "transition_time": 1.15,
-      "transition_delay": 0.08,
-      "default_state_index": 1,
-      "position_states": [
-        {
-          "state_name": "in_combat",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            0.34202,
-            0.93969,
-            0,
-            -0.93969,
-            0.34202,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "state_name": "idle",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            1,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "mesh_alias_name": "sgr102_sol_nuke_trappe_d1",
-      "mesh_point": "child.sgr102_sol_nuke_trappe_d1",
-      "is_weapon_effects_destination": false,
-      "will_transition_positions": true,
-      "transition_time": 1.15,
-      "transition_delay": 0.08,
-      "default_state_index": 1,
-      "position_states": [
-        {
-          "state_name": "in_combat",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            0.34202,
-            -0.93969,
-            0,
-            0.93969,
-            0.34202,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "state_name": "idle",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            1,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "mesh_alias_name": "sgr102_sol_nuke_trappe_g2",
-      "mesh_point": "child.sgr102_sol_nuke_trappe_g2",
-      "is_weapon_effects_destination": false,
-      "will_transition_positions": true,
-      "transition_time": 1.15,
-      "transition_delay": 0.16,
-      "default_state_index": 1,
-      "position_states": [
-        {
-          "state_name": "in_combat",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            0.34202,
-            0.93969,
-            0,
-            -0.93969,
-            0.34202,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "state_name": "idle",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            1,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "mesh_alias_name": "sgr102_sol_nuke_trappe_d2",
-      "mesh_point": "child.sgr102_sol_nuke_trappe_d2",
-      "is_weapon_effects_destination": false,
-      "will_transition_positions": true,
-      "transition_time": 1.15,
-      "transition_delay": 0.16,
-      "default_state_index": 1,
-      "position_states": [
-        {
-          "state_name": "in_combat",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            0.34202,
-            -0.93969,
-            0,
-            0.93969,
-            0.34202,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "state_name": "idle",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            1,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "mesh_alias_name": "sgr102_sol_nuke_trappe_g3",
-      "mesh_point": "child.sgr102_sol_nuke_trappe_g3",
-      "is_weapon_effects_destination": false,
-      "will_transition_positions": true,
-      "transition_time": 1.15,
-      "transition_delay": 0.24,
-      "default_state_index": 1,
-      "position_states": [
-        {
-          "state_name": "in_combat",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            0.34202,
-            0.93969,
-            0,
-            -0.93969,
-            0.34202,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "state_name": "idle",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            1,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "mesh_alias_name": "sgr102_sol_nuke_trappe_d3",
-      "mesh_point": "child.sgr102_sol_nuke_trappe_d3",
-      "is_weapon_effects_destination": false,
-      "will_transition_positions": true,
-      "transition_time": 1.15,
-      "transition_delay": 0.24,
-      "default_state_index": 1,
-      "position_states": [
-        {
-          "state_name": "in_combat",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            0.34202,
-            -0.93969,
-            0,
-            0.93969,
-            0.34202,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "state_name": "idle",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            1,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "mesh_alias_name": "sgr102_sol_nuke_trappe_g4",
-      "mesh_point": "child.sgr102_sol_nuke_trappe_g4",
-      "is_weapon_effects_destination": false,
-      "will_transition_positions": true,
-      "transition_time": 1.15,
-      "transition_delay": 0.32,
-      "default_state_index": 1,
-      "position_states": [
-        {
-          "state_name": "in_combat",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            0.34202,
-            0.93969,
-            0,
-            -0.93969,
-            0.34202,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "state_name": "idle",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            1,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "mesh_alias_name": "sgr102_sol_nuke_trappe_d4",
-      "mesh_point": "child.sgr102_sol_nuke_trappe_d4",
-      "is_weapon_effects_destination": false,
-      "will_transition_positions": true,
-      "transition_time": 1.15,
-      "transition_delay": 0.32,
-      "default_state_index": 1,
-      "position_states": [
-        {
-          "state_name": "in_combat",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            0.34202,
-            -0.93969,
-            0,
-            0.93969,
-            0.34202,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "state_name": "idle",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            1,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "mesh_alias_name": "sgr102_sol_nuke_trappe_g5",
-      "mesh_point": "child.sgr102_sol_nuke_trappe_g5",
-      "is_weapon_effects_destination": false,
-      "will_transition_positions": true,
-      "transition_time": 1.15,
-      "transition_delay": 0.4,
-      "default_state_index": 1,
-      "position_states": [
-        {
-          "state_name": "in_combat",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            0.34202,
-            0.93969,
-            0,
-            -0.93969,
-            0.34202,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "state_name": "idle",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            1,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "mesh_alias_name": "sgr102_sol_nuke_trappe_d5",
-      "mesh_point": "child.sgr102_sol_nuke_trappe_d5",
-      "is_weapon_effects_destination": false,
-      "will_transition_positions": true,
-      "transition_time": 1.15,
-      "transition_delay": 0.4,
-      "default_state_index": 1,
-      "position_states": [
-        {
-          "state_name": "in_combat",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            0.34202,
-            -0.93969,
-            0,
-            0.93969,
-            0.34202,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "state_name": "idle",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            1,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "mesh_alias_name": "sgr102_sol_ar1_trappe_g0",
-      "mesh_point": "child.sgr102_sol_ar1_trappe_g0",
-      "is_weapon_effects_destination": false,
-      "will_transition_positions": true,
-      "transition_time": 1.15,
-      "default_state_index": 1,
-      "position_states": [
-        {
-          "state_name": "in_combat",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            0.34202,
-            0.93969,
-            0,
-            -0.93969,
-            0.34202,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "state_name": "idle",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            1,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "mesh_alias_name": "sgr102_sol_ar1_trappe_d0",
-      "mesh_point": "child.sgr102_sol_ar1_trappe_d0",
-      "is_weapon_effects_destination": false,
-      "will_transition_positions": true,
-      "transition_time": 1.15,
-      "default_state_index": 1,
-      "position_states": [
-        {
-          "state_name": "in_combat",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            0.34202,
-            -0.93969,
-            0,
-            0.93969,
-            0.34202,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "state_name": "idle",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            1,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "mesh_alias_name": "sgr102_sol_ar1_trappe_g1",
-      "mesh_point": "child.sgr102_sol_ar1_trappe_g1",
-      "is_weapon_effects_destination": false,
-      "will_transition_positions": true,
-      "transition_time": 1.15,
-      "transition_delay": 0.08,
-      "default_state_index": 1,
-      "position_states": [
-        {
-          "state_name": "in_combat",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            0.34202,
-            0.93969,
-            0,
-            -0.93969,
-            0.34202,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "state_name": "idle",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            1,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "mesh_alias_name": "sgr102_sol_ar1_trappe_d1",
-      "mesh_point": "child.sgr102_sol_ar1_trappe_d1",
-      "is_weapon_effects_destination": false,
-      "will_transition_positions": true,
-      "transition_time": 1.15,
-      "transition_delay": 0.08,
-      "default_state_index": 1,
-      "position_states": [
-        {
-          "state_name": "in_combat",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            0.34202,
-            -0.93969,
-            0,
-            0.93969,
-            0.34202,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "state_name": "idle",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            1,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "mesh_alias_name": "sgr102_sol_ar1_trappe_g2",
-      "mesh_point": "child.sgr102_sol_ar1_trappe_g2",
-      "is_weapon_effects_destination": false,
-      "will_transition_positions": true,
-      "transition_time": 1.15,
-      "transition_delay": 0.16,
-      "default_state_index": 1,
-      "position_states": [
-        {
-          "state_name": "in_combat",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            0.34202,
-            0.93969,
-            0,
-            -0.93969,
-            0.34202,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "state_name": "idle",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            1,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "mesh_alias_name": "sgr102_sol_ar1_trappe_d2",
-      "mesh_point": "child.sgr102_sol_ar1_trappe_d2",
-      "is_weapon_effects_destination": false,
-      "will_transition_positions": true,
-      "transition_time": 1.15,
-      "transition_delay": 0.16,
-      "default_state_index": 1,
-      "position_states": [
-        {
-          "state_name": "in_combat",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            0.34202,
-            -0.93969,
-            0,
-            0.93969,
-            0.34202,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "state_name": "idle",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            1,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "mesh_alias_name": "sgr102_sol_ar2_trappe_g0",
-      "mesh_point": "child.sgr102_sol_ar2_trappe_g0",
-      "is_weapon_effects_destination": false,
-      "will_transition_positions": true,
-      "transition_time": 1.15,
-      "transition_delay": 0.24,
-      "default_state_index": 1,
-      "position_states": [
-        {
-          "state_name": "in_combat",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            0.34202,
-            0.93969,
-            0,
-            -0.93969,
-            0.34202,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "state_name": "idle",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            1,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "mesh_alias_name": "sgr102_sol_ar2_trappe_d0",
-      "mesh_point": "child.sgr102_sol_ar2_trappe_d0",
-      "is_weapon_effects_destination": false,
-      "will_transition_positions": true,
-      "transition_time": 1.15,
-      "transition_delay": 0.24,
-      "default_state_index": 1,
-      "position_states": [
-        {
-          "state_name": "in_combat",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            0.34202,
-            -0.93969,
-            0,
-            0.93969,
-            0.34202,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "state_name": "idle",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            1,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "mesh_alias_name": "sgr102_sol_ar2_trappe_g1",
-      "mesh_point": "child.sgr102_sol_ar2_trappe_g1",
-      "is_weapon_effects_destination": false,
-      "will_transition_positions": true,
-      "transition_time": 1.15,
-      "transition_delay": 0.32,
-      "default_state_index": 1,
-      "position_states": [
-        {
-          "state_name": "in_combat",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            0.34202,
-            0.93969,
-            0,
-            -0.93969,
-            0.34202,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "state_name": "idle",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            1,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "mesh_alias_name": "sgr102_sol_ar2_trappe_d1",
-      "mesh_point": "child.sgr102_sol_ar2_trappe_d1",
-      "is_weapon_effects_destination": false,
-      "will_transition_positions": true,
-      "transition_time": 1.15,
-      "transition_delay": 0.32,
-      "default_state_index": 1,
-      "position_states": [
-        {
-          "state_name": "in_combat",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            0.34202,
-            -0.93969,
-            0,
-            0.93969,
-            0.34202,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "state_name": "idle",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            1,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "mesh_alias_name": "sgr102_sol_ar2_trappe_g2",
-      "mesh_point": "child.sgr102_sol_ar2_trappe_g2",
-      "is_weapon_effects_destination": false,
-      "will_transition_positions": true,
-      "transition_time": 1.15,
-      "transition_delay": 0.4,
-      "default_state_index": 1,
-      "position_states": [
-        {
-          "state_name": "in_combat",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            0.34202,
-            0.93969,
-            0,
-            -0.93969,
-            0.34202,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "state_name": "idle",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            1,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "mesh_alias_name": "sgr102_sol_ar2_trappe_d2",
-      "mesh_point": "child.sgr102_sol_ar2_trappe_d2",
-      "is_weapon_effects_destination": false,
-      "will_transition_positions": true,
-      "transition_time": 1.15,
-      "transition_delay": 0.4,
-      "default_state_index": 1,
-      "position_states": [
-        {
-          "state_name": "in_combat",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            0.34202,
-            -0.93969,
-            0,
-            0.93969,
-            0.34202,
-            0,
-            0,
-            0,
-            1
-          ]
-        },
-        {
-          "state_name": "idle",
-          "position_offset": [
-            0,
-            0,
-            0
-          ],
-          "rotation_offset": [
-            1,
-            0,
-            0,
-            0,
-            1,
-            0,
-            0,
-            0,
-            1
-          ]
-        }
-      ]
-    }
-  ]
 }
