@@ -18,7 +18,7 @@
   <a href="https://github.com/baptistesadox-dotcom/Mod-Stargate/releases/latest/download/StargateHorizons.exe"><img src="launcher/first-launch.png" alt="Stargate Horizons launcher with Install mod, Encyclopedia, Sins Solo and What’s new" width="760"></a>
 </p>
 
-> **Using launcher 1.0.0?** Close it and replace it with the [latest launcher](https://github.com/baptistesadox-dotcom/Mod-Stargate/releases/latest/download/StargateHorizons.exe). Version 1.0.1 supports the new mod folder on GitHub and recognizes your existing installation.
+> **Using launcher 1.0.0 or 1.0.1?** Close it and replace the executable once with [the latest launcher](https://github.com/baptistesadox-dotcom/Mod-Stargate/releases/latest/download/StargateHorizons.exe). From version 1.1.0, select the launcher version at the top of the window to check for updates and install them. Keep your existing mod folder in place.
 
 ## Start playing
 
@@ -27,7 +27,7 @@
 3. **Check the load order.** Under **Mods & load order**, click **Enable in order** if offered. The order from top to bottom is **Stargate Horizons → Stargate Races 2 → M.E.M Framework**.
 4. **Select Play Sins II** to open the game directly. Start a new game for this playtest.
 
-**Already installed manually?** Close Sins II and choose **Sync with GitHub** once. The launcher keeps a backup of your previous installation. It checks for mod updates at startup and every 30 minutes while open. Click **Update mod** when you’re ready to install one.
+**Already installed manually?** Close Sins II and choose **Sync with GitHub** once. The launcher keeps a backup of your previous installation. The launcher checks for both mod and launcher updates at startup and every 30 minutes. Use **Update mod** for game files or **Update launcher → Update and restart** for the launcher itself.
 
 ## Inside the launcher
 

@@ -20,11 +20,18 @@ Save **StargateHorizons.exe** in a folder you want to keep. The executable is un
 
 ## Updates
 
-**Upgrading from launcher 1.0.0** — Close the old launcher and replace it with [the latest executable](https://github.com/baptistesadox-dotcom/Mod-Stargate/releases/latest/download/StargateHorizons.exe). Open it and choose **Update mod**. Sins II now shows **Stargate Horizons**. The installed folder keeps its original name so your load order still works. Leave it in place.
+**Upgrading from launcher 1.0.0 or 1.0.1?** Close it and replace the executable once with [the latest download](https://github.com/baptistesadox-dotcom/Mod-Stargate/releases/latest/download/StargateHorizons.exe). Leave the installed mod folder in place so Sins II keeps your load order.
 
 - **Existing installation** — Choose **Sync with GitHub** once to bring a manual installation under launcher management. The launcher keeps a backup of your old mod folder, including local changes.
 - **Mod updates** — The launcher checks GitHub when it opens, every 30 minutes while open and when you click the refresh icon. Close Sins II and choose **Update mod → Install now**. A change to the mod files can trigger an update even if the version number stays the same.
-- **Launcher updates** — Close the launcher and replace the executable with the [latest download](https://github.com/baptistesadox-dotcom/Mod-Stargate/releases/latest/download/StargateHorizons.exe). The in-app update button updates the mod. **What’s new** shows mod release notes.
+
+### Launcher updates
+
+From version 1.1.0, the launcher checks for a newer stable release when it opens and every 30 minutes. The refresh icon checks both the mod and the launcher. To check just the launcher, select **Launcher** in the top bar and click **Check now**.
+
+When the button turns gold, select **Update launcher → Update and restart**. The launcher checks the downloaded file against the SHA-256 digest on GitHub, then restarts from the same location. Your game, mod files and preferences stay in place. You can postpone the update by closing the panel.
+
+The previous executable is saved beside the launcher with a `.bak` extension. If you need to restore it, close the launcher, move the new file aside and rename the backup to `StargateHorizons.exe`. If the folder is read-only, save [the latest executable](https://github.com/baptistesadox-dotcom/Mod-Stargate/releases/latest/download/StargateHorizons.exe) in a writable folder.
 
 ## Encyclopedia
 
