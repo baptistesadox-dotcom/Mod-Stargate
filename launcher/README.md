@@ -12,13 +12,15 @@ Save **StargateHorizons.exe** in a folder you want to keep. The executable is un
 
 | Priority | Mod |
 | --- | --- |
-| 1 · Highest | Stargate Races 2: Lore & Balance Overhaul |
+| 1 · Highest | Stargate Horizons |
 | 2 | Stargate Races 2 |
 | 3 | M.E.M Framework |
 
 4. Choose **Play Sins II**. The launcher starts the game directly. Start a new game to avoid save compatibility issues with older builds.
 
 ## Updates
+
+**Upgrading from launcher 1.0.0** — Close the old launcher and replace it with [the latest executable](https://github.com/baptistesadox-dotcom/Mod-Stargate/releases/latest/download/StargateHorizons.exe). Open it and choose **Update mod**. Sins II now shows **Stargate Horizons**. The installed folder keeps its original name so your load order still works. Leave it in place.
 
 - **Existing installation** — Choose **Sync with GitHub** once to bring a manual installation under launcher management. The launcher keeps a backup of your old mod folder, including local changes.
 - **Mod updates** — The launcher checks GitHub when it opens, every 30 minutes while open and when you click the refresh icon. Close Sins II and choose **Update mod → Install now**. A change to the mod files can trigger an update even if the version number stays the same.
