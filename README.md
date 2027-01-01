@@ -29,6 +29,12 @@
 
 **Already installed manually?** Close Sins II and choose **Sync with GitHub** once. The launcher keeps a backup of your previous installation. The launcher checks for both mod and launcher updates at startup and every 30 minutes. Use **Update mod** for game files or **Update launcher → Update and restart** for the launcher itself.
 
+## Linux and Steam Deck (experimental)
+
+[Download StargateHorizons-Linux.tar.gz](https://github.com/baptistesadox-dotcom/Mod-Stargate/releases/latest/download/StargateHorizons-Linux.tar.gz), extract it and run `python3 stargate-horizons.py` in the `StargateHorizons` folder. It works with Steam/Proton and Heroic (Epic Games), installs and updates the mod, sets the load order and opens the encyclopedia. The guide is inside the archive.
+
+Prefer to do it by hand? [Download the mod as a ZIP](https://github.com/baptistesadox-dotcom/Mod-Stargate/archive/refs/heads/main.zip) (4.4 GB), copy `mod/Stargate Horizons` into the game’s `mods` folder and rename it `SGR2_Lore_Overhaul`.
+
 ## Inside the launcher
 
 | Open | What you can do |
