@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>A Stargate mod for Sins of a Solar Empire II</strong><br>
-  Playtest 8.11.0 · Sins II 2.20.0 · English &amp; French
+  Playtest 8.11.1 · Sins II 2.20.0 · Steam &amp; Epic Games · English &amp; French
 </p>
 
 <h2 align="center"><a href="https://github.com/baptistesadox-dotcom/Mod-Stargate/releases/latest/download/StargateHorizons.exe">Download StargateHorizons.exe</a></h2>
@@ -22,10 +22,10 @@
 
 ## Start playing
 
-1. **Subscribe in Sins II.** Open **Mods** and subscribe to **Stargate Races 2** (`4286987`) and **M.E.M Framework** (`4527333`) on mod.io. Wait for both downloads, then close the game. Keep Steam running.
+1. **Subscribe in Sins II.** Open **Mods** and subscribe to **Stargate Races 2** (`4286987`) and **M.E.M Framework** (`4527333`) on mod.io. Wait for both downloads, then close the game. Keep the store client for your edition open.
 2. **[Download the launcher](https://github.com/baptistesadox-dotcom/Mod-Stargate/releases/latest/download/StargateHorizons.exe).** Save it somewhere you can find it again. Open it and choose **Install mod → Install now**. The launcher downloads the game files and sets up Git if needed. You only need the one executable.
 3. **Check the load order.** Under **Mods & load order**, click **Enable in order** if offered. The order from top to bottom is **Stargate Horizons → Stargate Races 2 → M.E.M Framework**.
-4. **Select Play Sins II** to open the game directly. Start a new game for this playtest.
+4. **Select Play Sins II.** The Steam edition opens directly. The Epic edition starts through Epic Games. If the launcher selects the wrong copy, choose **Mods & load order → Game location**, pick your store and select `sins2.exe`. Start a new game for this playtest.
 
 **Already installed manually?** Close Sins II and choose **Sync with GitHub** once. The launcher keeps a backup of your previous installation. The launcher checks for both mod and launcher updates at startup and every 30 minutes. Use **Update mod** for game files or **Update launcher → Update and restart** for the launcher itself.
 
@@ -65,6 +65,6 @@ Command one of **eight playable factions**. Build a network of Ori Supergates, d
 
 ## Playtest feedback
 
-[Open an issue](https://github.com/baptistesadox-dotcom/Mod-Stargate/issues/new) with your game and mod versions, faction, map and steps to reproduce the problem. Include a screenshot for visual issues. For crashes, attach the latest log from `%LOCALAPPDATA%\sins2\logs\`. Please mention whether you used Sins Solo.
+[Open an issue](https://github.com/baptistesadox-dotcom/Mod-Stargate/issues/new) with your game and mod versions, faction, map and steps to reproduce the problem. For a visual issue, include the ship or structure name, faction and a screenshot. For a launch problem, mention Steam or Epic Games. For crashes, attach the latest log from `%LOCALAPPDATA%\sins2\logs\`. Please mention whether you used Sins Solo.
 
 Stargate Horizons is a free, unofficial add-on built on Stargate Races 2 and M.E.M Framework. [Credits and asset acknowledgements](mod/Stargate%20Horizons/CREDITS.txt).

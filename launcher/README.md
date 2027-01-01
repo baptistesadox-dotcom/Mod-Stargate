@@ -6,7 +6,7 @@
 
 Save **StargateHorizons.exe** in a folder you want to keep. The executable is unsigned. The launcher starts in English and remembers your **EN** or **FR** choice for the launcher, encyclopedia and Sins Solo.
 
-1. Open **Mods** in Sins of a Solar Empire II. Subscribe to **Stargate Races 2** (mod.io `4286987`) and **M.E.M Framework** (mod.io `4527333`). Wait for both downloads to finish. Close Sins II and leave Steam running.
+1. Open **Mods** in Sins of a Solar Empire II. Subscribe to **Stargate Races 2** (mod.io `4286987`) and **M.E.M Framework** (mod.io `4527333`). Wait for both downloads to finish. Close Sins II and leave the store client for your edition running.
 2. Run the launcher and choose **Install mod → Install now**. Allow about **14 GB free** on your system drive for the first installation, including the update cache. The launcher downloads portable Git if needed. You can minimize it while it works.
 3. Go to **Mods & load order**. If **Enable in order** appears, click it with the game closed. It backs up your mod list and places these three entries at the top, keeping your other mods in their previous order.
 
@@ -16,7 +16,13 @@ Save **StargateHorizons.exe** in a folder you want to keep. The executable is un
 | 2 | Stargate Races 2 |
 | 3 | M.E.M Framework |
 
-4. Choose **Play Sins II**. The launcher starts the game directly. Start a new game to avoid save compatibility issues with older builds.
+4. Choose **Play Sins II**. Start a new game to avoid save compatibility issues with older builds.
+
+## Steam and Epic Games
+
+The launcher looks for the game in Steam libraries and Epic installation records. **Mods & load order** shows the selected store and game folder. Steam starts the game directly. Epic uses the [Epic Games launch protocol](https://dev.epicgames.com/docs/epic-games-store/protocol-activation), so the client may ask you to sign in.
+
+If you have both editions or the game is missing, choose **Mods & load order → Game location**. Select **Epic Games** or **Steam**, then pick `sins2.exe` in the installation folder. The launcher remembers your selection on this PC. Choose **Enable in order** if offered. The Epic edition does not require Steam.
 
 ## Updates
 
@@ -37,11 +43,13 @@ The previous executable is saved beside the launcher with a `.bak` extension. If
 
 Choose **Encyclopedia → Open reader**. Search for a ship, compare weapons, explore research trees or rotate a 3D model in your browser. The reader loads data from the installed game and mods each time you open it. It cannot change your game files.
 
-The launcher downloads portable Node.js if needed. The reader runs on your PC and shuts down after four minutes of inactivity. If the launcher cannot find Sins II, set the Windows environment variable `SINS2_DIR` to the folder containing `sins2.exe` and reopen the launcher.
+The launcher downloads portable Node.js if needed. The reader runs on your PC and shuts down after four minutes of inactivity. The reader uses the game folder selected under **Game location**.
 
 ## Sins Solo
 
-**For single-player games only.** Keep Steam open, exit Sins II and select **Sins Solo → Open Sins Solo**. Choose the faction you plan to play. AI empires of the same faction also get its starting settings. Leave resource fields blank to use normal starting amounts.
+**For single-player games only.** Keep your store client open, exit Sins II and select **Sins Solo → Open Sins Solo**. Choose the faction you plan to play. AI empires of the same faction also get its starting settings. Leave resource fields blank to use normal starting amounts.
+
+**Epic Games** — For in-game controls, add `--enable-live-control` to the game’s [launch options in Epic](https://www.epicgames.com/help/c-32735058/c-36403860/how-can-i-change-the-screen-mode-for-my-game-in-the-epic-games-launcher-a20814093) for the solo session. Remove it when finished. Sins Solo waits up to two minutes for the selected game to start. Normal play does not need this option.
 
 | Launch mode | When to use it |
 | --- | --- |
