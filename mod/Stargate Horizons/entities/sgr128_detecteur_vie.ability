@@ -1,0 +1,38 @@
+{
+  "version": 0,
+  "action_data_source": "sgr128_detecteur_vie",
+  "level_source": "unit_item",
+  "passive_actions": {
+    "persistant_buff": "sgr128_detecteur_vie_on_self"
+  },
+  "gui": {
+    "tooltip_line_groups": [
+      {
+        "header_text": "tooltip.ability.gravity_well_aura_sub_header_label",
+        "lines": [
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "sgr128_detecteur_vie_xp_mod"
+          },
+          {
+            "rendering_type": "buff_weapon_modifier",
+            "weapon_modifier_id": "sgr128_detecteur_vie_tracking_mod"
+          }
+        ]
+      },
+      {
+        "header_text": "sgr128.tooltip.on_carrier",
+        "lines": [
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "sgr128_detecteur_vie_detection_range_mod"
+          },
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "sgr128_detecteur_vie_detection_quality_mod"
+          }
+        ]
+      }
+    ]
+  }
+}

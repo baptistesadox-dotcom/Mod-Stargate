@@ -1,0 +1,107 @@
+{
+    "version": 0,
+    "level_count": 3,
+    "target_filters": [
+        {
+            "target_filter_id": "peste_cible",
+            "target_filter": {
+                "unit_types": [
+                    "planet"
+                ],
+                "ownerships": [
+                    "enemy"
+                ]
+            }
+        },
+        {
+            "target_filter_id": "peste_cible_proche",
+            "target_filter": {
+                "unit_types": [
+                    "planet"
+                ],
+                "ownerships": [
+                    "enemy"
+                ],
+                "constraints": [
+                    {
+                        "constraint_type": "has_adjacent_planet_with_ownership",
+                        "max_jump_distance": 3,
+                        "targeter_relationship_type": "self"
+                    }
+                ]
+            }
+        }
+    ],
+    "action_values": [
+        {
+            "action_value_id": "peste_cout",
+            "action_value": {
+                "values": [
+                    350,
+                    375,
+                    400
+                ]
+            }
+        },
+        {
+            "action_value_id": "peste_recharge",
+            "action_value": {
+                "values": [
+                    300,
+                    270,
+                    240
+                ]
+            }
+        },
+        {
+            "action_value_id": "peste_duree",
+            "action_value": {
+                "values": [
+                    60,
+                    60,
+                    60
+                ]
+            }
+        },
+        {
+            "action_value_id": "peste_degats",
+            "action_value": {
+                "values": [
+                    2,
+                    2,
+                    2
+                ]
+            }
+        },
+        {
+            "action_value_id": "peste_population",
+            "action_value": {
+                "values": [
+                    0.5,
+                    0.8,
+                    1.2
+                ]
+            }
+        }
+    ],
+    "effect_alias_bindings": [
+        {
+            "alias_name": "peste_petite",
+            "alias_binding": {
+                "particle_effect": "sgr130_ferveur_peste_petite"
+            }
+        },
+        {
+            "alias_name": "peste_moyenne",
+            "alias_binding": {
+                "particle_effect": "sgr130_ferveur_peste_moyenne"
+            }
+        },
+        {
+            "alias_name": "peste_grande",
+            "alias_binding": {
+                "particle_effect": "sgr130_ferveur_peste_grande"
+            }
+        }
+    ]
+}

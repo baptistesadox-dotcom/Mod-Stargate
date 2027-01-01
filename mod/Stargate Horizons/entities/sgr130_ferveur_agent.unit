@@ -1,0 +1,50 @@
+{
+    "version": 0,
+    "spatial": {
+        "can_collide": false
+    },
+    "is_unity_agent": true,
+    "can_join_fleet": false,
+    "user_interface": {
+        "can_show_mesh_overlays": false,
+        "under_cursor_type": "sphere"
+    },
+    "health": {
+        "release_time_after_death": 60,
+        "round_max_points_up_to_5": false,
+        "levels": [
+            {
+                "max_hull_points": 1,
+                "hull_point_restore_cooldown_duration_after_damage_taken": 60,
+                "hull_crippled_percentage": 0.2,
+                "armor_point_restore_cooldown_duration_after_damage_taken": 60,
+                "shield_point_restore_rate": 1.9,
+                "shield_point_restore_cooldown_duration_after_damage_taken": 20,
+                "shield_burst_restore": {
+                    "cooldown_duration": 60,
+                    "restore_percentage": 0.5
+                }
+            }
+        ]
+    },
+    "target_filter_unit_type": "untargetable",
+    "abilities": [
+        {
+            "abilities": [
+                "sgr130_ferveur_vision",
+                "sgr130_ferveur_sermon",
+                "sgr130_ferveur_peste",
+                "sgr130_ferveur_bouclier",
+                "sgr130_ferveur_feu"
+            ]
+        }
+    ],
+    "skin_groups": [
+        {
+            "skins": [
+                "unity_agent"
+            ]
+        }
+    ],
+    "action_effect_size": "medium_unit"
+}

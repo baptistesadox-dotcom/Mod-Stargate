@@ -28,7 +28,23 @@
             "ori_research_starbase_economy"
         ]
     ],
-    "trade_capacity": {
-        "import_points": 2
+    "player_modifiers": {
+        "empire_modifiers": [
+            {
+                "modifier_type": "credit_income_rate",
+                "value_behavior": "additive",
+                "value": 4
+            },
+            {
+                "modifier_type": "metal_income_rate",
+                "value_behavior": "additive",
+                "value": 0.5
+            },
+            {
+                "modifier_type": "crystal_income_rate",
+                "value_behavior": "additive",
+                "value": 0.5
+            }
+        ]
     }
 }

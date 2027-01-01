@@ -1,0 +1,415 @@
+{
+    "version": 2,
+    "nodes": [
+        {
+            "id": 1,
+            "name": "Root",
+            "x": [
+                0,
+                0
+            ],
+            "y": [
+                1200,
+                1200
+            ],
+            "z": [
+                0,
+                0
+            ],
+            "yaw": [
+                0,
+                0
+            ],
+            "pitch": [
+                0,
+                0
+            ],
+            "roll": [
+                0,
+                0
+            ]
+        }
+    ],
+    "emitters": [
+        {
+            "id": 0,
+            "name": "Eye",
+            "type": "point",
+            "emit_max_particle_count": [
+                1,
+                1
+            ],
+            "emit_rate": {
+                "primary_emit_rate": [
+                    3,
+                    3
+                ]
+            },
+            "particle": {
+                "type": "billboard",
+                "render_layer": 0,
+                "color": "ffffffff",
+                "fade_in_time": [
+                    1,
+                    1
+                ],
+                "fade_out_time": [
+                    1,
+                    1
+                ],
+                "billboard": {
+                    "render_with_additive_blending": true,
+                    "width": [
+                        2100,
+                        2100
+                    ],
+                    "texture_0": "clairvoyance",
+                    "initial_erosion_noise_offset_u": [
+                        0,
+                        0
+                    ],
+                    "initial_erosion_noise_offset_v": [
+                        0,
+                        0
+                    ]
+                },
+                "mesh": {}
+            },
+            "forward_velocity": [
+                0,
+                0
+            ],
+            "angle_variance": [
+                0,
+                3.141593
+            ]
+        },
+        {
+            "id": 2,
+            "name": "Pupil",
+            "type": "point",
+            "emit_rate": {
+                "primary_emit_rate": [
+                    0.9,
+                    0.9
+                ]
+            },
+            "particle": {
+                "type": "billboard",
+                "render_layer": 0,
+                "max_duration": [
+                    2,
+                    3
+                ],
+                "color": "ff808080",
+                "fade_in_time": [
+                    1,
+                    1
+                ],
+                "fade_out_time": [
+                    1,
+                    1
+                ],
+                "billboard": {
+                    "render_with_additive_blending": true,
+                    "width": [
+                        2000,
+                        3300
+                    ],
+                    "rotation": [
+                        0,
+                        6.283185
+                    ],
+                    "texture_0": "clairvoyance_pupil",
+                    "initial_erosion_noise_offset_u": [
+                        0,
+                        0
+                    ],
+                    "initial_erosion_noise_offset_v": [
+                        0,
+                        0
+                    ],
+                    "uber_constants": {
+                        "basic_constants": {
+                            "emissive_factor": 0,
+                            "depth_fade_distance": 1000,
+                            "alpha_ramp_steepness": 1,
+                            "alpha_ramp_growth_delay": 1
+                        }
+                    }
+                },
+                "mesh": {}
+            },
+            "forward_velocity": [
+                0,
+                0
+            ],
+            "angle_variance": [
+                0,
+                3.141593
+            ]
+        },
+        {
+            "id": 4,
+            "name": "Eyelid",
+            "type": "point",
+            "emit_rate": {
+                "primary_emit_rate": [
+                    0.5,
+                    0.5
+                ]
+            },
+            "particle": {
+                "type": "billboard",
+                "render_layer": 0,
+                "max_duration": [
+                    2,
+                    3
+                ],
+                "color": "ff404040",
+                "fade_in_time": [
+                    1,
+                    1
+                ],
+                "fade_out_time": [
+                    1,
+                    1
+                ],
+                "billboard": {
+                    "render_with_additive_blending": true,
+                    "width": [
+                        1500,
+                        1500
+                    ],
+                    "texture_0": "clairvoyance_eye_lid_grow",
+                    "initial_erosion_noise_offset_u": [
+                        0,
+                        0
+                    ],
+                    "initial_erosion_noise_offset_v": [
+                        0,
+                        0
+                    ],
+                    "uber_constants": {
+                        "basic_constants": {
+                            "emissive_factor": 0,
+                            "alpha_ramp_growth_delay": 1
+                        }
+                    }
+                },
+                "mesh": {}
+            },
+            "forward_velocity": [
+                0,
+                0
+            ],
+            "angle_variance": [
+                0,
+                3.141593
+            ]
+        },
+        {
+            "id": 6,
+            "name": "EyeGlow",
+            "type": "point",
+            "emit_rate": {
+                "primary_emit_rate": [
+                    5,
+                    5
+                ]
+            },
+            "particle": {
+                "type": "billboard",
+                "render_layer": 0,
+                "max_duration": [
+                    2,
+                    2
+                ],
+                "color": "ff000000",
+                "fade_in_time": [
+                    1,
+                    1
+                ],
+                "fade_out_time": [
+                    1,
+                    1
+                ],
+                "billboard": {
+                    "render_with_additive_blending": true,
+                    "shader_type": "uber_add_color",
+                    "width": [
+                        2300,
+                        2300
+                    ],
+                    "gradient_texture": "t_gradient_yellow_star",
+                    "erosion_texture": "white_square",
+                    "initial_erosion_noise_offset_u": [
+                        0,
+                        0
+                    ],
+                    "initial_erosion_noise_offset_v": [
+                        0,
+                        0
+                    ],
+                    "random_flip_texture_horizontal_chance": 0.5,
+                    "texture_animation": "clairvoyance_2x2",
+                    "texture_animation_first_frame": "random",
+                    "uber_constants": {
+                        "basic_constants": {
+                            "emissive_factor": 0.5,
+                            "depth_fade_opacity": 0.9,
+                            "alpha_ramp_curvature": 0.1,
+                            "alpha_ramp_steepness": 1,
+                            "alpha_ramp_growth_delay": 0.8
+                        }
+                    }
+                },
+                "mesh": {}
+            },
+            "forward_velocity": [
+                0,
+                0
+            ],
+            "angle_variance": [
+                0,
+                3.141593
+            ]
+        },
+        {
+            "id": 7,
+            "name": "Pupil2",
+            "type": "point",
+            "emit_start_delay": [
+                0.25,
+                0.25
+            ],
+            "emit_rate": {
+                "primary_emit_rate": [
+                    0.9,
+                    0.9
+                ]
+            },
+            "particle": {
+                "type": "billboard",
+                "render_layer": 0,
+                "max_duration": [
+                    2,
+                    3
+                ],
+                "color": "ff808080",
+                "fade_in_time": [
+                    1,
+                    1
+                ],
+                "fade_out_time": [
+                    1,
+                    1
+                ],
+                "billboard": {
+                    "render_with_additive_blending": true,
+                    "width": [
+                        2800,
+                        3600
+                    ],
+                    "rotation": [
+                        0,
+                        6.283185
+                    ],
+                    "texture_0": "clairvoyance_pupil_2",
+                    "initial_erosion_noise_offset_u": [
+                        0,
+                        0
+                    ],
+                    "initial_erosion_noise_offset_v": [
+                        0,
+                        0
+                    ],
+                    "uber_constants": {
+                        "basic_constants": {
+                            "emissive_factor": 0,
+                            "depth_fade_distance": 1000,
+                            "alpha_ramp_steepness": 1,
+                            "alpha_ramp_growth_delay": 1
+                        }
+                    }
+                },
+                "mesh": {}
+            },
+            "forward_velocity": [
+                0,
+                0
+            ],
+            "angle_variance": [
+                0,
+                3.141593
+            ]
+        }
+    ],
+    "modifiers": [
+        {
+            "id": 3,
+            "name": "Grow",
+            "type": "float_property",
+            "property_type": "width_and_height_scale",
+            "property_value": {
+                "type": "ease",
+                "range": [
+                    0,
+                    0
+                ],
+                "easing_function": "out_quad",
+                "easing_values": [
+                    0,
+                    3.5
+                ]
+            }
+        },
+        {
+            "id": 5,
+            "name": "EyelidGrow",
+            "type": "float_property",
+            "property_type": "width_and_height_scale",
+            "property_value": {
+                "type": "ease",
+                "range": [
+                    0,
+                    0
+                ],
+                "easing_function": "out_quad",
+                "easing_values": [
+                    0.9,
+                    1.2
+                ]
+            }
+        }
+    ],
+    "emitter_to_node_attachments": [
+        {
+            "attacher_id": 0,
+            "attachee_id": 1
+        },
+        {
+            "attacher_id": 2,
+            "attachee_id": 1
+        },
+        {
+            "attacher_id": 7,
+            "attachee_id": 1
+        }
+    ],
+    "modifier_to_emitter_attachments": [
+        {
+            "attacher_id": 3,
+            "attachee_id": 2
+        },
+        {
+            "attacher_id": 5,
+            "attachee_id": 4
+        },
+        {
+            "attacher_id": 3,
+            "attachee_id": 7
+        }
+    ],
+    "max_effect_radius_scalar": 1
+}

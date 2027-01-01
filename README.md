@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>A Stargate mod for Sins of a Solar Empire II</strong><br>
-  Playtest 8.11.1 · Sins II 2.20.0 · Steam &amp; Epic Games · English &amp; French
+  Playtest 8.12.0 · Sins II 2.20.0 · Steam &amp; Epic Games · English &amp; French
 </p>
 
 <h2 align="center"><a href="https://github.com/baptistesadox-dotcom/Mod-Stargate/releases/latest/download/StargateHorizons.exe">Download StargateHorizons.exe</a></h2>
@@ -46,7 +46,7 @@ Prefer to do it by hand? [Download the mod as a ZIP](https://github.com/baptiste
 
 ## Explore the mod
 
-Command one of **eight playable factions**. Build a network of Ori Supergates, defend Earth with the BC-304 fleet or lead Ba’al’s forces against Anubis.
+Command one of **eight playable Stargate factions**, or return to the TEC, Advent and Vasari. Build a network of Ori Supergates, defend Earth with the BC-304 fleet or lead Ba’al’s forces against Anubis.
 
 <details>
 <summary><strong>Fleets and signature abilities by faction</strong></summary>
@@ -54,7 +54,7 @@ Command one of **eight playable factions**. Build a network of Ori Supergates, d
 | Faction | Highlights |
 | --- | --- |
 | **Tau’ri** | Field the *Prometheus*, BC-304s and *U.S.F. SOL*. Unlock Asgard plasma beams and deploy the *Horizon* superweapon. |
-| **Ori** | Assemble the 85-segment Supergate, summon reinforcements through it and lead the crusade with Adria. |
+| **Ori** | Assemble the 85-segment Supergate, summon reinforcements through it, cast Fervour powers across the map and lead the crusade with Adria. |
 | **Ancients** | Command *Atlantis*, *Orion* and *Destiny*. Launch drone salvos and deploy Lagrange satellites. |
 | **Asgard** | Field *Thor*, *Freyr* and the Vanir raid cruiser. Use the Temporal Inverter and reactor overload. |
 | **Goa’uld · Anubis** | Deploy the transforming Anubis Titan, Kull assault cruisers and Heru’ur’s Mothership. |

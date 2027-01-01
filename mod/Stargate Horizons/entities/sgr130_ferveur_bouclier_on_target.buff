@@ -1,0 +1,80 @@
+{
+    "version": 0,
+    "make_dead_on_parent_buff_made_dead": true,
+    "make_dead_on_distance_to_parent_buff_exceeded": {
+        "distance": "invigorate_radius_value"
+    },
+    "stacking_limit": {
+        "stacking_limit": "fixed_one",
+        "stacking_limit_met_behavior": "preserve_existing_buff"
+    },
+    "stacking_ownership_type": "for_all_players",
+    "restart_other_stacked_buffs_when_started": true,
+    "trigger_event_actions": [
+        {
+            "trigger_event_type": "on_buff_started",
+            "action_group": {
+                "actions": [
+                    {
+                        "constraint": {
+                            "constraint_type": "composite_not",
+                            "constraint": {
+                                "constraint_type": "unit_comparison",
+                                "unit_a": {
+                                    "unit_type": "current_spawner"
+                                },
+                                "unit_b": {
+                                    "unit_type": "previous_spawner"
+                                }
+                            }
+                        },
+                        "action_type": "start_buff_effect",
+                        "effect_definition": {
+                            "binding": "action_data_source",
+                            "mesh_point": "center",
+                            "effect_by_size": {
+                                "small_unit": "advent_unity_avatar_buff_on_target_small",
+                                "medium_unit": "advent_unity_avatar_buff_on_target_medium",
+                                "large_unit": "advent_unity_avatar_buff_on_target_large"
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    ],
+    "unit_modifiers": [
+        {
+            "buff_unit_modifier_id": "foi_regen_mod"
+        },
+        {
+            "buff_unit_modifier_id": "foi_combat_mod"
+        },
+        {
+            "buff_unit_modifier_id": "foi_blindage_mod"
+        }
+    ],
+    "gui": {
+        "hud_icon": "sgr97_ori_item_consecrated_shield_emitter_hud_icon",
+        "name": "sgr130_ferveur_bouclier_name",
+        "visibility_scope": "positive",
+        "tooltip_line_groups": [
+            {
+                "lines": [
+                    {
+                        "rendering_type": "buff_unit_modifier",
+                        "unit_modifier_id": "foi_regen_mod"
+                    },
+                    {
+                        "rendering_type": "buff_unit_modifier",
+                        "unit_modifier_id": "foi_combat_mod"
+                    },
+                    {
+                        "rendering_type": "buff_unit_modifier",
+                        "unit_modifier_id": "foi_blindage_mod"
+                    }
+                ]
+            }
+        ]
+    }
+}

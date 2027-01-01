@@ -1,0 +1,57 @@
+{
+  "version": 0,
+  "target_filters": [
+    {
+      "target_filter_id": "sgr128_telchak_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "self"
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "sgr128_telchak_hull_restore_value",
+      "action_value": {
+        "values": [
+          0.5
+        ]
+      }
+    },
+    {
+      "action_value_id": "sgr128_telchak_hull_combat_restore_value",
+      "action_value": {
+        "values": [
+          0.5
+        ]
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "sgr128_telchak_hull_restore_mod",
+      "buff_unit_modifier": {
+        "modifier_type": "hull_point_restore_rate",
+        "value_behavior": "scalar",
+        "value_id": "sgr128_telchak_hull_restore_value"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "sgr128_telchak_hull_combat_restore_mod",
+      "buff_unit_modifier": {
+        "modifier_type": "hull_point_restore_scalar_after_damage_taken",
+        "value_behavior": "additive",
+        "value_id": "sgr128_telchak_hull_combat_restore_value"
+      }
+    }
+  ]
+}

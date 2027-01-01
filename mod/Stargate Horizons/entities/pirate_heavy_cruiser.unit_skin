@@ -56,62 +56,57 @@
                     "travel_effect_destabilized": "hyperspace_tech_capital_travel_unstable",
                     "exit_effect": "hyperspace_tech_capital_exit",
                     "charge_sound": "hyperspace_chargeup",
-                    "enter_sound": "hyperspace_entry",
-                    "exit_sound": "hyperspace_exit"
+                    "enter_sound": "sgr_eaw_sfx_engine_hyperspace_enter",
+                    "exit_sound": "sgr_eaw_sfx_engine_hyperspace_off"
                 },
                 "damage_effects": {
-                    "max_damage_effect_count": 7,
+                    "max_damage_effect_count": 8,
                     "damage_effects": [
                         {
                             "max_count": 2,
-                            "weight": 4,
-                            "hull_percentage_threshold": 0.99,
-                            "particle_effect": "tec_damage_embers"
+                            "weight": 5,
+                            "hull_percentage_threshold": 0.85,
+                            "particle_effect": "sgr101_degats_goauld_etincelles_m"
                         },
                         {
                             "max_count": 2,
                             "weight": 4,
-                            "hull_percentage_threshold": 0.99,
-                            "particle_effect": "damage_smoke_1"
+                            "hull_percentage_threshold": 0.65,
+                            "particle_effect": "sgr101_degats_goauld_fuite_m",
+                            "sound": "ambient_loop_airdecompression"
                         },
                         {
                             "max_count": 2,
-                            "weight": 4,
-                            "hull_percentage_threshold": 0.99,
-                            "particle_effect": "damage_smoke_2"
-                        },
-                        {
-                            "max_count": 1,
-                            "weight": 3,
-                            "hull_percentage_threshold": 0.99,
-                            "particle_effect": "damage_electricity",
-                            "sound": "ambient_loop_electrical_damage"
-                        },
-                        {
-                            "max_count": 1,
-                            "weight": 2,
-                            "hull_percentage_threshold": 0.75,
-                            "particle_effect": "damage_electricity_2",
+                            "weight": 5,
+                            "hull_percentage_threshold": 0.65,
+                            "particle_effect": "sgr101_degats_goauld_arcs_m",
                             "sound": "ambient_loop_electrical_damage_01"
                         },
                         {
                             "max_count": 2,
-                            "weight": 3,
-                            "hull_percentage_threshold": 0.75,
-                            "particle_effect": "tec_damage_plasma_sparks"
+                            "weight": 4,
+                            "hull_percentage_threshold": 0.45,
+                            "particle_effect": "sgr101_degats_goauld_fumee_m"
                         },
                         {
                             "max_count": 2,
-                            "weight": 2,
-                            "hull_percentage_threshold": 0.75,
-                            "particle_effect": "damage_air_decompression",
-                            "sound": "ambient_loop_airdecompression"
+                            "weight": 9,
+                            "hull_percentage_threshold": 0.42,
+                            "particle_effect": "sgr101_degats_goauld_incendie_m",
+                            "sound": "ambient_loop_firedamage"
                         },
                         {
-                            "max_count": 3,
-                            "hull_percentage_threshold": 0.75,
-                            "particle_effect": "damage_fire_pillar",
+                            "max_count": 2,
+                            "weight": 12,
+                            "hull_percentage_threshold": 0.25,
+                            "particle_effect": "sgr101_degats_goauld_brasier_m",
                             "sound": "ambient_loop_firepillar_damage"
+                        },
+                        {
+                            "max_count": 1,
+                            "weight": 12,
+                            "hull_percentage_threshold": 0.2,
+                            "particle_effect": "sgr101_degats_goauld_agonie_m"
                         }
                     ]
                 },
@@ -123,9 +118,9 @@
                         "alias_binding": {
                             "particle_effect": "goauld_plasma_medium_muzzle",
                             "sounds": [
-                                "sgr893_weapon_goauld_plasma_heavy_muzzle",
-                                "sgr893_weapon_goauld_plasma_heavy_muzzle_alt1",
-                                "sgr893_weapon_goauld_plasma_heavy_muzzle_alt2"
+                                "Weapon_Goauld_Plasma_Heavy_Muzzle",
+                                "Weapon_Goauld_Plasma_Heavy_Muzzle_alt1",
+                                "Weapon_Goauld_Plasma_Heavy_Muzzle_alt2"
                             ]
                         }
                     },
@@ -163,7 +158,8 @@
                         "alias_binding": {
                             "particle_effect": "goauld_planet_bombing_muzzle",
                             "sounds": [
-                                "sgr893_weapon_goauld_plasma_heavybomb_muzzle"
+                                "Weapon_Goauld_Plasma_HeavyBomb_Muzzle",
+                                "sgr_eaw_sfx_weapon_goauld_orbital_strike"
                             ]
                         }
                     },
@@ -206,39 +202,39 @@
                     },
                     "selected": {
                         "neutral": [
-                            "sgr893_goauld_cronus_select1",
-                            "sgr893_goauld_cronus_select3"
+                            "goauld_cronus_select1",
+                            "goauld_cronus_select3"
                         ],
                         "scared": [
-                            "sgr893_goauld_cronus_select1",
-                            "sgr893_goauld_cronus_select3"
+                            "goauld_cronus_select1",
+                            "goauld_cronus_select3"
                         ]
                     },
                     "order_issued": {
                         "neutral": [
-                            "sgr893_goauld_cronus_order1",
-                            "sgr893_goauld_cronus_order2"
+                            "goauld_cronus_order1",
+                            "goauld_cronus_order2"
                         ],
                         "scared": [
-                            "sgr893_goauld_cronus_order1",
-                            "sgr893_goauld_cronus_order2"
+                            "goauld_cronus_order1",
+                            "goauld_cronus_order2"
                         ]
                     },
                     "attack_order_issued": {
                         "neutral": [
-                            "sgr893_goauld_cronus_attack1",
-                            "sgr893_goauld_cronus_attack2",
-                            "sgr893_goauld_cronus_attack3"
+                            "goauld_cronus_attack1",
+                            "goauld_cronus_attack2",
+                            "goauld_cronus_attack3"
                         ],
                         "scared": [
-                            "sgr893_goauld_cronus_attack3",
-                            "sgr893_goauld_cronus_attack1",
-                            "sgr893_goauld_cronus_attack2"
+                            "goauld_cronus_attack3",
+                            "goauld_cronus_attack1",
+                            "goauld_cronus_attack2"
                         ],
                         "smug": [
-                            "sgr893_goauld_cronus_attack1",
-                            "sgr893_goauld_cronus_attack2",
-                            "sgr893_goauld_cronus_attack3"
+                            "goauld_cronus_attack1",
+                            "goauld_cronus_attack2",
+                            "goauld_cronus_attack3"
                         ]
                     },
                     "hyperspace_charge_started": {

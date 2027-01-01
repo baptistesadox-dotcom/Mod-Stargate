@@ -28,7 +28,6 @@
         "attack_target_type": "civilian"
     },
     "user_interface": {
-        "can_be_controlled_by_selected_planet": true,
         "pip_type": "frigate",
         "can_ever_be_selected": true,
         "selection_priority": 100,
@@ -37,7 +36,7 @@
     },
     "structure": {
         "slot_type": "civilian",
-        "slots_required": 2,
+        "slots_required": 1,
         "roles": [],
         "build_group_id": "civilian"
     },
@@ -92,11 +91,11 @@
         ]
     },
     "build": {
-        "build_time": 60,
+        "build_time": 75,
         "price": {
-            "credits": 1250,
-            "metal": 250,
-            "crystal": 150
+            "credits": 800,
+            "metal": 100,
+            "crystal": 300
         },
         "prerequisites": [
             [
@@ -105,17 +104,6 @@
         ],
         "build_kind": "structure",
         "build_radius": 513.01
-    },
-    "trade_port": {
-        "max_trade_ship_count": 3,
-        "trade_ship_construction_time": 60,
-        "trade_ship": "ancients_frigate_tradeship",
-        "special_operation_unit_kind": "trade_ship",
-        "create_trade_ship_offset": [
-            0,
-            0,
-            1500
-        ]
     },
     "target_filter_unit_type": "structure",
     "tags": [
@@ -129,5 +117,8 @@
             ]
         }
     ],
-    "action_effect_size": "medium_unit"
+    "action_effect_size": "medium_unit",
+    "unity_provider": {
+        "provided_unity_points": 1
+    }
 }

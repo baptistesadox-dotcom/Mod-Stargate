@@ -1,0 +1,85 @@
+{
+    "version": 0,
+    "action_data_source": "sgr130_ferveur_feu",
+    "level_source": "unity_ability_level",
+    "total_required_unity_points": [
+        3,
+        6,
+        9
+    ],
+    "active_actions": {
+        "cooldown_time": "cooldown_time_value",
+        "unity_mana_cost": "mana_cost_value",
+        "actions": {
+            "actions": [
+                {
+                    "action_type": "use_position_operators_on_single_position",
+                    "position": {
+                        "position_type": "target_position"
+                    },
+                    "position_operators": [
+                        {
+                            "operator_type": "create_buff_agent",
+                            "buff_on_agent": "sgr130_ferveur_feu_on_spawner"
+                        }
+                    ]
+                }
+            ]
+        },
+        "targeting_type": "position_targeted",
+        "ai_only_auto_cast": {
+            "type": "pick_unit_anywhere",
+            "target_definitions": [
+                {
+                    "target_filter": "psi_storm_autocast_high_priority_target_filter"
+                },
+                {
+                    "target_filter": "psi_storm_autocast_low_priority_target_filter"
+                }
+            ]
+        }
+    },
+    "gui": {
+        "hud_icon": "sgr97_ori_planet_flame_altar_hud_icon",
+        "tooltip_picture": "sgr97_ori_planet_flame_altar_tooltip_picture",
+        "unity_window_picture": "sgr97_ori_planet_flame_altar_tooltip_picture",
+        "name": "sgr130_ferveur_feu_name",
+        "description": "sgr130_ferveur_feu_description",
+        "targeting": {
+            "targeting_type": "radius",
+            "values": {
+                "radius": "radius_value"
+            }
+        },
+        "tooltip_line_groups": [
+            {
+                "header_text": "advent_unity_fury_effect_header",
+                "lines": [
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.radius",
+                        "value_id": "radius_value"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.damage_rate",
+                        "value_id": "damage",
+                        "value_suffix": "per_second"
+                    },
+                    {
+                        "visible_if_value_zero": true,
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.armor_penetration",
+                        "value_id": "penetration"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.duration",
+                        "value_id": "duration",
+                        "value_suffix": "seconds"
+                    }
+                ]
+            }
+        ]
+    }
+}

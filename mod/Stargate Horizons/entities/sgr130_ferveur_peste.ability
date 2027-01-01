@@ -1,0 +1,69 @@
+{
+    "version": 0,
+    "action_data_source": "sgr130_ferveur_peste",
+    "level_source": "unity_ability_level",
+    "total_required_unity_points": [
+        2,
+        4,
+        6
+    ],
+    "active_actions": {
+        "cooldown_time": "peste_recharge",
+        "unity_mana_cost": "peste_cout",
+        "actions": {
+            "actions": [
+                {
+                    "action_type": "use_unit_operators_on_single_unit",
+                    "destination_unit": {
+                        "unit_type": "target"
+                    },
+                    "operators": [
+                        {
+                            "operator_type": "apply_buff",
+                            "buff": "sgr130_ferveur_peste_on_planet"
+                        }
+                    ]
+                }
+            ]
+        },
+        "targeting_type": "unit_targeted",
+        "targeting_ui": "pick_gravity_well",
+        "target_filters": [
+            "peste_cible"
+        ],
+        "ai_only_auto_cast": {
+            "type": "pick_planet_anywhere",
+            "target_definitions": [
+                {
+                    "target_filter": "peste_cible_proche"
+                }
+            ]
+        }
+    },
+    "gui": {
+        "hud_icon": "sgr_sgf_ori_research_prior_plague_hud_icon",
+        "tooltip_picture": "sgr_sgf_ori_research_prior_plague_tooltip_picture",
+        "unity_window_picture": "sgr_sgf_ori_research_prior_plague_tooltip_picture",
+        "name": "sgr130_ferveur_peste_name",
+        "description": "sgr130_ferveur_peste_description",
+        "tooltip_line_groups": [
+            {
+                "lines": [
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "sgr130_ferveur_peste_population",
+                        "value_id": "peste_population",
+                        "value_suffix": "per_second",
+                        "value_color": "negative"
+                    },
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "tooltip.ability.duration",
+                        "value_id": "peste_duree",
+                        "value_suffix": "seconds"
+                    }
+                ]
+            }
+        ]
+    }
+}

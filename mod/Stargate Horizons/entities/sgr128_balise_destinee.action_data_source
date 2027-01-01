@@ -1,0 +1,65 @@
+{
+  "version": 0,
+  "target_filters": [
+    {
+      "target_filter_id": "sgr128_balise_destinee_target_filter",
+      "target_filter": {
+        "unit_types": [
+          "corvette",
+          "frigate",
+          "cruiser",
+          "capital_ship",
+          "super_capital_ship",
+          "titan"
+        ],
+        "ownerships": [
+          "self"
+        ],
+        "constraints": [
+          {
+            "constraint_type": "can_ever_move"
+          },
+          {
+            "constraint_type": "can_ever_hyperspace"
+          }
+        ]
+      }
+    }
+  ],
+  "action_values": [
+    {
+      "action_value_id": "sgr128_balise_destinee_hs_speed_value",
+      "action_value": {
+        "values": [
+          0.35
+        ]
+      }
+    },
+    {
+      "action_value_id": "sgr128_balise_destinee_hs_charge_value",
+      "action_value": {
+        "values": [
+          -0.35
+        ]
+      }
+    }
+  ],
+  "buff_unit_modifiers": [
+    {
+      "buff_unit_modifier_id": "sgr128_balise_destinee_hs_speed_mod",
+      "buff_unit_modifier": {
+        "modifier_type": "hyperspace_speed",
+        "value_behavior": "scalar",
+        "value_id": "sgr128_balise_destinee_hs_speed_value"
+      }
+    },
+    {
+      "buff_unit_modifier_id": "sgr128_balise_destinee_hs_charge_mod",
+      "buff_unit_modifier": {
+        "modifier_type": "hyperspace_charge_time",
+        "value_behavior": "scalar",
+        "value_id": "sgr128_balise_destinee_hs_charge_value"
+      }
+    }
+  ]
+}

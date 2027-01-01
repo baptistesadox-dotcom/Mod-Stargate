@@ -134,8 +134,21 @@
                 ],
                 "constraints": [
                     {
-                        "constraint_type": "has_definition",
-                        "unit_definition": "wraith_capital_hiveship"
+                        "constraint_type": "composite_or",
+                        "constraints": [
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "wraith_capital_hiveship"
+                            },
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "wraith_capital_hiveship_kamikaze"
+                            },
+                            {
+                                "constraint_type": "has_definition",
+                                "unit_definition": "wraith_cruiser_todd_hive"
+                            }
+                        ]
                     }
                 ]
             },

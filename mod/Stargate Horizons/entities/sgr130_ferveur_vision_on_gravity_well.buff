@@ -1,0 +1,32 @@
+{
+    "version": 0,
+    "make_dead_on_parent_buff_made_dead": true,
+    "stacking_ownership_type": "for_all_players",
+    "restart_other_stacked_buffs_when_started": true,
+    "trigger_event_actions": [
+        {
+            "trigger_event_type": "on_buff_started",
+            "action_group": {
+                "actions": [
+                    {
+                        "action_id": "clairvoyance_apply_child_buff_to_phase_lanes_action"
+                    }
+                ]
+            }
+        },
+        {
+            "trigger_event_type": "on_phase_lanes_changed",
+            "action_group": {
+                "actions": [
+                    {
+                        "action_type": "make_buff_dead",
+                        "buff": "all_child_buffs"
+                    },
+                    {
+                        "action_id": "clairvoyance_apply_child_buff_to_phase_lanes_action"
+                    }
+                ]
+            }
+        }
+    ]
+}

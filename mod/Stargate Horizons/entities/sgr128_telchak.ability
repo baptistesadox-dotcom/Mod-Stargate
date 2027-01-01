@@ -1,0 +1,25 @@
+{
+  "version": 0,
+  "action_data_source": "sgr128_telchak",
+  "level_source": "unit_item",
+  "passive_actions": {
+    "persistant_buff": "sgr128_telchak_on_self"
+  },
+  "gui": {
+    "tooltip_line_groups": [
+      {
+        "header_text": "tooltip.ability.gravity_well_aura_sub_header_label",
+        "lines": [
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "sgr128_telchak_hull_restore_mod"
+          },
+          {
+            "rendering_type": "buff_unit_modifier",
+            "unit_modifier_id": "sgr128_telchak_hull_combat_restore_mod"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,151 @@
+{
+    "version": 0,
+    "level_count": 3,
+    "target_filters": [
+        {
+            "target_filter_id": "psi_storm_autocast_high_priority_target_filter",
+            "target_filter": {
+                "unit_types": [
+                    "capital_ship",
+                    "super_capital_ship",
+                    "titan"
+                ],
+                "ownerships": [
+                    "enemy"
+                ],
+                "constraints": [
+                    {
+                        "constraint_type": "is_fully_built"
+                    }
+                ]
+            }
+        },
+        {
+            "target_filter_id": "psi_storm_autocast_low_priority_target_filter",
+            "target_filter": {
+                "unit_types": [
+                    "cruiser",
+                    "frigate",
+                    "starbase",
+                    "structure"
+                ],
+                "ownerships": [
+                    "enemy"
+                ],
+                "constraints": [
+                    {
+                        "constraint_type": "is_fully_built"
+                    }
+                ]
+            }
+        },
+        {
+            "target_filter_id": "psi_storm_target_filter",
+            "target_filter": {
+                "unit_types": [
+                    "capital_ship",
+                    "cruiser",
+                    "corvette",
+                    "frigate",
+                    "starbase",
+                    "structure",
+                    "super_capital_ship",
+                    "titan"
+                ],
+                "ownerships": [
+                    "enemy"
+                ]
+            }
+        }
+    ],
+    "action_values": [
+        {
+            "action_value_id": "mana_cost_value",
+            "action_value": {
+                "values": [
+                    450,
+                    500,
+                    550
+                ]
+            }
+        },
+        {
+            "action_value_id": "cooldown_time_value",
+            "action_value": {
+                "values": [
+                    300,
+                    300,
+                    300
+                ]
+            }
+        },
+        {
+            "action_value_id": "psi_storm_execution_interval",
+            "action_value": {
+                "values": [
+                    1,
+                    1,
+                    1
+                ]
+            }
+        },
+        {
+            "action_value_id": "duration",
+            "action_value": {
+                "values": [
+                    30,
+                    30,
+                    30
+                ]
+            }
+        },
+        {
+            "action_value_id": "radius_value",
+            "action_value": {
+                "values": [
+                    8500,
+                    8500,
+                    8500
+                ]
+            }
+        },
+        {
+            "action_value_id": "damage",
+            "action_value": {
+                "values": [
+                    30,
+                    40,
+                    50
+                ]
+            }
+        },
+        {
+            "action_value_id": "penetration",
+            "action_value": {
+                "values": [
+                    300,
+                    400,
+                    500
+                ]
+            }
+        },
+        {
+            "action_value_id": "autocast_min_targets",
+            "action_value": {
+                "values": [
+                    8,
+                    10,
+                    12
+                ]
+            }
+        }
+    ],
+    "effect_alias_bindings": [
+        {
+            "alias_name": "sgr130_ferveur_feu",
+            "alias_binding": {
+                "particle_effect": "sgr130_ferveur_feu"
+            }
+        }
+    ]
+}

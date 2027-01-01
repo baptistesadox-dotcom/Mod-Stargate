@@ -1,0 +1,515 @@
+{
+    "version": 2,
+    "nodes": [
+        {
+            "id": 1,
+            "name": "Root",
+            "x": [
+                0,
+                0
+            ],
+            "y": [
+                0,
+                0
+            ],
+            "z": [
+                0,
+                0
+            ],
+            "yaw": [
+                0,
+                0
+            ],
+            "pitch": [
+                0,
+                0
+            ],
+            "roll": [
+                0,
+                0
+            ]
+        }
+    ],
+    "emitters": [
+        {
+            "id": 2,
+            "name": "Surface",
+            "type": "point",
+            "emit_rate": {
+                "primary_emit_rate": [
+                    2,
+                    2
+                ]
+            },
+            "particle": {
+                "type": "billboard",
+                "render_layer": 0,
+                "max_duration": [
+                    7,
+                    7
+                ],
+                "color": "ff020202",
+                "fade_in_time": [
+                    0,
+                    0
+                ],
+                "fade_out_time": [
+                    0,
+                    0
+                ],
+                "billboard": {
+                    "render_with_additive_blending": true,
+                    "shader_type": "uber_add_color",
+                    "width": [
+                        7500,
+                        8500
+                    ],
+                    "rotation": [
+                        0,
+                        6.283185
+                    ],
+                    "gradient_texture": "t_gradient_75",
+                    "distortion_texture": "water_uv",
+                    "erosion_texture": "advent_travel_pattern",
+                    "initial_erosion_noise_offset_u": [
+                        0,
+                        1
+                    ],
+                    "initial_erosion_noise_offset_v": [
+                        0,
+                        1
+                    ],
+                    "texture_animation": "advent_swirl_glows_2x2",
+                    "texture_animation_first_frame": "random",
+                    "uber_constants": {
+                        "basic_constants": {
+                            "depth_fade_distance": 100,
+                            "alpha_ramp_steepness": 0.5,
+                            "alpha_ramp_growth_delay": 1,
+                            "alpha_ramp_max_alpha_scalar": 0.5
+                        },
+                        "erosion_constants": {
+                            "noise_constants_0": {
+                                "u_pan_speed": -0.04,
+                                "v_pan_speed": 0.035
+                            },
+                            "noise_constants_1": {
+                                "u_pan_speed": 0.015,
+                                "v_pan_speed": -0.025,
+                                "global_scale": 2
+                            }
+                        },
+                        "distortion_constants": {
+                            "noise_constants_0": {
+                                "u_pan_speed": 0.0135,
+                                "v_pan_speed": -0.0245,
+                                "global_scale": 3
+                            },
+                            "noise_constants_1": {
+                                "u_pan_speed": -0.025,
+                                "v_pan_speed": 0.0125,
+                                "global_scale": 2
+                            }
+                        }
+                    }
+                },
+                "mesh": {}
+            },
+            "forward_velocity": [
+                0,
+                0
+            ]
+        },
+        {
+            "id": 7,
+            "name": "Behind",
+            "type": "point",
+            "emit_rate": {
+                "primary_emit_rate": [
+                    1.8,
+                    1.8
+                ]
+            },
+            "particle": {
+                "type": "billboard",
+                "render_layer": 0,
+                "max_duration": [
+                    7,
+                    7
+                ],
+                "color": "ff020202",
+                "fade_in_time": [
+                    1,
+                    1
+                ],
+                "fade_out_time": [
+                    0,
+                    0
+                ],
+                "billboard": {
+                    "render_with_additive_blending": true,
+                    "shader_type": "uber_add_color",
+                    "width": [
+                        24000,
+                        24000
+                    ],
+                    "rotation": [
+                        0,
+                        6.283185
+                    ],
+                    "texture_0": "radial_smoke_donut",
+                    "gradient_texture": "t_gradient_75",
+                    "distortion_texture": "water_uv",
+                    "erosion_texture": "advent_travel_pattern",
+                    "initial_erosion_noise_offset_u": [
+                        0,
+                        1
+                    ],
+                    "initial_erosion_noise_offset_v": [
+                        0,
+                        1
+                    ],
+                    "initial_distortion_scalar": [
+                        0.1,
+                        0.1
+                    ],
+                    "texture_animation_first_frame": "random",
+                    "uber_constants": {
+                        "basic_constants": {
+                            "emissive_factor": 1.5,
+                            "depth_fade_opacity": 4,
+                            "depth_fade_distance": 10000,
+                            "alpha_ramp_growth_delay": 1
+                        },
+                        "erosion_constants": {
+                            "noise_constants_0": {
+                                "u_pan_speed": 0.024,
+                                "v_pan_speed": -0.015,
+                                "global_scale": 5
+                            },
+                            "noise_constants_1": {
+                                "u_pan_speed": -0.0125,
+                                "v_pan_speed": 0.025,
+                                "global_scale": 3
+                            }
+                        },
+                        "distortion_constants": {
+                            "noise_constants_0": {
+                                "u_pan_speed": 0.0125,
+                                "v_pan_speed": -0.02
+                            },
+                            "noise_constants_1": {
+                                "u_pan_speed": -0.015,
+                                "v_pan_speed": 0.013
+                            }
+                        }
+                    }
+                },
+                "mesh": {}
+            },
+            "forward_velocity": [
+                0,
+                0
+            ]
+        },
+        {
+            "id": 11,
+            "name": "Behind2",
+            "type": "point",
+            "emit_rate": {
+                "primary_emit_rate": [
+                    1.5,
+                    1.5
+                ]
+            },
+            "particle": {
+                "type": "billboard",
+                "render_layer": 0,
+                "max_duration": [
+                    7,
+                    7
+                ],
+                "color": "ff020a02",
+                "fade_in_time": [
+                    1,
+                    1
+                ],
+                "fade_out_time": [
+                    0,
+                    0
+                ],
+                "billboard": {
+                    "render_with_additive_blending": true,
+                    "shader_type": "uber_add_color",
+                    "width": [
+                        18000,
+                        20000
+                    ],
+                    "rotation": [
+                        0,
+                        6.283185
+                    ],
+                    "texture_0": "radial_smoke_donut",
+                    "gradient_texture": "t_gradient_75",
+                    "distortion_texture": "water_uv",
+                    "erosion_texture": "advent_travel_pattern",
+                    "initial_erosion_noise_offset_u": [
+                        0,
+                        1
+                    ],
+                    "initial_erosion_noise_offset_v": [
+                        0,
+                        1
+                    ],
+                    "initial_distortion_scalar": [
+                        0.01,
+                        0.01
+                    ],
+                    "texture_animation_first_frame": "random",
+                    "uber_constants": {
+                        "basic_constants": {
+                            "emissive_factor": 2,
+                            "depth_fade_opacity": 5,
+                            "depth_fade_distance": 10000,
+                            "alpha_ramp_growth_delay": 0.5
+                        },
+                        "erosion_constants": {
+                            "noise_constants_0": {
+                                "u_pan_speed": 0.024,
+                                "v_pan_speed": -0.015,
+                                "global_scale": 2
+                            },
+                            "noise_constants_1": {
+                                "u_pan_speed": -0.0125,
+                                "v_pan_speed": 0.025
+                            }
+                        },
+                        "distortion_constants": {
+                            "noise_constants_0": {
+                                "u_pan_speed": 0.0125,
+                                "v_pan_speed": -0.02,
+                                "global_scale": 2
+                            },
+                            "noise_constants_1": {
+                                "u_pan_speed": -0.015,
+                                "v_pan_speed": 0.013
+                            }
+                        }
+                    }
+                },
+                "mesh": {}
+            },
+            "forward_velocity": [
+                0,
+                0
+            ]
+        }
+    ],
+    "modifiers": [
+        {
+            "id": 3,
+            "name": "Shrink",
+            "type": "float_property",
+            "property_type": "width_and_height_scale",
+            "property_value": {
+                "type": "ease",
+                "range": [
+                    0,
+                    0
+                ],
+                "easing_function": "in_sine",
+                "easing_values": [
+                    1,
+                    0
+                ]
+            }
+        },
+        {
+            "id": 4,
+            "name": "Distortion",
+            "type": "float_property",
+            "property_type": "distortion_scalar",
+            "property_value": {
+                "type": "ease",
+                "range": [
+                    0,
+                    0
+                ],
+                "easing_function": "in_expo",
+                "easing_values": [
+                    0.05,
+                    0.1
+                ]
+            }
+        },
+        {
+            "id": 5,
+            "name": "Shrink2",
+            "type": "float_property",
+            "property_type": "width_and_height_scale",
+            "property_value": {
+                "type": "ease",
+                "range": [
+                    0,
+                    0
+                ],
+                "easing_function": "in_sine",
+                "easing_values": [
+                    1,
+                    0.6
+                ]
+            }
+        },
+        {
+            "id": 6,
+            "name": "Erosion",
+            "type": "float_property",
+            "property_type": "erosion_test_base",
+            "property_value": {
+                "type": "ease",
+                "range": [
+                    0,
+                    0
+                ],
+                "easing_function": "linear",
+                "easing_values": [
+                    0,
+                    1
+                ]
+            }
+        },
+        {
+            "id": 8,
+            "name": "Alpha_Dissolve",
+            "type": "float_property",
+            "particle_time_offset": [
+                5,
+                5
+            ],
+            "particle_time_duration": [
+                1.9,
+                1.9
+            ],
+            "property_type": "erosion_test_base",
+            "property_value": {
+                "type": "ease",
+                "range": [
+                    0,
+                    0
+                ],
+                "easing_function": "linear",
+                "easing_values": [
+                    0,
+                    1
+                ]
+            }
+        },
+        {
+            "id": 9,
+            "name": "ErosionBegin",
+            "type": "float_property",
+            "particle_time_duration": [
+                3,
+                3
+            ],
+            "property_type": "erosion_test_base",
+            "property_value": {
+                "type": "ease",
+                "range": [
+                    0,
+                    0
+                ],
+                "easing_function": "out_sine",
+                "easing_values": [
+                    1,
+                    0
+                ]
+            }
+        },
+        {
+            "id": 10,
+            "name": "ErosionEnd",
+            "type": "float_property",
+            "particle_time_offset": [
+                3,
+                3
+            ],
+            "particle_time_duration": [
+                3.8,
+                3.8
+            ],
+            "property_type": "erosion_test_base",
+            "property_value": {
+                "type": "ease",
+                "range": [
+                    0,
+                    0
+                ],
+                "easing_function": "in_sine",
+                "easing_values": [
+                    0,
+                    1
+                ]
+            }
+        },
+        {
+            "id": 12,
+            "name": "Grow",
+            "type": "float_property",
+            "property_type": "width_and_height_scale",
+            "property_value": {
+                "type": "ease",
+                "range": [
+                    0,
+                    0
+                ],
+                "easing_function": "linear",
+                "easing_values": [
+                    0.8,
+                    1
+                ]
+            }
+        }
+    ],
+    "emitter_to_node_attachments": [
+        {
+            "attacher_id": 2,
+            "attachee_id": 1
+        }
+    ],
+    "modifier_to_emitter_attachments": [
+        {
+            "attacher_id": 3,
+            "attachee_id": 2
+        },
+        {
+            "attacher_id": 4,
+            "attachee_id": 2
+        },
+        {
+            "attacher_id": 5,
+            "attachee_id": 7
+        },
+        {
+            "attacher_id": 9,
+            "attachee_id": 2
+        },
+        {
+            "attacher_id": 10,
+            "attachee_id": 2
+        },
+        {
+            "attacher_id": 8,
+            "attachee_id": 7
+        },
+        {
+            "attacher_id": 12,
+            "attachee_id": 11
+        },
+        {
+            "attacher_id": 6,
+            "attachee_id": 11
+        }
+    ],
+    "max_effect_radius_scalar": 1
+}

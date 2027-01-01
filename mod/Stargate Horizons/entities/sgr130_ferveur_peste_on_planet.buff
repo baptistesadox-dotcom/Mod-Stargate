@@ -1,0 +1,84 @@
+{
+    "version": 0,
+    "make_dead_on_all_finite_time_actions_done": true,
+    "stacking_ownership_type": "for_all_players",
+    "restart_other_stacked_buffs_when_started": true,
+    "time_actions": [
+        {
+            "execution_interval_value": "fixed_one",
+            "execution_interval_count_value": "peste_duree",
+            "action_group": {
+                "actions": [
+                    {
+                        "action_type": "use_unit_operators_on_single_unit",
+                        "destination_unit": {
+                            "unit_type": "current_spawner"
+                        },
+                        "operators": [
+                            {
+                                "operator_type": "bomb_planet",
+                                "damage_source": "ability",
+                                "bombing_damage_value": "peste_degats",
+                                "bombing_population_damage_value": "peste_population"
+                            }
+                        ]
+                    }
+                ]
+            }
+        }
+    ],
+    "trigger_event_actions": [
+        {
+            "trigger_event_type": "on_buff_started",
+            "action_group": {
+                "actions": [
+                    {
+                        "action_type": "start_buff_effect",
+                        "effect_definition": {
+                            "binding": "action_data_source",
+                            "mesh_point": "above",
+                            "effect_by_size": {
+                                "small_unit": "peste_petite",
+                                "medium_unit": "peste_moyenne",
+                                "large_unit": "peste_grande"
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        {
+            "trigger_event_type": "on_current_spawner_player_ownership_changed",
+            "action_group": {
+                "actions": [
+                    {
+                        "action_type": "make_buff_dead"
+                    }
+                ]
+            }
+        }
+    ],
+    "gui": {
+        "hud_icon": "sgr_sgf_ori_research_prior_plague_hud_icon",
+        "name": "sgr130_ferveur_peste_name",
+        "is_visible_within_unit_tooltip": true,
+        "visibility_scope": "negative",
+        "tooltip_line_groups": [
+            {
+                "lines": [
+                    {
+                        "rendering_type": "single_value",
+                        "label_text": "sgr130_ferveur_peste_population",
+                        "value_id": "peste_population",
+                        "value_suffix": "per_second",
+                        "value_color": "negative"
+                    }
+                ]
+            }
+        ]
+    },
+    "stacking_limit": {
+        "stacking_limit": "fixed_one",
+        "stacking_limit_met_behavior": "restart_existing_buff"
+    }
+}

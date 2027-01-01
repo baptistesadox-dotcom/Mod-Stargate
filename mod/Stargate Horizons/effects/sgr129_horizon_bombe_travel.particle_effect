@@ -1,0 +1,707 @@
+{
+    "version": 2,
+    "nodes": [
+        {
+            "id": 0,
+            "name": "Plateforme",
+            "x": [
+                0,
+                0
+            ],
+            "y": [
+                0,
+                0
+            ],
+            "z": [
+                0,
+                0
+            ],
+            "yaw": [
+                0,
+                0
+            ],
+            "pitch": [
+                0,
+                0
+            ],
+            "roll": [
+                0,
+                0
+            ]
+        },
+        {
+            "id": 1,
+            "name": "Halo",
+            "x": [
+                0,
+                0
+            ],
+            "y": [
+                0,
+                0
+            ],
+            "z": [
+                -20.25,
+                -20.25
+            ],
+            "yaw": [
+                3.141593,
+                3.141593
+            ],
+            "pitch": [
+                0,
+                0
+            ],
+            "roll": [
+                0,
+                0
+            ]
+        },
+        {
+            "id": 10,
+            "name": "Propulseur",
+            "x": [
+                0,
+                0
+            ],
+            "y": [
+                3.5,
+                3.5
+            ],
+            "z": [
+                -18.25,
+                -18.25
+            ],
+            "yaw": [
+                3.141593,
+                3.141593
+            ],
+            "pitch": [
+                0,
+                0
+            ],
+            "roll": [
+                0,
+                0
+            ]
+        },
+        {
+            "id": 11,
+            "name": "Propulseur",
+            "x": [
+                3.031088509100213,
+                3.031088509100213
+            ],
+            "y": [
+                -1.750000700000045,
+                -1.750000700000045
+            ],
+            "z": [
+                -18.25,
+                -18.25
+            ],
+            "yaw": [
+                3.141593,
+                3.141593
+            ],
+            "pitch": [
+                0,
+                0
+            ],
+            "roll": [
+                0,
+                0
+            ]
+        },
+        {
+            "id": 12,
+            "name": "Propulseur",
+            "x": [
+                -3.0310897215356944,
+                -3.0310897215356944
+            ],
+            "y": [
+                -1.7499985999996301,
+                -1.7499985999996301
+            ],
+            "z": [
+                -18.25,
+                -18.25
+            ],
+            "yaw": [
+                3.141593,
+                3.141593
+            ],
+            "pitch": [
+                0,
+                0
+            ],
+            "roll": [
+                0,
+                0
+            ]
+        }
+    ],
+    "emitters": [
+        {
+            "id": 0,
+            "name": "Plateforme",
+            "type": "point",
+            "emit_max_particle_count": [
+                1,
+                1
+            ],
+            "emit_rate": {
+                "primary_emit_rate": [
+                    1,
+                    1
+                ]
+            },
+            "particle": {
+                "type": "mesh",
+                "render_layer": 0,
+                "color": "ffffffff",
+                "fade_in_time": [
+                    0.3,
+                    0.3
+                ],
+                "fade_out_time": [
+                    0.2,
+                    0.2
+                ],
+                "billboard": {
+                    "uber_constants": {
+                        "basic_constants": {}
+                    }
+                },
+                "mesh": {
+                    "scale": [
+                        0.5,
+                        0.5
+                    ],
+                    "mesh": "sgr129_horizon_bombe"
+                }
+            },
+            "forward_velocity": [
+                0,
+                0
+            ]
+        },
+        {
+            "id": 1,
+            "name": "Halo",
+            "type": "point",
+            "emit_max_particle_count": [
+                1,
+                1
+            ],
+            "emit_rate": {
+                "primary_emit_rate": [
+                    1000,
+                    1000
+                ]
+            },
+            "particle": {
+                "type": "billboard",
+                "render_layer": 0,
+                "color": "ff2f6ae0",
+                "fade_in_time": [
+                    0.4,
+                    0.4
+                ],
+                "fade_out_time": [
+                    0.6,
+                    0.6
+                ],
+                "billboard": {
+                    "render_with_additive_blending": true,
+                    "width": [
+                        47.5,
+                        47.5
+                    ],
+                    "height": [
+                        47.5,
+                        47.5
+                    ],
+                    "texture_0": "flare_4",
+                    "uber_constants": {
+                        "basic_constants": {}
+                    }
+                },
+                "mesh": {},
+                "light": {
+                    "type": "point_finite",
+                    "color": "ff90b8ff",
+                    "intensity": 225,
+                    "surface_radius": 0
+                }
+            },
+            "forward_velocity": [
+                0,
+                0
+            ]
+        },
+        {
+            "id": 10,
+            "name": "Jet",
+            "type": "point",
+            "emit_max_particle_count": [
+                1,
+                1
+            ],
+            "emit_rate": {
+                "primary_emit_rate": [
+                    1000,
+                    1000
+                ]
+            },
+            "particle": {
+                "type": "billboard",
+                "render_layer": 0,
+                "color": "ffeaf4ff",
+                "fade_in_time": [
+                    0.4,
+                    0.4
+                ],
+                "fade_out_time": [
+                    0.6,
+                    0.6
+                ],
+                "billboard": {
+                    "render_with_additive_blending": true,
+                    "shader_type": "uber_multiply_color",
+                    "facing_type": "face_camera_by_rotating_on_particle_direction",
+                    "anchor": "bottom",
+                    "width": [
+                        6.5,
+                        6.5
+                    ],
+                    "height": [
+                        52.5,
+                        52.5
+                    ],
+                    "texture_0": "t_edgemask_egg",
+                    "gradient_texture": "t_gradient_ancient_white",
+                    "erosion_texture": "smoke_noise2",
+                    "initial_erosion_noise_offset_u": [
+                        0,
+                        10
+                    ],
+                    "random_flip_texture_horizontal_chance": 0.5,
+                    "uber_constants": {
+                        "basic_constants": {
+                            "emissive_factor": 1.6,
+                            "depth_fade_distance": 0.7,
+                            "alpha_ramp_steepness": 1,
+                            "alpha_ramp_growth_delay": 1
+                        },
+                        "erosion_constants": {
+                            "noise_constants_0": {
+                                "v_pan_speed": 2.6
+                            },
+                            "noise_constants_1": {
+                                "v_pan_speed": 4.42
+                            }
+                        }
+                    }
+                },
+                "mesh": {}
+            },
+            "forward_velocity": [
+                0,
+                0
+            ]
+        },
+        {
+            "id": 20,
+            "name": "Voile",
+            "type": "point",
+            "emit_max_particle_count": [
+                1,
+                1
+            ],
+            "emit_rate": {
+                "primary_emit_rate": [
+                    1000,
+                    1000
+                ]
+            },
+            "particle": {
+                "type": "billboard",
+                "render_layer": 0,
+                "color": "ff6fa8ff",
+                "fade_in_time": [
+                    0.4,
+                    0.4
+                ],
+                "fade_out_time": [
+                    0.6,
+                    0.6
+                ],
+                "billboard": {
+                    "render_with_additive_blending": true,
+                    "shader_type": "uber_multiply_color",
+                    "facing_type": "face_camera_by_rotating_on_particle_direction",
+                    "anchor": "bottom",
+                    "width": [
+                        10.5,
+                        10.5
+                    ],
+                    "height": [
+                        75,
+                        75
+                    ],
+                    "texture_0": "t_edgemask_egg",
+                    "gradient_texture": "t_gradient_blue",
+                    "erosion_texture": "smoke_noise2",
+                    "initial_erosion_noise_offset_u": [
+                        0,
+                        10
+                    ],
+                    "random_flip_texture_horizontal_chance": 0.5,
+                    "uber_constants": {
+                        "basic_constants": {
+                            "emissive_factor": 0.7,
+                            "depth_fade_distance": 0.7,
+                            "alpha_ramp_steepness": 1,
+                            "alpha_ramp_growth_delay": 1
+                        },
+                        "erosion_constants": {
+                            "noise_constants_0": {
+                                "v_pan_speed": 2
+                            },
+                            "noise_constants_1": {
+                                "v_pan_speed": 3.4
+                            }
+                        }
+                    }
+                },
+                "mesh": {}
+            },
+            "forward_velocity": [
+                0,
+                0
+            ]
+        },
+        {
+            "id": 11,
+            "name": "Jet",
+            "type": "point",
+            "emit_max_particle_count": [
+                1,
+                1
+            ],
+            "emit_rate": {
+                "primary_emit_rate": [
+                    1000,
+                    1000
+                ]
+            },
+            "particle": {
+                "type": "billboard",
+                "render_layer": 0,
+                "color": "ffeaf4ff",
+                "fade_in_time": [
+                    0.4,
+                    0.4
+                ],
+                "fade_out_time": [
+                    0.6,
+                    0.6
+                ],
+                "billboard": {
+                    "render_with_additive_blending": true,
+                    "shader_type": "uber_multiply_color",
+                    "facing_type": "face_camera_by_rotating_on_particle_direction",
+                    "anchor": "bottom",
+                    "width": [
+                        6.5,
+                        6.5
+                    ],
+                    "height": [
+                        52.5,
+                        52.5
+                    ],
+                    "texture_0": "t_edgemask_egg",
+                    "gradient_texture": "t_gradient_ancient_white",
+                    "erosion_texture": "smoke_noise2",
+                    "initial_erosion_noise_offset_u": [
+                        0,
+                        10
+                    ],
+                    "random_flip_texture_horizontal_chance": 0.5,
+                    "uber_constants": {
+                        "basic_constants": {
+                            "emissive_factor": 1.6,
+                            "depth_fade_distance": 0.7,
+                            "alpha_ramp_steepness": 1,
+                            "alpha_ramp_growth_delay": 1
+                        },
+                        "erosion_constants": {
+                            "noise_constants_0": {
+                                "v_pan_speed": 2.6
+                            },
+                            "noise_constants_1": {
+                                "v_pan_speed": 4.42
+                            }
+                        }
+                    }
+                },
+                "mesh": {}
+            },
+            "forward_velocity": [
+                0,
+                0
+            ]
+        },
+        {
+            "id": 21,
+            "name": "Voile",
+            "type": "point",
+            "emit_max_particle_count": [
+                1,
+                1
+            ],
+            "emit_rate": {
+                "primary_emit_rate": [
+                    1000,
+                    1000
+                ]
+            },
+            "particle": {
+                "type": "billboard",
+                "render_layer": 0,
+                "color": "ff6fa8ff",
+                "fade_in_time": [
+                    0.4,
+                    0.4
+                ],
+                "fade_out_time": [
+                    0.6,
+                    0.6
+                ],
+                "billboard": {
+                    "render_with_additive_blending": true,
+                    "shader_type": "uber_multiply_color",
+                    "facing_type": "face_camera_by_rotating_on_particle_direction",
+                    "anchor": "bottom",
+                    "width": [
+                        10.5,
+                        10.5
+                    ],
+                    "height": [
+                        75,
+                        75
+                    ],
+                    "texture_0": "t_edgemask_egg",
+                    "gradient_texture": "t_gradient_blue",
+                    "erosion_texture": "smoke_noise2",
+                    "initial_erosion_noise_offset_u": [
+                        0,
+                        10
+                    ],
+                    "random_flip_texture_horizontal_chance": 0.5,
+                    "uber_constants": {
+                        "basic_constants": {
+                            "emissive_factor": 0.7,
+                            "depth_fade_distance": 0.7,
+                            "alpha_ramp_steepness": 1,
+                            "alpha_ramp_growth_delay": 1
+                        },
+                        "erosion_constants": {
+                            "noise_constants_0": {
+                                "v_pan_speed": 2
+                            },
+                            "noise_constants_1": {
+                                "v_pan_speed": 3.4
+                            }
+                        }
+                    }
+                },
+                "mesh": {}
+            },
+            "forward_velocity": [
+                0,
+                0
+            ]
+        },
+        {
+            "id": 12,
+            "name": "Jet",
+            "type": "point",
+            "emit_max_particle_count": [
+                1,
+                1
+            ],
+            "emit_rate": {
+                "primary_emit_rate": [
+                    1000,
+                    1000
+                ]
+            },
+            "particle": {
+                "type": "billboard",
+                "render_layer": 0,
+                "color": "ffeaf4ff",
+                "fade_in_time": [
+                    0.4,
+                    0.4
+                ],
+                "fade_out_time": [
+                    0.6,
+                    0.6
+                ],
+                "billboard": {
+                    "render_with_additive_blending": true,
+                    "shader_type": "uber_multiply_color",
+                    "facing_type": "face_camera_by_rotating_on_particle_direction",
+                    "anchor": "bottom",
+                    "width": [
+                        6.5,
+                        6.5
+                    ],
+                    "height": [
+                        52.5,
+                        52.5
+                    ],
+                    "texture_0": "t_edgemask_egg",
+                    "gradient_texture": "t_gradient_ancient_white",
+                    "erosion_texture": "smoke_noise2",
+                    "initial_erosion_noise_offset_u": [
+                        0,
+                        10
+                    ],
+                    "random_flip_texture_horizontal_chance": 0.5,
+                    "uber_constants": {
+                        "basic_constants": {
+                            "emissive_factor": 1.6,
+                            "depth_fade_distance": 0.7,
+                            "alpha_ramp_steepness": 1,
+                            "alpha_ramp_growth_delay": 1
+                        },
+                        "erosion_constants": {
+                            "noise_constants_0": {
+                                "v_pan_speed": 2.6
+                            },
+                            "noise_constants_1": {
+                                "v_pan_speed": 4.42
+                            }
+                        }
+                    }
+                },
+                "mesh": {}
+            },
+            "forward_velocity": [
+                0,
+                0
+            ]
+        },
+        {
+            "id": 22,
+            "name": "Voile",
+            "type": "point",
+            "emit_max_particle_count": [
+                1,
+                1
+            ],
+            "emit_rate": {
+                "primary_emit_rate": [
+                    1000,
+                    1000
+                ]
+            },
+            "particle": {
+                "type": "billboard",
+                "render_layer": 0,
+                "color": "ff6fa8ff",
+                "fade_in_time": [
+                    0.4,
+                    0.4
+                ],
+                "fade_out_time": [
+                    0.6,
+                    0.6
+                ],
+                "billboard": {
+                    "render_with_additive_blending": true,
+                    "shader_type": "uber_multiply_color",
+                    "facing_type": "face_camera_by_rotating_on_particle_direction",
+                    "anchor": "bottom",
+                    "width": [
+                        10.5,
+                        10.5
+                    ],
+                    "height": [
+                        75,
+                        75
+                    ],
+                    "texture_0": "t_edgemask_egg",
+                    "gradient_texture": "t_gradient_blue",
+                    "erosion_texture": "smoke_noise2",
+                    "initial_erosion_noise_offset_u": [
+                        0,
+                        10
+                    ],
+                    "random_flip_texture_horizontal_chance": 0.5,
+                    "uber_constants": {
+                        "basic_constants": {
+                            "emissive_factor": 0.7,
+                            "depth_fade_distance": 0.7,
+                            "alpha_ramp_steepness": 1,
+                            "alpha_ramp_growth_delay": 1
+                        },
+                        "erosion_constants": {
+                            "noise_constants_0": {
+                                "v_pan_speed": 2
+                            },
+                            "noise_constants_1": {
+                                "v_pan_speed": 3.4
+                            }
+                        }
+                    }
+                },
+                "mesh": {}
+            },
+            "forward_velocity": [
+                0,
+                0
+            ]
+        }
+    ],
+    "modifiers": [],
+    "emitter_to_node_attachments": [
+        {
+            "attacher_id": 0,
+            "attachee_id": 0
+        },
+        {
+            "attacher_id": 1,
+            "attachee_id": 1
+        },
+        {
+            "attacher_id": 10,
+            "attachee_id": 10
+        },
+        {
+            "attacher_id": 20,
+            "attachee_id": 10
+        },
+        {
+            "attacher_id": 11,
+            "attachee_id": 11
+        },
+        {
+            "attacher_id": 21,
+            "attachee_id": 11
+        },
+        {
+            "attacher_id": 12,
+            "attachee_id": 12
+        },
+        {
+            "attacher_id": 22,
+            "attachee_id": 12
+        }
+    ],
+    "modifier_to_emitter_attachments": []
+}

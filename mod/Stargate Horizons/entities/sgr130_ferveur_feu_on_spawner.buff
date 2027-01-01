@@ -1,0 +1,60 @@
+{
+    "version": 0,
+    "active_duration": "duration",
+    "stacking_limit": {
+        "stacking_limit": "fixed_one",
+        "stacking_limit_met_behavior": "restart_existing_buff"
+    },
+    "stacking_ownership_type": "for_all_players",
+    "restart_other_stacked_buffs_when_started": true,
+    "time_actions": [
+        {
+            "execution_interval_value": "psi_storm_execution_interval",
+            "action_group": {
+                "actions": [
+                    {
+                        "action_type": "use_unit_operators_on_units_in_radius_of_unit",
+                        "radius_origin_unit": {
+                            "unit_type": "current_spawner"
+                        },
+                        "radius_value": "radius_value",
+                        "include_y_axis_in_radius_check": true,
+                        "operators": [
+                            {
+                                "constraint": {
+                                    "constraint_type": "unit_passes_target_filter",
+                                    "unit": {
+                                        "unit_type": "operand_destination"
+                                    },
+                                    "target_filter_id": "psi_storm_target_filter"
+                                },
+                                "operator_type": "apply_damage",
+                                "damage_source": "ability",
+                                "damage_affect_type": "hull_and_armor_and_shields",
+                                "damage_value": "damage",
+                                "penetration_value": "penetration"
+                            }
+                        ]
+                    }
+                ]
+            }
+        }
+    ],
+    "trigger_event_actions": [
+        {
+            "trigger_event_type": "on_buff_started",
+            "action_group": {
+                "actions": [
+                    {
+                        "action_type": "start_buff_effect",
+                        "effect_definition": {
+                            "binding": "action_data_source",
+                            "mesh_point": "center",
+                            "effect": "sgr130_ferveur_feu"
+                        }
+                    }
+                ]
+            }
+        }
+    ]
+}

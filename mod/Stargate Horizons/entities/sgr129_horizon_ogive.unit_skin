@@ -1,0 +1,35 @@
+{
+    "version": 0,
+    "skin_stages": [
+        {
+            "is_main_view_icon_visible_camera_distance": 20588.129053,
+            "min_camera_distance": 514.560503,
+            "gui": {
+                "hud_icon": "trader_orbital_cannon_shell_hud_icon",
+                "hud_monochrome_icon": "trader_orbital_cannon_shell_main_view_icon",
+                "name": "sgr129_horizon_ogive_name",
+                "description": "sgr129_horizon_ogive_description"
+            },
+            "unit_mesh": {
+                "mesh": "sgr129_horizon_ogive",
+                "shader": "ship",
+                "is_shadow_blocker": true
+            },
+            "main_view_icon": {
+                "group": "ship",
+                "icon": "trader_orbital_cannon_shell_main_view_icon",
+                "selected_icon": "trader_orbital_cannon_shell_main_view_icon_selected",
+                "sub_selected_icon": "trader_orbital_cannon_shell_main_view_icon_sub_selected"
+            },
+            "death_sequence_group": "trader_orbital_cannon_torpedo",
+            "effects": {
+                "flair_effects": [
+                    {
+                        "mesh_point_name": "flair.0",
+                        "particle_effect": "sgr129_horizon_jet_ogive"
+                    }
+                ]
+            }
+        }
+    ]
+}
