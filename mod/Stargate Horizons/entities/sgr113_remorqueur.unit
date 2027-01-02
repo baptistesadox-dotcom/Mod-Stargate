@@ -171,5 +171,55 @@
   "action_effect_size": "small_unit",
   "player_ai": {
     "max_empire_owned_count_percentage": 0
-  }
+  },
+  "child_meshes": [
+    {
+      "mesh_alias_name": "goauld_corvette_teltak_unarmed",
+      "mesh_point": "child.goauld_corvette_teltak_unarmed",
+      "is_weapon_effects_destination": true,
+      "will_transition_positions": true,
+      "transition_time": 1,
+      "default_state_index": 1,
+      "position_states": [
+        {
+          "state_name": "in_combat",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            6,
+            0,
+            0,
+            0,
+            6,
+            0,
+            0,
+            0,
+            6
+          ]
+        },
+        {
+          "state_name": "idle",
+          "position_offset": [
+            0,
+            0,
+            0
+          ],
+          "rotation_offset": [
+            6,
+            0,
+            0,
+            0,
+            6,
+            0,
+            0,
+            0,
+            6
+          ]
+        }
+      ]
+    }
+  ]
 }

@@ -2,35 +2,28 @@
   "version": 0,
   "skin_stages": [
     {
-      "is_main_view_icon_visible_camera_distance": 28000,
-      "min_camera_distance": 202,
+      "is_main_view_icon_visible_camera_distance": 6978.742537,
+      "min_camera_distance": 106.399288,
       "gui": {
-        "hud_icon": "asurans_constructor_hud_icon",
-        "hud_monochrome_icon": "asurans_constructor_main_view_icon",
-        "hud_picture": "asurans_constructor_hud_picture",
-        "tooltip_picture": "asurans_constructor_tooltip_picture",
+        "hud_icon": "ancients_frigate_constructor_hud_icon",
+        "hud_monochrome_icon": "ancients_frigate_constructor_main_view_icon",
+        "hud_picture": "ancients_frigate_constructor_hud_picture",
+        "tooltip_picture": "ancients_frigate_constructor_tooltip_picture",
         "name": "asurans_constructor_name",
         "description": "asurans_constructor_description"
       },
       "unit_mesh": {
-        "mesh": "asurans_constructor",
+        "mesh": "ancients_frigate_constructor",
         "shader": "ship",
         "is_shadow_blocker": true
       },
       "main_view_icon": {
         "group": "ship",
-        "icon": "asurans_constructor_main_view_icon",
-        "selected_icon": "asurans_constructor_main_view_icon_selected",
-        "sub_selected_icon": "asurans_constructor_main_view_icon_sub_selected"
+        "icon": "ancients_frigate_constructor_main_view_icon",
+        "selected_icon": "ancients_frigate_constructor_main_view_icon_selected",
+        "sub_selected_icon": "ancients_frigate_constructor_main_view_icon_sub_selected"
       },
       "effects": {
-        "exhaust_effects": {
-          "particle_effects": [
-            {
-              "particle_effect": "advent_corvette_trail"
-            }
-          ]
-        },
         "damage_effects": {
           "max_damage_effect_count": 4,
           "damage_effects": [
@@ -69,7 +62,6 @@
             }
           ]
         },
-        "shield_effect": "sgr_bouclier_asurans_constructor",
         "effect_alias_bindings": [
           {
             "alias_name": "advent_constructor_ship_build_structure_on_self",
@@ -868,7 +860,7 @@
           }
         }
       },
-      "death_sequence_group": "vasari_frigate0"
+      "death_sequence_group": "frigate1"
     }
   ]
 }
