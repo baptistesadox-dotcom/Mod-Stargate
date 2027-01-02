@@ -1,0 +1,44 @@
+{
+  "version": 0,
+  "domain": "civilian",
+  "tier": 3,
+  "field": "civilian_industry",
+  "field_coord": [
+    7,
+    1
+  ],
+  "research_time": 275,
+  "price": {
+    "credits": 950,
+    "metal": 220,
+    "crystal": 280
+  },
+  "name": "asurans_research_zpm_plant_name",
+  "name_uppercase": "asurans_research_zpm_plant_name_uppercase",
+  "description": "asurans_research_zpm_plant_description",
+  "hud_icon": "sgr97_asurans_planet_zpm_factory_hud_icon",
+  "tooltip_picture": "sgr97_asurans_planet_zpm_factory_tooltip_picture",
+  "exotic_price": [
+    {
+      "exotic_type": "economic",
+      "count": 1
+    }
+  ],
+  "prerequisites": [
+    [
+      "asurans_research_industrial_zpm"
+    ]
+  ],
+  "planet_modifiers": [
+    {
+      "modifier_type": "mining_track_metal_income_rate",
+      "value_behavior": "scalar",
+      "value": 0.04
+    },
+    {
+      "modifier_type": "mining_track_crystal_income_rate",
+      "value_behavior": "scalar",
+      "value": 0.04
+    }
+  ]
+}

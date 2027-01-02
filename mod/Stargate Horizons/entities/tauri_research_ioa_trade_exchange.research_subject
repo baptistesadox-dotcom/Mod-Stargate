@@ -1,0 +1,33 @@
+{
+  "version": 0,
+  "domain": "civilian",
+  "tier": 1,
+  "field": "civilian_logistics",
+  "field_coord": [
+    3,
+    2
+  ],
+  "research_time": 55,
+  "price": {
+    "credits": 300,
+    "metal": 70,
+    "crystal": 65
+  },
+  "name": "tauri_research_ioa_trade_exchange_name",
+  "name_uppercase": "tauri_research_ioa_trade_exchange_name_uppercase",
+  "description": "tauri_research_ioa_trade_exchange_description",
+  "hud_icon": "sgr97_tauri_planet_ioa_trade_hub_hud_icon",
+  "tooltip_picture": "sgr97_tauri_planet_ioa_trade_hub_tooltip_picture",
+  "prerequisites": [
+    [
+      "tauri_research_unlock_trade_port"
+    ]
+  ],
+  "planet_modifiers": [
+    {
+      "modifier_type": "commerce_track_credit_income_rate",
+      "value_behavior": "scalar",
+      "value": 0.03
+    }
+  ]
+}

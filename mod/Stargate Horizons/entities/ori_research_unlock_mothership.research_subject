@@ -7,11 +7,11 @@
         3,
         1
     ],
-    "research_time": 190,
+    "research_time": 150,
     "price": {
-        "credits": 1200,
-        "metal": 240,
-        "crystal": 360
+        "credits": 960,
+        "metal": 190,
+        "crystal": 290
     },
     "exotic_price": [
         {
@@ -28,26 +28,5 @@
     "name_uppercase": "ori_research_unlock_mothership_name_uppercase",
     "description": "ori_research_unlock_mothership_description",
     "hud_icon": "ori_mothership_hud_icon",
-    "tooltip_picture": "ori_mothership_tooltip_picture",
-    "buff_providers": [
-        {
-            "scope": "all_owned_units",
-            "all_owned_units_target_filter": {
-                "unit_types": [
-                    "structure"
-                ],
-                "ownerships": [
-                    "self"
-                ],
-                "constraints": [
-                    {
-                        "constraint_type": "has_definition",
-                        "unit_definition": "ori_orbital_supergate"
-                    }
-                ]
-            },
-            "action_data_source": "sgr115_saut",
-            "buff": "sgr123_faveur_mothership"
-        }
-    ]
+    "tooltip_picture": "ori_mothership_tooltip_picture"
 }

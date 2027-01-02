@@ -95,6 +95,22 @@
           1
         ]
       }
+    },
+    {
+      "action_value_id": "dome_burst_restore",
+      "action_value": {
+        "values": [
+          0.5
+        ]
+      }
+    },
+    {
+      "action_value_id": "dome_burst_cooldown",
+      "action_value": {
+        "values": [
+          -28
+        ]
+      }
     }
   ],
   "buff_planet_modifiers": [
@@ -112,6 +128,22 @@
         "modifier_type": "shield_points_restore_rate",
         "value_behavior": "additive",
         "value_id": "alutar_remote_planetary_shield_shield_restore"
+      }
+    },
+    {
+      "buff_planet_modifier_id": "dome_burst_restore",
+      "buff_planet_modifier": {
+        "modifier_type": "planet_shield_burst_restore",
+        "value_behavior": "additive",
+        "value_id": "dome_burst_restore"
+      }
+    },
+    {
+      "buff_planet_modifier_id": "dome_burst_cooldown",
+      "buff_planet_modifier": {
+        "modifier_type": "planet_shield_burst_cooldown",
+        "value_behavior": "additive",
+        "value_id": "dome_burst_cooldown"
       }
     }
   ],

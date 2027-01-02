@@ -1,0 +1,33 @@
+{
+  "version": 0,
+  "domain": "civilian",
+  "tier": 1,
+  "field": "civilian_logistics",
+  "field_coord": [
+    3,
+    0
+  ],
+  "research_time": 60,
+  "price": {
+    "credits": 320,
+    "metal": 80,
+    "crystal": 75
+  },
+  "name": "tauri_research_crystal_extraction_1_name",
+  "name_uppercase": "tauri_research_crystal_extraction_1_name_uppercase",
+  "description": "tauri_research_crystal_extraction_1_description",
+  "hud_icon": "sgr97_tauri_planet_crystal_lab_hud_icon",
+  "tooltip_picture": "sgr97_tauri_planet_crystal_lab_tooltip_picture",
+  "prerequisites": [
+    [
+      "tauri_research_orbital_extraction"
+    ]
+  ],
+  "planet_modifiers": [
+    {
+      "modifier_type": "mining_track_crystal_income_rate",
+      "value_behavior": "scalar",
+      "value": 0.03
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "version": 0,
+  "domain": "civilian",
+  "tier": 1,
+  "field": "civilian_policy",
+  "field_coord": [
+    3,
+    1
+  ],
+  "research_time": 60,
+  "price": {
+    "credits": 300,
+    "metal": 50,
+    "crystal": 95
+  },
+  "name": "ori_research_focus_2_name",
+  "name_uppercase": "ori_research_focus_2_name_uppercase",
+  "description": "ori_research_focus_2_description",
+  "hud_icon": "sgr_ori_orbital_trade_port_hud_icon",
+  "tooltip_picture": "sgr_ori_orbital_trade_port_tooltip_picture",
+  "prerequisites": [
+    [
+      "ori_research_book_of_origin"
+    ]
+  ],
+  "empire_modifiers": [
+    {
+      "modifier_type": "unity_points",
+      "value_behavior": "additive",
+      "value": 2
+    },
+    {
+      "modifier_type": "unity_max_mana_points",
+      "value_behavior": "additive",
+      "value": 100
+    },
+    {
+      "modifier_type": "unity_mana_restore_rate",
+      "value_behavior": "additive",
+      "value": 0.05
+    }
+  ]
+}

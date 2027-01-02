@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>A Stargate mod for Sins of a Solar Empire II</strong><br>
-  Playtest 8.13.0 · Sins II 2.20.0 · Steam &amp; Epic Games · English, French &amp; Russian
+  Playtest 8.14.0 · Sins II 2.20.0 · Steam &amp; Epic Games · English, French &amp; Russian
 </p>
 
 <h2 align="center"><a href="https://github.com/baptistesadox-dotcom/Mod-Stargate/releases/latest/download/StargateHorizons.exe">Download StargateHorizons.exe</a></h2>

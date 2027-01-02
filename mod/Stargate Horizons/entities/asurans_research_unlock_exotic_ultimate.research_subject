@@ -1,10 +1,10 @@
 {
     "version": 0,
-    "domain": "military",
+    "domain": "civilian",
     "tier": 3,
-    "field": "military_mobilization",
+    "field": "civilian_industry",
     "field_coord": [
-        7,
+        6,
         4
     ],
     "research_time": 490,
@@ -30,5 +30,12 @@
         [
             "asurans_research_unlock_exotic_factory"
         ]
+    ],
+    "exotic_factory_modifiers": [
+        {
+            "modifier_type": "build_time",
+            "value_behavior": "scalar",
+            "value": -0.2
+        }
     ]
 }

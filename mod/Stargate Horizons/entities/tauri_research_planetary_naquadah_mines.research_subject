@@ -1,0 +1,38 @@
+{
+  "version": 0,
+  "domain": "civilian",
+  "tier": 0,
+  "field": "civilian_logistics",
+  "field_coord": [
+    1,
+    0
+  ],
+  "research_time": 25,
+  "price": {
+    "credits": 140,
+    "metal": 35,
+    "crystal": 30
+  },
+  "name": "tauri_research_planetary_naquadah_mines_name",
+  "name_uppercase": "tauri_research_planetary_naquadah_mines_name_uppercase",
+  "description": "tauri_research_planetary_naquadah_mines_description",
+  "hud_icon": "sgr97_tauri_planet_naquadah_mine_hud_icon",
+  "tooltip_picture": "sgr97_tauri_planet_naquadah_mine_tooltip_picture",
+  "prerequisites": [
+    [
+      "tauri_research_orbital_extraction"
+    ]
+  ],
+  "planet_modifiers": [
+    {
+      "modifier_type": "mining_track_metal_income_rate",
+      "value_behavior": "scalar",
+      "value": 0.03
+    },
+    {
+      "modifier_type": "mining_track_crystal_income_rate",
+      "value_behavior": "scalar",
+      "value": 0.02
+    }
+  ]
+}
