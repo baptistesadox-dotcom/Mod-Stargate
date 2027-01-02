@@ -4,7 +4,7 @@
 
 ## First launch
 
-Save **StargateHorizons.exe** in a folder you want to keep. The executable is unsigned. The launcher starts in English and remembers your **EN** or **FR** choice for the launcher, encyclopedia and Sins Solo.
+Save **StargateHorizons.exe** in a folder you want to keep. The executable is unsigned. The launcher starts in English and remembers your **EN**, **FR** or **RU** choice for the launcher and Sins Solo. The encyclopedia is available in English and French.
 
 1. Open **Mods** in Sins of a Solar Empire II. Subscribe to **Stargate Races 2** (mod.io `4286987`) and **M.E.M Framework** (mod.io `4527333`). Wait for both downloads to finish. Close Sins II and leave the store client for your edition running.
 2. Run the launcher and choose **Install mod → Install now**. Allow about **14 GB free** on your system drive for the first installation, including the update cache. The launcher downloads portable Git if needed. You can minimize it while it works.

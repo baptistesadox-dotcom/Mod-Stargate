@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>A Stargate mod for Sins of a Solar Empire II</strong><br>
-  Playtest 8.12.1 · Sins II 2.20.0 · Steam &amp; Epic Games · English &amp; French
+  Playtest 8.13.0 · Sins II 2.20.0 · Steam &amp; Epic Games · English, French &amp; Russian
 </p>
 
 <h2 align="center"><a href="https://github.com/baptistesadox-dotcom/Mod-Stargate/releases/latest/download/StargateHorizons.exe">Download StargateHorizons.exe</a></h2>
@@ -41,7 +41,7 @@ Prefer to do it by hand? [Download the mod as a ZIP](https://github.com/baptiste
 | --- | --- |
 | [Encyclopedia](launcher/README.md#encyclopedia) | Compare ships and weapons, inspect 3D models and explore research trees using the files installed on your PC. |
 | [Sins Solo](launcher/README.md#sins-solo) | Set up a single-player test with custom resources, faster construction or instant research. |
-| **What’s new** | Read the mod release notes in English or French. |
+| **What’s new** | Read the mod release notes in English, French or Russian. |
 | **Mods & load order** | Check dependencies, enable the mods in order, open backups or report a bug. |
 
 ## Explore the mod
